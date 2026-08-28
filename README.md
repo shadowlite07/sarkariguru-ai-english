@@ -127,7 +127,7 @@ No account, no server, no tracking. All learning progress is stored locally in y
 
 ## 📄 License
 
-This project is made available for personal and educational use. Content and assets are original to the project unless otherwise noted.
+Released under the [MIT License](LICENSE). You are free to use, copy, modify, merge, publish, and distribute this software.
 
 ---
 
