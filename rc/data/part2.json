@@ -1,0 +1,332 @@
+[
+  {
+    "id": 1,
+    "passage": "The rise of the 'gig economy' has fundamentally reshaped the traditional employer-employee relationship. Unlike conventional 9-to-5 roles, gig work—facilitated by digital platforms—offers workers flexibility and autonomy. However, this shift comes at a significant cost: the erosion of labor protections. Most gig workers are classified as independent contractors rather than employees, which means they are excluded from benefits such as health insurance, paid leave, and minimum wage guarantees. \n\nCritics argue that these platforms exercise 'algorithmic management,' where software dictates schedules and tracks performance with a level of scrutiny that contradicts the supposed 'independence' of the worker. Proponents, on the other hand, highlight the low barriers to entry and the ability for individuals to supplement their income during economic downturns. As nations grapple with modernizing labor laws, the central debate remains: can the flexibility of the digital age coexist with the social security of the industrial era, or is one destined to be sacrificed for the other?",
+    "questions": [
+      {
+        "id": 1,
+        "question": "What is the primary theme of the passage?",
+        "options": [
+          "(A) The history of industrial era labor laws",
+          "(B) The benefits of algorithmic management in modern software",
+          "(C) The conflict between gig work flexibility and labor security",
+          "(D) The superiority of traditional 9-to-5 employment"
+        ],
+        "answer": "(C) The conflict between gig work flexibility and labor security",
+        "solution": "The passage discusses how the gig economy offers flexibility but leads to the 'erosion of labor protections,' posing a central debate between the two concepts."
+      },
+      {
+        "id": 2,
+        "question": "According to the passage, why are gig workers often denied health insurance and paid leave?",
+        "options": [
+          "(A) Because they work for government-run digital platforms",
+          "(B) Because they are classified as independent contractors",
+          "(C) Because they do not perform well under algorithmic management",
+          "(D) Because they choose to work only during economic downturns"
+        ],
+        "answer": "(B) Because they are classified as independent contractors",
+        "solution": "The text explicitly states: 'Most gig workers are classified as independent contractors... which means they are excluded from benefits...'"
+      },
+      {
+        "id": 3,
+        "question": "What does the term 'algorithmic management' imply in the context of the passage?",
+        "options": [
+          "(A) Giving workers total freedom to choose their own hours",
+          "(B) Human resources departments using computers for payroll",
+          "(C) Software-driven control and monitoring of workers",
+          "(D) A system where workers vote on their daily schedules"
+        ],
+        "answer": "(C) Software-driven control and monitoring of workers",
+        "solution": "The passage describes it as 'where software dictates schedules and tracks performance,' implying automated control."
+      },
+      {
+        "id": 4,
+        "question": "The author’s tone in the passage can be best described as:",
+        "options": [
+          "(A) Aggressively critical",
+          "(B) Whimsical and lighthearted",
+          "(C) Analytical and balanced",
+          "(D) Purely celebratory"
+        ],
+        "answer": "(C) Analytical and balanced",
+        "solution": "The author presents both the benefits (flexibility/autonomy) and the drawbacks (loss of benefits/algorithmic control) of the gig economy."
+      },
+      {
+        "id": 5,
+        "question": "What is the 'central debate' mentioned in the concluding paragraph?",
+        "options": [
+          "(A) Whether digital platforms should be banned entirely",
+          "(B) Whether traditional 9-to-5 jobs are still relevant",
+          "(C) Whether flexibility can coexist with social security",
+          "(D) Whether independent contractors should pay higher taxes"
+        ],
+        "answer": "(C) Whether flexibility can coexist with social security",
+        "solution": "The final sentence asks: 'can the flexibility of the digital age coexist with the social security of the industrial era...?'"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "passage": "The Indus Valley Civilization, also known as the Harappan Civilization, flourished around 2500 BCE in the northwestern regions of South Asia. One of its most striking features was its advanced urban planning. Cities like Harappa and Mohenjo-daro were laid out in a grid pattern, with streets crossing each other at right angles. The houses were built of baked bricks and often had two stories. \n\nMost significantly, the Harappans developed a sophisticated drainage system. Every house was connected to street drains, which were covered with stone slabs or bricks for regular cleaning. This suggests a high level of awareness regarding hygiene and sanitation. The economy was primarily based on agriculture—growing wheat and barley—and trade. Artifacts like seals made of steatite have been found as far as Mesopotamia, indicating a thriving long-distance maritime trade network. Despite their brilliance, the civilization declined by 1900 BCE, though the exact reasons remain a subject of archaeological debate.",
+    "questions": [
+      {
+        "id": 1,
+        "question": "In which region did the Harappan Civilization flourish?",
+        "options": [
+          "(A) Southeastern parts of Asia",
+          "(B) Northwestern regions of South Asia",
+          "(C) Central Mesopotamia",
+          "(D) The banks of the Nile River"
+        ],
+        "answer": "(B) Northwestern regions of South Asia",
+        "solution": "The first paragraph mentions the civilization flourished in the 'northwestern regions of South Asia.'"
+      },
+      {
+        "id": 2,
+        "question": "Which feature of Harappan cities indicates their advanced urban planning?",
+        "options": [
+          "(A) Houses made of wood and straw",
+          "(B) A lack of organized streets",
+          "(C) A grid pattern with streets at right angles",
+          "(D) The absence of any drainage system"
+        ],
+        "answer": "(C) A grid pattern with streets at right angles",
+        "solution": "The text states: 'Cities like Harappa and Mohenjo-daro were laid out in a grid pattern, with streets crossing each other at right angles.'"
+      },
+      {
+        "id": 3,
+        "question": "What evidence suggests that the Harappans traded with Mesopotamia?",
+        "options": [
+          "(A) The discovery of baked bricks in Mesopotamia",
+          "(B) The mention of Harappa in Egyptian scrolls",
+          "(C) The presence of steatite seals in Mesopotamia",
+          "(D) The shared use of the same drainage system"
+        ],
+        "answer": "(C) The presence of steatite seals in Mesopotamia",
+        "solution": "The passage mentions: 'Artifacts like seals made of steatite have been found as far as Mesopotamia...'"
+      },
+      {
+        "id": 4,
+        "question": "Based on the passage, the Harappan drainage system was unique because:",
+        "options": [
+          "(A) It was built above the houses",
+          "(B) It was connected to every house and covered for cleaning",
+          "(C) It was used to transport wheat and barley",
+          "(D) It was made entirely of gold and silver"
+        ],
+        "answer": "(B) It was connected to every house and covered for cleaning",
+        "solution": "The text says: 'Every house was connected to street drains, which were covered with stone slabs or bricks for regular cleaning.'"
+      },
+      {
+        "id": 5,
+        "question": "What were the primary crops grown by the Harappans?",
+        "options": [
+          "(A) Rice and Corn",
+          "(B) Cotton and Silk",
+          "(C) Wheat and Barley",
+          "(D) Sugarcane and Spices"
+        ],
+        "answer": "(C) Wheat and Barley",
+        "solution": "The passage specifies the economy was based on 'growing wheat and barley.'"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "passage": "In the modern era, the rapid development of Generative Artificial Intelligence (AI) has sparked a fierce debate over the future of human creativity. Proponents argue that AI is merely a tool, like the camera or the synthesizer, that expands the boundaries of what humans can produce. They believe AI can handle mundane tasks, allowing creators to focus on high-level conceptual work. \n\nHowever, skeptics raise concerns regarding copyright and the 'devaluation' of art. Since AI models are trained on vast datasets of human-created work—often without the original artists' consent—questions of intellectual property theft have reached the courts. Furthermore, there is a philosophical concern: if an algorithm can produce a symphony or a painting in seconds, does it diminish the value of human effort and emotional experience? As AI becomes more sophisticated, the line between 'assistance' and 'replacement' continues to blur, forcing a re-evaluation of what it means to be an 'author' in the 21st century.",
+    "questions": [
+      {
+        "id": 1,
+        "question": "What comparison do proponents use to justify AI's role in creativity?",
+        "options": [
+          "(A) They compare it to a human brain",
+          "(B) They compare it to tools like the camera or synthesizer",
+          "(C) They compare it to the printing press",
+          "(D) They compare it to a legal advocate"
+        ],
+        "answer": "(B) They compare it to tools like the camera or synthesizer",
+        "solution": "The text states: 'Proponents argue that AI is merely a tool, like the camera or the synthesizer...'"
+      },
+      {
+        "id": 2,
+        "question": "According to the passage, why are artists concerned about copyright?",
+        "options": [
+          "(A) AI models are trained on their work without consent",
+          "(B) Artists are forced to use AI to keep their jobs",
+          "(C) AI is much cheaper than human artists",
+          "(D) Government laws favor AI companies over humans"
+        ],
+        "answer": "(A) AI models are trained on their work without consent",
+        "solution": "The passage notes concerns because 'AI models are trained on vast datasets of human-created work—often without the original artists' consent...'"
+      },
+      {
+        "id": 3,
+        "question": "Which word in the passage is closest in meaning to 'commonplace' or 'boring'?",
+        "options": [
+          "(A) Sophisticated",
+          "(B) Mundane",
+          "(C) Conceptual",
+          "(D) Diminish"
+        ],
+        "answer": "(B) Mundane",
+        "solution": "In the context of 'AI can handle mundane tasks,' the word means routine or uninteresting."
+      },
+      {
+        "id": 4,
+        "question": "What is the 'philosophical concern' mentioned by the author?",
+        "options": [
+          "(A) That AI will take over the government",
+          "(B) That AI will cost too much to maintain",
+          "(C) That AI might diminish the value of human effort",
+          "(D) That AI cannot be understood by scientists"
+        ],
+        "answer": "(C) That AI might diminish the value of human effort",
+        "solution": "The text asks if an algorithm producing art 'diminishes the value of human effort and emotional experience?'"
+      },
+      {
+        "id": 5,
+        "question": "What is the concluding thought of the passage?",
+        "options": [
+          "(A) AI should be banned immediately",
+          "(B) The distinction between human assistance and AI replacement is blurring",
+          "(C) AI is already more creative than humans",
+          "(D) Intellectual property laws are perfect as they are"
+        ],
+        "answer": "(B) The distinction between human assistance and AI replacement is blurring",
+        "solution": "The final sentence states: 'the line between \"assistance\" and \"replacement\" continues to blur...'"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "passage": "Mangroves are unique coastal ecosystems found in tropical and subtropical regions. These trees and shrubs grow in saline or brackish water, where most plants would perish. One of their most remarkable adaptations is their complex root system. Some mangroves have 'prop roots' that grow down from the branches, providing stability against strong tides and waves. Others have 'pneumatophores,' or snorkel-like roots, that stick out of the mud to breathe air since the soil underwater is oxygen-poor.\n\nMangroves play a crucial role in coastal protection. Their dense roots trap sediment, which helps stabilize the shoreline and prevents erosion. During storms and tsunamis, mangrove forests act as a natural buffer, reducing the height and energy of the waves. Additionally, they serve as nurseries for many marine species, including fish, crabs, and shrimp. Despite their importance, mangroves are being lost to coastal development and aquaculture, making their conservation a global priority.",
+    "questions": [
+      {
+        "id": 1,
+        "question": "Where are mangrove ecosystems typically found?",
+        "options": [
+          "(A) In high-altitude mountain ranges",
+          "(B) In tropical and subtropical coastal regions",
+          "(C) In freshwater lakes only",
+          "(D) In dry desert environments"
+        ],
+        "answer": "(B) In tropical and subtropical coastal regions",
+        "solution": "The first sentence specifies they are found in 'tropical and subtropical regions' along the coast."
+      },
+      {
+        "id": 2,
+        "question": "What is the purpose of 'pneumatophores' in mangroves?",
+        "options": [
+          "(A) To absorb salt from the water",
+          "(B) To provide stability against waves",
+          "(C) To breathe air in oxygen-poor soil",
+          "(D) To produce flowers for reproduction"
+        ],
+        "answer": "(C) To breathe air in oxygen-poor soil",
+        "solution": "The passage explains they 'stick out of the mud to breathe air since the soil underwater is oxygen-poor.'"
+      },
+      {
+        "id": 3,
+        "question": "How do mangroves protect the shoreline from erosion?",
+        "options": [
+          "(A) By blocking all sunlight from the water",
+          "(B) By trapping sediment with their dense roots",
+          "(C) By releasing chemicals into the soil",
+          "(D) By growing taller than other trees"
+        ],
+        "answer": "(B) By trapping sediment with their dense roots",
+        "solution": "The passage states: 'Their dense roots trap sediment, which helps stabilize the shoreline and prevents erosion.'"
+      },
+      {
+        "id": 4,
+        "question": "Which of the following is NOT mentioned as a benefit of mangroves?",
+        "options": [
+          "(A) Acting as a buffer against tsunamis",
+          "(B) Serving as nurseries for marine species",
+          "(C) Preventing coastal erosion",
+          "(D) Providing wood for industrial paper production"
+        ],
+        "answer": "(D) Providing wood for industrial paper production",
+        "solution": "While other benefits are mentioned, the passage does not discuss the use of mangrove wood for paper production."
+      },
+      {
+        "id": 5,
+        "question": "What is a major threat to mangrove forests today?",
+        "options": [
+          "(A) Increased rainfall in tropical regions",
+          "(B) Coastal development and aquaculture",
+          "(C) The presence of too many marine species",
+          "(D) The lack of saline water"
+        ],
+        "answer": "(B) Coastal development and aquaculture",
+        "solution": "The final paragraph mentions: 'mangroves are being lost to coastal development and aquaculture...'"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "passage": "Carbon offsetting has emerged as a popular, yet controversial, strategy for companies aiming to reach 'net-zero' emissions. The concept involves compensating for CO2 emissions by funding projects that reduce or remove carbon elsewhere, such as reforestation or renewable energy initiatives. On the surface, it seems like a win-win: businesses can continue operations while contributing to global climate goals. \n\nHowever, environmentalists warn that offsetting can be a form of 'greenwashing.' If a company simply buys offsets instead of making the difficult changes required to reduce its own actual emissions, it may delay true decarbonization. Furthermore, the efficacy of some projects is questionable. For instance, a newly planted forest takes decades to sequester significant carbon, and there is no guarantee those trees won't be lost to wildfires or logging in the future. To be truly effective, experts argue that offsetting should only be used as a 'last resort' for emissions that are impossible to eliminate, rather than a primary strategy to bypass corporate responsibility.",
+    "questions": [
+      {
+        "id": 1,
+        "question": "What is the basic concept of carbon offsetting?",
+        "options": [
+          "(A) Banning all companies from emitting CO2",
+          "(B) Paying to remove or reduce carbon elsewhere to balance one's own emissions",
+          "(C) Moving factories to countries with more trees",
+          "(D) Replacing all human workers with carbon-neutral robots"
+        ],
+        "answer": "(B) Paying to remove or reduce carbon elsewhere to balance one's own emissions",
+        "solution": "The passage defines it as 'compensating for CO2 emissions by funding projects that reduce or remove carbon elsewhere.'"
+      },
+      {
+        "id": 2,
+        "question": "Why do some environmentalists label carbon offsetting as 'greenwashing'?",
+        "options": [
+          "(A) Because it makes the environment too green",
+          "(B) Because it is a cheap way for companies to claim they are eco-friendly without changing their practices",
+          "(C) Because planting trees is harmful to the soil",
+          "(D) Because it reduces the profits of renewable energy companies"
+        ],
+        "answer": "(B) Because it is a cheap way for companies to claim they are eco-friendly without changing their practices",
+        "solution": "The text states it may be greenwashing if a company 'buys offsets instead of making the difficult changes required to reduce its own actual emissions.'"
+      },
+      {
+        "id": 3,
+        "question": "What is one specific risk mentioned regarding reforestation projects?",
+        "options": [
+          "(A) The trees might grow too fast",
+          "(B) The forest might be lost to wildfires or logging",
+          "(C) Replanting trees is too expensive for most companies",
+          "(D) Birds might leave the area due to new trees"
+        ],
+        "answer": "(B) The forest might be lost to wildfires or logging",
+        "solution": "The passage notes: 'there is no guarantee those trees won't be lost to wildfires or logging in the future.'"
+      },
+      {
+        "id": 4,
+        "question": "According to the passage, when should carbon offsetting be ideally used?",
+        "options": [
+          "(A) As the first and primary step for every company",
+          "(B) Only when companies want to increase their stock price",
+          "(C) As a last resort for unavoidable emissions",
+          "(D) Never, because it is always ineffective"
+        ],
+        "answer": "(C) As a last resort for unavoidable emissions",
+        "solution": "Experts argue it 'should only be used as a \"last resort\" for emissions that are impossible to eliminate...'"
+      },
+      {
+        "id": 5,
+        "question": "Which word in the text means 'to isolate or hide away' (in the context of carbon)?",
+        "options": [
+          "(A) Offsetting",
+          "(B) Sequester",
+          "(C) Decarbonization",
+          "(D) Compensation"
+        ],
+        "answer": "(B) Sequester",
+        "solution": "The passage mentions a forest taking decades to 'sequester significant carbon,' referring to the capture and storage of CO2."
+      }
+    ]
+  }
+]

@@ -64,5 +64,269 @@
         "solution": "The author laments that modern institutions focus on \"rote memorization\" and \"algorithmic thinking,\" which leads to proficiency in technical tasks but a deficiency in wise decision-making."
       }
     ]
+  },
+  {
+    "id": 2,
+    "passage": "In the contemporary digital landscape, attention has become the most coveted currency, giving rise to what economists term the 'Attention Economy.' Unlike the industrial era, where value was derived from tangible assets and manufacturing prowess, the digital age thrives on the metrics of engagement, clicks, and dwell time. Platforms are engineered using persuasive design techniques—often rooted in behavioral psychology—to maximize user retention. While this has democratized information access and fostered global connectivity, it has simultaneously triggered a crisis of deep focus. The constant barrage of notifications and the algorithmic curation of content create a feedback loop that prioritizes the sensational over the substantive. Consequently, the human capacity for 'deep work'—the ability to focus without distraction on cognitively demanding tasks—is being eroded by a culture of perpetual fragmentation. To navigate this era, individuals must move beyond passive consumption and cultivate 'digital hygiene,' treating their attention as a finite resource that requires deliberate protection against institutionalized distraction.",
+    "questions": [
+      {
+        "id": 1,
+        "question": "What is the primary shift from the industrial era to the digital age according to the passage?",
+        "options": [
+          "(A) A transition from manufacturing tangibles to valuing user engagement.",
+          "(B) A decline in the importance of behavioral psychology in economics.",
+          "(C) An increase in the cost of accessing global information.",
+          "(D) The complete abandonment of industrial manufacturing prowess."
+        ],
+        "answer": "(A) A transition from manufacturing tangibles to valuing user engagement.",
+        "solution": "The passage states that value used to be from 'tangible assets and manufacturing' but now thrives on 'engagement, clicks, and dwell time.'"
+      },
+      {
+        "id": 2,
+        "question": "The author uses the term 'persuasive design' to refer to:",
+        "options": [
+          "(A) Artistic improvements in digital user interfaces.",
+          "(B) Techniques intended to maximize the time users spend on platforms.",
+          "(C) Ethical guidelines for software developers.",
+          "(D) The democratization of information via the internet."
+        ],
+        "answer": "(B) Techniques intended to maximize the time users spend on platforms.",
+        "solution": "The text explains that platforms are engineered with these techniques to 'maximize user retention.'"
+      },
+      {
+        "id": 3,
+        "question": "What is the 'paradox' of information access mentioned in the passage?",
+        "options": [
+          "(A) It is expensive yet accessible to everyone.",
+          "(B) It fosters connectivity but destroys the capacity for deep focus.",
+          "(C) It relies on industrial assets but claims to be digital.",
+          "(D) It prioritizes the substantive over the sensational."
+        ],
+        "answer": "(B) It fosters connectivity but destroys the capacity for deep focus.",
+        "solution": "The passage notes that while it 'democratized information... it has simultaneously triggered a crisis of deep focus.'"
+      },
+      {
+        "id": 4,
+        "question": "According to the author, how should individuals respond to the 'Attention Economy'?",
+        "options": [
+          "(A) By passive consumption of curated content.",
+          "(B) By increasing their dwell time on digital platforms.",
+          "(C) By treating attention as a limited resource and practicing digital hygiene.",
+          "(D) By relying on algorithms to curate substantive information."
+        ],
+        "answer": "(C) By treating attention as a limited resource and practicing digital hygiene.",
+        "solution": "The conclusion suggests cultivating 'digital hygiene' and treating attention as a 'finite resource.'"
+      },
+      {
+        "id": 5,
+        "question": "What can be inferred about 'Deep Work' from the passage?",
+        "options": [
+          "(A) It is a task that requires very little cognitive effort.",
+          "(B) It is being encouraged by modern algorithmic curation.",
+          "(C) It is the opposite of the 'perpetual fragmentation' caused by notifications.",
+          "(D) It is only possible for individuals working in the industrial sector."
+        ],
+        "answer": "(C) It is the opposite of the 'perpetual fragmentation' caused by notifications.",
+        "solution": "The author contrasts the capacity for deep work with the 'culture of perpetual fragmentation' caused by digital distractions."
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "passage": "Environmental sustainability has transitioned from a niche concern to a corporate imperative, yet this shift has birthed a deceptive phenomenon known as 'Greenwashing.' Greenwashing occurs when an organization spends more time and money on marketing itself as environmentally friendly than on actually minimizing its environmental impact. It is a veneer of sustainability used to obscure ecological negligence. Companies often employ vague terminology—such as 'natural,' 'eco-friendly,' or 'green'—without standardized definitions or third-party certifications to substantiate these claims. This practice not only misleads well-intentioned consumers but also creates an unfair market disadvantage for truly ethical businesses. Furthermore, it breeds public skepticism, making it difficult for genuine environmental initiatives to gain the trust they deserve. To combat greenwashing, regulatory frameworks must be strengthened, and consumers must develop the critical literacy to distinguish between symbolic gestures and systemic change. Authentic sustainability requires a fundamental restructuring of supply chains and production methods, rather than superficial changes to packaging and branding.",
+    "questions": [
+      {
+        "id": 1,
+        "question": "Which of the following best defines 'Greenwashing'?",
+        "options": [
+          "(A) The process of cleaning industrial waste before it reaches the ocean.",
+          "(B) Marketing efforts that exaggerate an organization's environmental commitment.",
+          "(C) A corporate imperative to restructure supply chains for sustainability.",
+          "(D) Providing third-party certifications for eco-friendly products."
+        ],
+        "answer": "(B) Marketing efforts that exaggerate an organization's environmental commitment.",
+        "solution": "The passage defines it as spending more on marketing 'environmentally friendly' claims than on actual impact reduction."
+      },
+      {
+        "id": 2,
+        "question": "Why does the author criticize the use of terms like 'natural' and 'eco-friendly'?",
+        "options": [
+          "(A) Because they are too difficult for the average consumer to pronounce.",
+          "(B) Because they lack standardized definitions and substantiation.",
+          "(C) Because they are only used by truly ethical businesses.",
+          "(D) Because they are mandated by strict regulatory frameworks."
+        ],
+        "answer": "(B) Because they lack standardized definitions and substantiation.",
+        "solution": "The text mentions these terms are used 'without standardized definitions or third-party certifications to substantiate these claims.'"
+      },
+      {
+        "id": 3,
+        "question": "What is one negative consequence of greenwashing for genuine environmental initiatives?",
+        "options": [
+          "(A) It helps them gain more trust from the public.",
+          "(B) It eliminates the need for systemic change.",
+          "(C) It makes it harder for them to gain public trust due to widespread skepticism.",
+          "(D) It provides them with free marketing through corporate synergy."
+        ],
+        "answer": "(C) It makes it harder for them to gain public trust due to widespread skepticism.",
+        "solution": "The author states that it 'breeds public skepticism, making it difficult for genuine environmental initiatives to gain trust.'"
+      },
+      {
+        "id": 4,
+        "question": "Authentic sustainability, according to the passage, involves:",
+        "options": [
+          "(A) Superficial changes to product branding.",
+          "(B) Increased spending on environmental advertisements.",
+          "(C) Systemic restructuring of supply chains and production.",
+          "(D) Using 'green' labels on standard plastic packaging."
+        ],
+        "answer": "(C) Systemic restructuring of supply chains and production.",
+        "solution": "The passage concludes that authentic sustainability requires a 'fundamental restructuring of supply chains and production methods.'"
+      },
+      {
+        "id": 5,
+        "question": "What is the author's tone regarding current corporate environmental claims?",
+        "options": [
+          "(A) Enthusiastic and supportive",
+          "(B) Indifferent and neutral",
+          "(C) Skeptical and analytical",
+          "(D) Mocking and dismissive"
+        ],
+        "answer": "(C) Skeptical and analytical.",
+        "solution": "The author analyzes the 'deceptive phenomenon' and warns consumers, showing a skeptical yet structured approach."
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "passage": "Urbanization is often viewed primarily through a demographic lens—as the migration of people from rural heartlands to metropolitan hubs. However, its true essence is a profound sociological transformation. Modern cities are not just clusters of infrastructure; they are crucibles of innovation and cultural synthesis. The 'urban advantage' lies in the density of human capital, which facilitates the rapid exchange of ideas and fuels economic productivity. Yet, this density is a double-edged sword. Rapid, unplanned urbanization often exacerbates social inequities, leading to the proliferation of informal settlements and the straining of essential services. Moreover, the 'urban heat island' effect and the loss of green spaces present significant environmental challenges. A sustainable city of the future must balance economic vitality with social inclusivity and ecological resilience. This requires 'smart' urban planning that prioritizes public transit, affordable housing, and integrated green infrastructure. The goal is to transform cities from mere engines of consumption into resilient ecosystems that enhance the well-being of all their inhabitants.",
+    "questions": [
+      {
+        "id": 1,
+        "question": "What does the author identify as the 'urban advantage'?",
+        "options": [
+          "(A) The geographic distance between rural and urban areas.",
+          "(B) The density of human capital that leads to innovation.",
+          "(C) The total number of high-rise buildings in a city.",
+          "(D) The migration of people away from metropolitan hubs."
+        ],
+        "answer": "(B) The density of human capital that leads to innovation.",
+        "solution": "The passage states: 'The urban advantage lies in the density of human capital, which facilitates the rapid exchange of ideas.'"
+      },
+      {
+        "id": 2,
+        "question": "Why is urban density described as a 'double-edged sword'?",
+        "options": [
+          "(A) It provides both demographic shifts and rural heartlands.",
+          "(B) It facilitates economic growth but can also increase social inequality.",
+          "(C) it is both an engine of consumption and an engine of production.",
+          "(D) It encourages green spaces while promoting high-rise clusters."
+        ],
+        "answer": "(B) It facilitates economic growth but can also increase social inequality.",
+        "solution": "The text explains density 'fuels economic productivity' but 'exacerbates social inequities.'"
+      },
+      {
+        "id": 3,
+        "question": "According to the passage, unplanned urbanization leads to:",
+        "options": [
+          "(A) Integrated green infrastructure.",
+          "(B) Resilient ecosystems and well-being.",
+          "(C) Proliferation of informal settlements and strained services.",
+          "(D) Enhanced cultural synthesis and smart planning."
+        ],
+        "answer": "(C) Proliferation of informal settlements and strained services.",
+        "solution": "The author notes that unplanned urbanization leads to 'informal settlements and the straining of essential services.'"
+      },
+      {
+        "id": 4,
+        "question": "What is a characteristic of a 'sustainable city' as described in the text?",
+        "options": [
+          "(A) A focus solely on economic vitality and high consumption.",
+          "(B) Prioritizing public transit and integrated green infrastructure.",
+          "(C) Replacing all urban infrastructure with rural settlements.",
+          "(D) Increasing the 'urban heat island' effect."
+        ],
+        "answer": "(B) Prioritizing public transit and integrated green infrastructure.",
+        "solution": "The passage states that sustainable cities require planning that prioritizes 'public transit, affordable housing, and integrated green infrastructure.'"
+      },
+      {
+        "id": 5,
+        "question": "The author argues that cities should be transformed from 'engines of consumption' into:",
+        "options": [
+          "(A) Clusters of demographic infrastructure.",
+          "(B) Resilient ecosystems that promote inhabitant well-being.",
+          "(C) Industrial zones for tangible asset manufacturing.",
+          "(D) Informal settlements for rural migrants."
+        ],
+        "answer": "(B) Resilient ecosystems that promote inhabitant well-being.",
+        "solution": "The final sentence emphasizes transforming cities into 'resilient ecosystems that enhance the well-being of all inhabitants.'"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "passage": "Archaeology is frequently romanticized in popular culture as a quest for hidden treasures or mythical artifacts. In reality, it is a meticulous scientific discipline dedicated to the reconstruction of lost human narratives through the analysis of material remains. Every pottery shard, stone tool, or architectural foundation is a data point in a vast historical puzzle. The true value of an artifact lies not in its aesthetic appeal or monetary worth, but in its 'context'—the specific location and relationship it has with other objects in a site. When a site is looted, this context is irrevocably lost, rendering the artifacts scientifically silent. Modern archaeology increasingly utilizes non-invasive technologies like LiDAR and satellite imagery to identify sites without disturbing the ground. This shift reflects a move toward 'conservation archaeology,' which prioritizes the preservation of heritage over mere excavation. By understanding our past, archaeology provides a critical perspective on the present, reminding us that civilizations are not permanent, but are dynamic processes shaped by environmental adaptation and social choice.",
+    "questions": [
+      {
+        "id": 1,
+        "question": "How does the passage contrast the popular view of archaeology with its scientific reality?",
+        "options": [
+          "(A) It is a search for aesthetic beauty versus a search for money.",
+          "(B) It is a hunt for treasure versus a meticulous analysis of material remains.",
+          "(C) It is a quest for permanent civilizations versus dynamic processes.",
+          "(D) It is a hobby for many versus a profession for scientists."
+        ],
+        "answer": "(B) It is a hunt for treasure versus a meticulous analysis of material remains.",
+        "solution": "The author contrasts the 'quest for hidden treasures' in popular culture with the 'meticulous scientific discipline... analysis of material remains.'"
+      },
+      {
+        "id": 2,
+        "question": "According to the author, the most important aspect of an artifact is its:",
+        "options": [
+          "(A) Monetary value",
+          "(B) Aesthetic appeal",
+          "(C) Context",
+          "(D) Age"
+        ],
+        "answer": "(C) Context",
+        "solution": "The text explicitly states: 'The true value of an artifact lies not in its aesthetic appeal... but in its context.'"
+      },
+      {
+        "id": 3,
+        "question": "What happens when an archaeological site is looted?",
+        "options": [
+          "(A) The artifacts gain monetary value but lose their historical context.",
+          "(B) Non-invasive technologies become more effective.",
+          "(C) The artifacts are rendered 'scientifically silent' due to loss of context.",
+          "(D) The site is preserved for future generations."
+        ],
+        "answer": "(C) The artifacts are rendered 'scientifically silent' due to loss of context.",
+        "solution": "The passage says looting causes context to be 'irrevocably lost, rendering the artifacts scientifically silent.'"
+      },
+      {
+        "id": 4,
+        "question": "The use of LiDAR and satellite imagery represents a shift toward:",
+        "options": [
+          "(A) Traditional, invasive excavation methods.",
+          "(B) Romanticizing the quest for mythical artifacts.",
+          "(C) Conservation archaeology and non-invasive identification.",
+          "(D) Increasing the monetary worth of discovered treasures."
+        ],
+        "answer": "(C) Conservation archaeology and non-invasive identification.",
+        "solution": "The author notes these technologies reflect a 'shift toward conservation archaeology... without disturbing the ground.'"
+      },
+      {
+        "id": 5,
+        "question": "What is the broader lesson archaeology teaches us about civilizations?",
+        "options": [
+          "(A) Civilizations are permanent and unchanging structures.",
+          "(B) Civilizations are dynamic processes shaped by adaptation and choice.",
+          "(C) Civilizations are only defined by their architectural foundations.",
+          "(D) Civilizations cannot be understood without aesthetic artifacts."
+        ],
+        "answer": "(B) Civilizations are dynamic processes shaped by adaptation and choice.",
+        "solution": "The final sentence states: 'civilizations are not permanent, but are dynamic processes shaped by environmental adaptation and social choice.'"
+      }
+    ]
   }
 ]
