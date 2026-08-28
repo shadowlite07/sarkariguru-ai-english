@@ -1,0 +1,578 @@
+[
+  {
+    "id": 481,
+    "idiom": "King's ransom",
+    "english_meaning": "Huge amount of money",
+    "hindi_meaning": "बहुत बड़ी रकम (भारी धनराशि)"
+  },
+  {
+    "id": 482,
+    "idiom": "Kith and kin",
+    "english_meaning": "relatives and friends",
+    "hindi_meaning": "रिश्तेदार और अपने लोग (नातेदार)"
+  },
+  {
+    "id": 483,
+    "idiom": "Knock at someone's door",
+    "english_meaning": "To ask someone for help",
+    "hindi_meaning": "किसी से सहायता मांगना"
+  },
+  {
+    "id": 484,
+    "idiom": "Knock down",
+    "english_meaning": "To demolish",
+    "hindi_meaning": "गिरा देना, ध्वस्त करना"
+  },
+  {
+    "id": 485,
+    "idiom": "Know the ropes",
+    "english_meaning": "To understand the details",
+    "hindi_meaning": "पूरी जानकारी या तरीका समझना"
+  },
+  {
+    "id": 486,
+    "idiom": "Know which way the wind blows",
+    "english_meaning": "sense how events or opinion are trending before acting",
+    "hindi_meaning": "माहौल या रुझान समझकर काम करना"
+  },
+  {
+    "id": 487,
+    "idiom": "Knuckle down",
+    "english_meaning": "work hard",
+    "hindi_meaning": "मेहनत से काम करना (जी-जान लगाना)"
+  },
+  {
+    "id": 488,
+    "idiom": "Last resort",
+    "english_meaning": "Last course of action",
+    "hindi_meaning": "अंतिम उपाय"
+  },
+  {
+    "id": 489,
+    "idiom": "Lay out",
+    "english_meaning": "To arrange something clearly",
+    "hindi_meaning": "किसी चीज़ को स्पष्ट रूप से व्यवस्थित करना"
+  },
+  {
+    "id": 490,
+    "idiom": "Lead the charge",
+    "english_meaning": "To take the lead",
+    "hindi_meaning": "नेतृत्व करना या आगे बढ़कर जिम्मेदारी लेना"
+  },
+  {
+    "id": 491,
+    "idiom": "Learning from the school of hard knocks",
+    "english_meaning": "learn through experience",
+    "hindi_meaning": "अनुभव से सीखना (कठिनाइयों से सीखना)"
+  },
+  {
+    "id": 492,
+    "idiom": "Leave no stone unturned",
+    "english_meaning": "To make all possible efforts",
+    "hindi_meaning": "हर संभव प्रयास करना"
+  },
+  {
+    "id": 493,
+    "idiom": "Left out in the cold",
+    "english_meaning": "To be ignored or excluded",
+    "hindi_meaning": "उपेक्षित या अलग कर दिया जाना"
+  },
+  {
+    "id": 494,
+    "idiom": "Let her hair down",
+    "english_meaning": "Relax and enjoy",
+    "hindi_meaning": "आराम करना और आनंद लेना"
+  },
+  {
+    "id": 495,
+    "idiom": "Let the cat out of the bag",
+    "english_meaning": "to reveal a secret",
+    "hindi_meaning": "राज खोल देना"
+  },
+  {
+    "id": 496,
+    "idiom": "Let the dust settle",
+    "english_meaning": "To wait for a situation to become clear or certain",
+    "hindi_meaning": "स्थिति साफ़ होने का इंतज़ार करना"
+  },
+  {
+    "id": 497,
+    "idiom": "Let your hair down",
+    "english_meaning": "To behave freely",
+    "hindi_meaning": "खुलकर व्यवहार करना"
+  },
+  {
+    "id": 498,
+    "idiom": "Life in the raw",
+    "english_meaning": "life in its natural form",
+    "hindi_meaning": "जीवन का वास्तविक रूप (सच्ची जिंदगी)"
+  },
+  {
+    "id": 499,
+    "idiom": "Life is a bowl of cherries",
+    "english_meaning": "life is pleasant",
+    "hindi_meaning": "जीवन सुखद होना (मज़ेदार जीवन)"
+  },
+  {
+    "id": 500,
+    "idiom": "Lightning never strikes in the same place twice",
+    "english_meaning": "A rare or bad event is unlikely to happen again in the same way",
+    "hindi_meaning": "कोई दुर्लभ या बुरी घटना उसी प्रकार दोबारा होने की संभावना बहुत कम होती है"
+  },
+  {
+    "id": 501,
+    "idiom": "Like a bat out of hell",
+    "english_meaning": "very fast",
+    "hindi_meaning": "बहुत तेज़"
+  },
+  {
+    "id": 502,
+    "idiom": "Like a cat on a hot tin roof",
+    "english_meaning": "To be in a state of agitation or nervousness",
+    "hindi_meaning": "बहुत बेचैन या घबराहट की स्थिति में होना"
+  },
+  {
+    "id": 503,
+    "idiom": "Like a cat on hot bricks",
+    "english_meaning": "To be anxious",
+    "hindi_meaning": "बेचैन या चिंतित होना"
+  },
+  {
+    "id": 504,
+    "idiom": "Like a dying duck in a thunderstorm",
+    "english_meaning": "dejected or hopeless",
+    "hindi_meaning": "निराश या हताश"
+  },
+  {
+    "id": 505,
+    "idiom": "Like chalk and cheese",
+    "english_meaning": "very different from each other",
+    "hindi_meaning": "एक-दूसरे से बिल्कुल अलग"
+  },
+  {
+    "id": 506,
+    "idiom": "Like oil and water",
+    "english_meaning": "Completely different and unable to mix",
+    "hindi_meaning": "बिल्कुल अलग और साथ न मिल पाने वाले"
+  },
+  {
+    "id": 507,
+    "idiom": "Lion's mouth",
+    "english_meaning": "A dangerous situation",
+    "hindi_meaning": "खतरनाक स्थिति"
+  },
+  {
+    "id": 508,
+    "idiom": "Lion's share",
+    "english_meaning": "Largest part",
+    "hindi_meaning": "सबसे बड़ा हिस्सा (मुख्य भाग)"
+  },
+  {
+    "id": 509,
+    "idiom": "Listen with half an ear",
+    "english_meaning": "Listen carelessly",
+    "hindi_meaning": "ध्यान न देना (लापरवाही से सुनना)"
+  },
+  {
+    "id": 510,
+    "idiom": "Loaves and fishes",
+    "english_meaning": "Personal gains or material benefits",
+    "hindi_meaning": "निजी लाभ या स्वार्थ"
+  },
+  {
+    "id": 511,
+    "idiom": "Loaves and fishes",
+    "english_meaning": "Material interest",
+    "hindi_meaning": "भौतिक लाभ या निजी स्वार्थ"
+  },
+  {
+    "id": 512,
+    "idiom": "Lock horns",
+    "english_meaning": "argue about something",
+    "hindi_meaning": "किसी बात पर बहस या टकराव करना"
+  },
+  {
+    "id": 513,
+    "idiom": "Lock, stock and barrel",
+    "english_meaning": "Completely",
+    "hindi_meaning": "पूरी तरह से"
+  },
+  {
+    "id": 514,
+    "idiom": "Look down upon",
+    "english_meaning": "despise someone",
+    "hindi_meaning": "तिरस्कार करना (नीचा समझना)"
+  },
+  {
+    "id": 515,
+    "idiom": "Look down upon",
+    "english_meaning": "To insult",
+    "hindi_meaning": "तुच्छ समझना"
+  },
+  {
+    "id": 516,
+    "idiom": "Look out",
+    "english_meaning": "To be careful",
+    "hindi_meaning": "सावधान रहना"
+  },
+  {
+    "id": 517,
+    "idiom": "Look over",
+    "english_meaning": "To examine",
+    "hindi_meaning": "जाँच करना"
+  },
+  {
+    "id": 518,
+    "idiom": "Look to your laurels",
+    "english_meaning": "make extra effort to secure one's position",
+    "hindi_meaning": "अपनी स्थिति बचाने के लिए अतिरिक्त प्रयास करना"
+  },
+  {
+    "id": 519,
+    "idiom": "Loose cannon",
+    "english_meaning": "unpredictable person",
+    "hindi_meaning": "अप्रत्याशित व्यक्ति"
+  },
+  {
+    "id": 520,
+    "idiom": "Loose cannon",
+    "english_meaning": "Someone who is unpredictable and likely to cause problems",
+    "hindi_meaning": "अनिश्चित स्वभाव वाला व्यक्ति जो परेशानी पैदा कर सकता है"
+  },
+  {
+    "id": 521,
+    "idiom": "Lose your marbles",
+    "english_meaning": "To go insane",
+    "hindi_meaning": "पागल हो जाना"
+  },
+  {
+    "id": 522,
+    "idiom": "Lose your touch",
+    "english_meaning": "Not being as successful as previously",
+    "hindi_meaning": "पहले जितना सफल न रहना"
+  },
+  {
+    "id": 523,
+    "idiom": "Luck was against him",
+    "english_meaning": "To be unfortunate or have circumstances against oneself",
+    "hindi_meaning": "भाग्य का साथ न होना"
+  },
+  {
+    "id": 524,
+    "idiom": "Mad as a hatter",
+    "english_meaning": "Completely crazy",
+    "hindi_meaning": "पूरी तरह पागल"
+  },
+  {
+    "id": 525,
+    "idiom": "Made his mark",
+    "english_meaning": "achieved recognition",
+    "hindi_meaning": "पहचान बनाई"
+  },
+  {
+    "id": 526,
+    "idiom": "Made his mark",
+    "english_meaning": "To distinguish himself",
+    "hindi_meaning": "अपनी अलग पहचान बनाना"
+  },
+  {
+    "id": 527,
+    "idiom": "Maiden speech",
+    "english_meaning": "First speech",
+    "hindi_meaning": "पहला भाषण (प्रथम संबोधन)"
+  },
+  {
+    "id": 528,
+    "idiom": "Maintain an outward (बाहरी) show",
+    "english_meaning": "Pretend to be fine",
+    "hindi_meaning": "दिखावा करना (बाहरी रूप बनाए रखना)"
+  },
+  {
+    "id": 529,
+    "idiom": "Make a pile",
+    "english_meaning": "To earn a lot of money",
+    "hindi_meaning": "बहुत सारा धन कमाना"
+  },
+  {
+    "id": 530,
+    "idiom": "Make an ass out of",
+    "english_meaning": "Make someone look foolish",
+    "hindi_meaning": "किसी को मूर्ख दिखाना"
+  },
+  {
+    "id": 531,
+    "idiom": "Make both ends meet",
+    "english_meaning": "To live within one's income",
+    "hindi_meaning": "अपनी आय के अनुसार खर्च चलाना"
+  },
+  {
+    "id": 532,
+    "idiom": "Make do with",
+    "english_meaning": "To manage with available things",
+    "hindi_meaning": "उपलब्ध साधनों से काम चलाना"
+  },
+  {
+    "id": 533,
+    "idiom": "Make heavy weather",
+    "english_meaning": "Make things difficult",
+    "hindi_meaning": "बात को कठिन बनाना (बेवजह मुश्किल करना)"
+  },
+  {
+    "id": 534,
+    "idiom": "Make it big",
+    "english_meaning": "Succeed and become famous",
+    "hindi_meaning": "सफल और प्रसिद्ध होना"
+  },
+  {
+    "id": 535,
+    "idiom": "Make one's toes curl",
+    "english_meaning": "Cause embarrassment",
+    "hindi_meaning": "शर्मिंदा करना (संकोच पैदा करना)"
+  },
+  {
+    "id": 536,
+    "idiom": "Make over",
+    "english_meaning": "To transfer ownership",
+    "hindi_meaning": "स्वामित्व हस्तांतरित करना"
+  },
+  {
+    "id": 537,
+    "idiom": "Make waves",
+    "english_meaning": "cause trouble",
+    "hindi_meaning": "मुसीबत पैदा करना (हलचल मचाना)"
+  },
+  {
+    "id": 538,
+    "idiom": "Making a beeline",
+    "english_meaning": "Go directly",
+    "hindi_meaning": "सीधे जाना (सीधा पहुँचना)"
+  },
+  {
+    "id": 539,
+    "idiom": "Making a quick buck",
+    "english_meaning": "An easy way to make money quickly",
+    "hindi_meaning": "जल्दी पैसा कमाने का आसान तरीका"
+  },
+  {
+    "id": 540,
+    "idiom": "Mallow out",
+    "english_meaning": "relax and enjoy",
+    "hindi_meaning": "आराम करना (मौज करना)"
+  },
+  {
+    "id": 541,
+    "idiom": "Many hands make light work",
+    "english_meaning": "To accomplish a task quickly when many people help",
+    "hindi_meaning": "मिलकर काम करने से कार्य आसान और जल्दी पूरा हो जाना"
+  },
+  {
+    "id": 542,
+    "idiom": "Mealy-mouthed",
+    "english_meaning": "To lack courage to speak directly",
+    "hindi_meaning": "साफ़-साफ़ बोलने की हिम्मत न होना"
+  },
+  {
+    "id": 543,
+    "idiom": "Mellow out",
+    "english_meaning": "To relax and enjoy oneself without doing much",
+    "hindi_meaning": "आराम करना और बिना अधिक काम किए आनंद लेना"
+  },
+  {
+    "id": 544,
+    "idiom": "Memory like a sieve (छलनी)",
+    "english_meaning": "Forget things easily",
+    "hindi_meaning": "कमजोर याददाश्त (भुलक्कड़)"
+  },
+  {
+    "id": 545,
+    "idiom": "Method to my madness",
+    "english_meaning": "strange act with a reason",
+    "hindi_meaning": "अजीब काम के पीछे कारण"
+  },
+  {
+    "id": 546,
+    "idiom": "Mincing walk",
+    "english_meaning": "Small and delicate steps",
+    "hindi_meaning": "छोटे-छोटे नाज़ुक कदम"
+  },
+  {
+    "id": 547,
+    "idiom": "Mincing walk",
+    "english_meaning": "Small and delicate steps",
+    "hindi_meaning": "छोटे-छोटे नाज़ुक कदम"
+  },
+  {
+    "id": 548,
+    "idiom": "Mind one's P's and Q's",
+    "english_meaning": "Behave in a very polite and careful manner",
+    "hindi_meaning": "बहुत शिष्ट और सावधान रहना"
+  },
+  {
+    "id": 549,
+    "idiom": "More than meets the eye",
+    "english_meaning": "More than it seems",
+    "hindi_meaning": "जितना दिखता है उससे ज्यादा (गहरी बात)"
+  },
+  {
+    "id": 550,
+    "idiom": "Move into",
+    "english_meaning": "To start living in a new place",
+    "hindi_meaning": "नई जगह पर रहने जाना"
+  },
+  {
+    "id": 551,
+    "idiom": "Mow down",
+    "english_meaning": "To kill someone",
+    "hindi_meaning": "किसी को मार डालना"
+  },
+  {
+    "id": 552,
+    "idiom": "Muddy the waters",
+    "english_meaning": "make things complicated",
+    "hindi_meaning": "स्थिति को उलझाना (जटिल बनाना)"
+  },
+  {
+    "id": 553,
+    "idiom": "My hands are full",
+    "english_meaning": "to be very busy",
+    "hindi_meaning": "बहुत व्यस्त होना"
+  },
+  {
+    "id": 554,
+    "idiom": "My two cents",
+    "english_meaning": "my opinion",
+    "hindi_meaning": "मेरी राय"
+  },
+  {
+    "id": 555,
+    "idiom": "Neck or nothing",
+    "english_meaning": "Risk everything",
+    "hindi_meaning": "सब कुछ दांव पर लगाना (बड़ा जोखिम लेना)"
+  },
+  {
+    "id": 556,
+    "idiom": "Neither fish nor fowl",
+    "english_meaning": "difficult to describe or classify",
+    "hindi_meaning": "न इधर का न उधर का"
+  },
+  {
+    "id": 557,
+    "idiom": "Nerves of steel",
+    "english_meaning": "great courage",
+    "hindi_meaning": "दृढ़ साहस"
+  },
+  {
+    "id": 558,
+    "idiom": "New kid on the block",
+    "english_meaning": "newcomer",
+    "hindi_meaning": "नया व्यक्ति"
+  },
+  {
+    "id": 559,
+    "idiom": "Nip in the bud",
+    "english_meaning": "To suppress or stop something at an early stage",
+    "hindi_meaning": "किसी समस्या या बुराई को शुरुआत में ही रोक देना"
+  },
+  {
+    "id": 560,
+    "idiom": "Nitty-gritty",
+    "english_meaning": "Basic details",
+    "hindi_meaning": "मूल बातें; ज़रूरी बारीकियाँ"
+  },
+  {
+    "id": 561,
+    "idiom": "No horse in this race",
+    "english_meaning": "Have no personal interest in the result",
+    "hindi_meaning": "परिणाम में कोई निजी रुचि न होना"
+  },
+  {
+    "id": 562,
+    "idiom": "No ifs and buts",
+    "english_meaning": "No doubts or excuses",
+    "hindi_meaning": "बिना किसी बहाने या शर्त के"
+  },
+  {
+    "id": 563,
+    "idiom": "Nobody's fool",
+    "english_meaning": "Not easily deceived",
+    "hindi_meaning": "आसानी से मूर्ख न बनने वाला"
+  },
+  {
+    "id": 564,
+    "idiom": "Not fit to hold a candle to",
+    "english_meaning": "Not equal to",
+    "hindi_meaning": "बराबरी न करना (टक्कर न देना)"
+  },
+  {
+    "id": 565,
+    "idiom": "Not worth his salt",
+    "english_meaning": "Not competent (सक्षम)",
+    "hindi_meaning": "अयोग्य (काम का नहीं)"
+  },
+  {
+    "id": 566,
+    "idiom": "Not worth one's salt",
+    "english_meaning": "Not deserving",
+    "hindi_meaning": "योग्य न होना"
+  },
+  {
+    "id": 567,
+    "idiom": "Nothing to sneeze at",
+    "english_meaning": "Very important",
+    "hindi_meaning": "बहुत महत्त्वपूर्ण"
+  },
+  {
+    "id": 568,
+    "idiom": "Off and on",
+    "english_meaning": "Occasionally; now and then",
+    "hindi_meaning": "कभी-कभी, बीच-बीच में"
+  },
+  {
+    "id": 569,
+    "idiom": "Off one's rocker (झूली कुरसी)",
+    "english_meaning": "Crazy",
+    "hindi_meaning": "पागल (सनकी)"
+  },
+  {
+    "id": 570,
+    "idiom": "On cloud nine",
+    "english_meaning": "Being very delighted",
+    "hindi_meaning": "बहुत खुश होना"
+  },
+  {
+    "id": 571,
+    "idiom": "On its last legs",
+    "english_meaning": "In a bad condition",
+    "hindi_meaning": "खराब स्थिति में होना"
+  },
+  {
+    "id": 572,
+    "idiom": "On pins and needles",
+    "english_meaning": "Anxious or nervous",
+    "hindi_meaning": "बेचैन या घबराया हुआ"
+  },
+  {
+    "id": 573,
+    "idiom": "On purpose",
+    "english_meaning": "intentionally",
+    "hindi_meaning": "जानबूझकर"
+  },
+  {
+    "id": 574,
+    "idiom": "On tenterhooks",
+    "english_meaning": "in a state of painful suspense",
+    "hindi_meaning": "बेचैनी या चिंता की स्थिति में"
+  },
+  {
+    "id": 575,
+    "idiom": "On the ball",
+    "english_meaning": "alert and efficient",
+    "hindi_meaning": "सतर्क और चुस्त"
+  },
+  {
+    "id": 576,
+    "idiom": "On the breadline",
+    "english_meaning": "Be very poor",
+    "hindi_meaning": "अत्यंत गरीब होना"
+  }
+]

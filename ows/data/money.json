@@ -1,0 +1,176 @@
+[
+  {
+    "id": 1,
+    "word": "Accountant",
+    "english_meaning": "A person whose profession is to keep and inspect financial records",
+    "hindi_meaning": "मुनीम, लेखपाल"
+  },
+  {
+    "id": 2,
+    "word": "Aggrandize",
+    "english_meaning": "To increase the importance, position or wealth",
+    "hindi_meaning": "वृद्धि करना (शक्ति, संपति या पद)"
+  },
+  {
+    "id": 3,
+    "word": "Alimony",
+    "english_meaning": "The money paid regularly to a former spouse after divorce",
+    "hindi_meaning": "गुजारा भत्ता"
+  },
+  {
+    "id": 4,
+    "word": "Avarice",
+    "english_meaning": "Extreme greed for wealth or material gain",
+    "hindi_meaning": "लालच"
+  },
+  {
+    "id": 5,
+    "word": "Avaricious",
+    "english_meaning": "Having an extreme desire for wealth",
+    "hindi_meaning": "लालची"
+  },
+  {
+    "id": 6,
+    "word": "Bonus",
+    "english_meaning": "A sum of money added to a person's wages as a reward",
+    "hindi_meaning": "बोनस"
+  },
+  {
+    "id": 7,
+    "word": "Budget",
+    "english_meaning": "An estimate of income and expenditure",
+    "hindi_meaning": "बजट"
+  },
+  {
+    "id": 8,
+    "word": "Bull market",
+    "english_meaning": "A period of rising prices in financial trading",
+    "hindi_meaning": "तेजी का बाजार"
+  },
+  {
+    "id": 9,
+    "word": "Currency",
+    "english_meaning": "The system of money used in a particular country",
+    "hindi_meaning": "मुद्रा"
+  },
+  {
+    "id": 10,
+    "word": "Economical",
+    "english_meaning": "Careful in the spending of money, time, etc.",
+    "hindi_meaning": "मितव्ययी, कम खर्चीला"
+  },
+  {
+    "id": 11,
+    "word": "Embezzle",
+    "english_meaning": "To steal or misappropriate money entrusted to one's care",
+    "hindi_meaning": "गबन करना"
+  },
+  {
+    "id": 12,
+    "word": "Embezzlement",
+    "english_meaning": "The act of misappropriating money entrusted to one's care",
+    "hindi_meaning": "गबन"
+  },
+  {
+    "id": 13,
+    "word": "Extortion",
+    "english_meaning": "The act of obtaining money by using force",
+    "hindi_meaning": "जबरन वसूली"
+  },
+  {
+    "id": 14,
+    "word": "Fraud",
+    "english_meaning": "An act of deceiving somebody to make money",
+    "hindi_meaning": "धोखाधड़ी"
+  },
+  {
+    "id": 15,
+    "word": "Indebted",
+    "english_meaning": "Owing money to someone",
+    "hindi_meaning": "ऋणी"
+  },
+  {
+    "id": 16,
+    "word": "Inheritance",
+    "english_meaning": "Money or property received from someone after death",
+    "hindi_meaning": "विरासत"
+  },
+  {
+    "id": 17,
+    "word": "Legacy",
+    "english_meaning": "Money or property left by someone in their will",
+    "hindi_meaning": "विरासत"
+  },
+  {
+    "id": 18,
+    "word": "Lucrative",
+    "english_meaning": "Profitable, yielding financial gain",
+    "hindi_meaning": "लाभकारी"
+  },
+  {
+    "id": 19,
+    "word": "Lump Sum",
+    "english_meaning": "An amount of money that is paid at one time",
+    "hindi_meaning": "एकमुश्त राशि"
+  },
+  {
+    "id": 20,
+    "word": "Materialistic",
+    "english_meaning": "Excessively concerned with money and possessions",
+    "hindi_meaning": "भौतिकवादी"
+  },
+  {
+    "id": 21,
+    "word": "Mortgage",
+    "english_meaning": "A legal agreement by which a bank lends money to buy a house",
+    "hindi_meaning": "बंधक, गिरवी"
+  },
+  {
+    "id": 22,
+    "word": "Pecuniary",
+    "english_meaning": "Concerning or consisting of money",
+    "hindi_meaning": "धन संबंधी"
+  },
+  {
+    "id": 23,
+    "word": "Perquisite",
+    "english_meaning": "An additional benefit given to an employee beyond salary",
+    "hindi_meaning": "अतिरिक्त लाभ"
+  },
+  {
+    "id": 24,
+    "word": "Prodigal",
+    "english_meaning": "Spending money freely and wastefully",
+    "hindi_meaning": "फिजूलखर्च"
+  },
+  {
+    "id": 25,
+    "word": "Ransom",
+    "english_meaning": "A sum of money demanded for release",
+    "hindi_meaning": "फिरौती"
+  },
+  {
+    "id": 26,
+    "word": "Rapacious",
+    "english_meaning": "Greedy for money",
+    "hindi_meaning": "अति लोभी"
+  },
+  {
+    "id": 27,
+    "word": "Rebate",
+    "english_meaning": "A reduction in tax or debt",
+    "hindi_meaning": "छूट"
+  },
+  {
+    "id": 28,
+    "word": "Sinecure",
+    "english_meaning": "A position requiring little or no work but giving the holder status or financial benefit",
+    "hindi_meaning": "कामचोर की नौकरी, दायित्वहीन पद"
+  },
+  {
+    "id": 29,
+    "word": "Usury",
+    "english_meaning": "The action or practice of lending money at unreasonably high rates of interest",
+    "hindi_meaning": "सूदखोरी"
+  }
+]

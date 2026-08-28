@@ -1,0 +1,702 @@
+[
+  {
+    "id": 201,
+    "word": "Enter into",
+    "hindi_meaning": "शुरुआत करना।",
+    "explanation": "To begin (a discussion, agreement, etc).",
+    "usage_sentence": "They entered into a contract."
+  },
+  {
+    "id": 202,
+    "word": "Envious of",
+    "hindi_meaning": "ईर्ष्यालु होना",
+    "explanation": "Feeling jealousy of someone.",
+    "usage_sentence": "She is envious of her colleague's success."
+  },
+  {
+    "id": 203,
+    "word": "Eradicate from somewhere",
+    "hindi_meaning": "किसी जगह से पूरी तरह हटाना या समाप्त करना",
+    "explanation": "To completely remove or eliminate from a place.",
+    "usage_sentence": "The disease was eradicated from the village."
+  },
+  {
+    "id": 204,
+    "word": "Escape from",
+    "hindi_meaning": "से भागना",
+    "explanation": "To get free from something.",
+    "usage_sentence": "The prisoner escaped from jail."
+  },
+  {
+    "id": 205,
+    "word": "Essential for",
+    "hindi_meaning": "के लिए आवश्यक",
+    "explanation": "Necessary or very important for.",
+    "usage_sentence": "Water is essential for life."
+  },
+  {
+    "id": 206,
+    "word": "Exception to",
+    "hindi_meaning": "किसी चीज से अपवाद होना।",
+    "explanation": "An exclusion from a general rule.",
+    "usage_sentence": "There is an exception to this rule."
+  },
+  {
+    "id": 207,
+    "word": "Exchange for",
+    "hindi_meaning": "के बदले में देना।",
+    "explanation": "To give in return.",
+    "usage_sentence": "He exchanged his old phone for a new one."
+  },
+  {
+    "id": 208,
+    "word": "Exempt from",
+    "hindi_meaning": "मुक्त करना।",
+    "explanation": "To free from obligation.",
+    "usage_sentence": "Students were exempt from the test."
+  },
+  {
+    "id": 209,
+    "word": "Expert in",
+    "hindi_meaning": "कुशल होना।",
+    "explanation": "Skilled at something.",
+    "usage_sentence": "She is an expert in coding."
+  },
+  {
+    "id": 210,
+    "word": "Fall apart",
+    "hindi_meaning": "टूट जाना (भावनात्मक या शारीरिक)।",
+    "explanation": "To break down completely.",
+    "usage_sentence": "She fell apart after the loss."
+  },
+  {
+    "id": 211,
+    "word": "Fall back on",
+    "hindi_meaning": "आश्रय लेना।",
+    "explanation": "To rely on in difficulty.",
+    "usage_sentence": "He had to fall back on his savings."
+  },
+  {
+    "id": 212,
+    "word": "Fall back on",
+    "hindi_meaning": "आश्रय लेना।",
+    "explanation": "To rely on as a backup.",
+    "usage_sentence": "She had to fall back on her savings."
+  },
+  {
+    "id": 213,
+    "word": "Fall for",
+    "hindi_meaning": "मोहित हो जाना / विश्वास करना।",
+    "explanation": "To fall in love or be deceived.",
+    "usage_sentence": "He fell for her at first sight."
+  },
+  {
+    "id": 214,
+    "word": "Fall for",
+    "hindi_meaning": "प्रेम में पड़ना / धोखा खाना।",
+    "explanation": "To fall in love or be deceived.",
+    "usage_sentence": "He fell for his lies."
+  },
+  {
+    "id": 215,
+    "word": "Fall into",
+    "hindi_meaning": "किसी स्थिति या श्रेणी में आ जाना",
+    "explanation": "To enter into a state or category.",
+    "usage_sentence": "The book falls into the category of historical fiction."
+  },
+  {
+    "id": 216,
+    "word": "Fall out",
+    "hindi_meaning": "झगड़ा हो जाना / बाल झड़ना।",
+    "explanation": "To quarrel or hair to fall.",
+    "usage_sentence": "They fell out over a silly issue."
+  },
+  {
+    "id": 217,
+    "word": "Fall out with",
+    "hindi_meaning": "झगड़ पड़ना।",
+    "explanation": "To quarrel.",
+    "usage_sentence": "He fell out with his friend."
+  },
+  {
+    "id": 218,
+    "word": "Fall through",
+    "hindi_meaning": "योजना का असफल होना",
+    "explanation": "To fail to happen as planned.",
+    "usage_sentence": "The deal fell through at the last minute."
+  },
+  {
+    "id": 219,
+    "word": "Familiar to",
+    "hindi_meaning": "परिचित होना।",
+    "explanation": "Recognizable.",
+    "usage_sentence": "Her face looked familiar to me."
+  },
+  {
+    "id": 220,
+    "word": "Feed on",
+    "hindi_meaning": "खाना या जीवित रहना।",
+    "explanation": "To eat habitually.",
+    "usage_sentence": "Lions feed on meat."
+  },
+  {
+    "id": 221,
+    "word": "Figure out",
+    "hindi_meaning": "समझना / पता लगाना।",
+    "explanation": "To solve or understand.",
+    "usage_sentence": "I can't figure out this puzzle."
+  },
+  {
+    "id": 222,
+    "word": "Fill out",
+    "hindi_meaning": "फॉर्म भरना।",
+    "explanation": "To complete a form.",
+    "usage_sentence": "Please fill out this form."
+  },
+  {
+    "id": 223,
+    "word": "Filled with / Full of",
+    "hindi_meaning": "से भरा हुआ",
+    "explanation": "Containing a lot of something.",
+    "usage_sentence": "The room was filled with smoke."
+  },
+  {
+    "id": 224,
+    "word": "Fined for",
+    "hindi_meaning": "जुर्माना लगाया गया।",
+    "explanation": "Punished with a fine.",
+    "usage_sentence": "He was fined for speeding."
+  },
+  {
+    "id": 225,
+    "word": "Fond of",
+    "hindi_meaning": "पसंद करना",
+    "explanation": "Having an affection or liking for.",
+    "usage_sentence": "He is fond of music."
+  },
+  {
+    "id": 226,
+    "word": "Fondness for",
+    "hindi_meaning": "लगाव या प्रेम।",
+    "explanation": "Affection or liking.",
+    "usage_sentence": "She has a fondness for poetry."
+  },
+  {
+    "id": 227,
+    "word": "Fortunate to have / be",
+    "hindi_meaning": "पाने या होने में सौभाग्यशाली",
+    "explanation": "Lucky or blessed to possess something or to be in a certain state.",
+    "usage_sentence": "I am fortunate to have such caring parents."
+  },
+  {
+    "id": 228,
+    "word": "From... to",
+    "hindi_meaning": "किसी सीमा से दूसरी सीमा तक",
+    "explanation": "Indicating a range or movement between two points.",
+    "usage_sentence": "He traveled from Delhi to Mumbai."
+  },
+  {
+    "id": 229,
+    "word": "Get across",
+    "hindi_meaning": "समझा पाना।",
+    "explanation": "To communicate clearly.",
+    "usage_sentence": "He got his point across effectively."
+  },
+  {
+    "id": 230,
+    "word": "Get along with",
+    "hindi_meaning": "अनुकूल रहना।",
+    "explanation": "To have a friendly relationship.",
+    "usage_sentence": "She gets along with everyone."
+  },
+  {
+    "id": 231,
+    "word": "Get away with",
+    "hindi_meaning": "बचना (सजा से)।",
+    "explanation": "To escape punishment.",
+    "usage_sentence": "He got away with cheating."
+  },
+  {
+    "id": 232,
+    "word": "Get away with",
+    "hindi_meaning": "बच निकलना।",
+    "explanation": "To escape punishment.",
+    "usage_sentence": "He got away with cheating."
+  },
+  {
+    "id": 233,
+    "word": "Get back at",
+    "hindi_meaning": "बदला लेना।",
+    "explanation": "To take revenge.",
+    "usage_sentence": "She got back at him for the prank."
+  },
+  {
+    "id": 234,
+    "word": "Get back at",
+    "hindi_meaning": "बदला लेना।",
+    "explanation": "To take revenge.",
+    "usage_sentence": "She got back at him for the prank."
+  },
+  {
+    "id": 235,
+    "word": "Get over",
+    "hindi_meaning": "उभरना (बीमारी या दुख से)।",
+    "explanation": "To recover.",
+    "usage_sentence": "She got over the breakup."
+  },
+  {
+    "id": 236,
+    "word": "Get rid of",
+    "hindi_meaning": "किसी चीज से छुटकारा पाना",
+    "explanation": "To remove or eliminate something unwanted.",
+    "usage_sentence": "She wants to get rid of old clothes."
+  },
+  {
+    "id": 237,
+    "word": "Give away",
+    "hindi_meaning": "मुफ्त में देना या रहस्य उजागर करना",
+    "explanation": "To donate or reveal something.",
+    "usage_sentence": "He gave away all his old clothes."
+  },
+  {
+    "id": 238,
+    "word": "Give in to",
+    "hindi_meaning": "झुक जाना।",
+    "explanation": "To surrender or yield.",
+    "usage_sentence": "He gave in to pressure."
+  },
+  {
+    "id": 239,
+    "word": "Give in to",
+    "hindi_meaning": "झुक जाना / हार मान लेना।",
+    "explanation": "To yield or surrender.",
+    "usage_sentence": "He finally gave in to temptation."
+  },
+  {
+    "id": 240,
+    "word": "Give out",
+    "hindi_meaning": "बांटना / समाप्त हो जाना।",
+    "explanation": "To distribute or run out.",
+    "usage_sentence": "The teacher gave out the papers."
+  },
+  {
+    "id": 241,
+    "word": "Give up on",
+    "hindi_meaning": "उम्मीद छोड़ देना।",
+    "explanation": "To stop having faith in.",
+    "usage_sentence": "Don't give up on your dreams."
+  },
+  {
+    "id": 242,
+    "word": "Give up on",
+    "hindi_meaning": "उम्मीद छोड़ देना।",
+    "explanation": "To stop expecting improvement.",
+    "usage_sentence": "Don't give up on your dreams."
+  },
+  {
+    "id": 243,
+    "word": "Go ahead with",
+    "hindi_meaning": "शुरू करना।",
+    "explanation": "To begin or proceed.",
+    "usage_sentence": "We went ahead with the plan."
+  },
+  {
+    "id": 244,
+    "word": "Go ahead with",
+    "hindi_meaning": "शुरू करना / आगे बढ़ना।",
+    "explanation": "To proceed.",
+    "usage_sentence": "We went ahead with the plan."
+  },
+  {
+    "id": 245,
+    "word": "Go along with",
+    "hindi_meaning": "सहमत होना।",
+    "explanation": "To agree or cooperate.",
+    "usage_sentence": "I'll go along with your plan."
+  },
+  {
+    "id": 246,
+    "word": "Go in for",
+    "hindi_meaning": "भाग लेना / पसंद करना।",
+    "explanation": "To participate in or have a liking for.",
+    "usage_sentence": "She went in for painting competitions."
+  },
+  {
+    "id": 247,
+    "word": "Go off",
+    "hindi_meaning": "बंद होना / फटना / खराब हो जाना।",
+    "explanation": "To explode, stop functioning, or spoil.",
+    "usage_sentence": "The alarm went off at 6 a.m."
+  },
+  {
+    "id": 248,
+    "word": "Go through",
+    "hindi_meaning": "किसी अनुभव या प्रक्रिया से गुजरना",
+    "explanation": "To experience or endure something difficult.",
+    "usage_sentence": "She went through a tough time last year."
+  },
+  {
+    "id": 249,
+    "word": "Go through",
+    "hindi_meaning": "जाँचना / परखना",
+    "explanation": "To examine carefully.",
+    "usage_sentence": "She went through the report carefully."
+  },
+  {
+    "id": 250,
+    "word": "Go through",
+    "hindi_meaning": "अनुभव करना",
+    "explanation": "To experience something (often difficult or painful).",
+    "usage_sentence": "He went through a lot of pain."
+  },
+  {
+    "id": 251,
+    "word": "Go/come to + destination",
+    "hindi_meaning": "किसी स्थान पर जाना",
+    "explanation": "To move or travel toward a place.",
+    "usage_sentence": "She went to Paris for her studies."
+  },
+  {
+    "id": 252,
+    "word": "Good at something",
+    "hindi_meaning": "किसी चीज में माहिर होना",
+    "explanation": "To be skilled or talented in something.",
+    "usage_sentence": "She is good at painting."
+  },
+  {
+    "id": 253,
+    "word": "Grateful to someone",
+    "hindi_meaning": "किसी के प्रति आभारी होना",
+    "explanation": "Feeling thankful to someone.",
+    "usage_sentence": "I am grateful to my teacher for her guidance."
+  },
+  {
+    "id": 254,
+    "word": "Greedy for",
+    "hindi_meaning": "लालची होना।",
+    "explanation": "Having an excessive desire.",
+    "usage_sentence": "He is greedy for money."
+  },
+  {
+    "id": 255,
+    "word": "Grief at",
+    "hindi_meaning": "शोक या दुख।",
+    "explanation": "Deep sorrow.",
+    "usage_sentence": "He expressed grief at the loss."
+  },
+  {
+    "id": 256,
+    "word": "Guess at something",
+    "hindi_meaning": "अनुमान लगाना",
+    "explanation": "To make an estimate or assumption about something.",
+    "usage_sentence": "She guessed at the answer."
+  },
+  {
+    "id": 257,
+    "word": "Guilty of",
+    "hindi_meaning": "अपराधी होना।",
+    "explanation": "Found responsible.",
+    "usage_sentence": "He was found guilty of fraud."
+  },
+  {
+    "id": 258,
+    "word": "Guilty of",
+    "hindi_meaning": "दोषी होना।",
+    "explanation": "Responsible for a wrongdoing.",
+    "usage_sentence": "She was found guilty of lying."
+  },
+  {
+    "id": 259,
+    "word": "Hand in",
+    "hindi_meaning": "सौंपना (जैसे असाइनमेंट या रिपोर्ट)।",
+    "explanation": "To submit.",
+    "usage_sentence": "Please hand in your homework by Monday."
+  },
+  {
+    "id": 260,
+    "word": "Hand over",
+    "hindi_meaning": "सौंपना या देना",
+    "explanation": "To give something to someone formally.",
+    "usage_sentence": "He handed over the keys to the new tenant."
+  },
+  {
+    "id": 261,
+    "word": "Hang on to",
+    "hindi_meaning": "संभाल कर रखना।",
+    "explanation": "To keep something tightly.",
+    "usage_sentence": "Hang on to your ticket."
+  },
+  {
+    "id": 262,
+    "word": "Hang out",
+    "hindi_meaning": "वक़्त बिताना।",
+    "explanation": "To spend time socially.",
+    "usage_sentence": "They hung out at the café."
+  },
+  {
+    "id": 263,
+    "word": "Heir to",
+    "hindi_meaning": "उत्तराधिकारी होना।",
+    "explanation": "A person who inherits.",
+    "usage_sentence": "He is the heir to the throne."
+  },
+  {
+    "id": 264,
+    "word": "Hindrance to",
+    "hindi_meaning": "किसी चीज के लिए बाधा",
+    "explanation": "Something that obstructs or delays progress.",
+    "usage_sentence": "His laziness is a hindrance to his success."
+  },
+  {
+    "id": 265,
+    "word": "Hit back",
+    "hindi_meaning": "जवाबी हमला करना।",
+    "explanation": "To retaliate.",
+    "usage_sentence": "She hit back with strong words."
+  },
+  {
+    "id": 266,
+    "word": "Hold back",
+    "hindi_meaning": "रोकना / छुपाना।",
+    "explanation": "To restrain or hide.",
+    "usage_sentence": "He held back his tears."
+  },
+  {
+    "id": 267,
+    "word": "Hold on",
+    "hindi_meaning": "रुको / इंतज़ार करो।",
+    "explanation": "To wait or hang on.",
+    "usage_sentence": "Hold on, I'm coming."
+  },
+  {
+    "id": 268,
+    "word": "Hold on to",
+    "hindi_meaning": "पकड़ के रखना।",
+    "explanation": "To keep or retain.",
+    "usage_sentence": "Hold on to those memories."
+  },
+  {
+    "id": 269,
+    "word": "Hold up",
+    "hindi_meaning": "रोकना / लूट लेना।",
+    "explanation": "To delay or rob.",
+    "usage_sentence": "Traffic held us up for an hour."
+  },
+  {
+    "id": 270,
+    "word": "Honest in",
+    "hindi_meaning": "ईमानदार होना।",
+    "explanation": "Truthful in action or work.",
+    "usage_sentence": "He is honest in his dealings."
+  },
+  {
+    "id": 271,
+    "word": "Ignorance of",
+    "hindi_meaning": "अज्ञानता",
+    "explanation": "Lack of knowledge about something.",
+    "usage_sentence": "Ignorance of the law is no excuse."
+  },
+  {
+    "id": 272,
+    "word": "Ill with",
+    "hindi_meaning": "बीमार होना।",
+    "explanation": "Suffering from illness.",
+    "usage_sentence": "She is ill with the flu."
+  },
+  {
+    "id": 273,
+    "word": "Impossible for someone",
+    "hindi_meaning": "किसी के लिए असंभव होना",
+    "explanation": "Something that someone is not able to do.",
+    "usage_sentence": "It was impossible for her to finish on time."
+  },
+  {
+    "id": 274,
+    "word": "In need of",
+    "hindi_meaning": "किसी चीज की जरूरत होना",
+    "explanation": "Requiring something.",
+    "usage_sentence": "He is in need of urgent help."
+  },
+  {
+    "id": 275,
+    "word": "Indifferent to",
+    "hindi_meaning": "उदासीन होना",
+    "explanation": "Having no particular interest or concern.",
+    "usage_sentence": "He is indifferent to others' opinions."
+  },
+  {
+    "id": 276,
+    "word": "Indignant at",
+    "hindi_meaning": "किसी अन्याय पर गुस्सा होना",
+    "explanation": "Angry at something perceived as unfair.",
+    "usage_sentence": "She was indignant at the unfair treatment."
+  },
+  {
+    "id": 277,
+    "word": "Infer from",
+    "hindi_meaning": "निष्कर्ष निकालना।",
+    "explanation": "To conclude based on evidence.",
+    "usage_sentence": "We can infer from his words that he's unhappy."
+  },
+  {
+    "id": 278,
+    "word": "Infested with",
+    "hindi_meaning": "किसी जगह पर बहुतायत में कीड़े आदि का होना",
+    "explanation": "To be full of something undesirable.",
+    "usage_sentence": "The old house was infested with rats."
+  },
+  {
+    "id": 279,
+    "word": "Influence on / over / with",
+    "hindi_meaning": "प्रभाव डालना।",
+    "explanation": "Power to affect.",
+    "usage_sentence": "He has a strong influence on his friends."
+  },
+  {
+    "id": 280,
+    "word": "Injurious to",
+    "hindi_meaning": "हानिकारक होना",
+    "explanation": "Harmful or damaging to something.",
+    "usage_sentence": "Smoking is injurious to health."
+  },
+  {
+    "id": 281,
+    "word": "Inquire of",
+    "hindi_meaning": "पूछना",
+    "explanation": "To ask someone.",
+    "usage_sentence": "He inquired of the officer about the result."
+  },
+  {
+    "id": 282,
+    "word": "Insist on",
+    "hindi_meaning": "जोर देना",
+    "explanation": "To demand firmly.",
+    "usage_sentence": "He insisted on paying the bill."
+  },
+  {
+    "id": 283,
+    "word": "Introduce to",
+    "hindi_meaning": "परिचय कराना।",
+    "explanation": "To make known.",
+    "usage_sentence": "He introduced her to the guests."
+  },
+  {
+    "id": 284,
+    "word": "Iron out",
+    "hindi_meaning": "समस्या सुलझाना।",
+    "explanation": "To resolve issues.",
+    "usage_sentence": "We need to iron out the differences."
+  },
+  {
+    "id": 285,
+    "word": "Irrelevant to",
+    "hindi_meaning": "अप्रासंगिक होना",
+    "explanation": "Not related or connected to the topic.",
+    "usage_sentence": "His comment was irrelevant to the topic."
+  },
+  {
+    "id": 286,
+    "word": "Jeer at",
+    "hindi_meaning": "मजाक उड़ाना",
+    "explanation": "To mock or insult rudely.",
+    "usage_sentence": "The crowd jeered at the player."
+  },
+  {
+    "id": 287,
+    "word": "Join in",
+    "hindi_meaning": "शामिल होना।",
+    "explanation": "To participate.",
+    "usage_sentence": "Come join in the fun!"
+  },
+  {
+    "id": 288,
+    "word": "Keep at",
+    "hindi_meaning": "लगातार मेहनत करते रहना।",
+    "explanation": "To persist.",
+    "usage_sentence": "Keep at it, you're doing great!"
+  },
+  {
+    "id": 289,
+    "word": "Keep away",
+    "hindi_meaning": "दूर रहना।",
+    "explanation": "To stay at a distance.",
+    "usage_sentence": "Keep away from the fire."
+  },
+  {
+    "id": 290,
+    "word": "Keep away from",
+    "hindi_meaning": "दूर रहना।",
+    "explanation": "To avoid or not go near.",
+    "usage_sentence": "Keep away from fire."
+  },
+  {
+    "id": 291,
+    "word": "Keep on",
+    "hindi_meaning": "लगातार किसी काम को करते रहना",
+    "explanation": "To continue doing something persistently.",
+    "usage_sentence": "She kept on working despite the noise."
+  },
+  {
+    "id": 292,
+    "word": "Keep to",
+    "hindi_meaning": "बने रहना / पालन करना।",
+    "explanation": "To stick to something.",
+    "usage_sentence": "Try to keep to the rules."
+  },
+  {
+    "id": 293,
+    "word": "Keep up",
+    "hindi_meaning": "जारी रखना या स्तर बनाए रखना",
+    "explanation": "To continue or maintain something.",
+    "usage_sentence": "Keep up the good work!"
+  },
+  {
+    "id": 294,
+    "word": "Keep up with",
+    "hindi_meaning": "बराबरी बनाए रखना।",
+    "explanation": "To stay at the same pace.",
+    "usage_sentence": "He can't keep up with the class."
+  },
+  {
+    "id": 295,
+    "word": "Kick off",
+    "hindi_meaning": "शुरुआत करना।",
+    "explanation": "To begin.",
+    "usage_sentence": "The event kicked off at noon."
+  },
+  {
+    "id": 296,
+    "word": "Knock at",
+    "hindi_meaning": "खटखटाना।",
+    "explanation": "To hit a door to get attention.",
+    "usage_sentence": "She knocked at the door loudly."
+  },
+  {
+    "id": 297,
+    "word": "Know for certain",
+    "hindi_meaning": "किसी बात को निश्चित रूप से जानना",
+    "explanation": "To be sure or confident about something.",
+    "usage_sentence": "I don't know for certain if he will come."
+  },
+  {
+    "id": 298,
+    "word": "Lack in",
+    "hindi_meaning": "कमी होना।",
+    "explanation": "To not have enough of something.",
+    "usage_sentence": "He lacks in confidence."
+  },
+  {
+    "id": 299,
+    "word": "Lame in",
+    "hindi_meaning": "लंगड़ा होना।",
+    "explanation": "Having a disability in a limb.",
+    "usage_sentence": "He is lame in the left leg."
+  },
+  {
+    "id": 300,
+    "word": "Lay off",
+    "hindi_meaning": "नौकरी से निकालना।",
+    "explanation": "To dismiss from job.",
+    "usage_sentence": "The company laid off 200 workers."
+  }
+]

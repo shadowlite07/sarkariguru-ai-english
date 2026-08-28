@@ -1,0 +1,641 @@
+[
+  {
+    "id": 1,
+    "word": "Allegory",
+    "english_meaning": "A story that has a hidden symbolic or moral meaning",
+    "hindi_meaning": "छिपे हुए प्रतीकात्मक या नैतिक अर्थ वाली कहानी",
+    "trick": "All (Everything) in the story represents something else"
+  },
+  {
+    "id": 2,
+    "word": "Blasphemy",
+    "english_meaning": "Profane or disrespectful talk about God or sacred things",
+    "hindi_meaning": "ईश-निंदा",
+    "trick": "BLASPH = Injurious speech — God ke baare mein bura bolna"
+  },
+  {
+    "id": 3,
+    "word": "Cacophony",
+    "english_meaning": "A harsh, discordant, and highly unpleasant mixture of loud sounds",
+    "hindi_meaning": "कर्कश शोर",
+    "trick": "CACO = Bad (cacophony vs euphony) + PHONE = Sound — bura awaaz"
+  },
+  {
+    "id": 4,
+    "word": "Diatribe",
+    "english_meaning": "A speech or text filled with bitter criticism or denunciation",
+    "hindi_meaning": "कटु भाषण/निंदा",
+    "trick": "DIA = Through + TRIBE — tribe ke through aata hua bitter speech"
+  },
+  {
+    "id": 5,
+    "word": "Elegy",
+    "english_meaning": "A mournful poem or song composed for a deceased person",
+    "hindi_meaning": "विलाप-गीत/शोक-काव्य",
+    "trick": "E-LEGY sounds like 'leg-gy' — heavy legs when you're sad/grieving"
+  },
+  {
+    "id": 6,
+    "word": "Epilogue",
+    "english_meaning": "A short concluding speech or poem delivered at the end of a play",
+    "hindi_meaning": "उपसंहार",
+    "trick": "EPI = After + LOGOS = Word — story ke baad ki baat (opposite: Prologue)"
+  },
+  {
+    "id": 7,
+    "word": "Eulogy",
+    "english_meaning": "A speech praising a dead person",
+    "hindi_meaning": "श्रद्धांजलि भाषण",
+    "trick": ""
+  },
+  {
+    "id": 8,
+    "word": "Excerpt",
+    "english_meaning": "A short extract",
+    "hindi_meaning": "रचना का छोटा अंश",
+    "trick": "Part taken from text"
+  },
+  {
+    "id": 9,
+    "word": "Extempore",
+    "english_meaning": "A speech or presentation delivered without any prior preparation",
+    "hindi_meaning": "बिना तैयारी का भाषण",
+    "trick": "EX TEMPORE = Out of time — time nikale bina bolna"
+  },
+  {
+    "id": 10,
+    "word": "Fable",
+    "english_meaning": "A short story, usually involving animals, that teaches a moral lesson",
+    "hindi_meaning": "पशु-पक्षियों पर आधारित नैतिक शिक्षा देने वाली छोटी कहानी",
+    "trick": "Fairy story with animals"
+  },
+  {
+    "id": 11,
+    "word": "Haiku",
+    "english_meaning": "A three-line Japanese poem",
+    "hindi_meaning": "तीन पंक्तियों की जापानी कविता",
+    "trick": "3-line short nature poem"
+  },
+  {
+    "id": 12,
+    "word": "Harangue",
+    "english_meaning": "A harsh, loud, and severe scolding or long critical speech",
+    "hindi_meaning": "उग्र भाषण/कटु भाषण",
+    "trick": "HA-RANGUE sounds like 'Ha! Rang de' — kisi par rang dalna angrily"
+  },
+  {
+    "id": 13,
+    "word": "Illegible",
+    "english_meaning": "Handwriting that is impossible or difficult to read",
+    "hindi_meaning": "अपठनीय",
+    "trick": "IL = Not + LEGIBLE = Readable — doctor ki writing typical example"
+  },
+  {
+    "id": 14,
+    "word": "Limerick",
+    "english_meaning": "A humorous five-line poem",
+    "hindi_meaning": "पाँच पंक्तियों की मज़ेदार कविता",
+    "trick": "Funny short 5-line poem"
+  },
+  {
+    "id": 15,
+    "word": "Melodrama",
+    "english_meaning": "A highly emotional dramatic style",
+    "hindi_meaning": "अतिरंजित नाटक",
+    "trick": ""
+  },
+  {
+    "id": 16,
+    "word": "Namesake",
+    "english_meaning": "One having the same name",
+    "hindi_meaning": "समान नाम वाला व्यक्ति",
+    "trick": "Name + Sake — For the sake of the name"
+  },
+  {
+    "id": 17,
+    "word": "Neologism",
+    "english_meaning": "A newly coined word or expression",
+    "hindi_meaning": "नया शब्द",
+    "trick": ""
+  },
+  {
+    "id": 18,
+    "word": "Panegyric",
+    "english_meaning": "A speech or writing in praise of someone",
+    "hindi_meaning": "प्रशस्ति / प्रशंसा",
+    "trick": ""
+  },
+  {
+    "id": 19,
+    "word": "Parable",
+    "english_meaning": "A brief realistic story structured to illustrate a spiritual or moral lesson",
+    "hindi_meaning": "दृष्टांत कथा",
+    "trick": "PARA = Beside + BOLE = Throw — ek taraf se example uchhalke sikhata hai"
+  },
+  {
+    "id": 20,
+    "word": "Paradox",
+    "english_meaning": "A seemingly self-contradictory statement that may be true",
+    "hindi_meaning": "विरोधाभास",
+    "trick": ""
+  },
+  {
+    "id": 21,
+    "word": "Plagiarism",
+    "english_meaning": "The illicit literary act of stealing, copying, or plagiarizing others' ideas or writings",
+    "hindi_meaning": "साहित्यिक चोरी",
+    "trick": "PLAGIAR = Kidnap (Latin: plagiarius = kidnapper) — ideas ki kidnapping"
+  },
+  {
+    "id": 22,
+    "word": "Prologue",
+    "english_meaning": "The introductory part",
+    "hindi_meaning": "रचना का शुरुआती भाग",
+    "trick": "Pro (Before) + Logue (Speech)"
+  },
+  {
+    "id": 23,
+    "word": "Pseudonym",
+    "english_meaning": "A fictitious or pen name adopted by a professional author to hide identity",
+    "hindi_meaning": "छद्मनाम/उपनाम",
+    "trick": "PSEUDO = False + ONYM = Name — fake naam (Mark Twain was a pseudonym)"
+  },
+  {
+    "id": 24,
+    "word": "Rhetoric",
+    "english_meaning": "The art of effective speaking or writing",
+    "hindi_meaning": "वाक्पटुता",
+    "trick": ""
+  },
+  {
+    "id": 25,
+    "word": "Sonnet",
+    "english_meaning": "A fourteen-line poem",
+    "hindi_meaning": "चौदह पंक्तियों की कविता",
+    "trick": "Sonnet has 14 lines (10+4)"
+  },
+  {
+    "id": 26,
+    "word": "Symphony",
+    "english_meaning": "A pleasant, harmonious blend of orchestral musical sounds",
+    "hindi_meaning": "स्वर-संगति/सिम्फनी",
+    "trick": "SYM = Together + PHONE = Sound — sab saath milke bajaate hain"
+  },
+  {
+    "id": 27,
+    "word": "Synopsis",
+    "english_meaning": "A brief summary",
+    "hindi_meaning": "संक्षिप्त सार",
+    "trick": "Syn (Together) + Ops (View) — Bird's eye view/Summary"
+  },
+  {
+    "id": 28,
+    "word": "Protagonist",
+    "english_meaning": "The lead character, hero, or primary active champion of a cause or literary script",
+    "hindi_meaning": "मुख्य पात्र/नायक"
+  },
+  {
+    "id": 29,
+    "word": "Abbreviation",
+    "english_meaning": "A shortened form of a word or phrase",
+    "hindi_meaning": "संक्षि्त रूप"
+  },
+  {
+    "id": 30,
+    "word": "Acerbic",
+    "english_meaning": "Sharp and bitter in speech or temperament",
+    "hindi_meaning": "कड़वा (स्वभाव या भाषा में)"
+  },
+  {
+    "id": 31,
+    "word": "Acronym",
+    "english_meaning": "A word formed from the initial letters of other words and pronounced as a word",
+    "hindi_meaning": "शब्दों के पहले अक्षरों से बना शब्द"
+  },
+  {
+    "id": 32,
+    "word": "Address",
+    "english_meaning": "To speak formally; to deliver a speech; Details of location (N.)",
+    "hindi_meaning": "संबोधित करना; भाषण देना; पता"
+  },
+  {
+    "id": 33,
+    "word": "Alliteration",
+    "english_meaning": "The repetition of the same initial sound in nearby words",
+    "hindi_meaning": "अनुप्रास अलंकार"
+  },
+  {
+    "id": 34,
+    "word": "Ambigram",
+    "english_meaning": "A word or design that retains meaning when rotated or reflected",
+    "hindi_meaning": "उलटा-सीधा एक समान दिखने वाला शब्द"
+  },
+  {
+    "id": 35,
+    "word": "Anagram",
+    "english_meaning": "A word or phrase formed by rearranging the letters of another word",
+    "hindi_meaning": "अक्षरों को बदलकर बना नया शब्द"
+  },
+  {
+    "id": 36,
+    "word": "Antagonist",
+    "english_meaning": "The main opponent or villain in a story",
+    "hindi_meaning": "प्रतिपक्षी"
+  },
+  {
+    "id": 37,
+    "word": "Antonym",
+    "english_meaning": "A word opposite in meaning to another word",
+    "hindi_meaning": "विलोम शब्द"
+  },
+  {
+    "id": 38,
+    "word": "Aphasia",
+    "english_meaning": "Loss of ability to understand or express speech, due to brain damage",
+    "hindi_meaning": "वाचाघात (बोलने में असमर्थता)"
+  },
+  {
+    "id": 39,
+    "word": "Articulation",
+    "english_meaning": "The ability to speak clearly and express ideas effectively",
+    "hindi_meaning": "स्पष्ट उच्चारण"
+  },
+  {
+    "id": 40,
+    "word": "Ballad",
+    "english_meaning": "A poem that tells a story and has a regular rhythm",
+    "hindi_meaning": "गाथागीत"
+  },
+  {
+    "id": 41,
+    "word": "Bandy",
+    "english_meaning": "To pass or exchange back and forth, especially words",
+    "hindi_meaning": "बहस करना"
+  },
+  {
+    "id": 42,
+    "word": "Bark",
+    "english_meaning": "The outer protective layer of a tree (N.); make a sharp loud sound (V.)",
+    "hindi_meaning": "छाल; भौंकना"
+  },
+  {
+    "id": 43,
+    "word": "Bellow",
+    "english_meaning": "A deep roaring sound, as made by a bull",
+    "hindi_meaning": "दहाड़"
+  },
+  {
+    "id": 44,
+    "word": "Bilingual",
+    "english_meaning": "Able to speak two languages",
+    "hindi_meaning": "द्विभाषी"
+  },
+  {
+    "id": 45,
+    "word": "Bombastic",
+    "english_meaning": "Using impressive-sounding words but with little meaning",
+    "hindi_meaning": "शब्दों का आडंबर"
+  },
+  {
+    "id": 46,
+    "word": "Buzz",
+    "english_meaning": "To make a low continuous humming sound",
+    "hindi_meaning": "भिनभिनाना"
+  },
+  {
+    "id": 47,
+    "word": "Cadence",
+    "english_meaning": "A rhythmic flow of sounds",
+    "hindi_meaning": "लय"
+  },
+  {
+    "id": 48,
+    "word": "Circumlocution",
+    "english_meaning": "The use of many words where only a few are necessary",
+    "hindi_meaning": "कपटपूर्ण बातें, शब्दबाहुल्य"
+  },
+  {
+    "id": 49,
+    "word": "Cliffhanger",
+    "english_meaning": "A story or situation ending at a suspenseful moment",
+    "hindi_meaning": "रोमांचक मोड़"
+  },
+  {
+    "id": 50,
+    "word": "Croak",
+    "english_meaning": "The sound made by frogs",
+    "hindi_meaning": "टराना"
+  },
+  {
+    "id": 51,
+    "word": "Depict",
+    "english_meaning": "To represent or show something in words or pictures",
+    "hindi_meaning": "चित्रित करना"
+  },
+  {
+    "id": 52,
+    "word": "Dyslexia",
+    "english_meaning": "A disorder involving difficulty in reading and interpreting words",
+    "hindi_meaning": "शब्दों को पढ़ने में कठिनाई"
+  },
+  {
+    "id": 53,
+    "word": "Echo",
+    "english_meaning": "A repetition of sound caused by reflection of sound waves",
+    "hindi_meaning": "प्रतिध्वनि"
+  },
+  {
+    "id": 54,
+    "word": "Epic",
+    "english_meaning": "A long poem narrating heroic deeds",
+    "hindi_meaning": "महाकाव्य"
+  },
+  {
+    "id": 55,
+    "word": "Epistle",
+    "english_meaning": "A formal or literary letter",
+    "hindi_meaning": "धर्मपत्र"
+  },
+  {
+    "id": 56,
+    "word": "Etymologist",
+    "english_meaning": "A person who studies the origin of words",
+    "hindi_meaning": "शब्द-व्युत्पत्ति शास्त्री"
+  },
+  {
+    "id": 57,
+    "word": "Exegesis",
+    "english_meaning": "A critical explanation or interpretation of a text",
+    "hindi_meaning": "व्याख्या"
+  },
+  {
+    "id": 58,
+    "word": "Folktale",
+    "english_meaning": "A story passed down through generation by word of mouth",
+    "hindi_meaning": "लोककथा"
+  },
+  {
+    "id": 59,
+    "word": "Gibberish",
+    "english_meaning": "Unintelligible speech",
+    "hindi_meaning": "बकवास"
+  },
+  {
+    "id": 60,
+    "word": "Growl",
+    "english_meaning": "The sound a bear makes",
+    "hindi_meaning": "गुर्राहट"
+  },
+  {
+    "id": 61,
+    "word": "Homonym",
+    "english_meaning": "A word spelt the same as another but with a different meaning",
+    "hindi_meaning": "समोच्चारित शब्द"
+  },
+  {
+    "id": 62,
+    "word": "Hoot",
+    "english_meaning": "The sound of an owl",
+    "hindi_meaning": "उल्लू की बोली"
+  },
+  {
+    "id": 63,
+    "word": "Illustration",
+    "english_meaning": "A picture used to explain or decorate the text",
+    "hindi_meaning": "चित्रण, उदाहरण"
+  },
+  {
+    "id": 64,
+    "word": "Inarticulate",
+    "english_meaning": "Unable to speak distinctly or express oneself clearly",
+    "hindi_meaning": "अस्पष्ट"
+  },
+  {
+    "id": 65,
+    "word": "Inscribe",
+    "english_meaning": "To write or carve words on stone or paper",
+    "hindi_meaning": "अंकित करना"
+  },
+  {
+    "id": 66,
+    "word": "Inscription",
+    "english_meaning": "Words carved on a stone or monument",
+    "hindi_meaning": "शिलालेख"
+  },
+  {
+    "id": 67,
+    "word": "Interpolate",
+    "english_meaning": "To add something in the middle of a text",
+    "hindi_meaning": "क्षेप करना"
+  },
+  {
+    "id": 68,
+    "word": "Jargon",
+    "english_meaning": "Special words used by particular groups",
+    "hindi_meaning": "विशिष्ट शब्दावली"
+  },
+  {
+    "id": 69,
+    "word": "Knell",
+    "english_meaning": "The sound of the funeral bell",
+    "hindi_meaning": "शोक सूचक घंटे की ध्वनि"
+  },
+  {
+    "id": 70,
+    "word": "Lexicon",
+    "english_meaning": "A list of words in a language arranged alphabetically",
+    "hindi_meaning": "शब्दकोश"
+  },
+  {
+    "id": 71,
+    "word": "Lunatic",
+    "english_meaning": "One who is mentally not sound",
+    "hindi_meaning": "पागल"
+  },
+  {
+    "id": 72,
+    "word": "Maiden speech",
+    "english_meaning": "The first public speech delivered by a person",
+    "hindi_meaning": "प्रथम भाषण"
+  },
+  {
+    "id": 73,
+    "word": "Malapropism",
+    "english_meaning": "The mistaken use of a word in place of a similar-sounding one",
+    "hindi_meaning": "शब्दों का गलत प्रयोग"
+  },
+  {
+    "id": 74,
+    "word": "Melodious",
+    "english_meaning": "A sound that is pleasing to hear",
+    "hindi_meaning": "मधुर"
+  },
+  {
+    "id": 75,
+    "word": "Mimic",
+    "english_meaning": "To imitate someone's actions or words",
+    "hindi_meaning": "नकल उतारना"
+  },
+  {
+    "id": 76,
+    "word": "Misnomer",
+    "english_meaning": "A word or name that is inappropriate for a person or thing",
+    "hindi_meaning": "गलत नाम"
+  },
+  {
+    "id": 77,
+    "word": "Monologue",
+    "english_meaning": "A long speech given by one person in a play",
+    "hindi_meaning": "स्वगत कथन"
+  },
+  {
+    "id": 78,
+    "word": "Muffle",
+    "english_meaning": "To make a sound quieter or to wrap for warmth",
+    "hindi_meaning": "आवाज़ दबाना"
+  },
+  {
+    "id": 79,
+    "word": "Muffled",
+    "english_meaning": "A sound that is not loud because of being obstructed",
+    "hindi_meaning": "दबी हुई (आवाज)"
+  },
+  {
+    "id": 80,
+    "word": "Oration",
+    "english_meaning": "A formal speech given on a ceremonial occasion",
+    "hindi_meaning": "भाषण"
+  },
+  {
+    "id": 81,
+    "word": "Palindrome",
+    "english_meaning": "A word that reads the same backwards as forwards",
+    "hindi_meaning": "विलोमपद"
+  },
+  {
+    "id": 82,
+    "word": "Phonetics",
+    "english_meaning": "The study and classification of sounds",
+    "hindi_meaning": "ध्वनि विज्ञान"
+  },
+  {
+    "id": 83,
+    "word": "Polyglot",
+    "english_meaning": "A person who can speak several languages",
+    "hindi_meaning": "बहुभाषी"
+  },
+  {
+    "id": 84,
+    "word": "Precis",
+    "english_meaning": "A short version of a written text",
+    "hindi_meaning": "सारांश"
+  },
+  {
+    "id": 85,
+    "word": "Purr",
+    "english_meaning": "To make a low continuous vibratory sound like a cat",
+    "hindi_meaning": "घुरघुराहट"
+  },
+  {
+    "id": 86,
+    "word": "Quack",
+    "english_meaning": "Sound made by ducks; A person who pretends to have medical knowledge",
+    "hindi_meaning": "बत्तख की आवाज़; नीम-हकीम"
+  },
+  {
+    "id": 87,
+    "word": "Reserved",
+    "english_meaning": "One who is silent or uncommunicative in speech",
+    "hindi_meaning": "अल्पभाषी"
+  },
+  {
+    "id": 88,
+    "word": "Samizdat",
+    "english_meaning": "The clandestine copying of literature banned by the state",
+    "hindi_meaning": "गुप्त साहित्य प्रसार"
+  },
+  {
+    "id": 89,
+    "word": "Simile",
+    "english_meaning": "A figure of speech involving the comparison of one thing with another",
+    "hindi_meaning": "उपमा अलंकार"
+  },
+  {
+    "id": 90,
+    "word": "Stutter",
+    "english_meaning": "Talk with continued involuntary repetition of sounds, especially explosive consonants",
+    "hindi_meaning": "हकलाना"
+  },
+  {
+    "id": 91,
+    "word": "Supersonic",
+    "english_meaning": "Involving or denoting a speed greater than that of sound",
+    "hindi_meaning": "ध्वनि से तेज"
+  },
+  {
+    "id": 92,
+    "word": "Syllable",
+    "english_meaning": "A unit of pronunciation having one vowel sound",
+    "hindi_meaning": "शब्दांश"
+  },
+  {
+    "id": 93,
+    "word": "Synonym",
+    "english_meaning": "A word or phrase that means exactly or nearly the same as another word",
+    "hindi_meaning": "पर्यायवाची"
+  },
+  {
+    "id": 94,
+    "word": "Tautology",
+    "english_meaning": "The saying of the same thing twice in different words",
+    "hindi_meaning": "पुनरुक्ति"
+  },
+  {
+    "id": 95,
+    "word": "Tirade",
+    "english_meaning": "A long, angry speech of criticism or accusation",
+    "hindi_meaning": "कड़ी निंदा"
+  },
+  {
+    "id": 96,
+    "word": "Transonic",
+    "english_meaning": "Relating to speeds close to the speed of sound",
+    "hindi_meaning": "ध्वनि के करीब"
+  },
+  {
+    "id": 97,
+    "word": "Ventriloquist",
+    "english_meaning": "A person who can speak so that their voice seems to come from elsewhere",
+    "hindi_meaning": "जादूगर जो आवाज़ बदल सके"
+  },
+  {
+    "id": 98,
+    "word": "Verbatim",
+    "english_meaning": "In exactly the same words as were used originally",
+    "hindi_meaning": "प्रतिशब्द"
+  },
+  {
+    "id": 99,
+    "word": "Verbose",
+    "english_meaning": "Using or expressed in more words than are needed",
+    "hindi_meaning": "शब्दबहुल"
+  },
+  {
+    "id": 100,
+    "word": "Verbosity",
+    "english_meaning": "The quality of using more words than needed",
+    "hindi_meaning": "वाचालता"
+  },
+  {
+    "id": 101,
+    "word": "Whisper",
+    "english_meaning": "Speak very softly using one's breath without one's vocal cords",
+    "hindi_meaning": "फुसफुसाना"
+  },
+  {
+    "id": 102,
+    "word": "Anecdote",
+    "english_meaning": "Short story or account about an amusing real event or person",
+    "hindi_meaning": "लघु कथा/किस्सा"
+  }
+]

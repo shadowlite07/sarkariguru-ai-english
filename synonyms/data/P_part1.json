@@ -1,0 +1,902 @@
+[
+  {
+    "id": "Q1",
+    "word": "Peril",
+    "hindi": "खतरा",
+    "answer": "Hazards",
+    "answer_hindi": "जोखिम",
+    "trick": "Soundslike 'Pari' (angel) in danger.",
+    "sentence": "High mountain climbing is a taskfull ofperil."
+  },
+  {
+    "id": "Q2",
+    "word": "Perseverance",
+    "hindi": "दृढ़ता",
+    "answer": "Determination",
+    "answer_hindi": "निश्चय",
+    "trick": "PER+ SEVER (severely trying hard).",
+    "sentence": "Perseverance is the key to crackingcompetitive exams."
+  },
+  {
+    "id": "Q3",
+    "word": "Ponder",
+    "hindi": "विचारकरना",
+    "answer": "Contemplate",
+    "answer_hindi": "चिंतन करना",
+    "trick": "Sitting by a'Pond' and thinking deeply.",
+    "sentence": "She sat alone to ponder over her futureplans."
+  },
+  {
+    "id": "Q4",
+    "word": "Paranoid",
+    "hindi": "शक्की",
+    "answer": "Distrustful",
+    "answer_hindi": "अविश्वासी",
+    "trick": "'Paraya'(stranger) par no trust.",
+    "sentence": "He became paranoid that everyone wasspying onhim."
+  },
+  {
+    "id": "Q5",
+    "word": "Perilous",
+    "hindi": "खतरनाक",
+    "answer": "Dangerous",
+    "answer_hindi": "भयानक",
+    "trick": "Peril(danger) + ous (bhara hua).",
+    "sentence": "The journey through the wild jungle wasperilous."
+  },
+  {
+    "id": "Q6",
+    "word": "Pompous",
+    "hindi": "दिखावटी",
+    "answer": "Supercilious",
+    "answer_hindi": "अहंकारी",
+    "trick": "'Pom-pom'(show off) karne wala.",
+    "sentence": "The politician gave a pompous speech abouthissuccess."
+  },
+  {
+    "id": "Q7",
+    "word": "Perpetual",
+    "hindi": "लगातार",
+    "answer": "Permanent",
+    "answer_hindi": "स्थायी",
+    "trick": "'Per'+ 'Pet' (a pet's love is forever).",
+    "sentence": "The region is in a state ofperpetualwar."
+  },
+  {
+    "id": "Q8",
+    "word": "Pervasive",
+    "hindi": "सर्वव्यापी",
+    "answer": "Widespread",
+    "answer_hindi": "व्यापक",
+    "trick": "'Pura'+ 'Vishwa' (पूरे विश्व में फैला हुआ).",
+    "sentence": "The pervasive smell of smokefilled the entire building."
+  },
+  {
+    "id": "Q9",
+    "word": "Promote",
+    "hindi": "बढ़ावादेना",
+    "answer": "Support",
+    "answer_hindi": "समर्थन करना",
+    "trick": "PRO + MOTION(aage badhne me help).",
+    "sentence": "The company uses ads to promote its newproducts."
+  },
+  {
+    "id": "Q10",
+    "word": "Procrastination",
+    "hindi": "टालमटोल",
+    "answer": "Delay",
+    "answer_hindi": "देरी",
+    "trick": "'Pro'log kaam ko 'Kal' (next day) par chhodte hain.",
+    "sentence": "Procrastination isthe thief oftime."
+  },
+  {
+    "id": "Q11",
+    "word": "Proficient",
+    "hindi": "कुशल",
+    "answer": "Skilled",
+    "answer_hindi": "निपुण",
+    "trick": "'Pro'(expert) level ka hona.",
+    "sentence": "He is highly proficient in computerprogramming."
+  },
+  {
+    "id": "Q12",
+    "word": "Propitious",
+    "hindi": "शुभ",
+    "answer": "Auspicious",
+    "answer_hindi": "मंगलकारी",
+    "trick": "'Pro'+ 'Piti' (Pitaji's blessing is lucky).",
+    "sentence": "It was a propitious time tostart the newbusiness."
+  },
+  {
+    "id": "Q13",
+    "word": "Protest",
+    "hindi": "विरोध",
+    "answer": "Resist",
+    "answer_hindi": "विरोधकरना",
+    "trick": "PRO + TEST (testing/opposing the rules).",
+    "sentence": "The workerswent on strike to protest against lowwages."
+  },
+  {
+    "id": "Q14",
+    "word": "Progress",
+    "hindi": "प्रगति",
+    "answer": "Improvement",
+    "answer_hindi": "सुधार",
+    "trick": "PRO+ GRESS (going forward).",
+    "sentence": "The doctor was happy with the patient'sprogress."
+  },
+  {
+    "id": "Q15",
+    "word": "Prodigal",
+    "hindi": "खर्चीला",
+    "answer": "Extravagant",
+    "answer_hindi": "फिजूलखर्च",
+    "trick": "'Proudgirl' kharcha jyada karti hai.",
+    "sentence": "The prodigal son wasted all hismoney in ayear."
+  },
+  {
+    "id": "Q16",
+    "word": "Peculiar",
+    "hindi": "अजीब",
+    "answer": "Strange",
+    "answer_hindi": "अनोखा",
+    "trick": "'Picu'(picture) is very strange.",
+    "sentence": "She has a peculiar way oflaughing."
+  },
+  {
+    "id": "Q17",
+    "word": "Permit",
+    "hindi": "अनुमतिदेना",
+    "answer": "Grant",
+    "answer_hindi": "मंजूरी",
+    "trick": "PER + MIT (mission allowkarna).",
+    "sentence": "The government will not permit smoking inpublic."
+  },
+  {
+    "id": "Q18",
+    "word": "Pugnacious",
+    "hindi": "झगड़ालू",
+    "answer": "Truculent",
+    "answer_hindi": "लड़ाकू",
+    "trick": "'Punga'(fight) lene wala person.",
+    "sentence": "The pugnacious boy was always gettingintofights."
+  },
+  {
+    "id": "Q19",
+    "word": "Prudent",
+    "hindi": "समझदार",
+    "answer": "Cautious",
+    "answer_hindi": "सावधान",
+    "trick": "'Proud'+ 'Student' (students are wise).",
+    "sentence": "It is prudent to save money foremergencies."
+  },
+  {
+    "id": "Q20",
+    "word": "Plentiful",
+    "hindi": "प्रचुर",
+    "answer": "Ample",
+    "answer_hindi": "काफी",
+    "trick": "Plenty= bahut saara.",
+    "sentence": "Hot springs are plentiful in this mountainarea."
+  },
+  {
+    "id": "Q21",
+    "word": "Pacify",
+    "hindi": "शांतकरना",
+    "answer": "Soothe",
+    "answer_hindi": "चुप कराना",
+    "trick": "Pacifier (chumni)bache ko shant karti hai.",
+    "sentence": "The mother tried to pacify her cryingbaby."
+  },
+  {
+    "id": "Q22",
+    "word": "Permeate",
+    "hindi": "फैलना",
+    "answer": "Diffuse",
+    "answer_hindi": "व्याप्तहोना",
+    "trick": "PER + MEAT (masala meat me fail gaya).",
+    "sentence": "The smell ofbaking bread began to permeate thehouse."
+  },
+  {
+    "id": "Q23",
+    "word": "Perjury",
+    "hindi": "झूठीगवाही",
+    "answer": "Falsehood",
+    "answer_hindi": "असत्य",
+    "trick": "PER + JURY (jury kesamne jhooth bolna).",
+    "sentence": "He was found guilty of committing perjury incourt."
+  },
+  {
+    "id": "Q24",
+    "word": "Prompt",
+    "hindi": "तुरंत",
+    "answer": "Quick",
+    "answer_hindi": "तेज",
+    "trick": "Soundslike 'Prompt' (command) in computer.",
+    "sentence": "Your prompt action saved thechild fromdrowning."
+  },
+  {
+    "id": "Q25",
+    "word": "Poignant",
+    "hindi": "मार्मिक",
+    "answer": "Touching",
+    "answer_hindi": "हृदयस्पर्शी",
+    "trick": "'Poignant'sounds like 'Painful' (emotional).",
+    "sentence": "The movie ended with a verypoignantscene."
+  },
+  {
+    "id": "Q26",
+    "word": "Principle",
+    "hindi": "सिद्धांत",
+    "answer": "Axiom",
+    "answer_hindi": "नियम",
+    "trick": "Schoolke rules 'Principal' banate hain.",
+    "sentence": "Honesty is the basic principle ofhislife."
+  },
+  {
+    "id": "Q27",
+    "word": "Pathetic",
+    "hindi": "दयनीय",
+    "answer": "Pitiful",
+    "answer_hindi": "तरसयोग्य",
+    "trick": "'Path' (rasta) par baithe bhikhari ki halat.",
+    "sentence": "Thehungry dog was in a patheticcondition."
+  },
+  {
+    "id": "Q28",
+    "word": "Penitence",
+    "hindi": "पछतावा",
+    "answer": "Repentance",
+    "answer_hindi": "पछतावा",
+    "trick": "PENI+ TANCE (paisa jane ka dukh).",
+    "sentence": "He showed no signs of penitence forhiscrime."
+  },
+  {
+    "id": "Q29",
+    "word": "Prevent",
+    "hindi": "रोकना",
+    "answer": "Avert",
+    "answer_hindi": "टालना",
+    "trick": "PRE+ VENT (vent block karke rokna).",
+    "sentence": "Vaccination helps to prevent manydiseases."
+  },
+  {
+    "id": "Q30",
+    "word": "Preferred",
+    "hindi": "पसंदीदा",
+    "answer": "Favoured",
+    "answer_hindi": "पसंदकिया गया",
+    "trick": "PRE + FER (pehle choice karna).",
+    "sentence": "She preferredcoffee over tea in themorning."
+  },
+  {
+    "id": "Q31",
+    "word": "Philanthropist",
+    "hindi": "परोपकारी",
+    "answer": "Humanitarian",
+    "answer_hindi": "मानवतावादी",
+    "trick": "PHIL(love) + ANTHRO (human).",
+    "sentence": "The philanthropist donated millions to thehospital."
+  },
+  {
+    "id": "Q32",
+    "word": "Persist",
+    "hindi": "दृढ़रहना",
+    "answer": "Continue",
+    "answer_hindi": "जारी रखना",
+    "trick": "PER + SIST (sisteris still trying).",
+    "sentence": "If the pain persists, consult a doctorimmediately."
+  },
+  {
+    "id": "Q33",
+    "word": "Penalise",
+    "hindi": "दंडदेना",
+    "answer": "Punish",
+    "answer_hindi": "सजा देना",
+    "trick": "PENALTY lagana matlabpunish karna.",
+    "sentence": "The player was penalised for afoul."
+  },
+  {
+    "id": "Q34",
+    "word": "Prolific",
+    "hindi": "उपजाऊ",
+    "answer": "Productive",
+    "answer_hindi": "उत्पादक",
+    "trick": "PRO+ LIFE (lots of life/creation).",
+    "sentence": "Rabindranath Tagore was a prolificwriter."
+  },
+  {
+    "id": "Q35",
+    "word": "Precise",
+    "hindi": "सटीक",
+    "answer": "Accurate",
+    "answer_hindi": "शुद्ध",
+    "trick": "PRE+ CISE (size bilkul sahi hona).",
+    "sentence": "Please give me the precise locationof theshop."
+  },
+  {
+    "id": "Q36",
+    "word": "Predicament",
+    "hindi": "दुविधा",
+    "answer": "Dilemma",
+    "answer_hindi": "कठिनपरिस्थिति",
+    "trick": "PRE + DICTA (pehle se bad condition).",
+    "sentence": "The carbreakdown put us in a difficultpredicament."
+  },
+  {
+    "id": "Q37",
+    "word": "Potential",
+    "hindi": "क्षमता",
+    "answer": "Capability",
+    "answer_hindi": "योग्यता",
+    "trick": "POTENT(power) kitni hai.",
+    "sentence": "The young player has the potential to be astar."
+  },
+  {
+    "id": "Q38",
+    "word": "Proposal",
+    "hindi": "प्रस्ताव",
+    "answer": "Scheme",
+    "answer_hindi": "योजना",
+    "trick": "PRO+ POSE (idea samne rakhna).",
+    "sentence": "The committee rejected the new businessproposal."
+  },
+  {
+    "id": "Q39",
+    "word": "Ponderous",
+    "hindi": "भारी-भरकम",
+    "answer": "Cumbersome",
+    "answer_hindi": "बोझिल",
+    "trick": "POND(pond jitna bhari).",
+    "sentence": "The elephant moved with slow, ponderoussteps."
+  },
+  {
+    "id": "Q40",
+    "word": "Pacific",
+    "hindi": "शांत",
+    "answer": "Mollifying",
+    "answer_hindi": "शांतिदायक",
+    "trick": "PACIFICOcean is very calm.",
+    "sentence": "The hotel has a very pacific and quietatmosphere."
+  },
+  {
+    "id": "Q41",
+    "word": "Pace",
+    "hindi": "गति",
+    "answer": "Speed",
+    "answer_hindi": "रफ़्तार",
+    "trick": "PACER(bowler) speed se phenkta hai.",
+    "sentence": "You need to increase your pace tofinish therace."
+  },
+  {
+    "id": "Q42",
+    "word": "Pertaining",
+    "hindi": "संबंधित",
+    "answer": "Referring",
+    "answer_hindi": "हवालादेना",
+    "trick": "PER + TAIN (juda hua hona).",
+    "sentence": "The laws pertaining toland ownership are complex."
+  },
+  {
+    "id": "Q43",
+    "word": "Profess",
+    "hindi": "दावाकरना",
+    "answer": "Declare",
+    "answer_hindi": "घोषणा करना",
+    "trick": "PROFESSOR declaresthe results.",
+    "sentence": "He continues to profess hisinnocence."
+  },
+  {
+    "id": "Q44",
+    "word": "Pleasing",
+    "hindi": "सुखद",
+    "answer": "Attractive",
+    "answer_hindi": "आकर्षक",
+    "trick": "PLEASEbolna achha lagta hai.",
+    "sentence": "The garden had a very pleasingfragrance."
+  },
+  {
+    "id": "Q45",
+    "word": "Protract",
+    "hindi": "बढ़ाना",
+    "answer": "Extend",
+    "answer_hindi": "लंबाकरना",
+    "trick": "PRO + TRACT (tract ko kheenchna).",
+    "sentence": "Don't protract themeetingunnecessarily."
+  },
+  {
+    "id": "Q46",
+    "word": "Perverse",
+    "hindi": "हठी",
+    "answer": "Obstinate",
+    "answer_hindi": "जिद्दी",
+    "trick": "REVERSE(ulta/ziddi) chalne wala.",
+    "sentence": "She took a perverse pleasure in beingdifficult."
+  },
+  {
+    "id": "Q47",
+    "word": "Profuse",
+    "hindi": "अत्यधिक",
+    "answer": "Abundant",
+    "answer_hindi": "प्रचुर",
+    "trick": "PRO+ FUSE (fuses ka dher).",
+    "sentence": "The wound was bleeding with profuseblood."
+  },
+  {
+    "id": "Q48",
+    "word": "Pollute",
+    "hindi": "दूषितकरना",
+    "answer": "Contaminate",
+    "answer_hindi": "गंदा करना",
+    "trick": "POLLUTION seyaad rakhein.",
+    "sentence": "Factories should not pollute the rivers withwaste."
+  },
+  {
+    "id": "Q49",
+    "word": "Precision",
+    "hindi": "सटीकता",
+    "answer": "Accuracy",
+    "answer_hindi": "शुद्धता",
+    "trick": "PRE+ CISE (exact size).",
+    "sentence": "Modern watches tell time with greatprecision."
+  },
+  {
+    "id": "Q50",
+    "word": "Pretend",
+    "hindi": "दिखावाकरना",
+    "answer": "Feign",
+    "answer_hindi": "बहाना करना",
+    "trick": "PRE + TEND (actingkarna).",
+    "sentence": "The children pretend to bepirates."
+  },
+  {
+    "id": "Q51",
+    "word": "Plunge",
+    "hindi": "डुबकीलगाना",
+    "answer": "Dive",
+    "answer_hindi": "कूदना",
+    "trick": "LUNGE (jump) karna panime.",
+    "sentence": "We watched the swimmer plunge into thepool."
+  },
+  {
+    "id": "Q52",
+    "word": "Panic",
+    "hindi": "घबराहट",
+    "answer": "Fright",
+    "answer_hindi": "डर",
+    "trick": "PANICbutton (dar lagne par).",
+    "sentence": "Don't panic in case of a fireemergency."
+  },
+  {
+    "id": "Q53",
+    "word": "Paradise",
+    "hindi": "स्वर्ग",
+    "answer": "Bliss",
+    "answer_hindi": "परमानंद",
+    "trick": "PARI+ DESH (pariyon ka desh).",
+    "sentence": "The tropical island was a trueparadise."
+  },
+  {
+    "id": "Q54",
+    "word": "Proof",
+    "hindi": "सबूत",
+    "answer": "Evidence",
+    "answer_hindi": "प्रमाण",
+    "trick": "Idproof dikhao.",
+    "sentence": "The police have no proof of hisinvolvement."
+  },
+  {
+    "id": "Q55",
+    "word": "Prejudice",
+    "hindi": "पक्षपात",
+    "answer": "Bigotry",
+    "answer_hindi": "कट्टरता",
+    "trick": "PRE+ JUDGE (pehle hi judge kar lena).",
+    "sentence": "The judge must be free from anyprejudice."
+  },
+  {
+    "id": "Q56",
+    "word": "Perception",
+    "hindi": "समझ",
+    "answer": "Approaches",
+    "answer_hindi": "दृष्टिकोण",
+    "trick": "PER+ CEIVE (receive karna knowledge).",
+    "sentence": "His perception of the problemwas veryclear."
+  },
+  {
+    "id": "Q57",
+    "word": "Plausible",
+    "hindi": "विश्वसनीय",
+    "answer": "Credible",
+    "answer_hindi": "भरोसेमंद",
+    "trick": "PLUS+ ABLE (jo add karne layak ho).",
+    "sentence": "The detective found his alibi quiteplausible."
+  },
+  {
+    "id": "Q58",
+    "word": "Probe",
+    "hindi": "जांचकरना",
+    "answer": "Search",
+    "answer_hindi": "खोजना",
+    "trick": "ROBE (kapde) me searchkarna.",
+    "sentence": "The CBI was ordered to probe thescam."
+  },
+  {
+    "id": "Q59",
+    "word": "Pleasant",
+    "hindi": "सुहावना",
+    "answer": "Delightful",
+    "answer_hindi": "आनंददायक",
+    "trick": "PLEASEse banna word.",
+    "sentence": "We had a very pleasant walk in thepark."
+  },
+  {
+    "id": "Q60",
+    "word": "Penniless",
+    "hindi": "कंगाल",
+    "answer": "Poor",
+    "answer_hindi": "गरीब",
+    "trick": "PENNY(paisa) + LESS (nahi hona).",
+    "sentence": "He lost everything and was leftpenniless."
+  },
+  {
+    "id": "Q61",
+    "word": "Polished",
+    "hindi": "सभ्य",
+    "answer": "Cultured",
+    "answer_hindi": "संस्कारी",
+    "trick": "Jisepolish kiya gaya ho (behtar).",
+    "sentence": "She gave a very polished performanceon stage."
+  },
+  {
+    "id": "Q62",
+    "word": "Perceptive",
+    "hindi": "तेज बुद्धिवाला",
+    "answer": "Astute",
+    "answer_hindi": "चतुर",
+    "trick": "PER + CEIVE (jaldisamajhne wala).",
+    "sentence": "A perceptive teacher notices a child'strouble."
+  },
+  {
+    "id": "Q63",
+    "word": "Potent",
+    "hindi": "शक्तिशाली",
+    "answer": "Powerful",
+    "answer_hindi": "ताकतवर",
+    "trick": "POTENTIALse yaad rakhein.",
+    "sentence": "This medicine is very potent againstinfections."
+  },
+  {
+    "id": "Q64",
+    "word": "Provoke",
+    "hindi": "उकसाना",
+    "answer": "Enrage",
+    "answer_hindi": "गुस्सादिलाना",
+    "trick": "PRO + VOCAL (shout karke uksana).",
+    "sentence": "Do not provokethe dog or it mightbite."
+  },
+  {
+    "id": "Q65",
+    "word": "Practical",
+    "hindi": "व्यावहारिक",
+    "answer": "Sensible",
+    "answer_hindi": "समझदार",
+    "trick": "PRACTICEkarne layak.",
+    "sentence": "You need to find a practical solution tothis."
+  },
+  {
+    "id": "Q66",
+    "word": "Priority",
+    "hindi": "प्राथमिकता",
+    "answer": "Importance",
+    "answer_hindi": "महत्व",
+    "trick": "PRIOR(pehle) kise rakhna hai.",
+    "sentence": "Health should be your toppriority."
+  },
+  {
+    "id": "Q67",
+    "word": "Pollution",
+    "hindi": "प्रदूषण",
+    "answer": "Contamination",
+    "answer_hindi": "मिलावट",
+    "trick": "Gandahona.",
+    "sentence": "Air pollution is a major problem in bigcities."
+  },
+  {
+    "id": "Q68",
+    "word": "Proactive",
+    "hindi": "सक्रिय",
+    "answer": "Enthusiastic",
+    "answer_hindi": "उत्साही",
+    "trick": "PRO(pehle hi) + ACTIVE.",
+    "sentence": "A proactive approach can prevent manyissues."
+  },
+  {
+    "id": "Q69",
+    "word": "Procure",
+    "hindi": "प्राप्तकरना",
+    "answer": "Obtain",
+    "answer_hindi": "हासिल करना",
+    "trick": "PRO + CURE (ilaajhasil karna).",
+    "sentence": "It is difficult to procure high-qualityseeds."
+  },
+  {
+    "id": "Q70",
+    "word": "Prosperity",
+    "hindi": "समृद्धि",
+    "answer": "Richness",
+    "answer_hindi": "अमीरी",
+    "trick": "PROSPER(phoolna-phalna).",
+    "sentence": "Hard work leads to peace andprosperity."
+  },
+  {
+    "id": "Q71",
+    "word": "Palpable",
+    "hindi": "स्पष्ट",
+    "answer": "Noticeable",
+    "answer_hindi": "ध्यानदेने योग्य",
+    "trick": "PALP (pulse) mehsoos ho sake.",
+    "sentence": "There was apalpable tension in theroom."
+  },
+  {
+    "id": "Q72",
+    "word": "Paramount",
+    "hindi": "सर्वोच्च",
+    "answer": "Supreme",
+    "answer_hindi": "सर्वोपरि",
+    "trick": "PARROTon MOUNT (top par).",
+    "sentence": "Safety is of paramount importance in thefactory."
+  },
+  {
+    "id": "Q73",
+    "word": "Pious",
+    "hindi": "धार्मिक",
+    "answer": "Devout",
+    "answer_hindi": "भक्त",
+    "trick": "PIE(prasad) khane wala pavitra.",
+    "sentence": "She is a very pious and kind-heartedwoman."
+  },
+  {
+    "id": "Q74",
+    "word": "Plead",
+    "hindi": "विनतीकरना",
+    "answer": "Beseech",
+    "answer_hindi": "प्रार्थना करना",
+    "trick": "PLEASE + LEAD(lead lene ki minnat).",
+    "sentence": "The prisoner began to plead formercy."
+  },
+  {
+    "id": "Q75",
+    "word": "Privilege",
+    "hindi": "विशेषाधिकार",
+    "answer": "Advantage",
+    "answer_hindi": "लाभ",
+    "trick": "VIP(privilege) log.",
+    "sentence": "It is a privilege to meet thePresident."
+  },
+  {
+    "id": "Q76",
+    "word": "Parochial",
+    "hindi": "संकीर्ण",
+    "answer": "Narrow",
+    "answer_hindi": "तंग",
+    "trick": "PARO(Padosi) + CHIAL (chill/choti soch).",
+    "sentence": "We must overcome our parochialmindset."
+  },
+  {
+    "id": "Q77",
+    "word": "Paused",
+    "hindi": "रुकाहुआ",
+    "answer": "Halted",
+    "answer_hindi": "ठहरा हुआ",
+    "trick": "Video pause kardena.",
+    "sentence": "The match was paused due to heavyrain."
+  },
+  {
+    "id": "Q78",
+    "word": "Propel",
+    "hindi": "धकेलना",
+    "answer": "Move",
+    "answer_hindi": "हिलाना",
+    "trick": "PROPELLER(fan) aage dhakelta hai.",
+    "sentence": "Steam engines were used to propel theships."
+  },
+  {
+    "id": "Q79",
+    "word": "Partial",
+    "hindi": "पक्षपाती",
+    "answer": "Biased",
+    "answer_hindi": "एकतरफा",
+    "trick": "PART(ek hissa) lena.",
+    "sentence": "A judge should not be partial toanyone."
+  },
+  {
+    "id": "Q80",
+    "word": "Peak",
+    "hindi": "शिखर",
+    "answer": "Zenith",
+    "answer_hindi": "शीर्षबिंदु",
+    "trick": "Peak= choti.",
+    "sentence": "He reached the peak of his career atforty."
+  },
+  {
+    "id": "Q81",
+    "word": "Perceive",
+    "hindi": "देखना/समझना",
+    "answer": "Recognise",
+    "answer_hindi": "पहचानना",
+    "trick": "PER+ CEIVE (purna gyan lena).",
+    "sentence": "I could perceive a change in hisbehavior."
+  },
+  {
+    "id": "Q82",
+    "word": "Perforate",
+    "hindi": "छेदकरना",
+    "answer": "Pierce",
+    "answer_hindi": "आर-पार करना",
+    "trick": "PER + FOR + ATE(ate like holes).",
+    "sentence": "Use a needle to perforate thepaper."
+  },
+  {
+    "id": "Q83",
+    "word": "Promotion",
+    "hindi": "पदोन्नति",
+    "answer": "Advancement",
+    "answer_hindi": "तरक्की",
+    "trick": "Aagebadhna.",
+    "sentence": "He got a promotion to the post ofManager."
+  },
+  {
+    "id": "Q84",
+    "word": "Portray",
+    "hindi": "चित्रणकरना",
+    "answer": "Depict",
+    "answer_hindi": "वर्णन करना",
+    "trick": "PORTRAIT (photo)banana.",
+    "sentence": "The book tries to portray the life offarmers."
+  },
+  {
+    "id": "Q85",
+    "word": "Penchant",
+    "hindi": "रुझान/पसंद",
+    "answer": "Liking",
+    "answer_hindi": "पसंद",
+    "trick": "PENDANT(mala) sabko pasand hai.",
+    "sentence": "He has a penchant for fast luxurycars."
+  },
+  {
+    "id": "Q86",
+    "word": "Pester",
+    "hindi": "तंगकरना",
+    "answer": "Annoy",
+    "answer_hindi": "परेशान करना",
+    "trick": "PEST (keeda) tangkarta hai.",
+    "sentence": "Don't pester your father while he isworking."
+  },
+  {
+    "id": "Q87",
+    "word": "Preposterous",
+    "hindi": "बेतुका",
+    "answer": "Absurd",
+    "answer_hindi": "मूर्खतापूर्ण",
+    "trick": "PRE+ POST (ulta-pulta/nonsense).",
+    "sentence": "The idea of a flying elephant ispreposterous."
+  },
+  {
+    "id": "Q88",
+    "word": "Profit",
+    "hindi": "लाभ",
+    "answer": "Benefit",
+    "answer_hindi": "फायदा",
+    "trick": "Vyapaarme hone wala labh.",
+    "sentence": "The shop made a good profit thismonth."
+  },
+  {
+    "id": "Q89",
+    "word": "Partisan",
+    "hindi": "पक्षपाती",
+    "answer": "Biased",
+    "answer_hindi": "एकतरफा",
+    "trick": "PARTY+ SON (apni party ka favor).",
+    "sentence": "The report was criticized for beingtoopartisan."
+  },
+  {
+    "id": "Q90",
+    "word": "Parsimony",
+    "hindi": "किफायत",
+    "answer": "Frugality",
+    "answer_hindi": "मितव्ययिता",
+    "trick": "PARSI+ MONEY (saving money).",
+    "sentence": "Her parsimony saved the family fromdebt."
+  },
+  {
+    "id": "Q91",
+    "word": "Perpetuate",
+    "hindi": "जारीरखना",
+    "answer": "Continue",
+    "answer_hindi": "बनाए रखना",
+    "trick": "PER + PET (petlives long).",
+    "sentence": "He tried to perpetuate his father'smemory."
+  },
+  {
+    "id": "Q92",
+    "word": "Pertinent",
+    "hindi": "प्रासंगिक",
+    "answer": "Relevant",
+    "answer_hindi": "मिलता-जुलता",
+    "trick": "PER+ TIN (related to tin).",
+    "sentence": "Please ask only pertinent questions inclass."
+  },
+  {
+    "id": "Q93",
+    "word": "Panache",
+    "hindi": "शानदारढंग",
+    "answer": "Style",
+    "answer_hindi": "शैली",
+    "trick": "PANA (achieve) +SWAG.",
+    "sentence": "He performed the task with greatpanache."
+  },
+  {
+    "id": "Q94",
+    "word": "Profound",
+    "hindi": "गहरा",
+    "answer": "Deep",
+    "answer_hindi": "गहन",
+    "trick": "PRO+ FOUND (gaharai me khojna).",
+    "sentence": "The death of his friend had a profoundeffect."
+  },
+  {
+    "id": "Q95",
+    "word": "Principal",
+    "hindi": "मुख्य",
+    "answer": "Major",
+    "answer_hindi": "बड़ा",
+    "trick": "SchoolPrincipal is the main head.",
+    "sentence": "Rice is the principal crop of thisregion."
+  },
+  {
+    "id": "Q96",
+    "word": "Parched",
+    "hindi": "सूखा",
+    "answer": "Dry",
+    "answer_hindi": "शुष्क",
+    "trick": "Parchment(dry paper).",
+    "sentence": "The land was parched after the longdrought."
+  },
+  {
+    "id": "Q97",
+    "word": "Promising",
+    "hindi": "होनहार",
+    "answer": "Bright",
+    "answer_hindi": "उज्ज्वल",
+    "trick": "Promisekarne wala future.",
+    "sentence": "He is a promising youngcricketer."
+  },
+  {
+    "id": "Q98",
+    "word": "Puzzled",
+    "hindi": "उलझाहुआ",
+    "answer": "Confused",
+    "answer_hindi": "भ्रमित",
+    "trick": "PUZZLE solve kartewaqt confuse hona.",
+    "sentence": "The students looked puzzled by thequestion."
+  },
+  {
+    "id": "Q99",
+    "word": "Patience",
+    "hindi": "धैर्य",
+    "answer": "Endurance",
+    "answer_hindi": "सहनशक्ति",
+    "trick": "PATIENT(mareez) ko dhairya chahiye.",
+    "sentence": "You must have patience to learn a newskill."
+  },
+  {
+    "id": "Q100",
+    "word": "Petty",
+    "hindi": "तुच्छ",
+    "answer": "Small",
+    "answer_hindi": "छोटा",
+    "trick": "PETTYcash (small money).",
+    "sentence": "Don't waste time on pettyarguments."
+  }
+]

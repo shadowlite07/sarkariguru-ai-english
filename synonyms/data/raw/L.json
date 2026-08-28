@@ -1,0 +1,866 @@
+[
+  {
+    "id": "Q1",
+    "word": "Lighting up",
+    "hindi": "चमकना",
+    "answer": "Glowing",
+    "answer_hindi": "दीप्तिमान",
+    "trick": "LIGHT = उजाला फैलाना",
+    "sentence": "Fireworks were lighting up the night sky."
+  },
+  {
+    "id": "Q2",
+    "word": "Lacuna",
+    "hindi": "कमी",
+    "answer": "Hiatus",
+    "answer_hindi": "अंतराल",
+    "trick": "LACK + UNA = एक चीज़ की कमी होना",
+    "sentence": "There are several lacunae inthe research report."
+  },
+  {
+    "id": "Q3",
+    "word": "Laggard",
+    "hindi": "सुस्त",
+    "answer": "Dawdling",
+    "answer_hindi": "समय गँवाने वाला",
+    "trick": "LAG = जोहमेशा पीछे (Lag) रह जाए",
+    "sentence": "The company has been a laggard inadopting new technology."
+  },
+  {
+    "id": "Q4",
+    "word": "Litigant",
+    "hindi": "मुकदमेबाज़",
+    "answer": "Petitioner",
+    "answer_hindi": "याचिकाकर्ता",
+    "trick": "LAW + ANT = कोर्ट के चक्कर काटने वाला",
+    "sentence": "The judge heard thearguments of both litigants."
+  },
+  {
+    "id": "Q5",
+    "word": "Laconic",
+    "hindi": "मितभाषी",
+    "answer": "Concise",
+    "answer_hindi": "संक्षिप्त",
+    "trick": "LACK +PHONIC = कम शब्दों का प्रयोग",
+    "sentence": "His laconic reply meant 'no'."
+  },
+  {
+    "id": "Q6",
+    "word": "Ludicrous",
+    "hindi": "बेतुका",
+    "answer": "Crazy",
+    "answer_hindi": "पागलपन भरा",
+    "trick": "LUDO + CRICK = लूडो में छक्का न आनाहास्यास्पद है",
+    "sentence": "The idea of a flying car seemed ludicrous backthen."
+  },
+  {
+    "id": "Q7",
+    "word": "Livid",
+    "hindi": "क्रोधित",
+    "answer": "Furious",
+    "answer_hindi": "अत्यधिक गुस्से में",
+    "trick": "LIVE + ID = गुस्से में लाल-पीलाहोना",
+    "sentence": "He was livid when he found out about the leak."
+  },
+  {
+    "id": "Q8",
+    "word": "Lethargic",
+    "hindi": "सुस्त",
+    "answer": "Inactive",
+    "answer_hindi": "निष्क्रिय",
+    "trick": "LATER-GIC = जो हर काम बाद (Later) के लिएटाले",
+    "sentence": "The hot weather made me feel very lethargic."
+  },
+  {
+    "id": "Q9",
+    "word": "Lax",
+    "hindi": "लापरवाह",
+    "answer": "Negligent",
+    "answer_hindi": "असावधान",
+    "trick": "RELAX = जो ज़रूरत से ज़्यादा रिलैक्स रहे",
+    "sentence": "Security at the airport was very lax."
+  },
+  {
+    "id": "Q10",
+    "word": "Limpid",
+    "hindi": "पारदर्शी",
+    "answer": "Lucid",
+    "answer_hindi": "स्पष्ट",
+    "trick": "LIQUID = साफ़ पानी की तरह पारदर्शी",
+    "sentence": "We could see the fish in thelimpid water."
+  },
+  {
+    "id": "Q11",
+    "word": "Lucid",
+    "hindi": "स्पष्ट",
+    "answer": "Clear",
+    "answer_hindi": "साफ़",
+    "trick": "LIGHT = जो चीज़ प्रकाश की तरह साफ़हो",
+    "sentence": "The lawyer gave a lucid explanation of the case."
+  },
+  {
+    "id": "Q12",
+    "word": "Loyalty",
+    "hindi": "वफादारी",
+    "answer": "Faithfulness",
+    "answer_hindi": "निष्ठा",
+    "trick": "LOYAL = जो कभी धोखा न दे",
+    "sentence": "Thedog is known for its loyalty to its master."
+  },
+  {
+    "id": "Q13",
+    "word": "Lustre",
+    "hindi": "चमक",
+    "answer": "Shine",
+    "answer_hindi": "प्रकाश",
+    "trick": "LAST +RAY = आखिरी किरण की चमक",
+    "sentence": "This polish will give the wood a nicelustre."
+  },
+  {
+    "id": "Q14",
+    "word": "Liberty",
+    "hindi": "स्वतंत्रता",
+    "answer": "Freedom",
+    "answer_hindi": "आज़ादी",
+    "trick": "LIBERAL = जो आज़ाद ख्यालों काहो",
+    "sentence": "Every citizen has the right to liberty."
+  },
+  {
+    "id": "Q15",
+    "word": "Lassitude",
+    "hindi": "थकावट",
+    "answer": "Weariness",
+    "answer_hindi": "थकान",
+    "trick": "LAST + ATTITUDE = जब काम करने की हिम्मत खत्म हो जाए",
+    "sentence": "The illness left her in a state of lassitude."
+  },
+  {
+    "id": "Q16",
+    "word": "Laudable",
+    "hindi": "प्रशंसनीय",
+    "answer": "Praiseworthy",
+    "answer_hindi": "तारीफ के काबिल",
+    "trick": "LAUD (Loud) = जोर से तारीफ करना",
+    "sentence": "His efforts to help the poor are laudable."
+  },
+  {
+    "id": "Q17",
+    "word": "Leap",
+    "hindi": "छलांग",
+    "answer": "Jump",
+    "answer_hindi": "कूदना",
+    "trick": "LEAP YEAR = जब एक दिन आगे बढ़ जाता है",
+    "sentence": "The cat made a great leapacross the gap."
+  },
+  {
+    "id": "Q18",
+    "word": "Lure",
+    "hindi": "लुभाना",
+    "answer": "Attract",
+    "answer_hindi": "आकर्षित करना",
+    "trick": "ALLURE = अपनी तरफ खींचना",
+    "sentence": "The promise of high profits began to lure investors."
+  },
+  {
+    "id": "Q19",
+    "word": "Layout",
+    "hindi": "खाका",
+    "answer": "Arrangement",
+    "answer_hindi": "व्यवस्था",
+    "trick": "LAY + OUT = चीज़ों को बाहर बिछा कर सेटकरना",
+    "sentence": "I like the layout of this new office."
+  },
+  {
+    "id": "Q20",
+    "word": "Level",
+    "hindi": "समतल",
+    "answer": "Flat",
+    "answer_hindi": "चौरस",
+    "trick": "LEVEL = जो ऊपर-नीचे न हो",
+    "sentence": "The ground must be levelbefore we start building."
+  },
+  {
+    "id": "Q21",
+    "word": "Lethal",
+    "hindi": "घातक",
+    "answer": "Fatal",
+    "answer_hindi": "जानलेवा",
+    "trick": "LEGAL + DIE = जिससे मौतनिश्चित हो",
+    "sentence": "The snake has a lethal bite."
+  },
+  {
+    "id": "Q22",
+    "word": "Lethargy",
+    "hindi": "आलस",
+    "answer": "Hebetude",
+    "answer_hindi": "जड़ता",
+    "trick": "LE-THAR = सुस्त होकर पड़े रहना",
+    "sentence": "Spring fever oftenbrings on a feeling of lethargy."
+  },
+  {
+    "id": "Q23",
+    "word": "Lofty",
+    "hindi": "ऊँचा",
+    "answer": "Towering",
+    "answer_hindi": "विशाल",
+    "trick": "LIFT = जो बहुतऊँचा उठा हुआ हो",
+    "sentence": "The room has a lofty ceiling."
+  },
+  {
+    "id": "Q24",
+    "word": "Lavish",
+    "hindi": "खर्चीला",
+    "answer": "Luxurious",
+    "answer_hindi": "आलीशान",
+    "trick": "LOVE + DISH = अपनी पसंद के खाने पर खूब खर्च करना",
+    "sentence": "The wedding was a very lavish affair."
+  },
+  {
+    "id": "Q25",
+    "word": "Lucky",
+    "hindi": "भाग्यशाली",
+    "answer": "Auspicious",
+    "answer_hindi": "शुभ",
+    "trick": "LUCK = किस्मत वाला होना",
+    "sentence": "It was lucky that no one washurt."
+  },
+  {
+    "id": "Q26",
+    "word": "Loving",
+    "hindi": "प्यार करने वाला",
+    "answer": "Affectionate",
+    "answer_hindi": "स्नेही",
+    "trick": "LOVE = जो स्नेह दिखाए",
+    "sentence": "He is a very loving father."
+  },
+  {
+    "id": "Q27",
+    "word": "Legitimate",
+    "hindi": "वैध",
+    "answer": "Genuine",
+    "answer_hindi": "असली",
+    "trick": "LEGAL =जो कानूनन सही हो",
+    "sentence": "He has a legitimate reason for being late."
+  },
+  {
+    "id": "Q28",
+    "word": "Labor",
+    "hindi": "मेहनत",
+    "answer": "Toil",
+    "answer_hindi": "कठिन परिश्रम",
+    "trick": "LABOUR = मज़दूरों वाली मेहनत",
+    "sentence": "Success requires a lot of hard labor."
+  },
+  {
+    "id": "Q29",
+    "word": "Leisure",
+    "hindi": "खाली समय",
+    "answer": "Recreation",
+    "answer_hindi": "मनोरंजन",
+    "trick": "PLEASEURE = खाली समय का आनंद",
+    "sentence": "What do you doin your leisure time?"
+  },
+  {
+    "id": "Q30",
+    "word": "Luminous",
+    "hindi": "चमकीला",
+    "answer": "Radiant",
+    "answer_hindi": "दीप्तिमान",
+    "trick": "ALUMINIUM = जो बर्तनकी तरह चमके",
+    "sentence": "The watch has luminous hands for night viewing."
+  },
+  {
+    "id": "Q31",
+    "word": "Lousy",
+    "hindi": "घटिया",
+    "answer": "Pitiful",
+    "answer_hindi": "दयनीय",
+    "trick": "LOSS = नुकसान दे और बेकार चीज़",
+    "sentence": "The service at the hotel was lousy."
+  },
+  {
+    "id": "Q32",
+    "word": "Lenient",
+    "hindi": "उदार",
+    "answer": "Easy-going",
+    "answer_hindi": "नरम दिल",
+    "trick": "LEARN = सिखाते वक्त टीचर का नरम होना",
+    "sentence": "The judge was lenient withthe young offender."
+  },
+  {
+    "id": "Q33",
+    "word": "Loathed",
+    "hindi": "नफरत करना",
+    "answer": "Abhorred",
+    "answer_hindi": "घृणा करना",
+    "trick": "LOW + THOUGHT =किसी को नीचा सोचना",
+    "sentence": "She loathed the way they treated animals."
+  },
+  {
+    "id": "Q34",
+    "word": "Lullaby",
+    "hindi": "लोरी",
+    "answer": "Song",
+    "answer_hindi": "गीत",
+    "trick": "LULL + BYE = सुलाने के लिए गाया गीत",
+    "sentence": "She sang a sweet lullaby to the baby."
+  },
+  {
+    "id": "Q35",
+    "word": "Languid",
+    "hindi": "सुस्त",
+    "answer": "Sluggish",
+    "answer_hindi": "धीमा",
+    "trick": "LIQUID = बहते पानी की तरह सुस्त",
+    "sentence": "We felt languid in theafternoon heat."
+  },
+  {
+    "id": "Q36",
+    "word": "Laying up",
+    "hindi": "जमा करना",
+    "answer": "Accumulating",
+    "answer_hindi": "इकट्ठा करना",
+    "trick": "LAY + UP =चीज़ों को ऊपर रखते जाना",
+    "sentence": "The squirrel is laying up nuts forwinter."
+  },
+  {
+    "id": "Q37",
+    "word": "Lamenting",
+    "hindi": "विलाप करना",
+    "answer": "Bemoaning",
+    "answer_hindi": "शोक मनाना",
+    "trick": "LE-MEN = जब आदमी दुख मेंरोता है",
+    "sentence": "They were lamenting the loss of their home."
+  },
+  {
+    "id": "Q38",
+    "word": "Lunacy",
+    "hindi": "पागलपन",
+    "answer": "Insanity",
+    "answer_hindi": "उन्माद",
+    "trick": "LUNAR = चाँद देखकर पागल होना",
+    "sentence": "It is sheer lunacy to go out in this storm."
+  },
+  {
+    "id": "Q39",
+    "word": "Latent",
+    "hindi": "छिपा हुआ",
+    "answer": "Hidden",
+    "answer_hindi": "गुप्त",
+    "trick": "LATE= जो देर से सबके सामने आए",
+    "sentence": "She has a latent talent for singing."
+  },
+  {
+    "id": "Q40",
+    "word": "Labyrinth",
+    "hindi": "भूलभुलैया",
+    "answer": "Meander",
+    "answer_hindi": "घुमावदार",
+    "trick": "LAB + RINTH = लैब में उलझा हुआ रास्ता",
+    "sentence": "The old city is a labyrinth of narrow streets."
+  },
+  {
+    "id": "Q41",
+    "word": "Lackadaisical",
+    "hindi": "निरुत्साही",
+    "answer": "Languid",
+    "answer_hindi": "सुस्त",
+    "trick": "LACK + DAYS = खाली दिनों जैसा बोरिंग",
+    "sentence": "He has a lackadaisical attitude toward his studies."
+  },
+  {
+    "id": "Q42",
+    "word": "Lack-lustre",
+    "hindi": "फीका",
+    "answer": "Dull",
+    "answer_hindi": "नीरस",
+    "trick": "LACK + LUSTRE = जिसमें चमक की कमी हो",
+    "sentence": "The actorgave a lack-lustre performance."
+  },
+  {
+    "id": "Q43",
+    "word": "Laden",
+    "hindi": "लदाहुआ",
+    "answer": "Loaded",
+    "answer_hindi": "भरा हुआ",
+    "trick": "LADDER = सीढ़ी परसामान लादना",
+    "sentence": "The trees were laden with ripe apples."
+  },
+  {
+    "id": "Q44",
+    "word": "Lean",
+    "hindi": "पतला",
+    "answer": "Thin",
+    "answer_hindi": "दुबला",
+    "trick": "LEAN = झुकने वाला पतला शरीर",
+    "sentence": "He has a tall andlean figure."
+  },
+  {
+    "id": "Q45",
+    "word": "Lechery",
+    "hindi": "अनैतिकता",
+    "answer": "Indecency",
+    "answer_hindi": "अशिष्टता",
+    "trick": "LOOSE + CHERISH = गलत चीज़ोंको पसंद करना",
+    "sentence": "He was known for his lechery and bad habits."
+  },
+  {
+    "id": "Q46",
+    "word": "Left",
+    "hindi": "छोड़ दिया",
+    "answer": "Departed",
+    "answer_hindi": "चला गया",
+    "trick": "LEAVE का पास्ट = छोड़ कर जाना",
+    "sentence": "He left the house early in the morning."
+  },
+  {
+    "id": "Q47",
+    "word": "Leniency",
+    "hindi": "दयालुता",
+    "answer": "Clemency",
+    "answer_hindi": "नरमी",
+    "trick": "LENIENT = सजा में रियायत देना",
+    "sentence": "We hope for leniency from thecourt."
+  },
+  {
+    "id": "Q48",
+    "word": "Lessen",
+    "hindi": "कम करना",
+    "answer": "Mitigate",
+    "answer_hindi": "शांत करना",
+    "trick": "LESS = मात्रा घटाना",
+    "sentence": "The medicine will help to lessen the pain."
+  },
+  {
+    "id": "Q49",
+    "word": "Levity",
+    "hindi": "छिछोरापन",
+    "answer": "Jocundity",
+    "answer_hindi": "हँसी-मज़ाक",
+    "trick": "LEVITATION = हवा में हल्के रहने का भाव",
+    "sentence": "Stop this levity and get back to work."
+  },
+  {
+    "id": "Q50",
+    "word": "Liable",
+    "hindi": "उत्तरदायी",
+    "answer": "Accountable",
+    "answer_hindi": "ज़िम्मेदार",
+    "trick": "LI-ABLE = जो कानूनन ज़िम्मेदार होने के योग्य है",
+    "sentence": "Thecompany is liable for the damages."
+  },
+  {
+    "id": "Q51",
+    "word": "Linger",
+    "hindi": "देर तक रुकना",
+    "answer": "Stay",
+    "answer_hindi": "ठहरना",
+    "trick": "LONGER = जोचीज़ लंबे समय तक टिकी रहे",
+    "sentence": "The scent of her perfume began tolinger in the room."
+  },
+  {
+    "id": "Q52",
+    "word": "Loiter",
+    "hindi": "आवारागर्दीकरना",
+    "answer": "Saunter",
+    "answer_hindi": "टहलना",
+    "trick": "LOAFER = जो बिनाकाम के यहाँ-वहाँ घूमे",
+    "sentence": "Do not loiter outside the examinationhall."
+  },
+  {
+    "id": "Q53",
+    "word": "Longevity",
+    "hindi": "दीर्घायु",
+    "answer": "Durability",
+    "answer_hindi": "स्थायित्व",
+    "trick": "LONG + AGE = लंबी उम्र याटिकाऊपन",
+    "sentence": "Better healthcare has increased human longevity."
+  },
+  {
+    "id": "Q54",
+    "word": "Languor",
+    "hindi": "कमज़ोरी",
+    "answer": "Weakness",
+    "answer_hindi": "शक्तिहीनता",
+    "trick": "LACK + VIGOUR = ऊर्जा की कमी होना",
+    "sentence": "The summer heat caused a sense of languor."
+  },
+  {
+    "id": "Q55",
+    "word": "Lair",
+    "hindi": "मांद",
+    "answer": "Den",
+    "answer_hindi": "गुफा",
+    "trick": "LIAR= झूठ बोलने वाला गुफा में छुपता है",
+    "sentence": "The lion was resting in itslair."
+  },
+  {
+    "id": "Q56",
+    "word": "Lascivious",
+    "hindi": "कामुक",
+    "answer": "Lustful",
+    "answer_hindi": "विषयासक्त",
+    "trick": "LAST + VIOUS = बहुत ज़्यादावासना रखने वाला",
+    "sentence": "He was criticized for his lascivious remarks."
+  },
+  {
+    "id": "Q57",
+    "word": "Loquacious",
+    "hindi": "बातूनी",
+    "answer": "Talkative",
+    "answer_hindi": "वाचाल",
+    "trick": "LOQUA (Talk) = जो बहुत बोलता हो",
+    "sentence": "She is so loquacious that nobody else can speak."
+  },
+  {
+    "id": "Q58",
+    "word": "Luscious",
+    "hindi": "स्वादिष्ट",
+    "answer": "Delectable",
+    "answer_hindi": "मनोरम",
+    "trick": "LUSH = रसीला और बहुत बढ़िया",
+    "sentence": "The dessert wasrich and luscious."
+  },
+  {
+    "id": "Q59",
+    "word": "Listless",
+    "hindi": "बेदम",
+    "answer": "Languid",
+    "answer_hindi": "निरुत्साही",
+    "trick": "LUST + LESS =जिसमें कोई इच्छा न बची हो",
+    "sentence": "He felt listless after the longillness."
+  },
+  {
+    "id": "Q60",
+    "word": "Liberal",
+    "hindi": "उदार",
+    "answer": "Progressive",
+    "answer_hindi": "प्रगतिशील",
+    "trick": "LIBERTY = जो आज़ादी औरबदलाव का समर्थक हो",
+    "sentence": "He has a very liberal attitude towardseducation."
+  },
+  {
+    "id": "Q61",
+    "word": "Lurk",
+    "hindi": "घात लगाकर बैठना",
+    "answer": "Skulk",
+    "answer_hindi": "छिपकर रहना",
+    "trick": "DARK = अंधेरे मेंछिपना",
+    "sentence": "Danger can lurk in the most unexpected places."
+  },
+  {
+    "id": "Q62",
+    "word": "Luxuriant",
+    "hindi": "प्रचुर",
+    "answer": "Abundant",
+    "answer_hindi": "बहुत सारा",
+    "trick": "LUXURY = जहाँ हर चीज़ बहुत ज़्यादा मात्रामें हो",
+    "sentence": "This land is famous for its luxuriant vegetation."
+  },
+  {
+    "id": "Q63",
+    "word": "Liberate",
+    "hindi": "आज़ाद करना",
+    "answer": "Free",
+    "answer_hindi": "मुक्त करना",
+    "trick": "LIBERTY = स्वतंत्रता प्रदान करना",
+    "sentence": "The goal was to liberate the prisoners."
+  },
+  {
+    "id": "Q64",
+    "word": "Lag",
+    "hindi": "पिछड़ना",
+    "answer": "Delay",
+    "answer_hindi": "देरी",
+    "trick": "LAG = गेम का धीरे चलना",
+    "sentence": "The second runner began to lag behind."
+  },
+  {
+    "id": "Q65",
+    "word": "Libellous",
+    "hindi": "निंदात्मक",
+    "answer": "Defamatory",
+    "answer_hindi": "अपमानजनक",
+    "trick": "LABEL = किसी पर गलत लेबल लगाना",
+    "sentence": "The politician sued the newspaper for libellous reports."
+  },
+  {
+    "id": "Q66",
+    "word": "Lewd",
+    "hindi": "अश्लील",
+    "answer": "Obscene",
+    "answer_hindi": "गंदा",
+    "trick": "LOOSE = जिसका चरित्र ढीला हो",
+    "sentence": "He was arrestedfor making lewd gestures."
+  },
+  {
+    "id": "Q67",
+    "word": "Largesse",
+    "hindi": "दरियादिली",
+    "answer": "Generosity",
+    "answer_hindi": "उदारता",
+    "trick": "LARGE =बड़े दिल वाला होना",
+    "sentence": "He is known for his largesse towards localcharities."
+  },
+  {
+    "id": "Q68",
+    "word": "Lackey",
+    "hindi": "चापलूस सेवक",
+    "answer": "Servant",
+    "answer_hindi": "नौकर",
+    "trick": "LACK + KEY = जिसके पास खुद की चाबी(अधिकार) न हो",
+    "sentence": "He is just a lackey of the boss."
+  },
+  {
+    "id": "Q69",
+    "word": "Lapse",
+    "hindi": "गलती",
+    "answer": "Error",
+    "answer_hindi": "भूल",
+    "trick": "RE-LAPSE = बीमारी का फिर से आ जाना",
+    "sentence": "It was a seriouslapse of judgment."
+  },
+  {
+    "id": "Q70",
+    "word": "Leverage",
+    "hindi": "फायदा उठाना",
+    "answer": "Advantage",
+    "answer_hindi": "लाभ",
+    "trick": "LEVER = मशीन से काम आसानऔर फायदेमंद बनाना",
+    "sentence": "We must leverage our position in the market."
+  },
+  {
+    "id": "Q71",
+    "word": "Limp",
+    "hindi": "कमज़ोर",
+    "answer": "Weak",
+    "answer_hindi": "निर्बल",
+    "trick": "LIMPING = लंगड़ा कर चलना मतलब पैर कमज़ोरहोना",
+    "sentence": "His handshake was limp and cold."
+  },
+  {
+    "id": "Q72",
+    "word": "Lodger",
+    "hindi": "किरायेदार",
+    "answer": "Tenant",
+    "answer_hindi": "किरायेदार",
+    "trick": "LODGE = होटल या कमरे में रुकने वाला",
+    "sentence": "The landlady hastwo new lodgers."
+  },
+  {
+    "id": "Q73",
+    "word": "Lissome",
+    "hindi": "लचीला",
+    "answer": "Flexible",
+    "answer_hindi": "लचकदार",
+    "trick": "LIGHT + SOME = हल्का और फुर्तीलाशरीर",
+    "sentence": "She has a lissome figure like a dancer."
+  },
+  {
+    "id": "Q74",
+    "word": "Lacerant",
+    "hindi": "फाड़ने वाला",
+    "answer": "Tearing",
+    "answer_hindi": "चीरने वाला",
+    "trick": "LACERATE = ज़ख्म को चीर देना",
+    "sentence": "The tiger hassharp and lacerant claws."
+  },
+  {
+    "id": "Q75",
+    "word": "Lithe",
+    "hindi": "फुर्तीला",
+    "answer": "Flexible",
+    "answer_hindi": "कोमल",
+    "trick": "LIGHT = बहुत हल्का औरलचीला",
+    "sentence": "He moved with a lithe and graceful motion."
+  },
+  {
+    "id": "Q76",
+    "word": "Lull",
+    "hindi": "शांति",
+    "answer": "Calm",
+    "answer_hindi": "खामोशी",
+    "trick": "LULLABY = लोरी जो बच्चे को शांत करे",
+    "sentence": "There was a suddenlull in the conversation."
+  },
+  {
+    "id": "Q77",
+    "word": "Liminal",
+    "hindi": "परिवर्तनशील",
+    "answer": "Transitional",
+    "answer_hindi": "बदलाव का समय",
+    "trick": "LIMIT = जो सीमा के पास बदलाव की स्थिति में हो",
+    "sentence": "He is ina liminal stage between school and college."
+  },
+  {
+    "id": "Q78",
+    "word": "Luminance",
+    "hindi": "चमक",
+    "answer": "Brightness",
+    "answer_hindi": "प्रकाश",
+    "trick": "LUMEN = बल्ब की रोशनी मापने वाली इकाई",
+    "sentence": "The screen hashigh luminance even in daylight."
+  },
+  {
+    "id": "Q79",
+    "word": "Labile",
+    "hindi": "अस्थिर",
+    "answer": "Unstable",
+    "answer_hindi": "चंचल",
+    "trick": "LI-ABLE = जोजल्दी बदलने के काबिल हो",
+    "sentence": "Her emotions are quite labile lately."
+  },
+  {
+    "id": "Q80",
+    "word": "Lustration",
+    "hindi": "शुद्धिकरण",
+    "answer": "Purification",
+    "answer_hindi": "पवित्र करना",
+    "trick": "LUSTURE = धोकर चमकानाऔर साफ़ करना",
+    "sentence": "The temple undergoes a ritual lustration once ayear."
+  },
+  {
+    "id": "Q81",
+    "word": "Lucrative",
+    "hindi": "फायदेमंद",
+    "answer": "Profitable",
+    "answer_hindi": "लाभदायक",
+    "trick": "LUCK + MONEY = लकी होना जिससेखूब पैसा आए",
+    "sentence": "He found a very lucrative job in the city."
+  },
+  {
+    "id": "Q82",
+    "word": "Lopsided",
+    "hindi": "असंतुलित",
+    "answer": "Unbalanced",
+    "answer_hindi": "एक तरफा झुका हुआ",
+    "trick": "LOW + SIDE = एक साइड नीची होना",
+    "sentence": "The game was a lopsided victory for our team."
+  },
+  {
+    "id": "Q83",
+    "word": "Laxity",
+    "hindi": "ढिलाई",
+    "answer": "Carelessness",
+    "answer_hindi": "लापरवाही",
+    "trick": "RELAX = बहुत ज़्यादा ढीला पड़ जाना",
+    "sentence": "Themanagement was blamed for the laxity in rules."
+  },
+  {
+    "id": "Q84",
+    "word": "Lexicon",
+    "hindi": "शब्दकोश",
+    "answer": "Vocabulary",
+    "answer_hindi": "शब्दावली",
+    "trick": "LEXI = डिक्शनरी से संबंधित",
+    "sentence": "Every professionhas its own specialized lexicon."
+  },
+  {
+    "id": "Q85",
+    "word": "Lachrymose",
+    "hindi": "आँसुओं से भरा",
+    "answer": "Tearful",
+    "answer_hindi": "शोकपूर्ण",
+    "trick": "LACK+ SMILE = मुस्कान की कमी मतलब रोना",
+    "sentence": "It was a lachrymose movie thatmade everyone cry."
+  },
+  {
+    "id": "Q86",
+    "word": "Lividity",
+    "hindi": "अत्यधिकगुस्सा",
+    "answer": "Fury",
+    "answer_hindi": "क्रोध",
+    "trick": "LIVE + ID = गुस्सेसे चेहरा लाल होना",
+    "sentence": "His face showed lividity when he wasinsulted."
+  },
+  {
+    "id": "Q87",
+    "word": "Labyrinthine",
+    "hindi": "जटिल",
+    "answer": "Complex",
+    "answer_hindi": "पेचीदा",
+    "trick": "LABYRINTH = भूलभुलैया जैसा उलझाहुआ",
+    "sentence": "We got lost in the labyrinthine corridors of the castle."
+  },
+  {
+    "id": "Q88",
+    "word": "Lilliputian",
+    "hindi": "बहुत छोटा",
+    "answer": "Tiny",
+    "answer_hindi": "नन्हा",
+    "trick": "LILLIPUT = गलिवर की कहानी के छोटे लोग",
+    "sentence": "He lived in a lilliputian world of toy cars."
+  },
+  {
+    "id": "Q89",
+    "word": "Lacerate",
+    "hindi": "घाव करना",
+    "answer": "Tear",
+    "answer_hindi": "फाड़ना",
+    "trick": "LACERATE = चीरा लगाकर चोट पहुँचाना",
+    "sentence": "Sharp rockscan lacerate your skin if you fall."
+  },
+  {
+    "id": "Q90",
+    "word": "Larceny",
+    "hindi": "चोरी",
+    "answer": "Theft",
+    "answer_hindi": "अपहरण (संपत्ति का)",
+    "trick": "LENA= बिना पूछे दूसरे का सामान लेना",
+    "sentence": "He was charged with grandlarceny."
+  },
+  {
+    "id": "Q91",
+    "word": "Lineage",
+    "hindi": "वंश",
+    "answer": "Ancestry",
+    "answer_hindi": "पीढ़ी",
+    "trick": "LINE = पूर्वजों की एक सीधी लाइन",
+    "sentence": "The king could trace his lineage back ten centuries."
+  },
+  {
+    "id": "Q92",
+    "word": "Lugubrious",
+    "hindi": "दुखद",
+    "answer": "Sad",
+    "answer_hindi": "शोककुल",
+    "trick": "LUG + BURY = किसी को दफनाने (Bury) जैसा दुख",
+    "sentence": "The music was slow and lugubrious."
+  },
+  {
+    "id": "Q93",
+    "word": "Limping",
+    "hindi": "लंगड़ाना",
+    "answer": "Walking unevenly",
+    "answer_hindi": "असंतुलित चाल",
+    "trick": "LIMP = पैर में चोट के कारण टेढ़ा चलना",
+    "sentence": "He was limpingafter the football match."
+  },
+  {
+    "id": "Q94",
+    "word": "Lampoon",
+    "hindi": "मज़ाकउड़ाना",
+    "answer": "Mock",
+    "answer_hindi": "व्यंग्य करना",
+    "trick": "POON = किसीका मज़ाक उड़ा कर उसे नीचा दिखाना",
+    "sentence": "The magazine is famous forlampooning politicians."
+  },
+  {
+    "id": "Q95",
+    "word": "Legislation",
+    "hindi": "कानून",
+    "answer": "Statute",
+    "answer_hindi": "विधि",
+    "trick": "LEGAL = कानूनबनाने की प्रक्रिया",
+    "sentence": "The new legislation aims to reducepollution."
+  },
+  {
+    "id": "Q96",
+    "word": "Levitate",
+    "hindi": "हवा में तैरना",
+    "answer": "Float",
+    "answer_hindi": "उड़ना",
+    "trick": "LEVITATION = गुरुत्वाकर्षणके बिना ऊपर उठना",
+    "sentence": "The magician appeared to levitate off theground."
+  }
+]

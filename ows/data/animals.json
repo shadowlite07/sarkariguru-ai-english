@@ -1,0 +1,102 @@
+[
+  {
+    "id": 1,
+    "word": "Bleat",
+    "english_meaning": "Sound of a sheep",
+    "hindi_meaning": "भेड़ की आवाज़",
+    "trick": "Sheep goes 'Baaa-Bleat'"
+  },
+  {
+    "id": 2,
+    "word": "Carcass",
+    "english_meaning": "The dead body of a large animal",
+    "hindi_meaning": "मृतदेह (पशु का)",
+    "trick": "CARC — pura car hi bann jaata hai gaai se (leather seats!) — dead animal body"
+  },
+  {
+    "id": 3,
+    "word": "Cygnet",
+    "english_meaning": "The formal zoological term used to describe a young, immature swan",
+    "hindi_meaning": "हंस का बच्चा",
+    "trick": "CYGN = Swan (Latin: cygnus) — chota sa hans"
+  },
+  {
+    "id": 4,
+    "word": "Drove",
+    "english_meaning": "A group of cattle or large herd",
+    "hindi_meaning": "पशुओं का झुंड",
+    "trick": "DROVE = Drive (chalaya gaya) — chalaye jaane wale janwaron ka group"
+  },
+  {
+    "id": 5,
+    "word": "Ewe",
+    "english_meaning": "A female sheep",
+    "hindi_meaning": "मादा भेड़",
+    "trick": "EWE sounds like 'U' — aap ki taraf dekhne wali bhed (cute)"
+  },
+  {
+    "id": 6,
+    "word": "Grunt",
+    "english_meaning": "Sound of a pig",
+    "hindi_meaning": "सूअर की आवाज़",
+    "trick": "Pig grunting in mud"
+  },
+  {
+    "id": 7,
+    "word": "Lamb",
+    "english_meaning": "The young one of a sheep",
+    "hindi_meaning": "मेमना",
+    "trick": "LAMB = Innocent (gentle as a lamb) — bhed ka bachcha"
+  },
+  {
+    "id": 8,
+    "word": "Moo",
+    "english_meaning": "Sound of a cow",
+    "hindi_meaning": "गाय की आवाज़",
+    "trick": "Cow goes 'Moo'"
+  },
+  {
+    "id": 9,
+    "word": "Neigh",
+    "english_meaning": "The characteristic high-pitched vocal sound made by horses",
+    "hindi_meaning": "हिनहिनाना",
+    "trick": "NEIGH sounds like 'nay' — ghode ki 'nay nay' awaaz"
+  },
+  {
+    "id": 10,
+    "word": "Pride",
+    "english_meaning": "A group of lions",
+    "hindi_meaning": "सिंह-झुंड",
+    "trick": "Lions ka PRIDE — sher ko pride (garv) hota hai apne group ka"
+  },
+  {
+    "id": 11,
+    "word": "Calf",
+    "english_meaning": "The young one of a cow",
+    "hindi_meaning": "बछड़ा"
+  },
+  {
+    "id": 12,
+    "word": "Caw",
+    "english_meaning": "The sound made by a crow",
+    "hindi_meaning": "काँव-काँव"
+  },
+  {
+    "id": 13,
+    "word": "Cluck",
+    "english_meaning": "The sound made by a hen",
+    "hindi_meaning": "मुर्गी की आवाज़"
+  },
+  {
+    "id": 14,
+    "word": "Hiss",
+    "english_meaning": "The sound made by a snake",
+    "hindi_meaning": "फुफकार"
+  },
+  {
+    "id": 15,
+    "word": "Trumpet",
+    "english_meaning": "The sound made by an elephant",
+    "hindi_meaning": "हाथी की चिंघाड़"
+  }
+]

@@ -1,0 +1,578 @@
+[
+  {
+    "id": "Q1",
+    "word": "Reprisal",
+    "hindi": "प्रतिशोध",
+    "answer": "Punishment",
+    "answer_hindi": "बदला",
+    "trick": "RE+ PRIZE (Bad prize) = बदले में सजा देना",
+    "sentence": "They feared a reprisalattack from theenemy."
+  },
+  {
+    "id": "Q2",
+    "word": "Rancour",
+    "hindi": "द्वेष/कड़वाहट",
+    "answer": "Bitterness",
+    "answer_hindi": "दुश्मनी",
+    "trick": "RANK+ SOUR = खट्टी कड़वाहट (दुश्मनी)",
+    "sentence": "The debate was held without anyrancour."
+  },
+  {
+    "id": "Q3",
+    "word": "Regime",
+    "hindi": "शासन",
+    "answer": "Rule",
+    "answer_hindi": "प्रणाली",
+    "trick": "REGIMEsounds like 'राज' (Rule)",
+    "sentence": "The military regime lasted for tenyears."
+  },
+  {
+    "id": "Q4",
+    "word": "Render",
+    "hindi": "प्रदानकरना",
+    "answer": "Give",
+    "answer_hindi": "देना",
+    "trick": "RENDER = To hand overservice.",
+    "sentence": "He was ready to render any helpneeded."
+  },
+  {
+    "id": "Q5",
+    "word": "Reiterate",
+    "hindi": "दोहराना",
+    "answer": "Repeat",
+    "answer_hindi": "बार-बारकहना",
+    "trick": "RE + ITERATE (दोबारा) = फिर से कहना",
+    "sentence": "Let me reiteratemy main points."
+  },
+  {
+    "id": "Q6",
+    "word": "Rusticate",
+    "hindi": "निष्कासितकरना",
+    "answer": "Expel",
+    "answer_hindi": "निकाल देना",
+    "trick": "RUSTIC (गाँव) = शहरसे गाँव भेज देना (निकालना)",
+    "sentence": "He was rusticated from college for twoyears."
+  },
+  {
+    "id": "Q7",
+    "word": "Replenish",
+    "hindi": "फिर सेभरना",
+    "answer": "Refill",
+    "answer_hindi": "पुनः पूर्ति करना",
+    "trick": "RE + PLENTY =दोबारा भरपूर करना",
+    "sentence": "We need to replenish our foodsupplies."
+  },
+  {
+    "id": "Q8",
+    "word": "Replete",
+    "hindi": "भरपूर",
+    "answer": "Full",
+    "answer_hindi": "भराहुआ",
+    "trick": "RE + COMPLETE = पूरी तरह भरा हुआ",
+    "sentence": "The book is repletewith manyillustrations."
+  },
+  {
+    "id": "Q9",
+    "word": "Renunciation",
+    "hindi": "त्याग",
+    "answer": "GivingUp",
+    "answer_hindi": "छोड़ना",
+    "trick": "Same as Q20.",
+    "sentence": "He lived a lifeof renunciation andprayer."
+  },
+  {
+    "id": "Q10",
+    "word": "Ruse",
+    "hindi": "चाल",
+    "answer": "Trick",
+    "answer_hindi": "धोखा",
+    "trick": "RUSEsounds like 'रूठना' (fake anger/trick)",
+    "sentence": "The phone call was just aruse to get himout."
+  },
+  {
+    "id": "Q11",
+    "word": "Replica",
+    "hindi": "प्रतिकृति",
+    "answer": "Copy",
+    "answer_hindi": "हूबहूनकल",
+    "trick": "RE + COPY = वैसी ही दिखने वाली चीज़",
+    "sentence": "There is areplica of the Eiffel Tower in thepark."
+  },
+  {
+    "id": "Q12",
+    "word": "Rife",
+    "hindi": "फैलाहुआ",
+    "answer": "Common",
+    "answer_hindi": "आम",
+    "trick": "RIFE sounds like 'राय' (हरजगह फैली राय)",
+    "sentence": "Corruption was rife in thedepartment."
+  },
+  {
+    "id": "Q13",
+    "word": "Redoubtable",
+    "hindi": "दुर्जेय/भयानक",
+    "answer": "Formidable",
+    "answer_hindi": "डरावना",
+    "trick": "RE+ DOUBT + ABLE = जिस पर शक न किया जा सके (इतना ताकतवर)",
+    "sentence": "He was aredoubtable opponent on the tenniscourt."
+  },
+  {
+    "id": "Q14",
+    "word": "Rustic",
+    "hindi": "ग्रामीण",
+    "answer": "Rural",
+    "answer_hindi": "गाँवका",
+    "trick": "RUSTIC = गाँव की सादगी",
+    "sentence": "The hotel has a very rusticatmosphere."
+  },
+  {
+    "id": "Q15",
+    "word": "Rout",
+    "hindi": "करारीहार",
+    "answer": "Defeat",
+    "answer_hindi": "पराजय",
+    "trick": "ROUT sounds like 'OUT'(पूरी तरह बाहर कर देना)",
+    "sentence": "The match ended in a complete rout for thehometeam."
+  },
+  {
+    "id": "Q16",
+    "word": "Righteous",
+    "hindi": "धर्मी/नेक",
+    "answer": "Virtuous",
+    "answer_hindi": "गुणवान",
+    "trick": "RIGHT+ OUS = जो हमेशा सही काम करे",
+    "sentence": "He is a righteous man who always helpsthepoor."
+  },
+  {
+    "id": "Q17",
+    "word": "Reverence",
+    "hindi": "श्रद्धा",
+    "answer": "Respect",
+    "answer_hindi": "आदर",
+    "trick": "RE+ VENERATE = बहुत आदर और भक्ति",
+    "sentence": "Indians show great reverence for theriverGanga."
+  },
+  {
+    "id": "Q18",
+    "word": "Repugnant",
+    "hindi": "अरुचिकर",
+    "answer": "Disgusting",
+    "answer_hindi": "घृणित",
+    "trick": "RE+ PUG (Pug dog's smell) = घिनौना",
+    "sentence": "The idea of eating meat wasrepugnant tohim."
+  },
+  {
+    "id": "Q19",
+    "word": "Remnant",
+    "hindi": "अवशेष",
+    "answer": "Remainder",
+    "answer_hindi": "बाकीबचा",
+    "trick": "REMAIN + ANT = बचा हुआ हिस्सा",
+    "sentence": "The remnants of the oldcity can still beseen."
+  },
+  {
+    "id": "Q20",
+    "word": "Redress",
+    "hindi": "निवारण",
+    "answer": "Remedy",
+    "answer_hindi": "उपचार",
+    "trick": "RE+ DRESS = पुरानी गलती को सुधार कर सजाना",
+    "sentence": "We must seek legal redressfor our grievances."
+  },
+  {
+    "id": "Q21",
+    "word": "Redeem",
+    "hindi": "वापस पाना/मुक्तकरना",
+    "answer": "Save",
+    "answer_hindi": "बचाना",
+    "trick": "RE + DEEM = दोबारा सम्मानपाना",
+    "sentence": "He tried to redeem his reputation by workinghard."
+  },
+  {
+    "id": "Q22",
+    "word": "Ravish",
+    "hindi": "मंत्रमुग्धकरना",
+    "answer": "Delight",
+    "answer_hindi": "प्रसन्न करना",
+    "trick": "RAVISH soundslike 'Lavish' (luxuriously beautiful)",
+    "sentence": "The beauty of the landscaperavished her eyes."
+  },
+  {
+    "id": "Q23",
+    "word": "Ratify",
+    "hindi": "पुष्टिकरना",
+    "answer": "Approve",
+    "answer_hindi": "मंजूर करना",
+    "trick": "RAT (Red) + IFY =लाल स्याही से साइन कर पक्का करना",
+    "sentence": "The Parliament will ratify the newtreatysoon."
+  },
+  {
+    "id": "Q24",
+    "word": "Rapture",
+    "hindi": "हर्षोन्माद",
+    "answer": "Joy",
+    "answer_hindi": "परमानंद",
+    "trick": "RAPTURE= Pure nature joy.",
+    "sentence": "The children listened with rapture to thestory."
+  },
+  {
+    "id": "Q25",
+    "word": "Radiance",
+    "hindi": "चमक",
+    "answer": "Brightness",
+    "answer_hindi": "उजाला",
+    "trick": "RADIO+ ANCE = चमकती हुई चीज़",
+    "sentence": "The radiance of her face wasvisible."
+  },
+  {
+    "id": "Q26",
+    "word": "Raucous",
+    "hindi": "कर्कश",
+    "answer": "Shrill",
+    "answer_hindi": "तेज़आवाज़",
+    "trick": "RAW + VOICE = बिना सुरीली आवाज़",
+    "sentence": "We were woken up byraucouslaughter."
+  },
+  {
+    "id": "Q27",
+    "word": "Repose",
+    "hindi": "विश्राम",
+    "answer": "Rest",
+    "answer_hindi": "आराम",
+    "trick": "RE+ POSE = दोबारा सही पोज़ में आराम करना",
+    "sentence": "The body was lying in reposein thechurch."
+  },
+  {
+    "id": "Q28",
+    "word": "Rampant",
+    "hindi": "अनियंत्रित/व्यापक",
+    "answer": "Widespread",
+    "answer_hindi": "सर्वत्र",
+    "trick": "RAM(hit) + PANT (running) = हर जगह अनियंत्रित",
+    "sentence": "Unemployment is rampantin thisregion."
+  },
+  {
+    "id": "Q29",
+    "word": "Reconciled",
+    "hindi": "सहमत/सुलह",
+    "answer": "Agreed",
+    "answer_hindi": "मानजाना",
+    "trick": "RE + COUNCIL = दोबारा सभा में बैठकर मान जाना",
+    "sentence": "The twobrothers finally reconciled theirdifferences."
+  },
+  {
+    "id": "Q30",
+    "word": "Reassure",
+    "hindi": "आश्वस्तकरना",
+    "answer": "Comfort",
+    "answer_hindi": "दिलासा देना",
+    "trick": "RE + SURE =दोबारा पक्का भरोसा दिलाना",
+    "sentence": "The doctor reassured the nervouspatient."
+  },
+  {
+    "id": "Q31",
+    "word": "Rectitude",
+    "hindi": "ईमानदारी",
+    "answer": "Morality",
+    "answer_hindi": "सदाचार",
+    "trick": "RECT(Right) + ATTITUDE = सही व्यवहार",
+    "sentence": "He is a man of unquestionedrectitude."
+  },
+  {
+    "id": "Q32",
+    "word": "Rejoice",
+    "hindi": "आनंदमनाना",
+    "answer": "Celebrate",
+    "answer_hindi": "खुशी मनाना",
+    "trick": "RE + JOY =दोबारा खुशी पाना",
+    "sentence": "They rejoiced at the news ofvictory."
+  },
+  {
+    "id": "Q33",
+    "word": "Relish",
+    "hindi": "स्वादलेना",
+    "answer": "Enjoy",
+    "answer_hindi": "आनंद उठाना",
+    "trick": "RELISH sounds like'Delicious' (स्वाद)",
+    "sentence": "He relishes the challenge of learning newthings."
+  },
+  {
+    "id": "Q34",
+    "word": "Resurgence",
+    "hindi": "पुनरुत्थान",
+    "answer": "Revival",
+    "answer_hindi": "फिरसे जीवित होना",
+    "trick": "RE + SURGE (ऊपर उठना) = दोबारा लहरआना",
+    "sentence": "There has been a resurgence of interest inyoga."
+  },
+  {
+    "id": "Q35",
+    "word": "Recondite",
+    "hindi": "गूढ़/गुप्त",
+    "answer": "Obscure",
+    "answer_hindi": "अस्पष्ट",
+    "trick": "RE+ CONDUCT (छिपा हुआ व्यवहार)",
+    "sentence": "He wrote a book on a reconditesubject."
+  },
+  {
+    "id": "Q36",
+    "word": "Ravishing",
+    "hindi": "अतिसुंदर",
+    "answer": "Charming",
+    "answer_hindi": "आकर्षक",
+    "trick": "WISHING to see heragain.",
+    "sentence": "She looked ravishing in her newgown."
+  },
+  {
+    "id": "Q37",
+    "word": "Rapacity",
+    "hindi": "लालच",
+    "answer": "Greed",
+    "answer_hindi": "लोभ",
+    "trick": "RAPID+ CAPACITY = जल्दी सब कुछ लेने की भूख",
+    "sentence": "The rapacity of the landlordswaswell-known."
+  },
+  {
+    "id": "Q38",
+    "word": "Rapport",
+    "hindi": "तालमेल",
+    "answer": "Affinity",
+    "answer_hindi": "घनिष्ठता",
+    "trick": "RE+ SUPPORT = अच्छा संबंध और सपोर्ट",
+    "sentence": "He has a good rapport with hisstudents."
+  },
+  {
+    "id": "Q39",
+    "word": "Recapitulate",
+    "hindi": "सारांशबताना",
+    "answer": "Summarize",
+    "answer_hindi": "दोहराना",
+    "trick": "RE + CAP (Toppoint) = मुख्य बिंदुओं को दोहराना",
+    "sentence": "Let me briefly recapitulate themainpoints."
+  },
+  {
+    "id": "Q40",
+    "word": "Receptacle",
+    "hindi": "पात्र/बर्तन",
+    "answer": "Container",
+    "answer_hindi": "डिब्बा",
+    "trick": "RECEIVE+ TACKLE = सामान रखने की जगह",
+    "sentence": "Leaves are placed in a largereceptacle for composting."
+  },
+  {
+    "id": "Q41",
+    "word": "Recuperate",
+    "hindi": "ठीकहोना",
+    "answer": "Recover",
+    "answer_hindi": "स्वस्थ होना",
+    "trick": "RE + COOPERATE =शरीर का दोबारा साथ देना (ठीक होना)",
+    "sentence": "He went to the hills torecuperate after hisillness."
+  },
+  {
+    "id": "Q42",
+    "word": "Refractory",
+    "hindi": "जिद्दी",
+    "answer": "Stubborn",
+    "answer_hindi": "हठी",
+    "trick": "RE+ FACTORY = जो फैक्ट्री के नियमों को न माने",
+    "sentence": "The refractory childrefused to go tobed."
+  },
+  {
+    "id": "Q43",
+    "word": "Refulgent",
+    "hindi": "देदीप्यमान",
+    "answer": "Radiant",
+    "answer_hindi": "चमकताहुआ",
+    "trick": "RE + FULL (of light) = पूरी तरह चमकदार",
+    "sentence": "The morningsun was refulgent over thelake."
+  },
+  {
+    "id": "Q44",
+    "word": "Rejoinder",
+    "hindi": "उत्तर/जवाब",
+    "answer": "Retort",
+    "answer_hindi": "मुँहतोड़जवाब",
+    "trick": "RE + JOIN (Reply) = जवाब में शामिल होना",
+    "sentence": "He had aclever rejoinder for everyinsult."
+  },
+  {
+    "id": "Q45",
+    "word": "Relentless",
+    "hindi": "कठोर/लगातार",
+    "answer": "Persistent",
+    "answer_hindi": "निरंतर",
+    "trick": "RE+ LENT (उधार) + LESS = बिना दया के उधार वसूलना (कठोर)",
+    "sentence": "The heat ofthe sun wasrelentless."
+  },
+  {
+    "id": "Q46",
+    "word": "Reproof",
+    "hindi": "फटकार",
+    "answer": "Admonition",
+    "answer_hindi": "डाँट-फटकार",
+    "trick": "RE+ PROOF = सबूत के साथ डाँटना",
+    "sentence": "His behavior earned him a sharpreproof."
+  },
+  {
+    "id": "Q47",
+    "word": "Resilient",
+    "hindi": "लचीला/मजबूत",
+    "answer": "Tenacious",
+    "answer_hindi": "दृढ़",
+    "trick": "RE+ SILENT = जो हार न माने और चुपचाप बाउंस बैक करे",
+    "sentence": "He is a resilientperson who recovers fast fromproblems."
+  },
+  {
+    "id": "Q48",
+    "word": "Resuscitate",
+    "hindi": "पुनर्जीवितकरना",
+    "answer": "Revive",
+    "answer_hindi": "होश में लाना",
+    "trick": "RE + US (Hum) =हमें दोबारा जान देना",
+    "sentence": "The doctors tried to resuscitate thepatient."
+  },
+  {
+    "id": "Q49",
+    "word": "Retribution",
+    "hindi": "प्रतिफल/सजा",
+    "answer": "Punishment",
+    "answer_hindi": "दंड",
+    "trick": "RE+ TRIBUTE (Bad tribute) = बुरे काम का बुरा फल",
+    "sentence": "They feared divineretribution for theirsins."
+  },
+  {
+    "id": "Q50",
+    "word": "Reverie",
+    "hindi": "दिवास्वप्न",
+    "answer": "Daydream",
+    "answer_hindi": "ख्यालोंमें खोना",
+    "trick": "RE + VIEW = मन में पुराने सीन देखना",
+    "sentence": "She was lostin a pleasant reverie."
+  },
+  {
+    "id": "Q51",
+    "word": "Revile",
+    "hindi": "बुरा-भलाकहना",
+    "answer": "Insult",
+    "answer_hindi": "गाली देना",
+    "trick": "RE + VILE (घिनौना) =किसी को बुरा कहना",
+    "sentence": "He was reviled by the public for hisactions."
+  },
+  {
+    "id": "Q52",
+    "word": "Revulsion",
+    "hindi": "घृणा",
+    "answer": "Disgust",
+    "answer_hindi": "अरुचि",
+    "trick": "RE+ VULGAR = गंदी चीज़ से नफरत",
+    "sentence": "She felt a sense of revulsion at thesight of blood."
+  },
+  {
+    "id": "Q53",
+    "word": "Rhapsody",
+    "hindi": "अत्यधिकउत्साह",
+    "answer": "Ecstasy",
+    "answer_hindi": "परमानंद",
+    "trick": "RAP + MELODY = जोशभरा गाना/खुशी",
+    "sentence": "The audience was in a rhapsody after theconcert."
+  },
+  {
+    "id": "Q54",
+    "word": "Ribald",
+    "hindi": "अश्लील/फूहड़",
+    "answer": "Crude",
+    "answer_hindi": "अभद्र",
+    "trick": "RI+ BALD (बिना शर्म का मजाक)",
+    "sentence": "He told a ribald joke that made everyoneuncomfortable."
+  },
+  {
+    "id": "Q55",
+    "word": "Rickety",
+    "hindi": "कमजोर/हिलताहुआ",
+    "answer": "Shaky",
+    "answer_hindi": "अस्थिर",
+    "trick": "RICKETY sounds likeShaky.",
+    "sentence": "I sat down on a rickety oldchair."
+  },
+  {
+    "id": "Q56",
+    "word": "Rigmarole",
+    "hindi": "लंबा और जटिलतरीका",
+    "answer": "Confusion",
+    "answer_hindi": "उलझन",
+    "trick": "RIG + ROLL = चक्करोंमें उलझना",
+    "sentence": "I had to go through a whole rigmarole to get myvisa."
+  },
+  {
+    "id": "Q57",
+    "word": "Rivet",
+    "hindi": "जकड़ना/ध्यान केंद्रितकरना",
+    "answer": "Fasten",
+    "answer_hindi": "कसना",
+    "trick": "RIVET = Fixstrongly.",
+    "sentence": "The spectacular show riveted theaudience."
+  },
+  {
+    "id": "Q58",
+    "word": "Ruminate",
+    "hindi": "चिन्तनकरना",
+    "answer": "Meditate",
+    "answer_hindi": "गहरा सोचना",
+    "trick": "ROOM + IN + ATE =कमरे में बैठकर गहरी सोच",
+    "sentence": "He sat alone to ruminate on hisfuture."
+  },
+  {
+    "id": "Q59",
+    "word": "Rapprochement",
+    "hindi": "मेल-मिलाप",
+    "answer": "Reunion",
+    "answer_hindi": "पुनर्मिलन",
+    "trick": "RE+ APPROACH = दोबारा पास आना",
+    "sentence": "There are signs of rapprochementbetween the twonations."
+  },
+  {
+    "id": "Q60",
+    "word": "Recourse",
+    "hindi": "सहारा",
+    "answer": "Support",
+    "answer_hindi": "मदद",
+    "trick": "RE+ COURSE = दूसरा रास्ता/सहारा",
+    "sentence": "Surgery was the only recourse leftfor thepatient."
+  },
+  {
+    "id": "Q61",
+    "word": "Repression",
+    "hindi": "दमन",
+    "answer": "Suppression",
+    "answer_hindi": "रोकथाम",
+    "trick": "RE+ PRESS = दबा कर रखना",
+    "sentence": "The government was accused of politicalrepression."
+  },
+  {
+    "id": "Q62",
+    "word": "Resounding",
+    "hindi": "शानदार/गूँजताहुआ",
+    "answer": "Eloquent",
+    "answer_hindi": "प्रभावशाली",
+    "trick": "RE + SOUND = जिसकीगूँज दूर तक जाए (बड़ी जीत)",
+    "sentence": "The team won a resoundingvictory."
+  },
+  {
+    "id": "Q63",
+    "word": "Retail",
+    "hindi": "बेचना/खुदरा",
+    "answer": "Sell",
+    "answer_hindi": "बेचना",
+    "trick": "RE+ TAIL (End consumer) = अंत में बेचना",
+    "sentence": "This shop sells clothes byretail."
+  },
+  {
+    "id": "Q64",
+    "word": "Retain",
+    "hindi": "बनाएरखना",
+    "answer": "Preserve",
+    "answer_hindi": "सुरक्षित रखना",
+    "trick": "RE + TAIN(Contain) = पास रखना",
+    "sentence": "It is difficult to retain new information forlong."
+  }
+]

@@ -1,0 +1,497 @@
+[
+  {
+    "id": "Q1",
+    "word": "Belabour",
+    "hindi": "बुरी तरह पीटना / बार-बार दोहराना",
+    "answer": "Beat soundly",
+    "answer_hindi": "ज़ोर से पीटना",
+    "trick": "BE + LABOUR = labour (मेहनत) से मारना = beat soundly/ज़ोर से पीटना",
+    "sentence": "The angry teacher belaboured the topic for an entire hour."
+  },
+  {
+    "id": "Q2",
+    "word": "Baroque",
+    "hindi": "अलंकृत / भव्य",
+    "answer": "Florid",
+    "answer_hindi": "अत्यधिक अलंकृत / रंग-बिरंगा",
+    "trick": "BAROQUE = BAR + OQU = बारोक संगीत (ornate) = florid/अलंकृत",
+    "sentence": "The baroque architecture of the palace impressed every visitor."
+  },
+  {
+    "id": "Q3",
+    "word": "Beleaguer",
+    "hindi": "घेरना / परेशान करना",
+    "answer": "Surround",
+    "answer_hindi": "घेरना / चारों तरफ से लेना",
+    "trick": "BE + LEAGUE + R = league (दल) से घेरना = surround/घेरना",
+    "sentence": "The protesters began to beleaguer the factory with daily demonstrations."
+  },
+  {
+    "id": "Q4",
+    "word": "Bucolic",
+    "hindi": "ग्रामीण / देहाती",
+    "answer": "Rustic",
+    "answer_hindi": "ग्रामीण / गँवारू",
+    "trick": "BUCOLIC = BU + COLIC = गाय (bu) वाला = rustic/ग्रामीण",
+    "sentence": "He preferred a bucolic life on the farm over city crowds."
+  },
+  {
+    "id": "Q5",
+    "word": "Blithe",
+    "hindi": "प्रसन्न / लापरवाह",
+    "answer": "Joyous",
+    "answer_hindi": "खुशनुमा / आनंदित",
+    "trick": "BLITHE = BLI + THE = बलि (खुशी से दी) = joyous/प्रसन्न",
+    "sentence": "She felt blithe and carefree on the last day of school."
+  },
+  {
+    "id": "Q6",
+    "word": "Bare",
+    "hindi": "नग्न / खाली",
+    "answer": "Naked",
+    "answer_hindi": "नंगा / अनावृत",
+    "trick": "BARE = नंगा = naked/अनावृत (bear नहीं, bare!)",
+    "sentence": "The actor stood bare-chested in the cold for the outdoor shoot."
+  },
+  {
+    "id": "Q7",
+    "word": "Bland",
+    "hindi": "फीका / सौम्य",
+    "answer": "Mild",
+    "answer_hindi": "हल्का / सौम्य",
+    "trick": "BLAND = BL + AND = bland taste = mild/फीका",
+    "sentence": "The food at the canteen was bland and had very little flavour."
+  },
+  {
+    "id": "Q8",
+    "word": "Baleful",
+    "hindi": "हानिकारक / अशुभ",
+    "answer": "Harming",
+    "answer_hindi": "नुकसान पहुँचाने वाला",
+    "trick": "BALE = बुराई + FUL = भरा = harming/हानिकारक",
+    "sentence": "The baleful glare of the supervisor made everyone nervous."
+  },
+  {
+    "id": "Q9",
+    "word": "Boisterous",
+    "hindi": "उत्पाती / शोरगुल करने वाला",
+    "answer": "Violent",
+    "answer_hindi": "हिंसक / उग्र",
+    "trick": "BOISTER = BOIST + ER = boiler जैसा उबलना = violent/उत्पाती",
+    "sentence": "The boisterous crowd outside the stadium kept the neighbours awake."
+  },
+  {
+    "id": "Q10",
+    "word": "Bullwark",
+    "hindi": "सुरक्षा-प्राचीर / बचाव",
+    "answer": "Defence",
+    "answer_hindi": "रक्षा / बचाव",
+    "trick": "BULWARK = BULL + WARK = बैल की दीवार = defence/सुरक्षा",
+    "sentence": "The strong bulwark of the fort protected the city from invasion."
+  },
+  {
+    "id": "Q11",
+    "word": "Bicameral",
+    "hindi": "द्विसदनीय",
+    "answer": "Dualistic",
+    "answer_hindi": "दोहरा / द्विस्तरीय",
+    "trick": "BI = दो + CAMERAL = chamber = दो सदन = dualistic/द्विसदनीय",
+    "sentence": "India has a bicameral parliament consisting of Lok Sabha and Rajya Sabha."
+  },
+  {
+    "id": "Q12",
+    "word": "Blandishment",
+    "hindi": "चापलूसी / खुशामद",
+    "answer": "Flattery",
+    "answer_hindi": "चापलूसी",
+    "trick": "BLAND + ISHMENT = bland (मीठी) बातें = flattery/चापलूसी",
+    "sentence": "The salesman used blandishment to convince the customer to buy."
+  },
+  {
+    "id": "Q13",
+    "word": "Bountiful",
+    "hindi": "उदार / दानशील",
+    "answer": "Generous",
+    "answer_hindi": "उदार / दानी",
+    "trick": "BOUNTY + FUL = bounty से भरा = generous/उदार",
+    "sentence": "The bountiful harvest this year was a relief for the farmers."
+  },
+  {
+    "id": "Q14",
+    "word": "Bristle",
+    "hindi": "चिढ़ना / खड़ा होना",
+    "answer": "Irritate",
+    "answer_hindi": "चिढ़ाना / परेशान करना",
+    "trick": "BRISTLE = BRIST + LE = बाल खड़े होना = irritate/चिढ़ना",
+    "sentence": "The rude comment made her bristle with anger."
+  },
+  {
+    "id": "Q15",
+    "word": "Balk",
+    "hindi": "रोकना / हतोत्साहित करना",
+    "answer": "Frustrate",
+    "answer_hindi": "निराश करना / रोकना",
+    "trick": "BALK = BALL को BLOCK करना = frustrate/रोकना",
+    "sentence": "The strict new rules balk many small traders from entering the market."
+  },
+  {
+    "id": "Q16",
+    "word": "Buxom",
+    "hindi": "भरी-पूरी / स्वस्थ",
+    "answer": "Healthy-looking",
+    "answer_hindi": "स्वस्थ दिखने वाली",
+    "trick": "BUXOM = BUX + OM = भरा-पूरा = healthy-looking/स्वस्थ",
+    "sentence": "The buxom actress was praised for her healthy and vibrant appearance."
+  },
+  {
+    "id": "Q17",
+    "word": "Bludgeon",
+    "hindi": "भारी हथियार / डंडा",
+    "answer": "Heavy weapon",
+    "answer_hindi": "भारी हथियार",
+    "trick": "BLUDGEON = BLUDGE + ON = heavy club = heavy weapon/भारी हथियार",
+    "sentence": "The attacker used a bludgeon to break the door open."
+  },
+  {
+    "id": "Q18",
+    "word": "Behest",
+    "hindi": "आदेश / हुकुम",
+    "answer": "Command",
+    "answer_hindi": "आदेश / हुकुम",
+    "trick": "BE + HEST = hest (पुराना: आदेश) = command/आदेश",
+    "sentence": "The officer carried out the task at the behest of the minister."
+  },
+  {
+    "id": "Q19",
+    "word": "Brook",
+    "hindi": "सहन करना / बर्दाश्त करना",
+    "answer": "Tolerate",
+    "answer_hindi": "सहना / बर्दाश्त करना",
+    "trick": "BROOK = BROOK (नाला) बहता रहता है = tolerate/सहन करना",
+    "sentence": "She refused to brook any interference in her personal decisions."
+  },
+  {
+    "id": "Q20",
+    "word": "Belligerent",
+    "hindi": "युद्धप्रिय / लड़ाकू",
+    "answer": "Hostile",
+    "answer_hindi": "शत्रुतापूर्ण / लड़ाकू",
+    "trick": "BELLI = war + GERENT = करने वाला = hostile/युद्धप्रिय",
+    "sentence": "The belligerent nation refused to attend the peace talks."
+  },
+  {
+    "id": "Q21",
+    "word": "Bilateral",
+    "hindi": "द्विपक्षीय / आपसी",
+    "answer": "Mutual",
+    "answer_hindi": "आपसी / द्विपक्षीय",
+    "trick": "BI = दो + LATERAL = पक्ष = mutual/आपसी",
+    "sentence": "The bilateral agreement between the two countries improved trade."
+  },
+  {
+    "id": "Q22",
+    "word": "Blaze",
+    "hindi": "जलना / धधकना",
+    "answer": "Burn",
+    "answer_hindi": "जलना / दहकना",
+    "trick": "BLAZE = BL + AZE = blazing fire = burn/जलना",
+    "sentence": "The dry grass began to blaze rapidly when the spark touched it."
+  },
+  {
+    "id": "Q23",
+    "word": "Biennial",
+    "hindi": "द्विवार्षिक / दो साल में एक बार",
+    "answer": "Two-yearly",
+    "answer_hindi": "दो साल में एक बार",
+    "trick": "BI = दो + ENNIAL = annual (वार्षिक) = two-yearly/द्विवार्षिक",
+    "sentence": "The sports tournament is a biennial event held every two years."
+  },
+  {
+    "id": "Q24",
+    "word": "Belated",
+    "hindi": "विलंबित / देर से आया",
+    "answer": "Delayed",
+    "answer_hindi": "देर से / विलंबित",
+    "trick": "BE + LATE + D = late हो गया = delayed/विलंबित",
+    "sentence": "His belated apology came too late to repair the friendship."
+  },
+  {
+    "id": "Q25",
+    "word": "Behove",
+    "hindi": "उचित होना / शोभा देना",
+    "answer": "Befit",
+    "answer_hindi": "उचित होना / शोभा देना",
+    "trick": "BE + HOVE = होना चाहिए = befit/उचित होना",
+    "sentence": "It does not behove a senior officer to speak rudely to juniors."
+  },
+  {
+    "id": "Q26",
+    "word": "Banal",
+    "hindi": "साधारण / घिसा-पिटा",
+    "answer": "Trite",
+    "answer_hindi": "घिसा-पिटा / अनोखापन रहित",
+    "trick": "BANAL = BAN + AL = banned (पुरानी) बात = trite/घिसा-पिटा",
+    "sentence": "The banal plot of the movie disappointed those expecting something fresh."
+  },
+  {
+    "id": "Q27",
+    "word": "Brazen",
+    "hindi": "ढीठ / बेहया",
+    "answer": "Impudent",
+    "answer_hindi": "ढीठ / बेशर्म",
+    "trick": "BRAZEN = BRASS जैसा मोटा = impudent/ढीठ",
+    "sentence": "His brazen attitude in the courtroom angered the judge."
+  },
+  {
+    "id": "Q28",
+    "word": "Bouquet",
+    "hindi": "फूलों का गुच्छा",
+    "answer": "Bunch",
+    "answer_hindi": "गुच्छा / झुंड",
+    "trick": "BOUQUET = BOU + QUET = फूलों का bunch = bunch/गुच्छा",
+    "sentence": "She received a beautiful bouquet of roses on her birthday."
+  },
+  {
+    "id": "Q29",
+    "word": "Blatant",
+    "hindi": "बेशर्म / खुल्लम-खुल्ला",
+    "answer": "Shameless",
+    "answer_hindi": "बेशर्म / निर्लज्ज",
+    "trick": "BLATANT = BLAT + ANT = खुले में चींटी जैसा = shameless/बेशर्म",
+    "sentence": "His blatant lie was immediately caught by the experienced officer."
+  },
+  {
+    "id": "Q30",
+    "word": "Bereft",
+    "hindi": "वंचित / खाली",
+    "answer": "Deprived",
+    "answer_hindi": "वंचित / रहित",
+    "trick": "BEREFT = BE + REFT = छीन लिया गया = deprived/वंचित",
+    "sentence": "She was left bereft of hope after her proposal was rejected."
+  },
+  {
+    "id": "Q31",
+    "word": "Benediction",
+    "hindi": "आशीर्वाद / आशीष",
+    "answer": "Blessing",
+    "answer_hindi": "आशीर्वाद",
+    "trick": "BENE = अच्छा + DICTION = बोलना = blessing/शुभ वचन",
+    "sentence": "The priest offered a benediction at the start of the ceremony."
+  },
+  {
+    "id": "Q32",
+    "word": "Belittle",
+    "hindi": "कम आँकना / तुच्छ समझना",
+    "answer": "Underestimate",
+    "answer_hindi": "कम आँकना",
+    "trick": "BE + LITTLE = छोटा बनाना = underestimate/कम आँकना",
+    "sentence": "It is wrong to belittle someone's efforts in public."
+  },
+  {
+    "id": "Q33",
+    "word": "Bereavement",
+    "hindi": "शोक / मृत्यु का दुख",
+    "answer": "Loss",
+    "answer_hindi": "हानि / बिछड़ना",
+    "trick": "BEREAVE + MENT = किसी का छिन जाना = loss/शोक",
+    "sentence": "The family struggled to cope with the bereavement after losing their father."
+  },
+  {
+    "id": "Q34",
+    "word": "Beneficiary",
+    "hindi": "लाभार्थी / प्राप्तकर्ता",
+    "answer": "Receiver",
+    "answer_hindi": "प्राप्तकर्ता",
+    "trick": "BENEFIT + IARY = benefit पाने वाला = receiver/लाभार्थी",
+    "sentence": "She was the main beneficiary of her grandfather's property."
+  },
+  {
+    "id": "Q35",
+    "word": "Bestow",
+    "hindi": "प्रदान करना / देना",
+    "answer": "Confer",
+    "answer_hindi": "प्रदान करना / देना",
+    "trick": "BESTOW = BE + STOW = store करके देना = confer/प्रदान करना",
+    "sentence": "The government decided to bestow the highest civilian award on her."
+  },
+  {
+    "id": "Q36",
+    "word": "Bid",
+    "hindi": "प्रस्ताव / बोली",
+    "answer": "Offer",
+    "answer_hindi": "प्रस्ताव / बोली लगाना",
+    "trick": "BID = बोली लगाना = offer/प्रस्ताव देना",
+    "sentence": "She made the highest bid for the painting at the auction."
+  },
+  {
+    "id": "Q37",
+    "word": "Bravado",
+    "hindi": "दिखावटी साहस / शेखीबाजी",
+    "answer": "Swagger",
+    "answer_hindi": "अकड़ / शेखीबाजी",
+    "trick": "BRAVADO = BRAVE + ADO = दिखावटी बहादुरी = swagger/अकड़",
+    "sentence": "The villain's bravado disappeared when he was finally cornered."
+  },
+  {
+    "id": "Q38",
+    "word": "Besmirch",
+    "hindi": "कलंकित करना / अपवित्र करना",
+    "answer": "Defile",
+    "answer_hindi": "अपवित्र करना / कलंकित करना",
+    "trick": "BE + SMIRCH = smear (धब्बा) लगाना = defile/कलंकित करना",
+    "sentence": "The scandal besmirched the reputation of the entire institution."
+  },
+  {
+    "id": "Q39",
+    "word": "Bizarre",
+    "hindi": "विचित्र / अटपटा",
+    "answer": "Awkward",
+    "answer_hindi": "अटपटा / अजीब",
+    "trick": "BIZARRE = BI + ZARRE = दो ज़ार एक जगह = awkward/विचित्र",
+    "sentence": "His bizarre dressing style drew stares from people on the street."
+  },
+  {
+    "id": "Q40",
+    "word": "Belittle",
+    "hindi": "हल्का करना / निंदा करना",
+    "answer": "Disparage",
+    "answer_hindi": "निंदा करना / हेय दृष्टि से देखना",
+    "trick": "BE + LITTLE = तुच्छ दिखाना = disparage/निंदा करना",
+    "sentence": "She had a habit of belittling her juniors in front of the team."
+  },
+  {
+    "id": "Q41",
+    "word": "Buoyant",
+    "hindi": "प्रसन्नचित्त / तैरने वाला",
+    "answer": "Cheerful",
+    "answer_hindi": "खुश / प्रफुल्लित",
+    "trick": "BUOYANT = BUOY (तैरने वाला) + ANT = हल्का और cheerful",
+    "sentence": "Her buoyant mood lifted the spirits of the whole team."
+  },
+  {
+    "id": "Q42",
+    "word": "Bemuse",
+    "hindi": "भ्रमित करना / हैरान करना",
+    "answer": "Confuse",
+    "answer_hindi": "उलझाना / भ्रमित करना",
+    "trick": "BE + MUSE = muse (सोचते रह जाना) = confuse/भ्रमित करना",
+    "sentence": "The sudden change in schedule bemused the entire department."
+  },
+  {
+    "id": "Q43",
+    "word": "Blanch",
+    "hindi": "पीला पड़ना / सफेद होना",
+    "answer": "Pale",
+    "answer_hindi": "पीला पड़ना / रंग उड़ना",
+    "trick": "BLANCH = BLANC (French: सफेद) = pale/पीला पड़ना",
+    "sentence": "She began to blanch when she heard the bad news."
+  },
+  {
+    "id": "Q44",
+    "word": "Babble",
+    "hindi": "बकबक करना / बड़बड़ाना",
+    "answer": "Prattle",
+    "answer_hindi": "बकबक करना / व्यर्थ बोलना",
+    "trick": "BABBLE = BABY + BLE = baby जैसी बकबक = prattle/बड़बड़ाना",
+    "sentence": "The toddler would babble endlessly without stopping for breath."
+  },
+  {
+    "id": "Q45",
+    "word": "Bamboozle",
+    "hindi": "धोखा देना / उल्लू बनाना",
+    "answer": "Deceive",
+    "answer_hindi": "धोखा देना",
+    "trick": "BAMBOOZLE = BAMBOO + ZLE = बाँस जैसा सीधा उल्लू बनाना = deceive",
+    "sentence": "The trickster tried to bamboozle the tourists with a fake map."
+  },
+  {
+    "id": "Q46",
+    "word": "Bantering",
+    "hindi": "मज़ाक करना / हँसी-मखौल",
+    "answer": "Joking",
+    "answer_hindi": "मज़ाक करना",
+    "trick": "BANTER + ING = banter (चुटकुला) करना = joking/मज़ाक करना",
+    "sentence": "The friends spent the evening bantering over old school memories."
+  },
+  {
+    "id": "Q47",
+    "word": "Barbarian",
+    "hindi": "बर्बर / असभ्य",
+    "answer": "Savage",
+    "answer_hindi": "जंगली / असभ्य",
+    "trick": "BARBARIAN = BARBAR (विदेशी, Greek) + IAN = savage/बर्बर",
+    "sentence": "The barbarian invaders destroyed everything in their path."
+  },
+  {
+    "id": "Q48",
+    "word": "Bawdy",
+    "hindi": "अश्लील / फूहड़",
+    "answer": "Vulgar",
+    "answer_hindi": "अश्लील / भद्दा",
+    "trick": "BAWDY = BAW + DY = बावड़ी (गंदा) = vulgar/अश्लील",
+    "sentence": "The bawdy jokes were inappropriate for the school function."
+  },
+  {
+    "id": "Q49",
+    "word": "Befogged",
+    "hindi": "धुंधला / भ्रमित",
+    "answer": "Confused",
+    "answer_hindi": "भ्रमित / उलझा हुआ",
+    "trick": "BE + FOGGED = कोहरे में = confused/भ्रमित",
+    "sentence": "He looked completely befogged after the long and complex lecture."
+  },
+  {
+    "id": "Q50",
+    "word": "Bemoan",
+    "hindi": "विलाप करना / शोक मनाना",
+    "answer": "Lament",
+    "answer_hindi": "विलाप / शोक करना",
+    "trick": "BE + MOAN = moan (कराहना) करना = lament/विलाप करना",
+    "sentence": "The mother began to bemoan the loss of her family's traditional home."
+  },
+  {
+    "id": "Q51",
+    "word": "Bequeath",
+    "hindi": "वसीयत में देना / विरासत देना",
+    "answer": "Bestow",
+    "answer_hindi": "प्रदान करना / देना",
+    "trick": "BE + QUEATH = queath (देना) = bestow/वसीयत में देना",
+    "sentence": "The old man decided to bequeath his library to the village school."
+  },
+  {
+    "id": "Q52",
+    "word": "Blase",
+    "hindi": "उदासीन / अप्रभावित",
+    "answer": "Unimpressed",
+    "answer_hindi": "अप्रभावित / उदासीन",
+    "trick": "BLASE = BLAST हो गया = unimpressed/सब देख-देखकर थक गए",
+    "sentence": "Having seen the same trick a hundred times, she was blase."
+  },
+  {
+    "id": "Q53",
+    "word": "Bourgeoisie",
+    "hindi": "मध्यम वर्ग",
+    "answer": "Middle class",
+    "answer_hindi": "मध्यम वर्ग",
+    "trick": "BOURGEOIS = फ्रांसीसी क्रांति का middle class = middle class/मध्यम वर्ग",
+    "sentence": "The bourgeoisie played a major role in the French Revolution."
+  },
+  {
+    "id": "Q54",
+    "word": "Barred",
+    "hindi": "प्रतिबंधित / रोका हुआ",
+    "answer": "Restricted",
+    "answer_hindi": "प्रतिबंधित / सीमित",
+    "trick": "BARRED = BAR + RED = bar लगी = restricted/प्रतिबंधित",
+    "sentence": "Citizens were barred from entering the sensitive border area."
+  },
+  {
+    "id": "Q55",
+    "word": "Brim",
+    "hindi": "किनारे तक भरा / लबालब",
+    "answer": "Full",
+    "answer_hindi": "पूरा भरा / लबालब",
+    "trick": "BRIM = BRIM (किनारा) तक भरा = full/लबालब",
+    "sentence": "The jug was filled to the brim with cold lemonade."
+  }
+]

@@ -1,0 +1,902 @@
+[
+  {
+    "id": "Q1",
+    "word": "Hostile",
+    "hindi": "शत्रुतापूर्ण",
+    "answer": "Unfriendly",
+    "answer_hindi": "अमैत्रीपूर्ण",
+    "trick": "Hostelमें अक्सर लड़ाई और शत्रुता (Hostility) होती है।",
+    "sentence": "The neighbor has avery hostile attitude towardseveryone."
+  },
+  {
+    "id": "Q2",
+    "word": "Hapless",
+    "hindi": "अभागा",
+    "answer": "Unfortunate",
+    "answer_hindi": "दुर्भाग्यशाली",
+    "trick": "Happy+ Less = जिसकी लाइफ में खुशी कम हो।",
+    "sentence": "The hapless victims of theflood lost everything."
+  },
+  {
+    "id": "Q3",
+    "word": "Hysterical",
+    "hindi": "बेकाबू हंसीवाला",
+    "answer": "Funny",
+    "answer_hindi": "मज़ेदार",
+    "trick": "History की क्लास मेंबच्चे पागलों की तरह हंस रहे थे।",
+    "sentence": "The comedian's joke was sohysterical that we couldn't stoplaughing."
+  },
+  {
+    "id": "Q4",
+    "word": "Hoodwinked",
+    "hindi": "धोखादेना",
+    "answer": "Deceived",
+    "answer_hindi": "ठगना",
+    "trick": "Hood पहन कर आँखों मेंधूल झोंकना (Wink)।",
+    "sentence": "The salesman hoodwinked the old lady into buyinga brokenTV."
+  },
+  {
+    "id": "Q5",
+    "word": "Honest",
+    "hindi": "ईमानदार",
+    "answer": "Sincere",
+    "answer_hindi": "निष्ठावान",
+    "trick": "Sincereलोग हमेशा सच (Honest) बोलते हैं।",
+    "sentence": "He gave an honest answer to thedifficultquestion."
+  },
+  {
+    "id": "Q6",
+    "word": "Humdrum",
+    "hindi": "नीरस",
+    "answer": "Boring",
+    "answer_hindi": "उबाऊ",
+    "trick": "Hum+ Drum = रोज़ एक ही ड्रम बजाना बोरिंग काम है।",
+    "sentence": "I am tired of thishumdrum office routine."
+  },
+  {
+    "id": "Q7",
+    "word": "Heckled",
+    "hindi": "टोका-टाकीकरना",
+    "answer": "Taunted",
+    "answer_hindi": "ताना मारना",
+    "trick": "Heckle sounds likeTackle: बीच में टोक कर रोकना।",
+    "sentence": "The speaker was heckled by the angrycrowd."
+  },
+  {
+    "id": "Q8",
+    "word": "Hesitate",
+    "hindi": "हिचकिचाना",
+    "answer": "Dither",
+    "answer_hindi": "दुविधामें होना",
+    "trick": "He + Sit + Ate: वह बैठने और खाने में हिचकिचा रहाथा।",
+    "sentence": "Do not hesitate to call me if you needhelp."
+  },
+  {
+    "id": "Q9",
+    "word": "Hideous",
+    "hindi": "भयानक",
+    "answer": "Repulsive",
+    "answer_hindi": "घिनौना",
+    "trick": "Hide= जिसे इतना बुरा दिखे कि छुपाना (Hide) पड़े।",
+    "sentence": "The monster in themovie had a hideousface."
+  },
+  {
+    "id": "Q10",
+    "word": "Humble",
+    "hindi": "विनम्र",
+    "answer": "Modest",
+    "answer_hindi": "शालीन",
+    "trick": "Hum+ Able = हम काबिल हैं फिर भी घमंड नहीं करते।",
+    "sentence": "Despite being famous,the actor is a very humbleperson."
+  },
+  {
+    "id": "Q11",
+    "word": "Hostility",
+    "hindi": "दुश्मनी",
+    "answer": "Enmity",
+    "answer_hindi": "बैर",
+    "trick": "Hostelमें लड़कों के बीच दुश्मनी हो गई।",
+    "sentence": "There was a lot of hostilitybetween the two rival gangs."
+  },
+  {
+    "id": "Q12",
+    "word": "Habitat",
+    "hindi": "प्राकृतिकवास",
+    "answer": "Shelter",
+    "answer_hindi": "शरण या आवास",
+    "trick": "Habit + Tat = रहनेकी जगह की आदत होना।",
+    "sentence": "The forest is the natural habitat of thetiger."
+  },
+  {
+    "id": "Q13",
+    "word": "Hated",
+    "hindi": "घृणाकरना",
+    "answer": "Loathed",
+    "answer_hindi": "नफरत करना",
+    "trick": "Loath sounds likeCloth: गंदे कपड़ों से नफरत करना।",
+    "sentence": "He hated the way his boss treatedthe staff."
+  },
+  {
+    "id": "Q14",
+    "word": "Herald",
+    "hindi": "घोषणाकरना",
+    "answer": "Announce",
+    "answer_hindi": "सूचित करना",
+    "trick": "Hero + Ald = हीरोके आने की घोषणा होना।",
+    "sentence": "The singing birds herald the beginning ofspring."
+  },
+  {
+    "id": "Q15",
+    "word": "Hazardous",
+    "hindi": "खतरनाक",
+    "answer": "Dangerous",
+    "answer_hindi": "जोखिमभरा",
+    "trick": "Hazard = खतरा; जो चीज़ सेहत के लिए खतरा हो।",
+    "sentence": "Workingin a chemical factory is a hazardousjob."
+  },
+  {
+    "id": "Q16",
+    "word": "Hope",
+    "hindi": "आशा",
+    "answer": "Wish",
+    "answer_hindi": "इच्छा",
+    "trick": "Hopeand Wish go together for the future.",
+    "sentence": "There is always hope for abettertomorrow."
+  },
+  {
+    "id": "Q17",
+    "word": "Heartless",
+    "hindi": "बेदर्द",
+    "answer": "Cruel",
+    "answer_hindi": "निर्दयी",
+    "trick": "Heart+ Less = जिसके पास दिल न हो।",
+    "sentence": "It was heartless of him to leave thecat out in the cold."
+  },
+  {
+    "id": "Q18",
+    "word": "Hindered",
+    "hindi": "बाधाडालना",
+    "answer": "Discouraged",
+    "answer_hindi": "हतोत्साहित करना",
+    "trick": "Behind:किसी को पीछे (Behind) खींचकर रोकना।",
+    "sentence": "Heavy rain hindered the rescueoperations."
+  },
+  {
+    "id": "Q19",
+    "word": "Happy",
+    "hindi": "खुश",
+    "answer": "Blissful",
+    "answer_hindi": "अत्यधिकप्रसन्न",
+    "trick": "Blessings मिलने पर इंसान Blissful महसूस करताहै।",
+    "sentence": "They spent a happy afternoon together at thepark."
+  },
+  {
+    "id": "Q20",
+    "word": "Habitant",
+    "hindi": "निवासी",
+    "answer": "Denizen",
+    "answer_hindi": "रहनेवाला",
+    "trick": "Den + Zen = गुफा (Den) में रहने वाला।",
+    "sentence": "The polar bearis a habitant of the Arcticregion."
+  },
+  {
+    "id": "Q21",
+    "word": "Hasty",
+    "hindi": "जल्दबाज़ी",
+    "answer": "Expeditious",
+    "answer_hindi": "शीघ्र",
+    "trick": "Hastemakes waste: जल्दबाज़ी में काम बिगड़ता है।",
+    "sentence": "Do not make a hastydecision withoutthinking."
+  },
+  {
+    "id": "Q22",
+    "word": "Hurdle",
+    "hindi": "रुकावट",
+    "answer": "Impediment",
+    "answer_hindi": "अड़चन",
+    "trick": "Hard+ Dle = जिसे पार करना कठिन (Hard) हो।",
+    "sentence": "Lack of money is the biggesthurdle to mystudies."
+  },
+  {
+    "id": "Q23",
+    "word": "Hesitant",
+    "hindi": "संकोची",
+    "answer": "Reluctant",
+    "answer_hindi": "अनिच्छुक",
+    "trick": "Hesitateकरने वाला व्यक्ति काम करने में रिलक्टेंट होता है।",
+    "sentence": "She was hesitantto share her secret withhim."
+  },
+  {
+    "id": "Q24",
+    "word": "Hallway",
+    "hindi": "गलियारा",
+    "answer": "Aisle",
+    "answer_hindi": "रास्ता",
+    "trick": "I'll(Aisle) go through the hallway.",
+    "sentence": "The hallway leads to the back doorof thehouse."
+  },
+  {
+    "id": "Q25",
+    "word": "Handy",
+    "hindi": "उपयोगी",
+    "answer": "Useful",
+    "answer_hindi": "कामआने वाला",
+    "trick": "Hand + Y = जो हाथ के पास हो और काम आए।",
+    "sentence": "This toolis very handy for small repairs."
+  },
+  {
+    "id": "Q26",
+    "word": "Heyday",
+    "hindi": "जवानी कासमय",
+    "answer": "Prime",
+    "answer_hindi": "चरम काल",
+    "trick": "Hey! Those were the days(मज़े के दिन)।",
+    "sentence": "In his heyday, he was the best singer in thecountry."
+  },
+  {
+    "id": "Q27",
+    "word": "Hearth",
+    "hindi": "चूल्हा",
+    "answer": "Fireplace",
+    "answer_hindi": "अंगीठी",
+    "trick": "Heart+ H = घर का दिल (Heart) रसोई का चूल्हा होता है।",
+    "sentence": "The family gatheredaround the warmhearth."
+  },
+  {
+    "id": "Q28",
+    "word": "Hesitation",
+    "hindi": "हिचकिचाहट",
+    "answer": "Reluctance",
+    "answer_hindi": "अनिच्छा",
+    "trick": "Reluctantव्यक्ति में बहुत Hesitation होती है।",
+    "sentence": "After some hesitation, shefinally agreed tohelp."
+  },
+  {
+    "id": "Q29",
+    "word": "Hypocrisy",
+    "hindi": "पाखंड",
+    "answer": "Trickery",
+    "answer_hindi": "दिखावाकरना",
+    "trick": "Hippo + Cracy = हिप्पो का दिखावा करना।",
+    "sentence": "His claims ofbeing honest are pure hypocrisy."
+  },
+  {
+    "id": "Q30",
+    "word": "Hamper",
+    "hindi": "बाधापहुँचाना",
+    "answer": "Hinder",
+    "answer_hindi": "रोकना",
+    "trick": "Ham + Per = काम पर(Per) बाधा डालना।",
+    "sentence": "The lack of tools will hamper ourprogress."
+  },
+  {
+    "id": "Q31",
+    "word": "Haphazard",
+    "hindi": "अस्त-व्यस्त",
+    "answer": "Random",
+    "answer_hindi": "बिनासोचे-समझे",
+    "trick": "Haph + Hazard = खतरे की तरह बिना प्लान के कुछ भीहोना।",
+    "sentence": "Books were piled in a haphazard way on thetable."
+  },
+  {
+    "id": "Q32",
+    "word": "Harrowing",
+    "hindi": "परेशान करनेवाला",
+    "answer": "Excruciating",
+    "answer_hindi": "कष्टदायक",
+    "trick": "Horror + Wing =बहुत डरावना और दुखद अनुभव।",
+    "sentence": "It was a harrowing experience for thesurvivors."
+  },
+  {
+    "id": "Q33",
+    "word": "Hoax",
+    "hindi": "धोखा",
+    "answer": "Trick",
+    "answer_hindi": "चाल",
+    "trick": "Hoaxsounds like Jokes = मज़ाक में किया गया धोखा।",
+    "sentence": "The bomb threat turnedout to be ahoax."
+  },
+  {
+    "id": "Q34",
+    "word": "Huge",
+    "hindi": "विशाल",
+    "answer": "Big",
+    "answer_hindi": "बड़ा",
+    "trick": "Hugeamount of money. (Simple association)",
+    "sentence": "A huge elephant blocked theroad."
+  },
+  {
+    "id": "Q35",
+    "word": "Hospitable",
+    "hindi": "मेहमान-नवाज़",
+    "answer": "Congenial",
+    "answer_hindi": "अनुकूल",
+    "trick": "Hospitality= मेहमानों का अच्छा स्वागत।",
+    "sentence": "The people of the village were veryhospitable."
+  },
+  {
+    "id": "Q36",
+    "word": "Harmony",
+    "hindi": "तालमेल",
+    "answer": "Peace",
+    "answer_hindi": "शांति",
+    "trick": "Harm+ Money = बिना पैसे की लड़ाई के शांति से रहना।",
+    "sentence": "The community livesin perfect harmony."
+  },
+  {
+    "id": "Q37",
+    "word": "Harass",
+    "hindi": "परेशानकरना",
+    "answer": "Intimidate",
+    "answer_hindi": "धमकाना",
+    "trick": "Haar (हार) जाने तककिसी को सताना।",
+    "sentence": "The bully tried to harass the smallchildren."
+  },
+  {
+    "id": "Q38",
+    "word": "Homilies",
+    "hindi": "धर्मोपदेश",
+    "answer": "Sermons",
+    "answer_hindi": "उपदेश",
+    "trick": "Home+ Lies = घर पर मिलने वाली लम्बी सीख।",
+    "sentence": "The priest gave short homilieseverySunday."
+  },
+  {
+    "id": "Q39",
+    "word": "Hermetic",
+    "hindi": "गुप्त",
+    "answer": "Esoteric",
+    "answer_hindi": "रहस्यमयी",
+    "trick": "Hermit(साधु) की बातें गुप्त और रहस्यमयी होती हैं।",
+    "sentence": "The sect lived in ahermetic world of itsown."
+  },
+  {
+    "id": "Q40",
+    "word": "Hypothesis",
+    "hindi": "परिकल्पना",
+    "answer": "Speculation",
+    "answer_hindi": "अनुमान",
+    "trick": "Hypo+ Thesis = बिना सबूत के मान ली गई बात।",
+    "sentence": "Scientists are testing thehypothesis in thelab."
+  },
+  {
+    "id": "Q41",
+    "word": "Habitual",
+    "hindi": "आदतन",
+    "answer": "Continuous",
+    "answer_hindi": "लगातार",
+    "trick": "Habit= जिसकी आदत पड़ जाए, वह काम लगातार होता है।",
+    "sentence": "He is a habitual liarwho never tells thetruth."
+  },
+  {
+    "id": "Q42",
+    "word": "Hind",
+    "hindi": "पिछला",
+    "answer": "Rear",
+    "answer_hindi": "पीछेका",
+    "trick": "Hind sounds like Behind = पीछे वाला हिस्सा।",
+    "sentence": "The horsekicked with its hindlegs."
+  },
+  {
+    "id": "Q43",
+    "word": "Harbinger",
+    "hindi": "अग्रदूत",
+    "answer": "Forerunner",
+    "answer_hindi": "संदेशवाहक",
+    "trick": "Har+ Binger = हर खबर को पहले लाने वाला।",
+    "sentence": "The frost is often a harbingerofwinter."
+  },
+  {
+    "id": "Q44",
+    "word": "Horrified",
+    "hindi": "भयभीत",
+    "answer": "Terrified",
+    "answer_hindi": "डराहुआ",
+    "trick": "Horror movie देखकर डर जाना।",
+    "sentence": "I was horrified to seethe condition of thehouse."
+  },
+  {
+    "id": "Q45",
+    "word": "Horticulture",
+    "hindi": "बागवानी",
+    "answer": "Cultivation",
+    "answer_hindi": "खेती",
+    "trick": "Horti(Garden) + Culture (बढ़ाना)।",
+    "sentence": "Horticulture is the study of growinggardenplants."
+  },
+  {
+    "id": "Q46",
+    "word": "Hoist",
+    "hindi": "फहराना",
+    "answer": "Elevate",
+    "answer_hindi": "ऊपरउठाना",
+    "trick": "Hoist the flag (झंडा ऊँचा उठाना)।",
+    "sentence": "The sailorshelped hoist the sails of theboat."
+  },
+  {
+    "id": "Q47",
+    "word": "Handle",
+    "hindi": "संभालना",
+    "answer": "Manage",
+    "answer_hindi": "व्यवस्थाकरना",
+    "trick": "Handle with care. (Common association)",
+    "sentence": "You mustlearn how to handle difficultsituations."
+  },
+  {
+    "id": "Q48",
+    "word": "Homesick",
+    "hindi": "घर की याद मेंउदास",
+    "answer": "Nostalgic",
+    "answer_hindi": "पुरानी यादों में खोया",
+    "trick": "Home+ Sick = घर की याद में बीमार होना।",
+    "sentence": "The student felt homesick duringhis first week at college."
+  },
+  {
+    "id": "Q49",
+    "word": "Heartily",
+    "hindi": "दिलसे",
+    "answer": "Earnestly",
+    "answer_hindi": "पूरी निष्ठा से",
+    "trick": "Heart + Ly =जो काम दिल से किया जाए।",
+    "sentence": "They laughed heartily at the funnystory."
+  },
+  {
+    "id": "Q50",
+    "word": "Hubris",
+    "hindi": "अभिमान",
+    "answer": "Arrogance",
+    "answer_hindi": "घमंड",
+    "trick": "Hub+ Ris = घमंड का मुख्य केंद्र (Hub) होना।",
+    "sentence": "His hubris led him tothink he was above thelaw."
+  },
+  {
+    "id": "Q51",
+    "word": "Hospitality",
+    "hindi": "मेहमानदारी",
+    "answer": "Welcome",
+    "answer_hindi": "स्वागत",
+    "trick": "Hospitalitymeans giving a warm welcome.",
+    "sentence": "Thank you for your wonderfulhospitality."
+  },
+  {
+    "id": "Q52",
+    "word": "Harness",
+    "hindi": "नियंत्रितकरना",
+    "answer": "Restrain",
+    "answer_hindi": "रोकना",
+    "trick": "Horse Harness = घोड़ेको काबू में रखने वाली लगाम।",
+    "sentence": "We must harness the power of the sunforenergy."
+  },
+  {
+    "id": "Q53",
+    "word": "Holocaust",
+    "hindi": "महाविनाश",
+    "answer": "Destruction",
+    "answer_hindi": "तबाही",
+    "trick": "Holo+ Caust = जलकर पूरी तरह से खत्म हो जाना।",
+    "sentence": "The war resulted in anuclearholocaust."
+  },
+  {
+    "id": "Q54",
+    "word": "Honorary",
+    "hindi": "अवैतनिक",
+    "answer": "Unpaid",
+    "answer_hindi": "बिनावेतन के",
+    "trick": "Honor + Ary = जो पद केवल सम्मान (Honor) के लिएहो।",
+    "sentence": "He holds an honorary degree from theuniversity."
+  },
+  {
+    "id": "Q55",
+    "word": "Honour",
+    "hindi": "सम्मान",
+    "answer": "Respect",
+    "answer_hindi": "आदर",
+    "trick": "Honouris given to great people. (Common sense)",
+    "sentence": "It is an honour to meetthePresident."
+  },
+  {
+    "id": "Q56",
+    "word": "Humiliation",
+    "hindi": "अपमान",
+    "answer": "Dishonor",
+    "answer_hindi": "बेइज्जती",
+    "trick": "Humili+ Ation = किसी को नीचा दिखाकर बेइज्जती करना।",
+    "sentence": "He suffered thehumiliation of losing his job inpublic."
+  },
+  {
+    "id": "Q57",
+    "word": "Humane",
+    "hindi": "दयालु",
+    "answer": "Sympathetic",
+    "answer_hindi": "सहानुभूतिपूर्ण",
+    "trick": "Human+ e = इंसानों जैसा दयालु व्यवहार।",
+    "sentence": "The prisoners were treated in ahumanemanner."
+  },
+  {
+    "id": "Q58",
+    "word": "Hallucination",
+    "hindi": "माया",
+    "answer": "Delusion",
+    "answer_hindi": "भ्रम",
+    "trick": "Hall+ Lucin = खाली हॉल में कुछ दिखने का भ्रम।",
+    "sentence": "Under high fever, hesuffered fromhallucinations."
+  },
+  {
+    "id": "Q59",
+    "word": "Humorous",
+    "hindi": "मज़ेदार",
+    "answer": "Amusing",
+    "answer_hindi": "मनोरंजक",
+    "trick": "Humor= जो हंसी पैदा करे।",
+    "sentence": "The book is a humorous account of hislife."
+  },
+  {
+    "id": "Q60",
+    "word": "Hysteria",
+    "hindi": "उन्माद",
+    "answer": "Madness",
+    "answer_hindi": "पागलपन",
+    "trick": "Hyster+ Ia = दिमागी हलचल और पागलपन की स्थिति।",
+    "sentence": "The mass hysteria causedpeople to panic in thestreets."
+  },
+  {
+    "id": "Q61",
+    "word": "Haughty",
+    "hindi": "घमंडी",
+    "answer": "Arrogant",
+    "answer_hindi": "अभिमानी",
+    "trick": "Haughtsounds like Hot: गर्म मिजाज वाला घमंडी।",
+    "sentence": "The haughty waiter ignoredour request for more water."
+  },
+  {
+    "id": "Q62",
+    "word": "Hail",
+    "hindi": "अभिवादनकरना",
+    "answer": "Welcome",
+    "answer_hindi": "स्वागत करना",
+    "trick": "Hail to the king!(राजा का स्वागत)",
+    "sentence": "Thousands of people gathered to hail thevictor."
+  },
+  {
+    "id": "Q63",
+    "word": "Halcyon",
+    "hindi": "शांत",
+    "answer": "Tranquil",
+    "answer_hindi": "स्थिरया शांत",
+    "trick": "Halka + Sun = हल्का सूरज वाला प्यारा शांत दिन।",
+    "sentence": "Iremember the halcyon days of mychildhood."
+  },
+  {
+    "id": "Q64",
+    "word": "Hard",
+    "hindi": "कठिन",
+    "answer": "Strenuous",
+    "answer_hindi": "मेहनतवाला",
+    "trick": "Strenuous work is very hard work.",
+    "sentence": "It was a harddecision tomake."
+  },
+  {
+    "id": "Q65",
+    "word": "Hardship",
+    "hindi": "तंगी",
+    "answer": "Difficulty",
+    "answer_hindi": "मुसीबत",
+    "trick": "Hard+ Ship = लाइफ की शिप को चलाना कठिन होना।",
+    "sentence": "Many people suffered greathardship during thewar."
+  },
+  {
+    "id": "Q66",
+    "word": "Harsh",
+    "hindi": "कठोर",
+    "answer": "Bitter",
+    "answer_hindi": "कड़वा",
+    "trick": "Harshwords = कड़वी और चुभने वाली बातें।",
+    "sentence": "The winter weather was extremelyharsh this year."
+  },
+  {
+    "id": "Q67",
+    "word": "Hassled",
+    "hindi": "परेशान कियागया",
+    "answer": "Harassed",
+    "answer_hindi": "तंग किया गया",
+    "trick": "Has + Sled =हँसते-हँसते किसी को परेशान कर देना।",
+    "sentence": "I felt hassled by all the phonecalls Ireceived."
+  },
+  {
+    "id": "Q68",
+    "word": "Hazy",
+    "hindi": "धुंधला",
+    "answer": "Obscure",
+    "answer_hindi": "अस्पष्ट",
+    "trick": "Haze= कोहरा, जिसमें सब धुंधला दिखता है।",
+    "sentence": "The mountain was hazy in themorning mist."
+  },
+  {
+    "id": "Q69",
+    "word": "Heed",
+    "hindi": "ध्यानदेना",
+    "answer": "Listen",
+    "answer_hindi": "सुनना",
+    "trick": "Head झुकाकर किसी की बातध्यान से सुनना।",
+    "sentence": "You should heed the warnings of yourparents."
+  },
+  {
+    "id": "Q70",
+    "word": "Hefty",
+    "hindi": "भारी-भरकम",
+    "answer": "Heavy",
+    "answer_hindi": "वज़नी",
+    "trick": "Heftysounds like Healthy: जो बहुत भारी हो।",
+    "sentence": "He had to pay a hefty finefor speeding."
+  },
+  {
+    "id": "Q71",
+    "word": "Huddle",
+    "hindi": "भीड़लगाना",
+    "answer": "Gather",
+    "answer_hindi": "इकट्ठा होना",
+    "trick": "Huddle soundslike Middle = बीच में इकट्ठा होना।",
+    "sentence": "The players stood in a huddle toplan their strategy."
+  },
+  {
+    "id": "Q72",
+    "word": "Haggle",
+    "hindi": "मोल-भावकरना",
+    "answer": "Bargain",
+    "answer_hindi": "सौदा करना",
+    "trick": "Gale (गले) पड़कर दामकम करवाना।",
+    "sentence": "You have to haggle to get a good price in thismarket."
+  },
+  {
+    "id": "Q73",
+    "word": "Hegemony",
+    "hindi": "आधिपत्य",
+    "answer": "Dominance",
+    "answer_hindi": "दबदबा",
+    "trick": "Huge+ Money = पैसे वालों का दबदबा होना।",
+    "sentence": "The country has long heldhegemony over the region."
+  },
+  {
+    "id": "Q74",
+    "word": "Hustings",
+    "hindi": "चुनाव कीभागदौड़",
+    "answer": "Elections",
+    "answer_hindi": "निर्वाचन",
+    "trick": "Hasten + Things= चुनाव के समय होने वाली तेज़ी।",
+    "sentence": "The candidates are busy on thehustings thismonth."
+  },
+  {
+    "id": "Q75",
+    "word": "Heretic",
+    "hindi": "धर्म-विरोधी",
+    "answer": "Apostate",
+    "answer_hindi": "स्वधर्मत्यागी",
+    "trick": "Hera+ Tic = जो धर्म से हेरा-फेरी करे।",
+    "sentence": "He was burned at the stake as aheretic."
+  },
+  {
+    "id": "Q76",
+    "word": "Husband",
+    "hindi": "बचतकरना",
+    "answer": "Utilize",
+    "answer_hindi": "सही उपयोग करना",
+    "trick": "Husband (पति)घर के पैसों की बचत और सही उपयोग करता है।",
+    "sentence": "We must husband ourresources carefully during thecrisis."
+  },
+  {
+    "id": "Q77",
+    "word": "Halcyon",
+    "hindi": "शान्तिपूर्ण",
+    "answer": "Peaceful",
+    "answer_hindi": "अमन-चैनवाला",
+    "trick": "Halka + Sun = हल्का शांत दिन।",
+    "sentence": "The halcyon days ofsummer aregone."
+  },
+  {
+    "id": "Q78",
+    "word": "Hackneyed",
+    "hindi": "घिसा-पिटा",
+    "answer": "Overused",
+    "answer_hindi": "पुराना",
+    "trick": "Hackney(Taxi) = जो टैक्सी की तरह बार-बार यूज़ की गई हो।",
+    "sentence": "The plot of themovie was hackneyed andpredictable."
+  },
+  {
+    "id": "Q79",
+    "word": "Hypocrite",
+    "hindi": "पाखंडी",
+    "answer": "Pretender",
+    "answer_hindi": "ढोंगी",
+    "trick": "Hippo+ Cracy = जो सिर्फ दिखावा या ढोंग करे।",
+    "sentence": "He is a hypocrite whodoesn't practice what hepreaches."
+  },
+  {
+    "id": "Q80",
+    "word": "Haggard",
+    "hindi": "थका-हारा",
+    "answer": "Drained",
+    "answer_hindi": "कमजोर",
+    "trick": "Hag+ Gard = बहुत ज़्यादा थका हुआ चेहरा।",
+    "sentence": "She looked haggard afterstaying up allnight."
+  },
+  {
+    "id": "Q81",
+    "word": "Heinous",
+    "hindi": "घिनौना",
+    "answer": "Wicked",
+    "answer_hindi": "दुष्टतापूर्ण",
+    "trick": "Hi+ Nous = नाक काटने जैसा जघन्य अपराध।",
+    "sentence": "Murder is a truly heinouscrime."
+  },
+  {
+    "id": "Q82",
+    "word": "Hearsay",
+    "hindi": "सुनी-सुनाईबात",
+    "answer": "Rumour",
+    "answer_hindi": "अफवाह",
+    "trick": "Hear + Say = जो सुना औरकहा गया हो (अफवाह)।",
+    "sentence": "You cannot rely on hearsay in a court oflaw."
+  },
+  {
+    "id": "Q83",
+    "word": "Homily",
+    "hindi": "सीख",
+    "answer": "Sermon",
+    "answer_hindi": "उपदेश",
+    "trick": "Home+ Ly = घर पर बड़ों से मिलने वाला उपदेश।",
+    "sentence": "The teacher gave us a longhomily on the value of hard work."
+  },
+  {
+    "id": "Q84",
+    "word": "Harangue",
+    "hindi": "उग्रभाषण",
+    "answer": "Tirade",
+    "answer_hindi": "निंदात्मक भाषण",
+    "trick": "Har + Ang = हरअंग को थका देने वाला लम्बा भाषण।",
+    "sentence": "He gave a long harangue againstthe new policy."
+  },
+  {
+    "id": "Q85",
+    "word": "Hustle",
+    "hindi": "जल्दबाज़ीकरना",
+    "answer": "Hurry",
+    "answer_hindi": "फुर्ती",
+    "trick": "Hustle-bustle of thecity. (Common association)",
+    "sentence": "We had to hustle to get to the stationontime."
+  },
+  {
+    "id": "Q86",
+    "word": "Halt",
+    "hindi": "रुकना",
+    "answer": "Stop",
+    "answer_hindi": "ठहरना",
+    "trick": "Haltsounds like Alt (Key) = जो काम को रोक दे।",
+    "sentence": "The bus came to a suddenhalt."
+  },
+  {
+    "id": "Q87",
+    "word": "Hilarious",
+    "hindi": "अत्यंतमज़ेदार",
+    "answer": "Funny",
+    "answer_hindi": "हास्यप्रद",
+    "trick": "Hilarity = बहुतहंसी-मज़ाक।",
+    "sentence": "The comedy show was absolutelyhilarious."
+  },
+  {
+    "id": "Q88",
+    "word": "Havoc",
+    "hindi": "तबाही",
+    "answer": "Chaos",
+    "answer_hindi": "अव्यवस्था",
+    "trick": "Hawa(हवा) की तरह सब कुछ बर्बाद कर देना।",
+    "sentence": "The storm caused havoc acrossthe city."
+  },
+  {
+    "id": "Q89",
+    "word": "Herculean",
+    "hindi": "अतिकठिन",
+    "answer": "Difficult",
+    "answer_hindi": "दुष्कर",
+    "trick": "Hercules = ताकतवरइंसान वाला बहुत मुश्किल काम।",
+    "sentence": "Cleaning the huge garden was aherculean task."
+  },
+  {
+    "id": "Q90",
+    "word": "Hoard",
+    "hindi": "जमाकरना",
+    "answer": "Collect",
+    "answer_hindi": "इकट्ठा करना",
+    "trick": "Board = दुकान केबोर्ड के पीछे सामान छुपाकर जमा करना।",
+    "sentence": "The squirrels hoard nuts forthe winter."
+  },
+  {
+    "id": "Q91",
+    "word": "Heresy",
+    "hindi": "पाखंड याअधर्म",
+    "answer": "Diverse",
+    "answer_hindi": "मतभेद (असामान्य विचार)",
+    "trick": "Her +Say = धर्म के विरुद्ध कुछ कहना।",
+    "sentence": "In the past, people were killed forheresy."
+  },
+  {
+    "id": "Q92",
+    "word": "Heterogeneous",
+    "hindi": "विषम",
+    "answer": "Diverse",
+    "answer_hindi": "विभिन्नप्रकार का",
+    "trick": "Hetero = different (अलग-अलग)।",
+    "sentence": "India is aheterogeneous country with manycultures."
+  },
+  {
+    "id": "Q93",
+    "word": "Holistic",
+    "hindi": "समग्र",
+    "answer": "Complete",
+    "answer_hindi": "पूर्ण",
+    "trick": "Whole+ istic = पूरी तरह से (सब मिलाकर)।",
+    "sentence": "The doctor took a holisticapproach to treating thedisease."
+  },
+  {
+    "id": "Q94",
+    "word": "Hallowed",
+    "hindi": "पवित्र",
+    "answer": "Sacred",
+    "answer_hindi": "पावन",
+    "trick": "Hallowsounds like Holy (पवित्र)।",
+    "sentence": "These are the hallowed halls of theuniversity."
+  },
+  {
+    "id": "Q95",
+    "word": "Hone",
+    "hindi": "निखारना",
+    "answer": "Improve",
+    "answer_hindi": "बेहतरबनाना",
+    "trick": "Hone your skills = अपनी काबिलियत निखारना।",
+    "sentence": "He spenthours each day trying to hone hisskills."
+  },
+  {
+    "id": "Q96",
+    "word": "Headstrong",
+    "hindi": "जिद्दी",
+    "answer": "Stubborn",
+    "answer_hindi": "हठी",
+    "trick": "Head+ Strong = जिसका सिर (दिमाग) बहुत सख्त और जिद्दी हो।",
+    "sentence": "She isheadstrong and refuses to listen toadvice."
+  },
+  {
+    "id": "Q97",
+    "word": "Hiatus",
+    "hindi": "अंतराल",
+    "answer": "Break",
+    "answer_hindi": "गैप",
+    "trick": "Hi+ Atus = काम के बीच में छोटा सा ब्रेक लेना।",
+    "sentence": "The band is going on ahiatus for a fewmonths."
+  },
+  {
+    "id": "Q98",
+    "word": "Homage",
+    "hindi": "श्रद्धांजलि",
+    "answer": "Tribute",
+    "answer_hindi": "सम्मान",
+    "trick": "Home+ Age = उम्रदराज लोगों को घर पर सम्मान देना।",
+    "sentence": "We paid homage to thegreat leader at thememorial."
+  },
+  {
+    "id": "Q99",
+    "word": "Hibernate",
+    "hindi": "सुप्तावस्था मेंरहना",
+    "answer": "Sleep",
+    "answer_hindi": "सोना",
+    "trick": "Bears hibernate in winter.(Animal association)",
+    "sentence": "Some animals hibernate during the cold wintermonths."
+  },
+  {
+    "id": "Q100",
+    "word": "Hostage",
+    "hindi": "बंधक",
+    "answer": "Prisoner",
+    "answer_hindi": "कैदी",
+    "trick": "Host+ Age = जिसे उम्र भर के लिए बंदी बनाया गया हो।",
+    "sentence": "The terrorists heldthree people ashostage."
+  }
+]

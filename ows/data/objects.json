@@ -1,0 +1,281 @@
+[
+  {
+    "id": 1,
+    "word": "Additive",
+    "english_meaning": "A substance added to something",
+    "hindi_meaning": "मिलाया गया पदार्थ",
+    "trick": "Add + itive"
+  },
+  {
+    "id": 2,
+    "word": "Analgesic",
+    "english_meaning": "A pain-relieving substance",
+    "hindi_meaning": "पीड़ानाशक / दर्द निवारक",
+    "trick": ""
+  },
+  {
+    "id": 3,
+    "word": "Antidote",
+    "english_meaning": "A chemical substance or medicine given to nullify, counteract, or cure poison",
+    "hindi_meaning": "विषहर/प्रतिविष",
+    "trick": "ANTI = Against + DOTE = Give — poison ke against diya gaya"
+  },
+  {
+    "id": 4,
+    "word": "Arsenal",
+    "english_meaning": "Military store of arms",
+    "hindi_meaning": "शस्त्रागार",
+    "trick": "ARSEN = Weapons (Arsenal football club = weapons factory location)"
+  },
+  {
+    "id": 5,
+    "word": "Barometer",
+    "english_meaning": "A scientific instrument used for measuring atmospheric air pressure",
+    "hindi_meaning": "वायुदाबमापी",
+    "trick": "BARO = Weight/Pressure + METER = Measure — pressure measure karna"
+  },
+  {
+    "id": 6,
+    "word": "Blot",
+    "english_meaning": "A stain or mark",
+    "hindi_meaning": "दाग / धब्बा",
+    "trick": ""
+  },
+  {
+    "id": 7,
+    "word": "Bonsai",
+    "english_meaning": "A dwarf tree grown in a pot",
+    "hindi_meaning": "गमले में उगाया छोटा पेड़",
+    "trick": "Japanese art of tiny trees"
+  },
+  {
+    "id": 8,
+    "word": "Boutique",
+    "english_meaning": "A small fashionable shop selling designer clothes or expensive cosmetics",
+    "hindi_meaning": "फैशन की दुकान",
+    "trick": "BOUTIQU = French for shop — choti si fancy dukaan"
+  },
+  {
+    "id": 9,
+    "word": "Caravan",
+    "english_meaning": "A house or shelter of a gipsy; a mobile wagon home",
+    "hindi_meaning": "कैरवैन/डेरा",
+    "trick": "CARA = Friends (caravan = saath chalte logon ka group) — saath chalte ghar"
+  },
+  {
+    "id": 10,
+    "word": "Carcass",
+    "english_meaning": "The dead body of a large animal",
+    "hindi_meaning": "मृतदेह (पशु का)",
+    "trick": "CARC = Corpse — car (kaar) crash mein jaanwar ka body"
+  },
+  {
+    "id": 11,
+    "word": "Cassocks",
+    "english_meaning": "Long loose-fitting ceremonial gowns worn traditionally by priests or choristers",
+    "hindi_meaning": "पादरी-चोगा",
+    "trick": "CASSOCK = Cassette box jaisi (rectangular) — padari ka long coat"
+  },
+  {
+    "id": 12,
+    "word": "Component",
+    "english_meaning": "A part or element of a larger system or object",
+    "hindi_meaning": "किसी बड़ी वस्तु या प्रणाली का एक भाग",
+    "trick": "Parts of a whole machine/system"
+  },
+  {
+    "id": 13,
+    "word": "Contract",
+    "english_meaning": "A formal legally binding signed business agreement between entities",
+    "hindi_meaning": "अनुबंध/संविदा",
+    "trick": "CON = Together + TRACT = Draw/Pull — dono ko ek saath kheenchna"
+  },
+  {
+    "id": 14,
+    "word": "Criterion",
+    "english_meaning": "A standard or scale used for judging or evaluation",
+    "hindi_meaning": "मापदंड/कसौटी",
+    "trick": "CRITE = Judge (critique = judging) — judging ka standard"
+  },
+  {
+    "id": 15,
+    "word": "Decree",
+    "english_meaning": "An authoritative command, directive, or legal order issued by a ruler or court",
+    "hindi_meaning": "हुक्मनामा/आधिकारिक आदेश",
+    "trick": "DE + CREE = Out + Believe — ruler ka hukm jo maanna hi padega"
+  },
+  {
+    "id": 16,
+    "word": "Dirge",
+    "english_meaning": "A mournful song or piece of music sung or played at a burial or funeral",
+    "hindi_meaning": "शोकगीत/मरण-गीत",
+    "trick": "DIRGE = Dir (dark/gloomy) + ge — funeral ka sad song"
+  },
+  {
+    "id": 17,
+    "word": "Effigy",
+    "english_meaning": "A rough temporary physical figure representing a hated person",
+    "hindi_meaning": "पुतला",
+    "trick": "EFFIGY = Efface + Image — image jo mitaate hain (jalate hain)"
+  },
+  {
+    "id": 18,
+    "word": "Emetic",
+    "english_meaning": "A substance or medicine that deliberately induces vomiting when consumed",
+    "hindi_meaning": "वमनकारी/उल्टी लाने वाली दवा",
+    "trick": "EMET = Vomit (Greek: emein) — ulti laane wali cheez"
+  },
+  {
+    "id": 19,
+    "word": "Facsimile",
+    "english_meaning": "An exact copy",
+    "hindi_meaning": "प्रतिलिपि",
+    "trick": ""
+  },
+  {
+    "id": 20,
+    "word": "Howdah",
+    "english_meaning": "A large sheltered seat placed securely on an elephant's back",
+    "hindi_meaning": "हौदा (हाथी की पीठ का आसन)",
+    "trick": "HOWDAH = Hauda (Hindi word itself!) — haathi ki peeht pe baithne ki jagah"
+  },
+  {
+    "id": 21,
+    "word": "Igloo",
+    "english_meaning": "A dome-shaped house or shelter built of snow blocks used by an Eskimo",
+    "hindi_meaning": "इग्लू/हिम-कुटीर",
+    "trick": "IGLOO = Iglu (Inuit word for house) — baraf ka ghar"
+  },
+  {
+    "id": 22,
+    "word": "Ingredient",
+    "english_meaning": "A part of a mixture",
+    "hindi_meaning": "मिश्रण का एक भाग",
+    "trick": "In (Inside) + Gre (To go) — goes into food"
+  },
+  {
+    "id": 23,
+    "word": "Laxative",
+    "english_meaning": "A compound or medicine given to loosen or soften the human bowels",
+    "hindi_meaning": "पेट साफ़ करने वाली दवा",
+    "trick": "LAX = Loose — lax (dhila) karna bowels ko"
+  },
+  {
+    "id": 24,
+    "word": "Mansion",
+    "english_meaning": "A very large, impressive, and stately residence",
+    "hindi_meaning": "भव्य भवन",
+    "trick": "MAN + SION = Man ka castle — bada hua ghar"
+  },
+  {
+    "id": 25,
+    "word": "Mint",
+    "english_meaning": "A government factory or authorized place where coins are minted",
+    "hindi_meaning": "टंकसाल",
+    "trick": "MINT = Fresh/New — fresh coins banti hain yahan (mint condition!)"
+  },
+  {
+    "id": 26,
+    "word": "Panacea",
+    "english_meaning": "A remedy or cure for all diseases or problems",
+    "hindi_meaning": "रामबाण",
+    "trick": "PAN = All + ACEA = Cure — sab bimariyon ka ilaaj"
+  },
+  {
+    "id": 27,
+    "word": "Placebo",
+    "english_meaning": "An inactive medicine given for psychological benefit",
+    "hindi_meaning": "छद्म औषधि",
+    "trick": ""
+  },
+  {
+    "id": 28,
+    "word": "Regalia",
+    "english_meaning": "Royal, highly formal ceremonial emblems or decorations used at coronations",
+    "hindi_meaning": "राज-चिह्न/शाही पोशाक",
+    "trick": "REGAL = Royal — raja ki saari shahi cheezein"
+  },
+  {
+    "id": 29,
+    "word": "Sedative",
+    "english_meaning": "A medicine that calms or induces sleep",
+    "hindi_meaning": "शांतिदायक औषधि",
+    "trick": ""
+  },
+  {
+    "id": 30,
+    "word": "Sheath",
+    "english_meaning": "A close-fitting protective cover or scabbard designed for a sword or knife",
+    "hindi_meaning": "म्यान",
+    "trick": "SHEATH = Sheet (chaadar) — talwar ke liye sheet jaisi cover"
+  },
+  {
+    "id": 31,
+    "word": "Slough",
+    "english_meaning": "The dead skin cast off or shed naturally by a snake during its growth cycles",
+    "hindi_meaning": "केंचुल/उतरी हुई त्वचा",
+    "trick": "SLOUGH = Sluff off — saanp ki utri hui chaal"
+  },
+  {
+    "id": 32,
+    "word": "Topiary",
+    "english_meaning": "The art of cutting trees and bushes into decorative shapes",
+    "hindi_meaning": "पेड़ों और झाड़ियों को सजावटी आकार देने की कला",
+    "trick": "Trimming plants into animal shapes"
+  },
+  {
+    "id": 33,
+    "word": "Wreath",
+    "english_meaning": "An ornamental or decorative circular ring made of flowers, leaves, or stems",
+    "hindi_meaning": "पुष्प-वलय/माला",
+    "trick": "WREATH = Wrapped ring — phoolon se wrap ki gayi ring/mala"
+  },
+  {
+    "id": 34,
+    "word": "Altimeter",
+    "english_meaning": "An instrument that measures altitude",
+    "hindi_meaning": "ऊँचाई नापने का यंत्र"
+  },
+  {
+    "id": 35,
+    "word": "Ammeter",
+    "english_meaning": "An instrument for measuring electric current",
+    "hindi_meaning": "विद्युत धारा मापने का यंत्र"
+  },
+  {
+    "id": 36,
+    "word": "Antitoxin",
+    "english_meaning": "A substance in blood that neutralises toxins",
+    "hindi_meaning": "विषनाशक पदार्थ"
+  },
+  {
+    "id": 37,
+    "word": "Catalyst",
+    "english_meaning": "A substance that speeds up a chemical reaction without being consumed",
+    "hindi_meaning": "उत्प्रेरक"
+  },
+  {
+    "id": 38,
+    "word": "Chronometer",
+    "english_meaning": "An instrument for measuring time with extreme accuracy",
+    "hindi_meaning": "क्रोनोमीटर"
+  },
+  {
+    "id": 39,
+    "word": "Hive",
+    "english_meaning": "A container for housing honeybees",
+    "hindi_meaning": "मधुमक्खी का छत्ता"
+  },
+  {
+    "id": 40,
+    "word": "Richter Scale",
+    "english_meaning": "A scale used for measuring the strength of an earthquake",
+    "hindi_meaning": "रिक्टर पैमाना"
+  },
+  {
+    "id": 41,
+    "word": "Thermometer",
+    "english_meaning": "An instrument for measuring and indicating temperature",
+    "hindi_meaning": "तापमापी"
+  }
+]

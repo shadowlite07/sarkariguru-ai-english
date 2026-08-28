@@ -1,0 +1,187 @@
+[
+  {
+    "id": 1,
+    "word": "Bale",
+    "english_meaning": "A large tied bundle",
+    "hindi_meaning": "बँधा हुआ बड़ा गट्ठर",
+    "trick": "A bale of hay"
+  },
+  {
+    "id": 2,
+    "word": "Bevy",
+    "english_meaning": "A dynamic or crowded group of objects, girls, or specific birds",
+    "hindi_meaning": "समूह/झुंड",
+    "trick": "BEVY = Beverly Hills — Beverly Hills mein bevy of celebrities"
+  },
+  {
+    "id": 3,
+    "word": "Bouquet",
+    "english_meaning": "A bunch of flowers",
+    "hindi_meaning": "फूलों का गुलदस्ता",
+    "trick": "Gift of flowers"
+  },
+  {
+    "id": 4,
+    "word": "Brood",
+    "english_meaning": "A group of young birds",
+    "hindi_meaning": "पक्षियों के बच्चों का समूह",
+    "trick": "A mother hen's brood"
+  },
+  {
+    "id": 5,
+    "word": "Choir",
+    "english_meaning": "An organized group or structured assembly of singers performing together",
+    "hindi_meaning": "गायन-मंडली",
+    "trick": "CHOIR = Cho + IR — cho (chao) jaisa ek saath gaana wali mandali"
+  },
+  {
+    "id": 6,
+    "word": "Clump",
+    "english_meaning": "A localized cluster, small dense grove, or physical grouping of trees",
+    "hindi_meaning": "झुरमुट/पेड़ों का झुंड",
+    "trick": "CLUMP = Clumped together — ek jagah ikkathe khade ped"
+  },
+  {
+    "id": 7,
+    "word": "Congregation",
+    "english_meaning": "A formal congregation or religious assembly of worshippers inside a sacred venue",
+    "hindi_meaning": "धार्मिक सभा",
+    "trick": "CONGREG = Gather (aggregate = milana) — sab milke ek jagah"
+  },
+  {
+    "id": 8,
+    "word": "Convocation",
+    "english_meaning": "A formal gathering",
+    "hindi_meaning": "औपचारिक सभा",
+    "trick": "Con (Together) + Vocation (Calling) — Graduation ceremony"
+  },
+  {
+    "id": 9,
+    "word": "Drove",
+    "english_meaning": "A group of cattle or large herd",
+    "hindi_meaning": "पशुओं का झुंड",
+    "trick": "DROVE = Drive karke laya gaya — janwaron ko drive karke laana"
+  },
+  {
+    "id": 10,
+    "word": "Horde",
+    "english_meaning": "A large crowd or group",
+    "hindi_meaning": "झुंड",
+    "trick": ""
+  },
+  {
+    "id": 11,
+    "word": "Pride",
+    "english_meaning": "A group of lions",
+    "hindi_meaning": "सिंह-झुंड",
+    "trick": "PRIDE of lions — sheraon ko apne group pe PRIDE hota hai"
+  },
+  {
+    "id": 12,
+    "word": "Battery",
+    "english_meaning": "A group of guns or missile launchers operated together",
+    "hindi_meaning": "तोपों का समूह"
+  },
+  {
+    "id": 13,
+    "word": "Board",
+    "english_meaning": "A group of people managing or directing a company",
+    "hindi_meaning": "मंडल"
+  },
+  {
+    "id": 14,
+    "word": "Cavalry",
+    "english_meaning": "A group of soldiers who fight on horseback",
+    "hindi_meaning": "घुड़सवार सेना"
+  },
+  {
+    "id": 15,
+    "word": "Colony",
+    "english_meaning": "A group of animals or insects of the same kind living together",
+    "hindi_meaning": "बस्ती, उपनिवेश"
+  },
+  {
+    "id": 16,
+    "word": "Constellation",
+    "english_meaning": "A group of stars that forms a shape in the sky",
+    "hindi_meaning": "नक्षत्र"
+  },
+  {
+    "id": 17,
+    "word": "Convoy",
+    "english_meaning": "A group of vehicles travelling together under escort",
+    "hindi_meaning": "रक्षक दल"
+  },
+  {
+    "id": 18,
+    "word": "Ensemble",
+    "english_meaning": "A group of dancers, actors, or performers",
+    "hindi_meaning": "कलाकार मंडली"
+  },
+  {
+    "id": 19,
+    "word": "Entourage",
+    "english_meaning": "A group of people who travel with an important person",
+    "hindi_meaning": "अनुचर वर्ग"
+  },
+  {
+    "id": 20,
+    "word": "Fleet",
+    "english_meaning": "A group of ships sailing together",
+    "hindi_meaning": "बेड़ा"
+  },
+  {
+    "id": 21,
+    "word": "Flock",
+    "english_meaning": "A group of birds of one kind",
+    "hindi_meaning": "झुंड"
+  },
+  {
+    "id": 22,
+    "word": "Herd",
+    "english_meaning": "A group of cattle or sheep",
+    "hindi_meaning": "झुंड"
+  },
+  {
+    "id": 23,
+    "word": "Inflorescence",
+    "english_meaning": "A cluster of flowers on a branch",
+    "hindi_meaning": "पुष्पगुच्छ"
+  },
+  {
+    "id": 24,
+    "word": "Jury",
+    "english_meaning": "A group of citizens who decide a case in court",
+    "hindi_meaning": "निर्णायक समिति"
+  },
+  {
+    "id": 25,
+    "word": "Pack",
+    "english_meaning": "A group of wolves or a set of cards",
+    "hindi_meaning": "झुंड; गड्डी"
+  },
+  {
+    "id": 26,
+    "word": "School",
+    "english_meaning": "A group of fish",
+    "hindi_meaning": "मछलियों का झुंड"
+  },
+  {
+    "id": 27,
+    "word": "Trilogy",
+    "english_meaning": "A group of three related novels, plays, or films",
+    "hindi_meaning": "त्रयी"
+  },
+  {
+    "id": 28,
+    "word": "Triumvirate",
+    "english_meaning": "A group of three powerful or notable people or things",
+    "hindi_meaning": "तीन व्यक्तियों का शासन"
+  },
+  {
+    "id": 29,
+    "word": "Troupe",
+    "english_meaning": "A group of dancers, actors, or other entertainers",
+    "hindi_meaning": "मंडली"
+  }
+]

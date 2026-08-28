@@ -1,0 +1,38 @@
+[
+  {
+    "id": "Q1",
+    "word": "Oust",
+    "hindi": "निकालदेना",
+    "answer": "Expel",
+    "answer_hindi": "बाहर करना",
+    "trick": "Out करदेना",
+    "sentence": "The chairman was ousted from hispost."
+  },
+  {
+    "id": "Q2",
+    "word": "Obsession",
+    "hindi": "जुनून",
+    "answer": "Fetish",
+    "answer_hindi": "सनक",
+    "trick": "दिमागपर सवार पागलपन",
+    "sentence": "Her obsession with cats is quitestrange."
+  },
+  {
+    "id": "Q3",
+    "word": "Offensive",
+    "hindi": "अपमानजनक",
+    "answer": "Disgusting",
+    "answer_hindi": "घृणित",
+    "trick": "Offendकरने वाली गंदी बात",
+    "sentence": "The smell from the sewer wasoffensive."
+  },
+  {
+    "id": "Q4",
+    "word": "Ostensible",
+    "hindi": "दिखावटी",
+    "answer": "Apparent",
+    "answer_hindi": "प्रत्यक्ष",
+    "trick": "जोबाहर से Shown (दिखे)",
+    "sentence": "The ostensible reason for his visit wasbusiness."
+  }
+]

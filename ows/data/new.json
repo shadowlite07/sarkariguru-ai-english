@@ -1,0 +1,7256 @@
+[
+  {
+    "id": 1,
+    "word": "Abate (V.)",
+    "english_meaning": "To become less intense or widespread",
+    "hindi_meaning": "कम होना, घटना"
+  },
+  {
+    "id": 3,
+    "word": "Abbot (N.)",
+    "english_meaning": "The head of a monastery",
+    "hindi_meaning": "मठ का प्रमुख"
+  },
+  {
+    "id": 5,
+    "word": "Abdicate (V.)",
+    "english_meaning": "To give up one's authority or throne",
+    "hindi_meaning": "अपना पद (या दावा) छोड़ देना"
+  },
+  {
+    "id": 7,
+    "word": "Aberration (N.)",
+    "english_meaning": "Deviation from the right course",
+    "hindi_meaning": "असामान्यता, भटकाव"
+  },
+  {
+    "id": 9,
+    "word": "Ablution (N.)",
+    "english_meaning": "The act of washing oneself, especially as a religious rite",
+    "hindi_meaning": "धार्मिक कार्य के लिए शुद्धि- स्नान"
+  },
+  {
+    "id": 10,
+    "word": "Abnegate (V.)",
+    "english_meaning": "To renounce or give up a right or belief",
+    "hindi_meaning": "त्याग करना"
+  },
+  {
+    "id": 11,
+    "word": "Abolish (V.)",
+    "english_meaning": "To formally put an end to a system, practice, or institution",
+    "hindi_meaning": "समाप्त करना"
+  },
+  {
+    "id": 12,
+    "word": "Aboriginal (Adj.)",
+    "english_meaning": "Relating to the original inhabitants of a place",
+    "hindi_meaning": "मूल निवासियों से संबंधित"
+  },
+  {
+    "id": 13,
+    "word": "Aborigine (N.)",
+    "english_meaning": "The original inhabitant or native of a country",
+    "hindi_meaning": "मूल निवासी"
+  },
+  {
+    "id": 15,
+    "word": "Abridgement (N.)",
+    "english_meaning": "A shortened version of a larger work",
+    "hindi_meaning": "संक्षिप्त संस्करण"
+  },
+  {
+    "id": 16,
+    "word": "Abrogate (V.)",
+    "english_meaning": "To cancel or do away with a law or agreement",
+    "hindi_meaning": "निरस्त या रद्द कर देना"
+  },
+  {
+    "id": 18,
+    "word": "Absolution (N.)",
+    "english_meaning": "The formal forgiveness of a person's sins",
+    "hindi_meaning": "पापमुक्त, क्षमादान"
+  },
+  {
+    "id": 19,
+    "word": "Absurd (Adj.)",
+    "english_meaning": "Wildly unreasonable, illogical or ridiculous",
+    "hindi_meaning": "बेतुका"
+  },
+  {
+    "id": 20,
+    "word": "Abyss (N.)",
+    "english_meaning": "A deep and seemingly bottomless pit or hole",
+    "hindi_meaning": "बहुत गहरी खाई"
+  },
+  {
+    "id": 21,
+    "word": "Accelerate (V.)",
+    "english_meaning": "To increase the speed",
+    "hindi_meaning": "गति बढ़ाना"
+  },
+  {
+    "id": 22,
+    "word": "Accident (N.)",
+    "english_meaning": "An unexpected event that causes injury or death",
+    "hindi_meaning": "दुर्घटना"
+  },
+  {
+    "id": 23,
+    "word": "Accolade (N.)",
+    "english_meaning": "An award, honour, or laudatory notice granted as special recognition",
+    "hindi_meaning": "पुरस्कार, सम्मान"
+  },
+  {
+    "id": 25,
+    "word": "Accomplishment (N.)",
+    "english_meaning": "The successful completion of a task or goal",
+    "hindi_meaning": "उपलब्धि, सिद्धि"
+  },
+  {
+    "id": 26,
+    "word": "Accord (V.)",
+    "english_meaning": "To be harmonious or consistent with",
+    "hindi_meaning": "सहमत होना"
+  },
+  {
+    "id": 35,
+    "word": "Actionable (Adj.)",
+    "english_meaning": "Giving cause for legal proceedings",
+    "hindi_meaning": "कानूनी कार्यवाही करने योग्य"
+  },
+  {
+    "id": 36,
+    "word": "Acumen (N.)",
+    "english_meaning": "The ability to make good judgements and take quick decisions",
+    "hindi_meaning": "कुशाग्र बुद्धि"
+  },
+  {
+    "id": 39,
+    "word": "Adhere (V.)",
+    "english_meaning": "To believe in and follow a rule, belief, or plan",
+    "hindi_meaning": "पालन करना"
+  },
+  {
+    "id": 41,
+    "word": "Adonis (N.)",
+    "english_meaning": "An extremely handsome young man",
+    "hindi_meaning": "खूबसूरत नौजवान"
+  },
+  {
+    "id": 42,
+    "word": "Adorable (Adj.)",
+    "english_meaning": "Extremely attractive and lovable",
+    "hindi_meaning": "बेहद प्यारा"
+  },
+  {
+    "id": 43,
+    "word": "Adulterate (V.)",
+    "english_meaning": "To make impure by adding inferior substances",
+    "hindi_meaning": "मिलावट करना"
+  },
+  {
+    "id": 44,
+    "word": "Adventurous (Adj.)",
+    "english_meaning": "Willing to take risks and try new ideas",
+    "hindi_meaning": "साहसी"
+  },
+  {
+    "id": 46,
+    "word": "Aerial (Adj.)",
+    "english_meaning": "Existing or living in the air",
+    "hindi_meaning": "हवाई"
+  },
+  {
+    "id": 49,
+    "word": "Aesthetic (Adj.)",
+    "english_meaning": "Concerned with beauty or the appreciation of beauty",
+    "hindi_meaning": "सौदर्य संबंधी"
+  },
+  {
+    "id": 52,
+    "word": "Agenda (N.)",
+    "english_meaning": "A list of items to be discussed at a meeting",
+    "hindi_meaning": "कार्यसूची"
+  },
+  {
+    "id": 54,
+    "word": "Aggressive (Adj.)",
+    "english_meaning": "Hostile and ready to attack or quarrel",
+    "hindi_meaning": "आक्रामक"
+  },
+  {
+    "id": 56,
+    "word": "Agony (N.)",
+    "english_meaning": "Extreme mental or physical suffering",
+    "hindi_meaning": "अत्यधिक पीड़ा"
+  },
+  {
+    "id": 59,
+    "word": "Alchemy (N.)",
+    "english_meaning": "A medieval practice aimed at transforming base metals into gold",
+    "hindi_meaning": "धातु-परिवर्तन कला"
+  },
+  {
+    "id": 62,
+    "word": "Alien (N.)",
+    "english_meaning": "A person from a foreign country; a fictional being from another world",
+    "hindi_meaning": "विदेशी, परग्रही"
+  },
+  {
+    "id": 66,
+    "word": "Alloy (N.)",
+    "english_meaning": "A combination of two or more metals mixed together",
+    "hindi_meaning": "मिश्रधातु"
+  },
+  {
+    "id": 67,
+    "word": "Alluvium (N.)",
+    "english_meaning": "The soil deposited by flowing water",
+    "hindi_meaning": "जलोढ़ मिट्टी"
+  },
+  {
+    "id": 68,
+    "word": "Alma Mater (N.)",
+    "english_meaning": "The school or college in which one has been educated",
+    "hindi_meaning": "शिक्षा संस्था"
+  },
+  {
+    "id": 69,
+    "word": "Almanac (N.)",
+    "english_meaning": "An annual calendar containing astronomical data and important dates",
+    "hindi_meaning": "पंचांग"
+  },
+  {
+    "id": 70,
+    "word": "Alpinism (N.)",
+    "english_meaning": "The sport of climbing high mountains",
+    "hindi_meaning": "पर्वतारोहण"
+  },
+  {
+    "id": 71,
+    "word": "Altar (N.)",
+    "english_meaning": "A table or flat surface where offerings are made to a deity",
+    "hindi_meaning": "वेदी"
+  },
+  {
+    "id": 73,
+    "word": "Altitude (N.)",
+    "english_meaning": "The height of an object or point above sea level",
+    "hindi_meaning": "ऊँचाई"
+  },
+  {
+    "id": 75,
+    "word": "Alumni (N.)",
+    "english_meaning": "Former students of a school, college or university",
+    "hindi_meaning": "भूतपूर्व छात्र"
+  },
+  {
+    "id": 78,
+    "word": "Ambassador (N.)",
+    "english_meaning": "A diplomatic representative of one's country in another country",
+    "hindi_meaning": "राजदूत"
+  },
+  {
+    "id": 80,
+    "word": "Ambience (N.)",
+    "english_meaning": "The character and atmosphere of a place",
+    "hindi_meaning": "वातावरण, माहौल"
+  },
+  {
+    "id": 83,
+    "word": "Ambivalent (Adj.)",
+    "english_meaning": "Having mixed or conflicting feelings about something",
+    "hindi_meaning": "दुविधाग्रस्त"
+  },
+  {
+    "id": 85,
+    "word": "Amble (V.)",
+    "english_meaning": "To walk slowly and in a relaxed way",
+    "hindi_meaning": "धीरे-धीरे टहलना"
+  },
+  {
+    "id": 86,
+    "word": "Ameliorate (V.)",
+    "english_meaning": "To make (something bad or unsatisfactory) better",
+    "hindi_meaning": "बेहतर बनाना"
+  },
+  {
+    "id": 87,
+    "word": "Amenable (Adj.)",
+    "english_meaning": "Readily willing to be guided or controlled",
+    "hindi_meaning": "बात मानने वाला"
+  },
+  {
+    "id": 88,
+    "word": "Amenity (N.)",
+    "english_meaning": "A facility or feature that provides comfort or convenience",
+    "hindi_meaning": "सुख-सुविधा"
+  },
+  {
+    "id": 89,
+    "word": "Amicable (Adj.)",
+    "english_meaning": "Characterized by friendliness and absence of discord",
+    "hindi_meaning": "मैत्रीपूर्ण"
+  },
+  {
+    "id": 90,
+    "word": "Amicably (Adv.)",
+    "english_meaning": "In a friendly and peaceable manner",
+    "hindi_meaning": "मैत्रीपूर्ण तरीके से"
+  },
+  {
+    "id": 94,
+    "word": "Amoral (Adj.)",
+    "english_meaning": "Not following any moral rules and not caring about right or wrong",
+    "hindi_meaning": "नीतिहीन"
+  },
+  {
+    "id": 97,
+    "word": "Anaesthetist (N.)",
+    "english_meaning": "A medical specialist who administers drugs for relieving pain during surgery",
+    "hindi_meaning": "बेहोशी का डॉक्टर"
+  },
+  {
+    "id": 99,
+    "word": "Analepsis (N.)",
+    "english_meaning": "A narration of past events inserted into the current storyline",
+    "hindi_meaning": "फ्लैशबैक"
+  },
+  {
+    "id": 101,
+    "word": "Analogy (N.)",
+    "english_meaning": "A comparison showing similarity between two different things",
+    "hindi_meaning": "समानता"
+  },
+  {
+    "id": 102,
+    "word": "Analysis (N.)",
+    "english_meaning": "A detailed examination of something complex",
+    "hindi_meaning": "विश्लेषण"
+  },
+  {
+    "id": 107,
+    "word": "Ancient (Adj.)",
+    "english_meaning": "Belonging to the very distant past",
+    "hindi_meaning": "प्राचीन"
+  },
+  {
+    "id": 108,
+    "word": "Andromania (N.)",
+    "english_meaning": "An excessive or obsessive attraction towards men",
+    "hindi_meaning": "पुरुषों के प्रति पागलपन"
+  },
+  {
+    "id": 110,
+    "word": "Anhedonia (N.)",
+    "english_meaning": "The inability to feel pleasure in normally pleasurable activities",
+    "hindi_meaning": "आनंदहीनता"
+  },
+  {
+    "id": 111,
+    "word": "Anile (Adj.)",
+    "english_meaning": "Resembling a weak old woman",
+    "hindi_meaning": "बुढ़िया जैसा"
+  },
+  {
+    "id": 112,
+    "word": "Animosity (N.)",
+    "english_meaning": "A strong dislike or hostility",
+    "hindi_meaning": "शत्रुता"
+  },
+  {
+    "id": 113,
+    "word": "Annihilate (V.)",
+    "english_meaning": "To destroy completely",
+    "hindi_meaning": "पूरी तरह से नष्ट करना"
+  },
+  {
+    "id": 114,
+    "word": "Anniversary (N.)",
+    "english_meaning": "The date on which an event happened in some previous year",
+    "hindi_meaning": "सालगिरह"
+  },
+  {
+    "id": 116,
+    "word": "Annuity (N.)",
+    "english_meaning": "A fixed sum paid annually",
+    "hindi_meaning": "वार्षिक भत्ता"
+  },
+  {
+    "id": 117,
+    "word": "Anomaly (N.)",
+    "english_meaning": "A deviation from what is normal or expected",
+    "hindi_meaning": "असामान्यता"
+  },
+  {
+    "id": 126,
+    "word": "Anticipate (V.)",
+    "english_meaning": "To expect or look forward to",
+    "hindi_meaning": "पूर्वानुमान करना"
+  },
+  {
+    "id": 130,
+    "word": "Antithesis (N.)",
+    "english_meaning": "The exact opposite",
+    "hindi_meaning": "विलोम, विपरीत"
+  },
+  {
+    "id": 133,
+    "word": "Apartheid (N.)",
+    "english_meaning": "A policy of racial segregation and discrimination",
+    "hindi_meaning": "रंगभेद"
+  },
+  {
+    "id": 134,
+    "word": "Apartment (N.)",
+    "english_meaning": "A set of rooms forming one residence in a building",
+    "hindi_meaning": "फ्लैट"
+  },
+  {
+    "id": 135,
+    "word": "Apathetic (Adj.)",
+    "english_meaning": "Showing or feeling no interest, enthusiasm, or concern",
+    "hindi_meaning": "उदासीन"
+  },
+  {
+    "id": 136,
+    "word": "Apathy (N.)",
+    "english_meaning": "A lack of interest, enthusiasm, or concern",
+    "hindi_meaning": "उदासीनता"
+  },
+  {
+    "id": 139,
+    "word": "Apologise (V.)",
+    "english_meaning": "To express regret for something that one has done wrong",
+    "hindi_meaning": "माफी मांगना"
+  },
+  {
+    "id": 140,
+    "word": "Apostasy (N.)",
+    "english_meaning": "The act of abandoning one's religious or political beliefs",
+    "hindi_meaning": "स्वधर्मत्याग"
+  },
+  {
+    "id": 143,
+    "word": "Appalling (Adj.)",
+    "english_meaning": "Causing shock or dismay",
+    "hindi_meaning": "भयावह"
+  },
+  {
+    "id": 144,
+    "word": "Appertain (V.)",
+    "english_meaning": "To belong to or be connected with something",
+    "hindi_meaning": "संबंध रखना"
+  },
+  {
+    "id": 146,
+    "word": "Appraisal (N.)",
+    "english_meaning": "An estimation of a thing's worth",
+    "hindi_meaning": "मूल्यांकन"
+  },
+  {
+    "id": 147,
+    "word": "Appreciate (V.)",
+    "english_meaning": "To rise in value",
+    "hindi_meaning": "मूल्य बढ़ना"
+  },
+  {
+    "id": 151,
+    "word": "Aquatic (Adj.)",
+    "english_meaning": "Living or growing in or near water",
+    "hindi_meaning": "जलीय"
+  },
+  {
+    "id": 152,
+    "word": "Arable (Adj.)",
+    "english_meaning": "Suitable for growing crops",
+    "hindi_meaning": "कृषि योग्य"
+  },
+  {
+    "id": 154,
+    "word": "Arbitrary (Adj.)",
+    "english_meaning": "Based on chance rather than on reason or a plan",
+    "hindi_meaning": "मनमाना"
+  },
+  {
+    "id": 155,
+    "word": "Arbitrator (N.)",
+    "english_meaning": "A person appointed by two parties to settle a dispute",
+    "hindi_meaning": "मध्यस्थ"
+  },
+  {
+    "id": 158,
+    "word": "Archaic (Adj.)",
+    "english_meaning": "Very old and no longer in use",
+    "hindi_meaning": "पुराना"
+  },
+  {
+    "id": 159,
+    "word": "Archipelago (N.)",
+    "english_meaning": "A large body of water with many islands",
+    "hindi_meaning": "द्वीपसमूह"
+  },
+  {
+    "id": 160,
+    "word": "Archive (N.)",
+    "english_meaning": "The place where public, government or historical records are kept",
+    "hindi_meaning": "अभिलेखागार"
+  },
+  {
+    "id": 161,
+    "word": "Ardour (N.)",
+    "english_meaning": "A feeling of intense passion or enthusiasm",
+    "hindi_meaning": "उत्साह"
+  },
+  {
+    "id": 162,
+    "word": "Arena (N.)",
+    "english_meaning": "A place or scene of activity, debate, or conflict",
+    "hindi_meaning": "अखाड़ा"
+  },
+  {
+    "id": 163,
+    "word": "Argot (N.)",
+    "english_meaning": "A secret or disguised language used by a particular group",
+    "hindi_meaning": "विशेष भाषा"
+  },
+  {
+    "id": 169,
+    "word": "Articulate (Adj.)",
+    "english_meaning": "Able to express ideas clearly and fluently",
+    "hindi_meaning": "स्पष्ट बोलने वाला"
+  },
+  {
+    "id": 171,
+    "word": "Artifact (N.)",
+    "english_meaning": "An object made by humans, usually of historical or cultural significance",
+    "hindi_meaning": "कलाकृति"
+  },
+  {
+    "id": 174,
+    "word": "Ascribe (V.)",
+    "english_meaning": "To attribute a cause or characteristic to something",
+    "hindi_meaning": "श्रेय देना"
+  },
+  {
+    "id": 175,
+    "word": "Askance (Adv.)",
+    "english_meaning": "With suspicion, doubt, or disapproval",
+    "hindi_meaning": "संदेह से"
+  },
+  {
+    "id": 178,
+    "word": "Assent (V.)",
+    "english_meaning": "To agree to a request, an idea, or a suggestion",
+    "hindi_meaning": "सहमति"
+  },
+  {
+    "id": 179,
+    "word": "Assertive (Adj.)",
+    "english_meaning": "Politely firm and confident",
+    "hindi_meaning": "निश्चयात्मक"
+  },
+  {
+    "id": 180,
+    "word": "Astonished (Adj.)",
+    "english_meaning": "Greatly surprised or amazed",
+    "hindi_meaning": "आश्चर्यचकित"
+  },
+  {
+    "id": 183,
+    "word": "Astronaut (N.)",
+    "english_meaning": "A person trained to travel in a spacecraft",
+    "hindi_meaning": "अंतरिक्ष यात्री"
+  },
+  {
+    "id": 188,
+    "word": "Atonement (N.)",
+    "english_meaning": "An action of making amends for a wrong or injury",
+    "hindi_meaning": "प्रायश्चित"
+  },
+  {
+    "id": 189,
+    "word": "Attic (N.)",
+    "english_meaning": "A space or room just below the roof of a building",
+    "hindi_meaning": "अटारी"
+  },
+  {
+    "id": 190,
+    "word": "Audible (Adj.)",
+    "english_meaning": "That can be heard clearly",
+    "hindi_meaning": "सुनाई देने योग्य"
+  },
+  {
+    "id": 193,
+    "word": "Auditorium (N.)",
+    "english_meaning": "A large hall used for public gatherings, concerts, or performances",
+    "hindi_meaning": "सभागार"
+  },
+  {
+    "id": 194,
+    "word": "Austere (Adj.)",
+    "english_meaning": "Strict and plain in manner or lifestyle",
+    "hindi_meaning": "कठोर, सादा"
+  },
+  {
+    "id": 195,
+    "word": "Authentic (Adj.)",
+    "english_meaning": "Something that is genuine; made in the traditional way",
+    "hindi_meaning": "प्रामाणिक"
+  },
+  {
+    "id": 200,
+    "word": "Autograph (N.)",
+    "english_meaning": "The signature of a famous person",
+    "hindi_meaning": "हस्ताक्षर"
+  },
+  {
+    "id": 201,
+    "word": "Autonomy (N.)",
+    "english_meaning": "The right of self-governance",
+    "hindi_meaning": "स्वराज्य"
+  },
+  {
+    "id": 207,
+    "word": "Aviation (N.)",
+    "english_meaning": "The operation and flying of aircraft",
+    "hindi_meaning": "विमानन"
+  },
+  {
+    "id": 209,
+    "word": "Avidity (N.)",
+    "english_meaning": "Keen interest or enthusiasm",
+    "hindi_meaning": "उत्सुकता"
+  },
+  {
+    "id": 210,
+    "word": "Axiom (N.)",
+    "english_meaning": "A statement accepted as true without proof",
+    "hindi_meaning": "स्वयंसिद्ध"
+  },
+  {
+    "id": 212,
+    "word": "Backtrack (V.)",
+    "english_meaning": "To retrace one's steps",
+    "hindi_meaning": "पीछे हटना"
+  },
+  {
+    "id": 214,
+    "word": "Bald (Adj.)",
+    "english_meaning": "Having no hair on the scalp",
+    "hindi_meaning": "गंजा"
+  },
+  {
+    "id": 220,
+    "word": "Banter (N.)",
+    "english_meaning": "A playful and friendly exchange of teasing remarks",
+    "hindi_meaning": "मजाक"
+  },
+  {
+    "id": 225,
+    "word": "Barrel (N.)",
+    "english_meaning": "A wooden drum in which beer or oil is stored",
+    "hindi_meaning": "पीपा"
+  },
+  {
+    "id": 226,
+    "word": "Bask (V.)",
+    "english_meaning": "To revel in and make the most of something pleasing",
+    "hindi_meaning": "आनंद लेना"
+  },
+  {
+    "id": 228,
+    "word": "Bayonet (N.)",
+    "english_meaning": "A short sword fixed onto the end of a gun",
+    "hindi_meaning": "संगीन"
+  },
+  {
+    "id": 229,
+    "word": "Behemoth (N.)",
+    "english_meaning": "Something of monstrous size or power",
+    "hindi_meaning": "विशालकाय"
+  },
+  {
+    "id": 234,
+    "word": "Bereft (Adj.)",
+    "english_meaning": "Deprived of or lacking something",
+    "hindi_meaning": "वंचित"
+  },
+  {
+    "id": 236,
+    "word": "Beverage (N.)",
+    "english_meaning": "A drink, especially one other than water",
+    "hindi_meaning": "पेय पदार्थ"
+  },
+  {
+    "id": 239,
+    "word": "Bibliomania (N.)",
+    "english_meaning": "An obsessive desire to acquire and possess books",
+    "hindi_meaning": "पुस्तको का पागलपन"
+  },
+  {
+    "id": 241,
+    "word": "Bicentennial (N.)",
+    "english_meaning": "A 200th anniversary of an event",
+    "hindi_meaning": "द्विशताब्दी"
+  },
+  {
+    "id": 242,
+    "word": "Biennial (Adj.)",
+    "english_meaning": "Happening every two years",
+    "hindi_meaning": "द्विवार्षिक"
+  },
+  {
+    "id": 243,
+    "word": "Bigot (N.)",
+    "english_meaning": "A person intolerant of different opinions, especially in religion",
+    "hindi_meaning": "कट्टर"
+  },
+  {
+    "id": 245,
+    "word": "Bimonthly (Adj.)",
+    "english_meaning": "Happening every two months or twice a month",
+    "hindi_meaning": "द्विमासिक"
+  },
+  {
+    "id": 249,
+    "word": "Bizarre (Adj.)",
+    "english_meaning": "Very strange or unusual",
+    "hindi_meaning": "विचित्र"
+  },
+  {
+    "id": 250,
+    "word": "Blacklist (N.)",
+    "english_meaning": "A list of people viewed with suspicion or disapproval",
+    "hindi_meaning": "काली सूची"
+  },
+  {
+    "id": 251,
+    "word": "Black hole (N.)",
+    "english_meaning": "A region of space with gravity so strong that nothing, not even light, can escape",
+    "hindi_meaning": "कृष्ण विवर"
+  },
+  {
+    "id": 257,
+    "word": "Boer (N.)",
+    "english_meaning": "A person of South African Dutch descent",
+    "hindi_meaning": "बोअर"
+  },
+  {
+    "id": 259,
+    "word": "Bombard (V.)",
+    "english_meaning": "To attack with a continuous flow of questions or criticism",
+    "hindi_meaning": "बमबारी करना"
+  },
+  {
+    "id": 261,
+    "word": "Bonfire (N.)",
+    "english_meaning": "A large open-air fire for celebration",
+    "hindi_meaning": "होली, अलाव"
+  },
+  {
+    "id": 265,
+    "word": "Boomerang (N.)",
+    "english_meaning": "A curved throwing weapon that returns to the thrower",
+    "hindi_meaning": "बूमरैंग"
+  },
+  {
+    "id": 268,
+    "word": "Bottleneck (N.)",
+    "english_meaning": "A narrow point of congestion that restricts flow",
+    "hindi_meaning": "बाधा"
+  },
+  {
+    "id": 269,
+    "word": "Boulevard (N.)",
+    "english_meaning": "A broad road bordered with trees",
+    "hindi_meaning": "मुख्य मार्ग"
+  },
+  {
+    "id": 271,
+    "word": "Bourgeois (N.)",
+    "english_meaning": "A person belonging to the middle class",
+    "hindi_meaning": "मध्यमवर्गीय"
+  },
+  {
+    "id": 273,
+    "word": "Bovine (Adj.)",
+    "english_meaning": "Affecting or relating to cows or cattle",
+    "hindi_meaning": "गौ-जातीय"
+  },
+  {
+    "id": 274,
+    "word": "Bower (N.)",
+    "english_meaning": "A shady place under trees",
+    "hindi_meaning": "निकुंज"
+  },
+  {
+    "id": 275,
+    "word": "Breach (V.)",
+    "english_meaning": "To fail to observe a law or agreement",
+    "hindi_meaning": "उल्लंघन"
+  },
+  {
+    "id": 277,
+    "word": "Bridle (N.)",
+    "english_meaning": "A set of leather straps placed around a horse's head",
+    "hindi_meaning": "लगाम"
+  },
+  {
+    "id": 278,
+    "word": "Brigand (N.)",
+    "english_meaning": "A member of a gang of robbers",
+    "hindi_meaning": "डाकू"
+  },
+  {
+    "id": 282,
+    "word": "Brunette (N.)",
+    "english_meaning": "A woman with dark brown hair",
+    "hindi_meaning": "सांवली"
+  },
+  {
+    "id": 285,
+    "word": "Bullion (N.)",
+    "english_meaning": "Gold or silver in bulk form",
+    "hindi_meaning": "सोने-चाँदी की ईंट"
+  },
+  {
+    "id": 286,
+    "word": "Bundle (N.)",
+    "english_meaning": "A collection of things tied together",
+    "hindi_meaning": "गठरी"
+  },
+  {
+    "id": 287,
+    "word": "Bungalow (N.)",
+    "english_meaning": "A large detached house with a single storey",
+    "hindi_meaning": "बंगला"
+  },
+  {
+    "id": 288,
+    "word": "Bungle (V.)",
+    "english_meaning": "To carry out a task clumsily",
+    "hindi_meaning": "गड़बड़ करना"
+  },
+  {
+    "id": 289,
+    "word": "Buoy (N.)",
+    "english_meaning": "A floating marker anchored to the sea bottom",
+    "hindi_meaning": "बोया"
+  },
+  {
+    "id": 295,
+    "word": "Cache (N.)",
+    "english_meaning": "A hidden store of things",
+    "hindi_meaning": "गुप्त भंडार"
+  },
+  {
+    "id": 299,
+    "word": "Cadaverous (Adj.)",
+    "english_meaning": "Resembling a corpse",
+    "hindi_meaning": "शव जैसा पीला"
+  },
+  {
+    "id": 305,
+    "word": "Camouflage (N.)",
+    "english_meaning": "The act of disguising to blend with surroundings",
+    "hindi_meaning": "छलावरण"
+  },
+  {
+    "id": 307,
+    "word": "Canophilia (N.)",
+    "english_meaning": "Love for dogs",
+    "hindi_meaning": "कुत्ता-प्रेम"
+  },
+  {
+    "id": 310,
+    "word": "Carat (N.)",
+    "english_meaning": "A unit of weight used for measuring precious stones",
+    "hindi_meaning": "रत्नों का भार मापने की इकाई"
+  },
+  {
+    "id": 313,
+    "word": "Cardinal (Adj.)",
+    "english_meaning": "Something which is considered to be very important",
+    "hindi_meaning": "मुख्य, प्रधान"
+  },
+  {
+    "id": 316,
+    "word": "Caricature (N.)",
+    "english_meaning": "A picture drawn with exaggerated features for comic effect",
+    "hindi_meaning": "व्यंग्य-चित्र"
+  },
+  {
+    "id": 320,
+    "word": "Carol (N.)",
+    "english_meaning": "A religious or joyful song, especially one sung at Christmas",
+    "hindi_meaning": "क्रिसमस गीत"
+  },
+  {
+    "id": 323,
+    "word": "Cartoon (N.)",
+    "english_meaning": "A humorous drawing with exaggerated features",
+    "hindi_meaning": "व्यंग्यचित्र"
+  },
+  {
+    "id": 324,
+    "word": "Cascade (N.)",
+    "english_meaning": "A fall of water from a great height",
+    "hindi_meaning": "झरना"
+  },
+  {
+    "id": 326,
+    "word": "Cassock (N.)",
+    "english_meaning": "A long garment worn by clergy",
+    "hindi_meaning": "पादरी का चोगा"
+  },
+  {
+    "id": 331,
+    "word": "Catastrophic (Adj.)",
+    "english_meaning": "Causing great damage or suffering",
+    "hindi_meaning": "विनाशकारी"
+  },
+  {
+    "id": 332,
+    "word": "Caucus (N.)",
+    "english_meaning": "A private meeting of members of a political party to decide policy",
+    "hindi_meaning": "राजनीतिक दल की बैठक"
+  },
+  {
+    "id": 333,
+    "word": "Cauldron (N.)",
+    "english_meaning": "A large, deep, metal pot used for cooking over open fire",
+    "hindi_meaning": "कड़ाही"
+  },
+  {
+    "id": 336,
+    "word": "Ceasefire (N.)",
+    "english_meaning": "A time when enemies agree to stop fighting",
+    "hindi_meaning": "युद्ध विराम"
+  },
+  {
+    "id": 338,
+    "word": "Cellar (N.)",
+    "english_meaning": "An underground place for storing wine or other provisions",
+    "hindi_meaning": "तहखाना"
+  },
+  {
+    "id": 343,
+    "word": "Centennial (N.)",
+    "english_meaning": "The 100th anniversary of an event",
+    "hindi_meaning": "शताब्दी समारोह"
+  },
+  {
+    "id": 344,
+    "word": "Centrifugal (Adj.)",
+    "english_meaning": "Tending to move away from the centre",
+    "hindi_meaning": "केंद्रप्रसारक"
+  },
+  {
+    "id": 345,
+    "word": "Cerebral (Adj.)",
+    "english_meaning": "Relating to the brain or the intellect",
+    "hindi_meaning": "दिमागी"
+  },
+  {
+    "id": 347,
+    "word": "Chafe (V.)",
+    "english_meaning": "To rub a part of the body to restore warmth or sensation",
+    "hindi_meaning": "रगड़ कर गर्म करना"
+  },
+  {
+    "id": 348,
+    "word": "Chaff (N.)",
+    "english_meaning": "The husks of corn or other grains separated by winnowing",
+    "hindi_meaning": "भूसा"
+  },
+  {
+    "id": 349,
+    "word": "Chagrin (N.)",
+    "english_meaning": "A feeling of annoyance or embarrassment caused by failure",
+    "hindi_meaning": "चिढ़ या शर्मिंदगी"
+  },
+  {
+    "id": 350,
+    "word": "Changeling (N.)",
+    "english_meaning": "A child believed to have been secretly left in exchange for another",
+    "hindi_meaning": "बदला हुआ बच्चा"
+  },
+  {
+    "id": 351,
+    "word": "Chaos (N.)",
+    "english_meaning": "A state of utter confusion",
+    "hindi_meaning": "अव्यवस्था"
+  },
+  {
+    "id": 352,
+    "word": "Chapel (N.)",
+    "english_meaning": "A small place of Christian worship",
+    "hindi_meaning": "छोटा गिरजाघर"
+  },
+  {
+    "id": 353,
+    "word": "Charisma (N.)",
+    "english_meaning": "Compelling attractiveness or charm",
+    "hindi_meaning": "आकर्षण, प्रतिभा"
+  },
+  {
+    "id": 354,
+    "word": "Charismatic (Adj.)",
+    "english_meaning": "Exercising a compelling charm which inspires devotion in others",
+    "hindi_meaning": "आकर्षक"
+  },
+  {
+    "id": 356,
+    "word": "Chase (V.)",
+    "english_meaning": "To run after in order to catch",
+    "hindi_meaning": "पीछा करना"
+  },
+  {
+    "id": 357,
+    "word": "Chasm (N.)",
+    "english_meaning": "A deep fissure in the earth's surface",
+    "hindi_meaning": "गहरी खाई"
+  },
+  {
+    "id": 358,
+    "word": "Chassis (N.)",
+    "english_meaning": "The base frame of a car or other wheeled vehicle",
+    "hindi_meaning": "वाहन का ढांचा"
+  },
+  {
+    "id": 359,
+    "word": "Chastise (V.)",
+    "english_meaning": "To criticise someone severely",
+    "hindi_meaning": "दंड देना, निंदा करना"
+  },
+  {
+    "id": 360,
+    "word": "Chauffeur (N.)",
+    "english_meaning": "A person employed to drive a private car",
+    "hindi_meaning": "मोटर-चालक"
+  },
+  {
+    "id": 361,
+    "word": "Chiaroscuro (N.)",
+    "english_meaning": "The use of strong contrasts between light and shadow in art",
+    "hindi_meaning": "प्रकाश-छाया चित्रण"
+  },
+  {
+    "id": 363,
+    "word": "Chiromancy (N.)",
+    "english_meaning": "The art of predicting the future by examining the lines on a person's palm",
+    "hindi_meaning": "हस्तरेखा विद्या"
+  },
+  {
+    "id": 365,
+    "word": "Chore (N.)",
+    "english_meaning": "A routine task, especially a household one",
+    "hindi_meaning": "दैनिक काम"
+  },
+  {
+    "id": 368,
+    "word": "Chronicle (N.)",
+    "english_meaning": "A factual written account of events in the order of their occurrence",
+    "hindi_meaning": "इतिहास, कालक्रम"
+  },
+  {
+    "id": 369,
+    "word": "Chronological (Adj.)",
+    "english_meaning": "Arranged in the order of time",
+    "hindi_meaning": "तिथिक्रम के अनुसार"
+  },
+  {
+    "id": 370,
+    "word": "Chronology (N.)",
+    "english_meaning": "An arrangement of events or dates in the order of their occurrence",
+    "hindi_meaning": "कालक्रम"
+  },
+  {
+    "id": 372,
+    "word": "Chuckle (V.)",
+    "english_meaning": "To laugh quietly without opening one's mouth",
+    "hindi_meaning": "मुंह बंद करके हँसना"
+  },
+  {
+    "id": 373,
+    "word": "Churlish (Adj.)",
+    "english_meaning": "Rude in a mean-spirited and surly way",
+    "hindi_meaning": "असभ्य"
+  },
+  {
+    "id": 374,
+    "word": "Chutzpah (N.)",
+    "english_meaning": "Extreme self-confidence or audacity",
+    "hindi_meaning": "धृष्टता, दुस्साहस"
+  },
+  {
+    "id": 375,
+    "word": "Cinematography (N.)",
+    "english_meaning": "The art of motion-picture photography",
+    "hindi_meaning": "चलचित्रण"
+  },
+  {
+    "id": 378,
+    "word": "Circumstantial (Adj.)",
+    "english_meaning": "Based on circumstances or indirect evidence rather than direct proof",
+    "hindi_meaning": "परिस्थितिजन्य"
+  },
+  {
+    "id": 379,
+    "word": "Citadel (N.)",
+    "english_meaning": "A fortress, typically one on high ground above a city",
+    "hindi_meaning": "गढ़, किला"
+  },
+  {
+    "id": 380,
+    "word": "Clamber (V.)",
+    "english_meaning": "To climb or move with difficulty using hands and feet",
+    "hindi_meaning": "कठिनाई से चढ़ना"
+  },
+  {
+    "id": 381,
+    "word": "Clamorous (Adj.)",
+    "english_meaning": "Making a loud and confused noise",
+    "hindi_meaning": "कोलाहलपूर्ण"
+  },
+  {
+    "id": 382,
+    "word": "Clamour (N.)",
+    "english_meaning": "A loud appeal or demand",
+    "hindi_meaning": "शोर मचाना"
+  },
+  {
+    "id": 384,
+    "word": "Clientele (N.)",
+    "english_meaning": "All the customers of a business",
+    "hindi_meaning": "ग्राहक वर्ग"
+  },
+  {
+    "id": 386,
+    "word": "Clique (N.)",
+    "english_meaning": "A small exclusive group of people with a common purpose",
+    "hindi_meaning": "गुट"
+  },
+  {
+    "id": 389,
+    "word": "Clumsy (Adj.)",
+    "english_meaning": "Awkward in movement or manner",
+    "hindi_meaning": "बेढंगा"
+  },
+  {
+    "id": 390,
+    "word": "Coast (N.)",
+    "english_meaning": "The land beside or near the sea",
+    "hindi_meaning": "समुद्र तट"
+  },
+  {
+    "id": 392,
+    "word": "Cobweb (N.)",
+    "english_meaning": "A fine network of threads spun by a spider",
+    "hindi_meaning": "मकड़ी का जाला"
+  },
+  {
+    "id": 393,
+    "word": "Cockpit (N.)",
+    "english_meaning": "A small compartment in an aircraft for the pilot",
+    "hindi_meaning": "चालक-कक्ष"
+  },
+  {
+    "id": 394,
+    "word": "Cocktail (N.)",
+    "english_meaning": "A drink made from a mixture of alcoholic drinks",
+    "hindi_meaning": "मिश्रित शराब"
+  },
+  {
+    "id": 395,
+    "word": "Codicil (N.)",
+    "english_meaning": "An instruction added later to a will",
+    "hindi_meaning": "वसीयतनामा का पूरक"
+  },
+  {
+    "id": 396,
+    "word": "Coerce (V.)",
+    "english_meaning": "To compel or force someone to do something against their will",
+    "hindi_meaning": "जबरदस्ती करना"
+  },
+  {
+    "id": 397,
+    "word": "Coercion (N.)",
+    "english_meaning": "The use of force or threats to compel someone to act",
+    "hindi_meaning": "दबाव, जोर"
+  },
+  {
+    "id": 398,
+    "word": "Coffer (N.)",
+    "english_meaning": "A strongbox or small chest for holding valuables",
+    "hindi_meaning": "तिजोरी"
+  },
+  {
+    "id": 399,
+    "word": "Coffle (N.)",
+    "english_meaning": "A collection of slaves",
+    "hindi_meaning": "गुलामों का जत्था"
+  },
+  {
+    "id": 400,
+    "word": "Coincidence (N.)",
+    "english_meaning": "A remarkable concurrence of events without apparent causal connection",
+    "hindi_meaning": "संयोग"
+  },
+  {
+    "id": 401,
+    "word": "Colleague (N.)",
+    "english_meaning": "A person with whom one works in a profession",
+    "hindi_meaning": "सहकर्मी"
+  },
+  {
+    "id": 402,
+    "word": "Colloquy (N.)",
+    "english_meaning": "A formal conversation or dialogue",
+    "hindi_meaning": "वार्तालाप"
+  },
+  {
+    "id": 403,
+    "word": "Collusion (N.)",
+    "english_meaning": "A secret agreement for a deceitful purpose",
+    "hindi_meaning": "सांठगांठ, मिलीभगत"
+  },
+  {
+    "id": 405,
+    "word": "Colossus (N.)",
+    "english_meaning": "A gigantic statue",
+    "hindi_meaning": "विशाल मूर्ति"
+  },
+  {
+    "id": 406,
+    "word": "Commemorate (V.)",
+    "english_meaning": "To honour the memory of a person or event, especially with a ceremony",
+    "hindi_meaning": "याद मनाना, उत्सव मनाना"
+  },
+  {
+    "id": 407,
+    "word": "Commission (N.)",
+    "english_meaning": "A payment to an agent, usually a percentage of sales",
+    "hindi_meaning": "दलाली"
+  },
+  {
+    "id": 408,
+    "word": "Commodification (N.)",
+    "english_meaning": "The process of making something into a product that can be bought and sold",
+    "hindi_meaning": "वस्तुकरण"
+  },
+  {
+    "id": 409,
+    "word": "Communication (N.)",
+    "english_meaning": "An act of exchanging information",
+    "hindi_meaning": "संचार"
+  },
+  {
+    "id": 410,
+    "word": "Compassion (N.)",
+    "english_meaning": "A feeling of deep sympathy for the suffering of others",
+    "hindi_meaning": "दया, करुणा"
+  },
+  {
+    "id": 411,
+    "word": "Compatriot (N.)",
+    "english_meaning": "A person from the same country as another",
+    "hindi_meaning": "देशवासी"
+  },
+  {
+    "id": 413,
+    "word": "Complacent (Adj.)",
+    "english_meaning": "Satisfied, with no desire to change or improve",
+    "hindi_meaning": "आत्मसंतुष्ट"
+  },
+  {
+    "id": 414,
+    "word": "Complement (N.)",
+    "english_meaning": "A thing that completes or brings to perfection",
+    "hindi_meaning": "पूरक"
+  },
+  {
+    "id": 415,
+    "word": "Compliment (N.)",
+    "english_meaning": "A remark that expresses approval or admiration",
+    "hindi_meaning": "प्रशंसा"
+  },
+  {
+    "id": 416,
+    "word": "Comply (V.)",
+    "english_meaning": "To act in accordance with rules",
+    "hindi_meaning": "पालन करना"
+  },
+  {
+    "id": 418,
+    "word": "Compunction (N.)",
+    "english_meaning": "A feeling of guilt that prevents or follows wrongdoing",
+    "hindi_meaning": "पछतावा, ग्लानि"
+  },
+  {
+    "id": 419,
+    "word": "Conceal (V.)",
+    "english_meaning": "To hide something from view",
+    "hindi_meaning": "छिपाना"
+  },
+  {
+    "id": 420,
+    "word": "Conceited (Adj.)",
+    "english_meaning": "Having too much pride in yourself",
+    "hindi_meaning": "अभिमानी"
+  },
+  {
+    "id": 421,
+    "word": "Conceivable (Adj.)",
+    "english_meaning": "Capable of being imagined",
+    "hindi_meaning": "कल्पनीय"
+  },
+  {
+    "id": 422,
+    "word": "Concentric (Adj.)",
+    "english_meaning": "Having a common centre",
+    "hindi_meaning": "संकेन्द्री"
+  },
+  {
+    "id": 425,
+    "word": "Condominium (N.)",
+    "english_meaning": "An apartment building with individually owned units",
+    "hindi_meaning": "बहुमंजिला इमारत"
+  },
+  {
+    "id": 426,
+    "word": "Condone (V.)",
+    "english_meaning": "To accept or overlook wrongdoing without protest",
+    "hindi_meaning": "अनदेखा करना"
+  },
+  {
+    "id": 428,
+    "word": "Confess (V.)",
+    "english_meaning": "To own up to something as true",
+    "hindi_meaning": "कबूल करना"
+  },
+  {
+    "id": 429,
+    "word": "Configuration (N.)",
+    "english_meaning": "An arrangement of parts or elements",
+    "hindi_meaning": "विन्यास"
+  },
+  {
+    "id": 430,
+    "word": "Confiscate (V.)",
+    "english_meaning": "To officially take something away from somebody",
+    "hindi_meaning": "जब्त करना"
+  },
+  {
+    "id": 431,
+    "word": "Conflagrant (Adj.)",
+    "english_meaning": "Actively burning",
+    "hindi_meaning": "जलता हुआ"
+  },
+  {
+    "id": 434,
+    "word": "Congenital (Adj.)",
+    "english_meaning": "Belonging or pertaining to an individual from birth",
+    "hindi_meaning": "जन्मजात"
+  },
+  {
+    "id": 435,
+    "word": "Conglomerate (N.)",
+    "english_meaning": "A corporation made up of different companies",
+    "hindi_meaning": "मिश्रित कंपनी"
+  },
+  {
+    "id": 437,
+    "word": "Conjecture (N.)",
+    "english_meaning": "An opinion formed on the basis of incomplete information",
+    "hindi_meaning": "अनुमान"
+  },
+  {
+    "id": 439,
+    "word": "Conscience (N.)",
+    "english_meaning": "An inner feeling that tells you what is right or wrong",
+    "hindi_meaning": "अंतरात्मा"
+  },
+  {
+    "id": 441,
+    "word": "Conscription (N.)",
+    "english_meaning": "Compulsory enlistment for military service",
+    "hindi_meaning": "अनिवार्य सैनिक भर्ती"
+  },
+  {
+    "id": 442,
+    "word": "Conservation (N.)",
+    "english_meaning": "The preservation and protection of the environment",
+    "hindi_meaning": "संरक्षण"
+  },
+  {
+    "id": 444,
+    "word": "Console (V.)",
+    "english_meaning": "To comfort someone at a time of grief",
+    "hindi_meaning": "सांत्वना देना"
+  },
+  {
+    "id": 445,
+    "word": "Conspiracy (N.)",
+    "english_meaning": "A secret plan made to do something harmful",
+    "hindi_meaning": "षडयंत्र"
+  },
+  {
+    "id": 447,
+    "word": "Consternation (N.)",
+    "english_meaning": "State of anxiety or dismay causing mental confusion",
+    "hindi_meaning": "घबराहट"
+  },
+  {
+    "id": 448,
+    "word": "Constrained (Adj.)",
+    "english_meaning": "Something that is restricted or limited",
+    "hindi_meaning": "विवश"
+  },
+  {
+    "id": 449,
+    "word": "Consummate (Adj.)",
+    "english_meaning": "Extremely skilled",
+    "hindi_meaning": "उत्तम, पूर्ण"
+  },
+  {
+    "id": 452,
+    "word": "Contaminated (Adj.)",
+    "english_meaning": "Something made impure by exposure to polluting substances",
+    "hindi_meaning": "दूषित"
+  },
+  {
+    "id": 454,
+    "word": "Contented (Adj.)",
+    "english_meaning": "Feeling satisfied and happy",
+    "hindi_meaning": "संतुष्ट"
+  },
+  {
+    "id": 456,
+    "word": "Contiguous (Adj.)",
+    "english_meaning": "Touching along the side or boundary",
+    "hindi_meaning": "सटा हुआ"
+  },
+  {
+    "id": 457,
+    "word": "Contingency (N.)",
+    "english_meaning": "An event that may or may not happen",
+    "hindi_meaning": "आकस्मिकता"
+  },
+  {
+    "id": 458,
+    "word": "Contraband (N.)",
+    "english_meaning": "Goods illegally imported or exported",
+    "hindi_meaning": "वर्जित माल"
+  },
+  {
+    "id": 463,
+    "word": "Coronation (N.)",
+    "english_meaning": "The ceremony of crowning a king or queen",
+    "hindi_meaning": "राज्याभिषेक"
+  },
+  {
+    "id": 464,
+    "word": "Corpus (N.)",
+    "english_meaning": "A collection of written or spoken texts",
+    "hindi_meaning": "संग्रह"
+  },
+  {
+    "id": 465,
+    "word": "Corroborate (V.)",
+    "english_meaning": "To confirm with the help of evidence",
+    "hindi_meaning": "पुष्टि करना"
+  },
+  {
+    "id": 466,
+    "word": "Cortege (N.)",
+    "english_meaning": "A funeral procession",
+    "hindi_meaning": "शव-यात्रा"
+  },
+  {
+    "id": 470,
+    "word": "Counterfeit (N.)",
+    "english_meaning": "A fraudulent imitation of something genuine",
+    "hindi_meaning": "नकली"
+  },
+  {
+    "id": 471,
+    "word": "Coup (N.)",
+    "english_meaning": "A sudden, violent overthrow of a government by force",
+    "hindi_meaning": "तख्तापलट"
+  },
+  {
+    "id": 472,
+    "word": "Couplet (N.)",
+    "english_meaning": "A stanza having two lines in verse",
+    "hindi_meaning": "दोहा"
+  },
+  {
+    "id": 474,
+    "word": "Craftsmanship (N.)",
+    "english_meaning": "Skill in a particular craft or trade",
+    "hindi_meaning": "शिल्पकला"
+  },
+  {
+    "id": 475,
+    "word": "Credible (Adj.)",
+    "english_meaning": "That can be believed or trusted",
+    "hindi_meaning": "विश्वसनीय"
+  },
+  {
+    "id": 477,
+    "word": "Creed (N.)",
+    "english_meaning": "A system of religious belief",
+    "hindi_meaning": "धर्ममत"
+  },
+  {
+    "id": 479,
+    "word": "Crisis (N.)",
+    "english_meaning": "A turning point of danger or difficulty",
+    "hindi_meaning": "संकट"
+  },
+  {
+    "id": 483,
+    "word": "Crumble (V.)",
+    "english_meaning": "To break or fall apart into small fragments",
+    "hindi_meaning": "चूर-चूर होना"
+  },
+  {
+    "id": 484,
+    "word": "Crusade (N.)",
+    "english_meaning": "A vigorous campaign for political, social, or religious change",
+    "hindi_meaning": "धर्मयुद्ध"
+  },
+  {
+    "id": 485,
+    "word": "Crusted (Adj.)",
+    "english_meaning": "Having or forming a hard outer layer",
+    "hindi_meaning": "पपड़ीदार"
+  },
+  {
+    "id": 486,
+    "word": "Cryptograph (N.)",
+    "english_meaning": "A coded message or device used for encoding secret messages",
+    "hindi_meaning": "गुप्तलेख"
+  },
+  {
+    "id": 488,
+    "word": "Cuisine (N.)",
+    "english_meaning": "A style of cooking characteristic of a particular country",
+    "hindi_meaning": "भोजन शैली"
+  },
+  {
+    "id": 489,
+    "word": "Culpable (Adj.)",
+    "english_meaning": "Deserving blame for a fault or wrongdoing",
+    "hindi_meaning": "दोषी"
+  },
+  {
+    "id": 490,
+    "word": "Culture (N.)",
+    "english_meaning": "The beliefs, customs, and way of life of a particular society",
+    "hindi_meaning": "संस्कृति"
+  },
+  {
+    "id": 491,
+    "word": "Curator (N.)",
+    "english_meaning": "A keeper or custodian of a museum or other collection",
+    "hindi_meaning": "संग्रहालय का अध्यक्ष"
+  },
+  {
+    "id": 492,
+    "word": "Curfew (N.)",
+    "english_meaning": "A regulation requiring people to remain indoors during specified hours",
+    "hindi_meaning": "कर्फ्यू"
+  },
+  {
+    "id": 493,
+    "word": "Curiosity (N.)",
+    "english_meaning": "A strong desire to know or learn something",
+    "hindi_meaning": "जिज्ञासा"
+  },
+  {
+    "id": 495,
+    "word": "Curse (V.)",
+    "english_meaning": "To express a wish that misfortune befall a person",
+    "hindi_meaning": "श्राप देना"
+  },
+  {
+    "id": 496,
+    "word": "Curvature (N.)",
+    "english_meaning": "The degree to which something is curved",
+    "hindi_meaning": "वक्रता"
+  },
+  {
+    "id": 497,
+    "word": "Customs (N.)",
+    "english_meaning": "Duty on imports or exports",
+    "hindi_meaning": "सीमा शुल्क"
+  },
+  {
+    "id": 500,
+    "word": "Cynosure (N.)",
+    "english_meaning": "A centre of attraction or attention",
+    "hindi_meaning": "आकर्षण का केंद्र"
+  },
+  {
+    "id": 502,
+    "word": "Daredevil (N.)",
+    "english_meaning": "A reckless person who enjoys doing dangerous things",
+    "hindi_meaning": "दुस्साहसी"
+  },
+  {
+    "id": 503,
+    "word": "Database (N.)",
+    "english_meaning": "A large amount of information stored in a computer system",
+    "hindi_meaning": "आंकड़ा संग्रह"
+  },
+  {
+    "id": 505,
+    "word": "Deadlock (N.)",
+    "english_meaning": "A situation when no progress is possible",
+    "hindi_meaning": "गतिरोध"
+  },
+  {
+    "id": 507,
+    "word": "Debut (N.)",
+    "english_meaning": "A performer's first public appearance",
+    "hindi_meaning": "पहला प्रदर्शन"
+  },
+  {
+    "id": 508,
+    "word": "Decade (N.)",
+    "english_meaning": "A period of ten years",
+    "hindi_meaning": "दशक"
+  },
+  {
+    "id": 509,
+    "word": "Decathlon (N.)",
+    "english_meaning": "An athletic event comprising ten different events",
+    "hindi_meaning": "दस खेलों की प्रतियोगिता"
+  },
+  {
+    "id": 510,
+    "word": "Decode (V.)",
+    "english_meaning": "To convert secret messages into a readable form",
+    "hindi_meaning": "कूट सुलझाना"
+  },
+  {
+    "id": 511,
+    "word": "Defamation (N.)",
+    "english_meaning": "The act of injuring another's reputation by slander",
+    "hindi_meaning": "मानहानि"
+  },
+  {
+    "id": 512,
+    "word": "Defame (V.)",
+    "english_meaning": "To injure one's reputation",
+    "hindi_meaning": "बदनाम करना"
+  },
+  {
+    "id": 513,
+    "word": "Defiance (N.)",
+    "english_meaning": "An open refusal to obey orders or authority",
+    "hindi_meaning": "अवज्ञा"
+  },
+  {
+    "id": 514,
+    "word": "Deficiency (N.)",
+    "english_meaning": "A lack or shortage of something essential",
+    "hindi_meaning": "कमी"
+  },
+  {
+    "id": 515,
+    "word": "Deindividuation (N.)",
+    "english_meaning": "Loss of self-awareness and restraint in a group",
+    "hindi_meaning": "व्यक्तिगत पहचान खोना"
+  },
+  {
+    "id": 516,
+    "word": "Deja-vu (N.)",
+    "english_meaning": "A feeling that one has experienced the present situation before",
+    "hindi_meaning": "पूर्वदृष्टि भ्रम"
+  },
+  {
+    "id": 517,
+    "word": "Delegate (V.)",
+    "english_meaning": "To give one's authority or responsibility to another",
+    "hindi_meaning": "प्रतिनिधि बनाना"
+  },
+  {
+    "id": 518,
+    "word": "Delegation (N.)",
+    "english_meaning": "The act of transferring one's authority to another",
+    "hindi_meaning": "प्रतिनिधिमंडल"
+  },
+  {
+    "id": 519,
+    "word": "Deliberate (Adj.)",
+    "english_meaning": "Done consciously and intentionally",
+    "hindi_meaning": "जानबूझकर"
+  },
+  {
+    "id": 520,
+    "word": "Deliberation (N.)",
+    "english_meaning": "Long and careful consideration or discussion",
+    "hindi_meaning": "विचार-विमर्श"
+  },
+  {
+    "id": 522,
+    "word": "Delinquent (Adj.)",
+    "english_meaning": "A young person tending to commit minor crimes",
+    "hindi_meaning": "अपराधी"
+  },
+  {
+    "id": 523,
+    "word": "Deliquesce (V.)",
+    "english_meaning": "To become liquid, typically during decomposition",
+    "hindi_meaning": "पिघलना"
+  },
+  {
+    "id": 528,
+    "word": "Den (N.)",
+    "english_meaning": "A lion's home",
+    "hindi_meaning": "मांद"
+  },
+  {
+    "id": 529,
+    "word": "Denature (V.)",
+    "english_meaning": "To take away or alter the natural qualities of",
+    "hindi_meaning": "प्रकृति बदलना"
+  },
+  {
+    "id": 530,
+    "word": "Denigrate (V.)",
+    "english_meaning": "To criticize unfairly",
+    "hindi_meaning": "बदनाम करना"
+  },
+  {
+    "id": 534,
+    "word": "Deprecate (V.)",
+    "english_meaning": "To feel and express strong disapproval",
+    "hindi_meaning": "विरोध करना"
+  },
+  {
+    "id": 535,
+    "word": "Depreciate (V.)",
+    "english_meaning": "To become less valuable over a period of time",
+    "hindi_meaning": "मूल्य घटना"
+  },
+  {
+    "id": 536,
+    "word": "Deputy (N.)",
+    "english_meaning": "A person appointed to act on behalf of another",
+    "hindi_meaning": "उप-अधिकारी"
+  },
+  {
+    "id": 538,
+    "word": "Derelict (N.)",
+    "english_meaning": "A person without a home, job, or property",
+    "hindi_meaning": "लावारिस"
+  },
+  {
+    "id": 539,
+    "word": "Dereliction (N.)",
+    "english_meaning": "Failing to discharge one's duty",
+    "hindi_meaning": "कर्तव्य-त्याग"
+  },
+  {
+    "id": 540,
+    "word": "Deride (V.)",
+    "english_meaning": "To laugh at something in a cruel way",
+    "hindi_meaning": "उपहास करना"
+  },
+  {
+    "id": 543,
+    "word": "Desecration (N.)",
+    "english_meaning": "The misuse or violation of something considered sacred",
+    "hindi_meaning": "अपवित्रीकरण"
+  },
+  {
+    "id": 544,
+    "word": "Desertion (N.)",
+    "english_meaning": "The act of leaving a duty, post, or country",
+    "hindi_meaning": "त्याग"
+  },
+  {
+    "id": 545,
+    "word": "Destitute (Adj.)",
+    "english_meaning": "Extremely poor and lacking basic necessities",
+    "hindi_meaning": "बेसहारा"
+  },
+  {
+    "id": 548,
+    "word": "Deterrence (N.)",
+    "english_meaning": "The act of discouraging something by fear",
+    "hindi_meaning": "निवारण"
+  },
+  {
+    "id": 549,
+    "word": "Devious (Adj.)",
+    "english_meaning": "Showing a skilful use of underhand tactics",
+    "hindi_meaning": "चालाक, धूर्त"
+  },
+  {
+    "id": 550,
+    "word": "Dexterous (Adj.)",
+    "english_meaning": "Showing or having skill, especially with the hands",
+    "hindi_meaning": "निपुण"
+  },
+  {
+    "id": 553,
+    "word": "Dialect (N.)",
+    "english_meaning": "A particular form of a language peculiar to a specific region",
+    "hindi_meaning": "बोली"
+  },
+  {
+    "id": 554,
+    "word": "Dialectic (N.)",
+    "english_meaning": "A method of reasoning through logical argument between opposing ideas",
+    "hindi_meaning": "तर्क-पद्धति"
+  },
+  {
+    "id": 557,
+    "word": "Dichotomy (N.)",
+    "english_meaning": "A division into two completely opposite parts",
+    "hindi_meaning": "द्विभाजन"
+  },
+  {
+    "id": 558,
+    "word": "Dictator (N.)",
+    "english_meaning": "A ruler with total power over a country",
+    "hindi_meaning": "तानाशाह"
+  },
+  {
+    "id": 559,
+    "word": "Dictatorial (Adj.)",
+    "english_meaning": "Giving orders in a manner that permits no refusal",
+    "hindi_meaning": "तानाशाही"
+  },
+  {
+    "id": 561,
+    "word": "Diffidence (N.)",
+    "english_meaning": "Modesty or shyness resulting from a lack of self-confidence",
+    "hindi_meaning": "संकोच"
+  },
+  {
+    "id": 562,
+    "word": "Diffuse (Adj.)",
+    "english_meaning": "Spread over a wide area",
+    "hindi_meaning": "फैला हुआ"
+  },
+  {
+    "id": 563,
+    "word": "Dilemma (N.)",
+    "english_meaning": "A situation requiring a choice between undesirable alternatives",
+    "hindi_meaning": "दुविधा"
+  },
+  {
+    "id": 565,
+    "word": "Diligence (N.)",
+    "english_meaning": "Careful and persistent effort in work",
+    "hindi_meaning": "परिश्रम"
+  },
+  {
+    "id": 567,
+    "word": "Dipsomania (N.)",
+    "english_meaning": "An irresistible craving for alcoholic drinks",
+    "hindi_meaning": "शराब की लत"
+  },
+  {
+    "id": 568,
+    "word": "Director (N.)",
+    "english_meaning": "The person who supervises the making of a film",
+    "hindi_meaning": "निर्देशक"
+  },
+  {
+    "id": 571,
+    "word": "Disaster (N.)",
+    "english_meaning": "A sudden event causing great damage",
+    "hindi_meaning": "आपदा"
+  },
+  {
+    "id": 572,
+    "word": "Discus (N.)",
+    "english_meaning": "A heavy round plate thrown by an athlete",
+    "hindi_meaning": "चक्का"
+  },
+  {
+    "id": 573,
+    "word": "Disenfranchisement (N.)",
+    "english_meaning": "The state of being deprived of a right, especially the right to vote",
+    "hindi_meaning": "मताधिकार से वंचित"
+  },
+  {
+    "id": 574,
+    "word": "Disgraceful (Adj.)",
+    "english_meaning": "Something that is shameful and morally wrong",
+    "hindi_meaning": "शर्मनाक"
+  },
+  {
+    "id": 576,
+    "word": "Disguise (V.)",
+    "english_meaning": "To change one's appearance to deceive",
+    "hindi_meaning": "भेष बदलना"
+  },
+  {
+    "id": 577,
+    "word": "Disintegrate (V.)",
+    "english_meaning": "To break up into small parts",
+    "hindi_meaning": "बिखर जाना"
+  },
+  {
+    "id": 578,
+    "word": "Dismal (Adj.)",
+    "english_meaning": "Causing a mood of gloom and depression",
+    "hindi_meaning": "निराशाजनक"
+  },
+  {
+    "id": 579,
+    "word": "Dismay (N.)",
+    "english_meaning": "A feeling of distress or disappointment",
+    "hindi_meaning": "बेचैनी"
+  },
+  {
+    "id": 580,
+    "word": "Disrupt (V.)",
+    "english_meaning": "To interrupt or disturb normal progress",
+    "hindi_meaning": "बाधित करना"
+  },
+  {
+    "id": 582,
+    "word": "Diversity (N.)",
+    "english_meaning": "A range of different things",
+    "hindi_meaning": "विविधता"
+  },
+  {
+    "id": 583,
+    "word": "Divulge (V.)",
+    "english_meaning": "To reveal a secret",
+    "hindi_meaning": "प्रकट करना"
+  },
+  {
+    "id": 584,
+    "word": "Domicile (N.)",
+    "english_meaning": "A person's permanent place of residence",
+    "hindi_meaning": "निवास स्थान"
+  },
+  {
+    "id": 585,
+    "word": "Dominion (N.)",
+    "english_meaning": "An area of land that is controlled by a ruler",
+    "hindi_meaning": "अधिराज्य"
+  },
+  {
+    "id": 586,
+    "word": "Dormant (Adj.)",
+    "english_meaning": "Temporarily inactive or in a state of rest",
+    "hindi_meaning": "सुप्त"
+  },
+  {
+    "id": 587,
+    "word": "Dormitory (N.)",
+    "english_meaning": "A large bedroom for a number of people",
+    "hindi_meaning": "शयनशाला"
+  },
+  {
+    "id": 588,
+    "word": "Dorsal (Adj.)",
+    "english_meaning": "Relating to or situated on the back of an animal",
+    "hindi_meaning": "पृष्ठीय"
+  },
+  {
+    "id": 589,
+    "word": "Dotage (N.)",
+    "english_meaning": "A state of mental weakness due to old age",
+    "hindi_meaning": "सठियापा"
+  },
+  {
+    "id": 590,
+    "word": "Downpour (N.)",
+    "english_meaning": "A heavy fall of rain that often starts suddenly",
+    "hindi_meaning": "मूसलाधार बारिश"
+  },
+  {
+    "id": 591,
+    "word": "Draconian (Adj.)",
+    "english_meaning": "Extremely harsh or severe laws",
+    "hindi_meaning": "बेहद कठोर"
+  },
+  {
+    "id": 592,
+    "word": "Draw (N.)",
+    "english_meaning": "A game or contest that ends with no winner",
+    "hindi_meaning": "बराबरी (मैच)"
+  },
+  {
+    "id": 593,
+    "word": "Drey (N.)",
+    "english_meaning": "The nest of a squirrel",
+    "hindi_meaning": "गिलहरी का घोंसला"
+  },
+  {
+    "id": 594,
+    "word": "Drizzle (N.)",
+    "english_meaning": "Light rain falling in very small drops",
+    "hindi_meaning": "बूंदाबांदी"
+  },
+  {
+    "id": 595,
+    "word": "Dromomania (N.)",
+    "english_meaning": "An abnormal or uncontrollable urge to travel",
+    "hindi_meaning": "भ्रमणोन्माद"
+  },
+  {
+    "id": 596,
+    "word": "Dromomaniac (N.)",
+    "english_meaning": "A person affected by an uncontrollable urge to travel",
+    "hindi_meaning": "भ्रमणोन्मादी"
+  },
+  {
+    "id": 599,
+    "word": "Ductile (Adj.)",
+    "english_meaning": "Capable of being bent or pulled into different shapes",
+    "hindi_meaning": "नमनीय"
+  },
+  {
+    "id": 600,
+    "word": "Duel (N.)",
+    "english_meaning": "A contest between two people to settle a point of honour",
+    "hindi_meaning": "द्वंद्वयुद्ध"
+  },
+  {
+    "id": 602,
+    "word": "Durable (Adj.)",
+    "english_meaning": "Something that is strong and lasts a long time",
+    "hindi_meaning": "टिकाऊ"
+  },
+  {
+    "id": 603,
+    "word": "Dusk (N.)",
+    "english_meaning": "The time just before night when light is fading",
+    "hindi_meaning": "सांझ, सूर्यास्त"
+  },
+  {
+    "id": 604,
+    "word": "Dwarf (N.)",
+    "english_meaning": "A person, animal or plant much below the usual height",
+    "hindi_meaning": "बौना"
+  },
+  {
+    "id": 605,
+    "word": "Dyke (N.)",
+    "english_meaning": "A wall built to prevent the sea or a river from flooding an area",
+    "hindi_meaning": "बाँध, तटबंध"
+  },
+  {
+    "id": 606,
+    "word": "Dynasty (N.)",
+    "english_meaning": "A succession of rulers belonging to one family",
+    "hindi_meaning": "राजवंश"
+  },
+  {
+    "id": 608,
+    "word": "Easel (N.)",
+    "english_meaning": "A wooden frame for holding an artist's work while it is being painted",
+    "hindi_meaning": "चित्रफलक"
+  },
+  {
+    "id": 610,
+    "word": "Eccentric (Adj.)",
+    "english_meaning": "Unconventional and slightly strange in behaviour",
+    "hindi_meaning": "विलक्षण, सनकी"
+  },
+  {
+    "id": 612,
+    "word": "Eclectic (Adj.)",
+    "english_meaning": "Drawing ideas from many sources",
+    "hindi_meaning": "विभिन्न स्रोतों से चयन करने वाला"
+  },
+  {
+    "id": 616,
+    "word": "Ecstatic (Adj.)",
+    "english_meaning": "Feeling or expressing overwhelming happiness",
+    "hindi_meaning": "अति प्रसन्न"
+  },
+  {
+    "id": 618,
+    "word": "Edify (V.)",
+    "english_meaning": "To instruct or improve someone morally or intellectually",
+    "hindi_meaning": "उपदेश देना"
+  },
+  {
+    "id": 619,
+    "word": "Edit (V.)",
+    "english_meaning": "To prepare written material for publication by correcting it",
+    "hindi_meaning": "संपादन करना"
+  },
+  {
+    "id": 620,
+    "word": "Efface (V.)",
+    "english_meaning": "To rub or wipe out",
+    "hindi_meaning": "मिटा देना"
+  },
+  {
+    "id": 623,
+    "word": "Efficient (Adj.)",
+    "english_meaning": "Achieving maximum productivity with minimum wasted effort",
+    "hindi_meaning": "कुशल"
+  },
+  {
+    "id": 627,
+    "word": "Egregious (Adj.)",
+    "english_meaning": "Outrageous and disgraceful",
+    "hindi_meaning": "बेहद खराब"
+  },
+  {
+    "id": 628,
+    "word": "Electorate (N.)",
+    "english_meaning": "The people in a country who are entitled to vote",
+    "hindi_meaning": "मतदाता वर्ग"
+  },
+  {
+    "id": 630,
+    "word": "Elf (N.)",
+    "english_meaning": "A small mischievous fairy",
+    "hindi_meaning": "बौना जादुई प्राणी"
+  },
+  {
+    "id": 631,
+    "word": "Elocution (N.)",
+    "english_meaning": "The art of effective and persuasive public speaking",
+    "hindi_meaning": "वाक्पटुता"
+  },
+  {
+    "id": 634,
+    "word": "Elucidate (V.)",
+    "english_meaning": "To make perfectly clear",
+    "hindi_meaning": "स्पष्ट करना"
+  },
+  {
+    "id": 635,
+    "word": "Elysium (N.)",
+    "english_meaning": "A paradise with perfect bliss",
+    "hindi_meaning": "स्वर्ग"
+  },
+  {
+    "id": 637,
+    "word": "Emancipation (N.)",
+    "english_meaning": "The act of setting free from bondage of any kind",
+    "hindi_meaning": "मुक्ति"
+  },
+  {
+    "id": 638,
+    "word": "Embargo (N.)",
+    "english_meaning": "An official order to stop doing business with another country",
+    "hindi_meaning": "व्यापारिक प्रतिबंध"
+  },
+  {
+    "id": 639,
+    "word": "Embarrassed (Adj.)",
+    "english_meaning": "Feeling ashamed and shy",
+    "hindi_meaning": "शर्मिंदा"
+  },
+  {
+    "id": 640,
+    "word": "Embed (V.)",
+    "english_meaning": "To fix an object firmly and deeply in a surrounding mass",
+    "hindi_meaning": "जड़ना"
+  },
+  {
+    "id": 641,
+    "word": "Ember (N.)",
+    "english_meaning": "A small piece of burning coal or wood in a dying fire",
+    "hindi_meaning": "अंगारा"
+  },
+  {
+    "id": 644,
+    "word": "Embody (V.)",
+    "english_meaning": "To give a tangible or visible form to an idea",
+    "hindi_meaning": "साकार करना"
+  },
+  {
+    "id": 645,
+    "word": "Emeritus (Adj.)",
+    "english_meaning": "Having retired but retaining a title as an honour",
+    "hindi_meaning": "मानद"
+  },
+  {
+    "id": 648,
+    "word": "Emissary (N.)",
+    "english_meaning": "A person sent on a special mission, usually diplomatic or secret",
+    "hindi_meaning": "दूत"
+  },
+  {
+    "id": 653,
+    "word": "Endeavour (V.)",
+    "english_meaning": "To try hard to do or achieve something",
+    "hindi_meaning": "प्रयास करना"
+  },
+  {
+    "id": 655,
+    "word": "Engulf (V.)",
+    "english_meaning": "To sweep over something so as to surround it completely",
+    "hindi_meaning": "निगल जाना, घेर लेना"
+  },
+  {
+    "id": 657,
+    "word": "Enigmatic (Adj.)",
+    "english_meaning": "Difficult to interpret or understand",
+    "hindi_meaning": "रहस्यमय"
+  },
+  {
+    "id": 658,
+    "word": "En-masse (Adv.)",
+    "english_meaning": "Doing something all together as a group",
+    "hindi_meaning": "एक साथ मिलकर"
+  },
+  {
+    "id": 661,
+    "word": "Enshrine (V.)",
+    "english_meaning": "To preserve a right or idea so it will be protected",
+    "hindi_meaning": "प्रतिष्ठित करना"
+  },
+  {
+    "id": 665,
+    "word": "Entropy (N.)",
+    "english_meaning": "A measure of how much disorder exists in a system",
+    "hindi_meaning": "अव्यवस्था"
+  },
+  {
+    "id": 666,
+    "word": "Enviable (Adj.)",
+    "english_meaning": "Likely to arouse envy",
+    "hindi_meaning": "ईर्ष्या के योग्य"
+  },
+  {
+    "id": 674,
+    "word": "Epistemology (N.)",
+    "english_meaning": "The branch of philosophy concerned with the theory of knowledge",
+    "hindi_meaning": "ज्ञानमीमांसा"
+  },
+  {
+    "id": 677,
+    "word": "Epitome (N.)",
+    "english_meaning": "A person or thing that is a perfect example of a quality",
+    "hindi_meaning": "प्रतीक, आदर्श उदाहरण"
+  },
+  {
+    "id": 678,
+    "word": "Epochal (Adj.)",
+    "english_meaning": "Marking a significant period in history",
+    "hindi_meaning": "युगप्रवर्तक"
+  },
+  {
+    "id": 679,
+    "word": "Equator (N.)",
+    "english_meaning": "An imaginary line dividing Earth into northern and southern hemispheres",
+    "hindi_meaning": "भूमध्य रेखा"
+  },
+  {
+    "id": 680,
+    "word": "Equilibrium (N.)",
+    "english_meaning": "A state of perfect balance",
+    "hindi_meaning": "संतुलन"
+  },
+  {
+    "id": 681,
+    "word": "Equinox (N.)",
+    "english_meaning": "The time when day and night are of equal length",
+    "hindi_meaning": "विषुव"
+  },
+  {
+    "id": 682,
+    "word": "Eradicable (Adj.)",
+    "english_meaning": "Capable of being completely destroyed",
+    "hindi_meaning": "उन्मूलन योग्य"
+  },
+  {
+    "id": 684,
+    "word": "Ergomania (N.)",
+    "english_meaning": "An excessive desire or compulsion to work",
+    "hindi_meaning": "काम करने का पागलपन"
+  },
+  {
+    "id": 687,
+    "word": "Erudition (N.)",
+    "english_meaning": "Extensive knowledge acquired through study",
+    "hindi_meaning": "विद्वत्ता"
+  },
+  {
+    "id": 689,
+    "word": "Esteem (N.)",
+    "english_meaning": "Respect and admiration for someone",
+    "hindi_meaning": "सम्मान"
+  },
+  {
+    "id": 690,
+    "word": "Eternal (Adj.)",
+    "english_meaning": "Lasting forever without end",
+    "hindi_meaning": "शाश्वत"
+  },
+  {
+    "id": 691,
+    "word": "Eternity (N.)",
+    "english_meaning": "Endless period of time",
+    "hindi_meaning": "अनंत काल"
+  },
+  {
+    "id": 693,
+    "word": "Ethnocentric (Adj.)",
+    "english_meaning": "Believing one's own culture is superior to others",
+    "hindi_meaning": "स्वजाति केंद्रित"
+  },
+  {
+    "id": 695,
+    "word": "Etiolate (V.)",
+    "english_meaning": "To make pale or weak by excluding light",
+    "hindi_meaning": "पीला पड़ना"
+  },
+  {
+    "id": 696,
+    "word": "Etiquette (N.)",
+    "english_meaning": "The customary code of polite behaviour in society",
+    "hindi_meaning": "शिष्टाचार"
+  },
+  {
+    "id": 703,
+    "word": "Euphonic (Adj.)",
+    "english_meaning": "Pleasant or agreeable to the ear",
+    "hindi_meaning": "सुरीला"
+  },
+  {
+    "id": 704,
+    "word": "Euphoria (N.)",
+    "english_meaning": "A feeling of intense happiness and excitement",
+    "hindi_meaning": "अति उत्साह"
+  },
+  {
+    "id": 706,
+    "word": "Evacuate (V.)",
+    "english_meaning": "To move people from a dangerous place to somewhere safer",
+    "hindi_meaning": "खाली करना"
+  },
+  {
+    "id": 707,
+    "word": "Evanescent (Adj.)",
+    "english_meaning": "Quickly fading or disappearing like vapour",
+    "hindi_meaning": "जल्द मिट जाने वाला"
+  },
+  {
+    "id": 708,
+    "word": "Evict (V.)",
+    "english_meaning": "To expel someone from a property",
+    "hindi_meaning": "बेदखल करना"
+  },
+  {
+    "id": 710,
+    "word": "Evolve (V.)",
+    "english_meaning": "To develop gradually",
+    "hindi_meaning": "विकसित होना"
+  },
+  {
+    "id": 711,
+    "word": "Exaggerate (V.)",
+    "english_meaning": "To represent something as larger or better than it is",
+    "hindi_meaning": "बढ़ा-चढ़ाकर कहना"
+  },
+  {
+    "id": 713,
+    "word": "Exceeding (Adj.)",
+    "english_meaning": "Much more than usual or expected",
+    "hindi_meaning": "अत्यधिक"
+  },
+  {
+    "id": 717,
+    "word": "Exhilaration (N.)",
+    "english_meaning": "A feeling of excitement or happiness",
+    "hindi_meaning": "आनंद, उल्लास"
+  },
+  {
+    "id": 718,
+    "word": "Exigency (N.)",
+    "english_meaning": "An urgent need or demand",
+    "hindi_meaning": "अति आवश्यकता"
+  },
+  {
+    "id": 719,
+    "word": "Exit Poll (N.)",
+    "english_meaning": "A poll taken of voters as they leave a voting place",
+    "hindi_meaning": "मतदान के बाद का सर्वेक्षण"
+  },
+  {
+    "id": 722,
+    "word": "Exorbitant (Adj.)",
+    "english_meaning": "Extremely high, especially in price",
+    "hindi_meaning": "अत्यधिक"
+  },
+  {
+    "id": 723,
+    "word": "Expanse (N.)",
+    "english_meaning": "A large open area of land or water",
+    "hindi_meaning": "विस्तृत क्षेत्र"
+  },
+  {
+    "id": 725,
+    "word": "Expedition (N.)",
+    "english_meaning": "A journey undertaken for exploration or research",
+    "hindi_meaning": "अभियान"
+  },
+  {
+    "id": 726,
+    "word": "Expel (V.)",
+    "english_meaning": "To officially make a student leave a school",
+    "hindi_meaning": "निष्कासित करना"
+  },
+  {
+    "id": 728,
+    "word": "Expiate (V.)",
+    "english_meaning": "To make atonement for one's sins",
+    "hindi_meaning": "प्रायश्चित करना"
+  },
+  {
+    "id": 729,
+    "word": "Expire (V.)",
+    "english_meaning": "To come to an end",
+    "hindi_meaning": "समाप्त होना"
+  },
+  {
+    "id": 733,
+    "word": "Extinct (Adj.)",
+    "english_meaning": "No longer in existence",
+    "hindi_meaning": "विलुप्त"
+  },
+  {
+    "id": 734,
+    "word": "Extinguish (V.)",
+    "english_meaning": "To stop something from burning",
+    "hindi_meaning": "बुझाना"
+  },
+  {
+    "id": 740,
+    "word": "Facade (N.)",
+    "english_meaning": "A false outer appearance used to hide the truth",
+    "hindi_meaning": "दिखावा, मुखौटा"
+  },
+  {
+    "id": 741,
+    "word": "Facile (Adj.)",
+    "english_meaning": "Something that is achieved too easily",
+    "hindi_meaning": "सहज, सुगम"
+  },
+  {
+    "id": 743,
+    "word": "Faction (N.)",
+    "english_meaning": "A small organised dissenting group within a larger one",
+    "hindi_meaning": "दल, गुट"
+  },
+  {
+    "id": 744,
+    "word": "Fake (Adj.)",
+    "english_meaning": "Something that is not genuine",
+    "hindi_meaning": "नकली"
+  },
+  {
+    "id": 745,
+    "word": "Fallacy (N.)",
+    "english_meaning": "A false idea or belief",
+    "hindi_meaning": "भ्रांति"
+  },
+  {
+    "id": 746,
+    "word": "Fallible (Adj.)",
+    "english_meaning": "Capable of making mistakes",
+    "hindi_meaning": "भूल करने योग्य"
+  },
+  {
+    "id": 747,
+    "word": "Fallow (Adj.)",
+    "english_meaning": "Land left unsown to restore its fertility",
+    "hindi_meaning": "परती भूमि"
+  },
+  {
+    "id": 748,
+    "word": "Falsehood (N.)",
+    "english_meaning": "A complete and blatant lie",
+    "hindi_meaning": "असत्यता"
+  },
+  {
+    "id": 750,
+    "word": "Fanatic (N.)",
+    "english_meaning": "A person motivated by irrational enthusiasm",
+    "hindi_meaning": "कट्टर"
+  },
+  {
+    "id": 751,
+    "word": "Fanatical (Adj.)",
+    "english_meaning": "Marked by extreme enthusiasm for a belief",
+    "hindi_meaning": "कट्टरतापूर्ण"
+  },
+  {
+    "id": 752,
+    "word": "Fantasy (N.)",
+    "english_meaning": "A pleasant situation that one imagines",
+    "hindi_meaning": "कोरी कल्पना"
+  },
+  {
+    "id": 754,
+    "word": "Fatal (Adj.)",
+    "english_meaning": "Causing or ending in death",
+    "hindi_meaning": "घातक"
+  },
+  {
+    "id": 755,
+    "word": "Fatalism (N.)",
+    "english_meaning": "The belief that all events are predetermined",
+    "hindi_meaning": "भाग्यवाद"
+  },
+  {
+    "id": 757,
+    "word": "Fatigue (N.)",
+    "english_meaning": "Extreme tiredness from mental or physical exertion",
+    "hindi_meaning": "थकान"
+  },
+  {
+    "id": 758,
+    "word": "Fauna (N.)",
+    "english_meaning": "The animals of a particular region",
+    "hindi_meaning": "प्राणी जगत"
+  },
+  {
+    "id": 759,
+    "word": "Feasible (Adj.)",
+    "english_meaning": "Possible and practical to achieve",
+    "hindi_meaning": "संभव"
+  },
+  {
+    "id": 760,
+    "word": "Feint (N.)",
+    "english_meaning": "A pretended attack",
+    "hindi_meaning": "धोखा"
+  },
+  {
+    "id": 761,
+    "word": "Felicitate (V.)",
+    "english_meaning": "To congratulate someone in a formal manner",
+    "hindi_meaning": "अभिनंदन करना"
+  },
+  {
+    "id": 762,
+    "word": "Felicitous (Adj.)",
+    "english_meaning": "Well chosen or suited to the circumstances",
+    "hindi_meaning": "परम सुखी, उपयुक्त"
+  },
+  {
+    "id": 763,
+    "word": "Feline (Adj.)",
+    "english_meaning": "Pertaining to the cat family",
+    "hindi_meaning": "बिल्ली जैसा"
+  },
+  {
+    "id": 766,
+    "word": "Ferry (N.)",
+    "english_meaning": "A boat that transports passengers regularly",
+    "hindi_meaning": "नौका"
+  },
+  {
+    "id": 767,
+    "word": "Festal (Adj.)",
+    "english_meaning": "Relating to a festival",
+    "hindi_meaning": "उत्सव संबंधी"
+  },
+  {
+    "id": 769,
+    "word": "Fickle (Adj.)",
+    "english_meaning": "Changing frequently",
+    "hindi_meaning": "चंचल"
+  },
+  {
+    "id": 770,
+    "word": "Fictitious (Adj.)",
+    "english_meaning": "Something that is made up and not real",
+    "hindi_meaning": "काल्पनिक"
+  },
+  {
+    "id": 771,
+    "word": "Fidelity (N.)",
+    "english_meaning": "Faithfulness or loyalty to a person",
+    "hindi_meaning": "वफादारी"
+  },
+  {
+    "id": 772,
+    "word": "Figment (N.)",
+    "english_meaning": "Something that is imagined but does not exist",
+    "hindi_meaning": "मनगढ़ंत"
+  },
+  {
+    "id": 774,
+    "word": "Firm (Adj.)",
+    "english_meaning": "Having a consistency that does not yield to pressure",
+    "hindi_meaning": "दृढ़"
+  },
+  {
+    "id": 775,
+    "word": "Fixation (N.)",
+    "english_meaning": "An obsessive interest in something",
+    "hindi_meaning": "आसक्ति"
+  },
+  {
+    "id": 776,
+    "word": "Flair (N.)",
+    "english_meaning": "A natural talent for something",
+    "hindi_meaning": "प्रतिभा"
+  },
+  {
+    "id": 777,
+    "word": "Flamboyant (Adj.)",
+    "english_meaning": "Attracting attention with a flashy style",
+    "hindi_meaning": "चमकीला, भड़कीला"
+  },
+  {
+    "id": 778,
+    "word": "Flaw (N.)",
+    "english_meaning": "An imperfection or weakness",
+    "hindi_meaning": "दोष, त्रुटि"
+  },
+  {
+    "id": 780,
+    "word": "Flexible (Adj.)",
+    "english_meaning": "Capable of bending easily without breaking",
+    "hindi_meaning": "लचीला"
+  },
+  {
+    "id": 781,
+    "word": "Flick (N.)",
+    "english_meaning": "A quick, sudden movement",
+    "hindi_meaning": "झटका"
+  },
+  {
+    "id": 782,
+    "word": "Flicker (V.)",
+    "english_meaning": "To shine with a brief or irregular light",
+    "hindi_meaning": "झिलमिलाना"
+  },
+  {
+    "id": 783,
+    "word": "Flip Side (N.)",
+    "english_meaning": "The opposite or less desirable aspect of a situation",
+    "hindi_meaning": "दूसरा पहलू"
+  },
+  {
+    "id": 785,
+    "word": "Flora (N.)",
+    "english_meaning": "The plants and vegetation of a particular region",
+    "hindi_meaning": "वनस्पति"
+  },
+  {
+    "id": 787,
+    "word": "Flounder (V.)",
+    "english_meaning": "To struggle clumsily or helplessly",
+    "hindi_meaning": "तड़पना, संघर्ष करना"
+  },
+  {
+    "id": 788,
+    "word": "Fluke (N.)",
+    "english_meaning": "An accidental stroke of good fortune",
+    "hindi_meaning": "आकस्मिक सफलता"
+  },
+  {
+    "id": 789,
+    "word": "Flux (N.)",
+    "english_meaning": "Continuous movement and change",
+    "hindi_meaning": "प्रवाह"
+  },
+  {
+    "id": 794,
+    "word": "Foresight (N.)",
+    "english_meaning": "The ability to predict or plan for the future",
+    "hindi_meaning": "दूरदर्शिता"
+  },
+  {
+    "id": 796,
+    "word": "Forfeited (Adj.)",
+    "english_meaning": "Deprived of property as a penalty for wrongdoing",
+    "hindi_meaning": "जब्त किया गया"
+  },
+  {
+    "id": 797,
+    "word": "Forfeiture (N.)",
+    "english_meaning": "The loss of something as a penalty",
+    "hindi_meaning": "जुर्माना, जब्ती"
+  },
+  {
+    "id": 798,
+    "word": "Forge (V.)",
+    "english_meaning": "To make or shape metal by heating; to counterfeit",
+    "hindi_meaning": "गढ़ना, जालसाजी करना"
+  },
+  {
+    "id": 799,
+    "word": "Forgery (N.)",
+    "english_meaning": "The act of falsifying documents",
+    "hindi_meaning": "जालसाजी"
+  },
+  {
+    "id": 800,
+    "word": "Forthright (Adj.)",
+    "english_meaning": "Direct and outspoken",
+    "hindi_meaning": "स्पष्टवादी"
+  },
+  {
+    "id": 801,
+    "word": "Fortnight (N.)",
+    "english_meaning": "A period of two weeks",
+    "hindi_meaning": "पखवाड़ा"
+  },
+  {
+    "id": 802,
+    "word": "Fortuitous (Adj.)",
+    "english_meaning": "Happening by chance",
+    "hindi_meaning": "आकस्मिक"
+  },
+  {
+    "id": 803,
+    "word": "Fossil (N.)",
+    "english_meaning": "The preserved remains of a prehistoric organism",
+    "hindi_meaning": "जीवाश्म"
+  },
+  {
+    "id": 804,
+    "word": "Foundling (N.)",
+    "english_meaning": "An abandoned child of unknown parents",
+    "hindi_meaning": "लावारिस बच्चा"
+  },
+  {
+    "id": 805,
+    "word": "Foyer (N.)",
+    "english_meaning": "An entrance hall in a public building",
+    "hindi_meaning": "प्रवेश कक्ष"
+  },
+  {
+    "id": 806,
+    "word": "Fragile (Adj.)",
+    "english_meaning": "Easily broken or damaged",
+    "hindi_meaning": "नाजुक"
+  },
+  {
+    "id": 807,
+    "word": "Frailty (N.)",
+    "english_meaning": "The condition of being weak",
+    "hindi_meaning": "दुर्बलता"
+  },
+  {
+    "id": 808,
+    "word": "Franchise (N.)",
+    "english_meaning": "The right to vote; license to sell goods",
+    "hindi_meaning": "मताधिकार"
+  },
+  {
+    "id": 811,
+    "word": "Fraught (Adj.)",
+    "english_meaning": "Filled with something unpleasant; causing anxiety",
+    "hindi_meaning": "चिंताजनक, भरा हुआ"
+  },
+  {
+    "id": 812,
+    "word": "Frugal (Adj.)",
+    "english_meaning": "Careful and economical with spending",
+    "hindi_meaning": "मितव्ययी"
+  },
+  {
+    "id": 813,
+    "word": "Frustration (N.)",
+    "english_meaning": "The feeling of being upset due to failure",
+    "hindi_meaning": "कुंठा, हताशा"
+  },
+  {
+    "id": 815,
+    "word": "Fumbling (Adj.)",
+    "english_meaning": "Doing something awkwardly",
+    "hindi_meaning": "टटोलना"
+  },
+  {
+    "id": 818,
+    "word": "Fungus (N.)",
+    "english_meaning": "A simple organism like mold or mushroom",
+    "hindi_meaning": "कवक"
+  },
+  {
+    "id": 819,
+    "word": "Fur (N.)",
+    "english_meaning": "The soft hair covering the body of animals",
+    "hindi_meaning": "रोम"
+  },
+  {
+    "id": 820,
+    "word": "Fuselage (N.)",
+    "english_meaning": "The main body of an aircraft",
+    "hindi_meaning": "विमान का मुख्य भाग"
+  },
+  {
+    "id": 821,
+    "word": "Fuss (N.)",
+    "english_meaning": "A state of agitation over a trivial matter",
+    "hindi_meaning": "बेकार की हलचल"
+  },
+  {
+    "id": 822,
+    "word": "Gallant (Adj.)",
+    "english_meaning": "Brave, noble, and chivalrous",
+    "hindi_meaning": "वीर"
+  },
+  {
+    "id": 823,
+    "word": "Galling (Adj.)",
+    "english_meaning": "Causing annoyance or resentment",
+    "hindi_meaning": "कष्टदायक"
+  },
+  {
+    "id": 824,
+    "word": "Gambit (N.)",
+    "english_meaning": "An act calculated to gain an advantage",
+    "hindi_meaning": "चाल"
+  },
+  {
+    "id": 825,
+    "word": "Gambol (V.)",
+    "english_meaning": "To run or jump about playfully",
+    "hindi_meaning": "उछल-कूद करना"
+  },
+  {
+    "id": 826,
+    "word": "Garbled (Adj.)",
+    "english_meaning": "Expressed in a confusing way",
+    "hindi_meaning": "अस्पष्ट"
+  },
+  {
+    "id": 830,
+    "word": "General (N.)",
+    "english_meaning": "A chief commander; affecting most people (Adj.)",
+    "hindi_meaning": "सेनाध्यक्ष; सामान्य"
+  },
+  {
+    "id": 831,
+    "word": "Genesis (N.)",
+    "english_meaning": "The origin or birth of a thing",
+    "hindi_meaning": "उत्पत्ति"
+  },
+  {
+    "id": 833,
+    "word": "Genius (N.)",
+    "english_meaning": "A person with exceptional intellectual ability",
+    "hindi_meaning": "प्रतिभाशाली"
+  },
+  {
+    "id": 835,
+    "word": "Genre (N.)",
+    "english_meaning": "The category to which a work belongs",
+    "hindi_meaning": "शैली"
+  },
+  {
+    "id": 836,
+    "word": "Genuine (Adj.)",
+    "english_meaning": "Something that truly comes from its stated source",
+    "hindi_meaning": "असली, वास्तविक"
+  },
+  {
+    "id": 838,
+    "word": "Geodesic (N.)",
+    "english_meaning": "Shortest path between two points on a curved surface",
+    "hindi_meaning": "भू-गणितीय"
+  },
+  {
+    "id": 844,
+    "word": "Gerrymander (V.)",
+    "english_meaning": "To manipulate electoral boundaries",
+    "hindi_meaning": "चुनाव क्षेत्रों में हेरफेर करना"
+  },
+  {
+    "id": 845,
+    "word": "Gesture (N.)",
+    "english_meaning": "A movement of body to express a feeling",
+    "hindi_meaning": "इशारा"
+  },
+  {
+    "id": 846,
+    "word": "Ghastly (Adj.)",
+    "english_meaning": "Causing horror or shock",
+    "hindi_meaning": "भयावह"
+  },
+  {
+    "id": 847,
+    "word": "Ghetto (N.)",
+    "english_meaning": "A poor area where people of a particular race live",
+    "hindi_meaning": "बस्ती"
+  },
+  {
+    "id": 849,
+    "word": "Gingivitis (N.)",
+    "english_meaning": "Inflammation of the gums",
+    "hindi_meaning": "मसूड़ों की सूजन"
+  },
+  {
+    "id": 850,
+    "word": "Gist (N.)",
+    "english_meaning": "The main point or essence",
+    "hindi_meaning": "सार"
+  },
+  {
+    "id": 851,
+    "word": "Glacier (N.)",
+    "english_meaning": "A large mass of ice moving slowly",
+    "hindi_meaning": "हिमनद"
+  },
+  {
+    "id": 852,
+    "word": "Glasses (N.)",
+    "english_meaning": "Lenses worn to correct vision",
+    "hindi_meaning": "चश्मा"
+  },
+  {
+    "id": 856,
+    "word": "Glower (V.)",
+    "english_meaning": "To look at someone angrily",
+    "hindi_meaning": "गुस्से से घूरना"
+  },
+  {
+    "id": 858,
+    "word": "Gnaw (V.)",
+    "english_meaning": "To bite like a rat",
+    "hindi_meaning": "कुतरना"
+  },
+  {
+    "id": 861,
+    "word": "Grace (N.)",
+    "english_meaning": "Elegance and smoothness of movement",
+    "hindi_meaning": "शालीनता"
+  },
+  {
+    "id": 862,
+    "word": "Graffiti (N.)",
+    "english_meaning": "Drawing on public walls without permission",
+    "hindi_meaning": "दीवार पर चित्रकारी"
+  },
+  {
+    "id": 863,
+    "word": "Graft (N.)",
+    "english_meaning": "A piece of living tissue transplanted surgically",
+    "hindi_meaning": "कलम लगाना"
+  },
+  {
+    "id": 867,
+    "word": "Gratis (Adv.)",
+    "english_meaning": "Without payment",
+    "hindi_meaning": "निशुल्क"
+  },
+  {
+    "id": 868,
+    "word": "Greenhouse (N.)",
+    "english_meaning": "A glass building used for growing plants",
+    "hindi_meaning": "हरितगृह"
+  },
+  {
+    "id": 870,
+    "word": "Grind (V.)",
+    "english_meaning": "To reduce to powder by crushing",
+    "hindi_meaning": "पीसना"
+  },
+  {
+    "id": 875,
+    "word": "Gust (N.)",
+    "english_meaning": "A strong blast of wind",
+    "hindi_meaning": "हवा का झोंका"
+  },
+  {
+    "id": 876,
+    "word": "Gymnasium (N.)",
+    "english_meaning": "A room for games and physical exercise",
+    "hindi_meaning": "व्यायामशाला"
+  },
+  {
+    "id": 879,
+    "word": "Hallucination (N.)",
+    "english_meaning": "A false perception of things that do not really exist",
+    "hindi_meaning": "मतिभ्रम"
+  },
+  {
+    "id": 880,
+    "word": "Hallucinogen (N.)",
+    "english_meaning": "A drug which makes one see things that are not there",
+    "hindi_meaning": "मतिभ्रमकारी दवा"
+  },
+  {
+    "id": 881,
+    "word": "Hamlet (N.)",
+    "english_meaning": "A very small village",
+    "hindi_meaning": "छोटा गाँव"
+  },
+  {
+    "id": 882,
+    "word": "Hamper (V.)",
+    "english_meaning": "To hinder or obstruct",
+    "hindi_meaning": "बाधा डालना"
+  },
+  {
+    "id": 883,
+    "word": "Handicraft (N.)",
+    "english_meaning": "An object made skillfully by hand",
+    "hindi_meaning": "हस्तशिल्प"
+  },
+  {
+    "id": 886,
+    "word": "Harass (V.)",
+    "english_meaning": "To trouble and annoy continually",
+    "hindi_meaning": "परेशान करना"
+  },
+  {
+    "id": 887,
+    "word": "Harbinger (N.)",
+    "english_meaning": "A thing that signals the approach of something",
+    "hindi_meaning": "अग्रदूत"
+  },
+  {
+    "id": 888,
+    "word": "Harbour (N.)",
+    "english_meaning": "A place of shelter for ships",
+    "hindi_meaning": "बंदरगाह"
+  },
+  {
+    "id": 889,
+    "word": "Harpoon (N.)",
+    "english_meaning": "A spear used for hunting large fish",
+    "hindi_meaning": "भाला (मछली पकड़ने का)"
+  },
+  {
+    "id": 890,
+    "word": "Harrowing (Adj.)",
+    "english_meaning": "Acutely distressing",
+    "hindi_meaning": "खौफनाक"
+  },
+  {
+    "id": 891,
+    "word": "Harsh (Adj.)",
+    "english_meaning": "Unpleasantly rough or severe",
+    "hindi_meaning": "कठोर"
+  },
+  {
+    "id": 892,
+    "word": "Hassle (V.)",
+    "english_meaning": "To annoy or bother someone repeatedly",
+    "hindi_meaning": "परेशान करना"
+  },
+  {
+    "id": 893,
+    "word": "Hatred (N.)",
+    "english_meaning": "A strong feeling of dislike",
+    "hindi_meaning": "नफरत"
+  },
+  {
+    "id": 894,
+    "word": "Haul (N.)",
+    "english_meaning": "A large catch of fish",
+    "hindi_meaning": "बड़ी मात्रा"
+  },
+  {
+    "id": 895,
+    "word": "Hearse (N.)",
+    "english_meaning": "A vehicle for conveying the coffin at a funeral",
+    "hindi_meaning": "शव-वाहन"
+  },
+  {
+    "id": 896,
+    "word": "Heartily (Adv.)",
+    "english_meaning": "In an enthusiastic way",
+    "hindi_meaning": "दिल से"
+  },
+  {
+    "id": 897,
+    "word": "Heart-Wrenching (Adj.)",
+    "english_meaning": "Making one feel very sad",
+    "hindi_meaning": "मार्मिक, दिल दहला देने वाला"
+  },
+  {
+    "id": 898,
+    "word": "Heckle (V.)",
+    "english_meaning": "To interrupt a speaker with aggressive comments",
+    "hindi_meaning": "सवालों से टोकना"
+  },
+  {
+    "id": 900,
+    "word": "Heed (V.)",
+    "english_meaning": "To pay careful attention to",
+    "hindi_meaning": "ध्यान देना"
+  },
+  {
+    "id": 902,
+    "word": "Heliophilous (Adj.)",
+    "english_meaning": "Preferring or attracted to sunlight",
+    "hindi_meaning": "सूर्यप्रेमी"
+  },
+  {
+    "id": 903,
+    "word": "Heliotherapy (N.)",
+    "english_meaning": "Treatment using exposure to sunlight for healing",
+    "hindi_meaning": "धूप द्वारा उपचार"
+  },
+  {
+    "id": 905,
+    "word": "Heptagon (N.)",
+    "english_meaning": "A seven-sided figure",
+    "hindi_meaning": "सप्तभुज"
+  },
+  {
+    "id": 912,
+    "word": "Hesitate (V.)",
+    "english_meaning": "To pause indecisively",
+    "hindi_meaning": "हिचकिचाना"
+  },
+  {
+    "id": 913,
+    "word": "Heterogeneous (Adj.)",
+    "english_meaning": "Consisting of dissimilar elements",
+    "hindi_meaning": "विजातीय, विविध"
+  },
+  {
+    "id": 914,
+    "word": "Heuristic (Adj.)",
+    "english_meaning": "Enabling discovery through practical methods rather than theory",
+    "hindi_meaning": "अनुभवाश्रित"
+  },
+  {
+    "id": 915,
+    "word": "Hexagon (N.)",
+    "english_meaning": "A six-sided figure",
+    "hindi_meaning": "षट्भुज"
+  },
+  {
+    "id": 916,
+    "word": "Hibernate (V.)",
+    "english_meaning": "To spend winter in a dormant state",
+    "hindi_meaning": "शीतनिद्रा में जाना"
+  },
+  {
+    "id": 918,
+    "word": "Highbrow (Adj.)",
+    "english_meaning": "Intellectual or cultured in taste and interests",
+    "hindi_meaning": "बौद्धिक"
+  },
+  {
+    "id": 919,
+    "word": "Hijack (V.)",
+    "english_meaning": "To seize control of a vehicle by force, especially an aircraft",
+    "hindi_meaning": "अपहरण करना"
+  },
+  {
+    "id": 920,
+    "word": "Hinterland (N.)",
+    "english_meaning": "The land lying inland from a coast or river",
+    "hindi_meaning": "आंतरिक इलाके"
+  },
+  {
+    "id": 922,
+    "word": "Histrionic (Adj.)",
+    "english_meaning": "Very dramatic or theatrical",
+    "hindi_meaning": "नाटकीय"
+  },
+  {
+    "id": 924,
+    "word": "Hoard (V.)",
+    "english_meaning": "To secretly store more than what is allowed",
+    "hindi_meaning": "जमाखोरी"
+  },
+  {
+    "id": 925,
+    "word": "Holocaust (N.)",
+    "english_meaning": "Destruction or slaughter on a mass scale",
+    "hindi_meaning": "प्रलय, व्यापक संहार"
+  },
+  {
+    "id": 927,
+    "word": "Homogeneous (Adj.)",
+    "english_meaning": "Of the same or similar kind throughout",
+    "hindi_meaning": "सजातीय"
+  },
+  {
+    "id": 929,
+    "word": "Honeycomb (N.)",
+    "english_meaning": "A mass of wax cells built by honey bees to store honey",
+    "hindi_meaning": "मधुकोष"
+  },
+  {
+    "id": 930,
+    "word": "Honorarium (N.)",
+    "english_meaning": "A payment given for professional services rendered nominally for free",
+    "hindi_meaning": "मानदेय"
+  },
+  {
+    "id": 932,
+    "word": "Honourable (Adj.)",
+    "english_meaning": "Deserving respect or admiration",
+    "hindi_meaning": "माननीय"
+  },
+  {
+    "id": 935,
+    "word": "Horizon (N.)",
+    "english_meaning": "The line where the land and sky seem to meet",
+    "hindi_meaning": "क्षितिज"
+  },
+  {
+    "id": 937,
+    "word": "Horrendous (Adj.)",
+    "english_meaning": "Extremely unpleasant or horrifying",
+    "hindi_meaning": "भयावह"
+  },
+  {
+    "id": 940,
+    "word": "Hospitable (Adj.)",
+    "english_meaning": "Friendly and welcoming to visitors",
+    "hindi_meaning": "मेहमाननवाज"
+  },
+  {
+    "id": 941,
+    "word": "Hospitality (N.)",
+    "english_meaning": "The friendly reception and entertainment of guests",
+    "hindi_meaning": "अतिथि सत्कार"
+  },
+  {
+    "id": 942,
+    "word": "Hostage (N.)",
+    "english_meaning": "A person held captive for the fulfilment of demands",
+    "hindi_meaning": "बंधक"
+  },
+  {
+    "id": 945,
+    "word": "Huffy (Adj.)",
+    "english_meaning": "Annoyed or irritated and quick to take offence",
+    "hindi_meaning": "चिड़चिड़ा"
+  },
+  {
+    "id": 946,
+    "word": "Humus (N.)",
+    "english_meaning": "Organic component of soil formed by decomposed plant matter",
+    "hindi_meaning": "खाद मिट्टी"
+  },
+  {
+    "id": 947,
+    "word": "Hung (Adj.)",
+    "english_meaning": "An assembly in which no party has a clear majority",
+    "hindi_meaning": "त्रिशंकु"
+  },
+  {
+    "id": 948,
+    "word": "Hurricane (N.)",
+    "english_meaning": "A violent wind that has circular movement",
+    "hindi_meaning": "चक्रवात"
+  },
+  {
+    "id": 949,
+    "word": "Hurriedly (Adv.)",
+    "english_meaning": "In a quick manner",
+    "hindi_meaning": "जल्दबाजी में"
+  },
+  {
+    "id": 951,
+    "word": "Hydra (N.)",
+    "english_meaning": "A serpent with many heads in Greek mythology",
+    "hindi_meaning": "अनेक सिरों वाला सर्प"
+  },
+  {
+    "id": 954,
+    "word": "Hymn (N.)",
+    "english_meaning": "A song or music in praise of God",
+    "hindi_meaning": "भजन, स्तुति"
+  },
+  {
+    "id": 955,
+    "word": "Hyperbole (N.)",
+    "english_meaning": "An exaggerated statement not to be taken literally",
+    "hindi_meaning": "अतिशयोक्ति"
+  },
+  {
+    "id": 956,
+    "word": "Hypochondria (N.)",
+    "english_meaning": "Excessive preoccupation with one's health",
+    "hindi_meaning": "रोगभ्रम"
+  },
+  {
+    "id": 960,
+    "word": "Hypothesis (N.)",
+    "english_meaning": "A tentative theory about the natural world",
+    "hindi_meaning": "परिकल्पना"
+  },
+  {
+    "id": 962,
+    "word": "Idiosyncrasy (N.)",
+    "english_meaning": "A person's peculiar habit or way of behaving",
+    "hindi_meaning": "अनोखा स्वभाव"
+  },
+  {
+    "id": 963,
+    "word": "Idiosyncratic (Adj.)",
+    "english_meaning": "A mode of behaviour peculiar to an individual",
+    "hindi_meaning": "विशिष्ट स्वभाव का"
+  },
+  {
+    "id": 964,
+    "word": "Idol (N.)",
+    "english_meaning": "An image of a God used for worship",
+    "hindi_meaning": "प्रतिमा"
+  },
+  {
+    "id": 965,
+    "word": "Idolatry (N.)",
+    "english_meaning": "The practice of worshipping statues as gods",
+    "hindi_meaning": "मूर्तिपूजा"
+  },
+  {
+    "id": 966,
+    "word": "Idyllic (Adj.)",
+    "english_meaning": "Extremely happy, peaceful, or picturesque",
+    "hindi_meaning": "सुखद और शांत"
+  },
+  {
+    "id": 969,
+    "word": "Illicit (Adj.)",
+    "english_meaning": "Something that is not permitted by law",
+    "hindi_meaning": "अवैध"
+  },
+  {
+    "id": 970,
+    "word": "Illiterate (Adj.)",
+    "english_meaning": "Unable to read or write",
+    "hindi_meaning": "अनपढ़"
+  },
+  {
+    "id": 971,
+    "word": "Illuminate (V.)",
+    "english_meaning": "To brighten up with lights",
+    "hindi_meaning": "प्रकाशित करना"
+  },
+  {
+    "id": 973,
+    "word": "Imaginary (Adj.)",
+    "english_meaning": "Existing only in the mind",
+    "hindi_meaning": "काल्पनिक"
+  },
+  {
+    "id": 974,
+    "word": "Imbroglio (N.)",
+    "english_meaning": "A very complex situation",
+    "hindi_meaning": "उलझन"
+  },
+  {
+    "id": 975,
+    "word": "Imitable (Adj.)",
+    "english_meaning": "Something that can be copied",
+    "hindi_meaning": "अनुकरणीय"
+  },
+  {
+    "id": 976,
+    "word": "Imitation (N.)",
+    "english_meaning": "The action of using someone or something as a model",
+    "hindi_meaning": "नकल"
+  },
+  {
+    "id": 978,
+    "word": "Immigration (N.)",
+    "english_meaning": "The act of coming into a new country to live",
+    "hindi_meaning": "आप्रवास"
+  },
+  {
+    "id": 979,
+    "word": "Immobile (Adj.)",
+    "english_meaning": "Unable to move or be moved",
+    "hindi_meaning": "अचल"
+  },
+  {
+    "id": 980,
+    "word": "Immoral (Adj.)",
+    "english_meaning": "Against accepted moral standards",
+    "hindi_meaning": "अनैतिक"
+  },
+  {
+    "id": 981,
+    "word": "Immortal (Adj.)",
+    "english_meaning": "Never able to die",
+    "hindi_meaning": "अमर"
+  },
+  {
+    "id": 983,
+    "word": "Immunity (N.)",
+    "english_meaning": "Protection or exemption from something",
+    "hindi_meaning": "रोग प्रतिरोधक शक्ति"
+  },
+  {
+    "id": 984,
+    "word": "Impale (V.)",
+    "english_meaning": "To pierce with a sharp instrument",
+    "hindi_meaning": "भेदना"
+  },
+  {
+    "id": 985,
+    "word": "Impartial (Adj.)",
+    "english_meaning": "Not supporting any side in an argument",
+    "hindi_meaning": "निष्पक्ष"
+  },
+  {
+    "id": 986,
+    "word": "Impeachment (N.)",
+    "english_meaning": "The action of formally accusing a public official of a serious offence",
+    "hindi_meaning": "महाभियोग"
+  },
+  {
+    "id": 988,
+    "word": "Impervious (Adj.)",
+    "english_meaning": "Not allowing fluid to pass through; unaffected by external influence",
+    "hindi_meaning": "अभेद्य"
+  },
+  {
+    "id": 991,
+    "word": "Impregnable (Adj.)",
+    "english_meaning": "Too strong to be defeated or captured",
+    "hindi_meaning": "अजेय"
+  },
+  {
+    "id": 992,
+    "word": "Impromptu (Adj.)",
+    "english_meaning": "Made or done without previous preparation",
+    "hindi_meaning": "बिना तैयारी के"
+  },
+  {
+    "id": 994,
+    "word": "Impudent (Adj.)",
+    "english_meaning": "Shamelessly rude",
+    "hindi_meaning": "ढीठ"
+  },
+  {
+    "id": 995,
+    "word": "Impunity (N.)",
+    "english_meaning": "Exemption from punishment or freedom from consequences",
+    "hindi_meaning": "दंड मुक्ति"
+  },
+  {
+    "id": 996,
+    "word": "Inaccessible (Adj.)",
+    "english_meaning": "Incapable of being approached",
+    "hindi_meaning": "पहुँच से बाहर"
+  },
+  {
+    "id": 997,
+    "word": "Inanimate (Adj.)",
+    "english_meaning": "Something that is not endowed with life",
+    "hindi_meaning": "निर्जीव"
+  },
+  {
+    "id": 1000,
+    "word": "Incarnate (Adj.)",
+    "english_meaning": "A deity or spirit embodied in human form",
+    "hindi_meaning": "साकार"
+  },
+  {
+    "id": 1001,
+    "word": "Incentive (N.)",
+    "english_meaning": "A motive or incitement to action",
+    "hindi_meaning": "प्रोत्साहन"
+  },
+  {
+    "id": 1002,
+    "word": "Incessant (Adj.)",
+    "english_meaning": "Continuing without pause or interruption",
+    "hindi_meaning": "निरंतर"
+  },
+  {
+    "id": 1003,
+    "word": "Incivism (N.)",
+    "english_meaning": "Lack of civic-mindedness or patriotism",
+    "hindi_meaning": "नागरिक कर्तव्य की अवहेलना"
+  },
+  {
+    "id": 1004,
+    "word": "Incognito (Adj.)",
+    "english_meaning": "Travelling under a name other than one's own",
+    "hindi_meaning": "गुप्तरूप से"
+  },
+  {
+    "id": 1005,
+    "word": "Incoherent (Adj.)",
+    "english_meaning": "Something that is expressed in a confusing way",
+    "hindi_meaning": "असंगत"
+  },
+  {
+    "id": 1006,
+    "word": "Incomprehensible (Adj.)",
+    "english_meaning": "Difficult or impossible to understand",
+    "hindi_meaning": "समझ से बाहर"
+  },
+  {
+    "id": 1007,
+    "word": "Incongruence (N.)",
+    "english_meaning": "The state of not being in agreement or harmony",
+    "hindi_meaning": "असंगति"
+  },
+  {
+    "id": 1008,
+    "word": "Incontrovertible (Adj.)",
+    "english_meaning": "Impossible to deny or disprove",
+    "hindi_meaning": "अकाट्य"
+  },
+  {
+    "id": 1012,
+    "word": "Indefatigable (Adj.)",
+    "english_meaning": "Incapable of feeling tired or exhausted",
+    "hindi_meaning": "अथक"
+  },
+  {
+    "id": 1014,
+    "word": "Indescribable (Adj.)",
+    "english_meaning": "Too extreme or unusual to be described",
+    "hindi_meaning": "अवर्णनीय"
+  },
+  {
+    "id": 1015,
+    "word": "Indigenous (Adj.)",
+    "english_meaning": "Originating or occurring naturally in a particular place",
+    "hindi_meaning": "स्वदेशी"
+  },
+  {
+    "id": 1016,
+    "word": "Indignation (N.)",
+    "english_meaning": "Anger about an unfair situation",
+    "hindi_meaning": "रोष"
+  },
+  {
+    "id": 1017,
+    "word": "Indispensable (Adj.)",
+    "english_meaning": "Something that is absolutely necessary",
+    "hindi_meaning": "अपरिहार्य"
+  },
+  {
+    "id": 1018,
+    "word": "Industrious (Adj.)",
+    "english_meaning": "Diligent and hard-working",
+    "hindi_meaning": "मेहनती"
+  },
+  {
+    "id": 1021,
+    "word": "Ineligible (Adj.)",
+    "english_meaning": "Someone not fit to be chosen",
+    "hindi_meaning": "अयोग्य"
+  },
+  {
+    "id": 1022,
+    "word": "Ineptness (N.)",
+    "english_meaning": "Lack of skill or ability",
+    "hindi_meaning": "अकुशलता"
+  },
+  {
+    "id": 1023,
+    "word": "Inert (Adj.)",
+    "english_meaning": "Lacking the ability to act",
+    "hindi_meaning": "जड़, निष्क्रिय"
+  },
+  {
+    "id": 1025,
+    "word": "Inexorable (Adj.)",
+    "english_meaning": "Not to be moved by entreaty",
+    "hindi_meaning": "हठी"
+  },
+  {
+    "id": 1026,
+    "word": "Inextinguishable (Adj.)",
+    "english_meaning": "That which cannot be put out",
+    "hindi_meaning": "अनिर्वाप्य (बुझ न सकने वाला)"
+  },
+  {
+    "id": 1029,
+    "word": "Infinite (Adj.)",
+    "english_meaning": "Without any limit or end",
+    "hindi_meaning": "अनंत"
+  },
+  {
+    "id": 1030,
+    "word": "Infirmary (N.)",
+    "english_meaning": "A place for the care of those who are ill",
+    "hindi_meaning": "अस्पताल"
+  },
+  {
+    "id": 1031,
+    "word": "Inflammable (Adj.)",
+    "english_meaning": "That which catches fire easily",
+    "hindi_meaning": "ज्वलनशील"
+  },
+  {
+    "id": 1033,
+    "word": "Ingenious (Adj.)",
+    "english_meaning": "Exceptionally clever or talented",
+    "hindi_meaning": "निपुण, चतुर"
+  },
+  {
+    "id": 1037,
+    "word": "Innuendo (N.)",
+    "english_meaning": "An indirect reference or hint",
+    "hindi_meaning": "व्यंग्य, इशारा"
+  },
+  {
+    "id": 1038,
+    "word": "Inoculate (V.)",
+    "english_meaning": "To treat with a vaccine for immunity",
+    "hindi_meaning": "टीका लगाना"
+  },
+  {
+    "id": 1039,
+    "word": "Inquisitive (Adj.)",
+    "english_meaning": "Eager to learn or know things",
+    "hindi_meaning": "जिज्ञासु"
+  },
+  {
+    "id": 1046,
+    "word": "Insulated (Adj.)",
+    "english_meaning": "Covered with a material to stop electricity or heat escaping",
+    "hindi_meaning": "अवरोधित"
+  },
+  {
+    "id": 1048,
+    "word": "Intangible (Adj.)",
+    "english_meaning": "That which cannot be perceived by touch",
+    "hindi_meaning": "अमूर्त"
+  },
+  {
+    "id": 1049,
+    "word": "Integrate (V.)",
+    "english_meaning": "To combine to form a whole",
+    "hindi_meaning": "एकीकृत करना"
+  },
+  {
+    "id": 1052,
+    "word": "Interlude (N.)",
+    "english_meaning": "An interval between two events",
+    "hindi_meaning": "मध्यांतर"
+  },
+  {
+    "id": 1054,
+    "word": "Interment (N.)",
+    "english_meaning": "The act of burying a dead person",
+    "hindi_meaning": "दफन"
+  },
+  {
+    "id": 1055,
+    "word": "Interminable (Adj.)",
+    "english_meaning": "Continuing for a very long time",
+    "hindi_meaning": "अंतहीन"
+  },
+  {
+    "id": 1056,
+    "word": "Internment (N.)",
+    "english_meaning": "The act of confining someone in a prison",
+    "hindi_meaning": "नजरबंदी"
+  },
+  {
+    "id": 1058,
+    "word": "Interpose (V.)",
+    "english_meaning": "To place or insert between one thing and another",
+    "hindi_meaning": "बीच में डालना"
+  },
+  {
+    "id": 1059,
+    "word": "Interregnum (N.)",
+    "english_meaning": "The period between two reigns",
+    "hindi_meaning": "अन्तराल (दो शासनों के बीच)"
+  },
+  {
+    "id": 1060,
+    "word": "Intervene (V.)",
+    "english_meaning": "To prevent or alter a course of events",
+    "hindi_meaning": "हस्तक्षेप करना"
+  },
+  {
+    "id": 1062,
+    "word": "Intimidate (V.)",
+    "english_meaning": "To force someone through fear to do something",
+    "hindi_meaning": "डराना"
+  },
+  {
+    "id": 1063,
+    "word": "Introspection (N.)",
+    "english_meaning": "The examination of one's own mental processes",
+    "hindi_meaning": "आत्म-निरीक्षण"
+  },
+  {
+    "id": 1064,
+    "word": "Introvert (N.)",
+    "english_meaning": "A person more focused on their own thoughts",
+    "hindi_meaning": "अंतर्मुखी"
+  },
+  {
+    "id": 1066,
+    "word": "Inundate (V.)",
+    "english_meaning": "To overflow or fill an area with water",
+    "hindi_meaning": "बाढ़ लाना, जलमग्न करना"
+  },
+  {
+    "id": 1068,
+    "word": "Inventory (N.)",
+    "english_meaning": "A detailed list of things in a place",
+    "hindi_meaning": "वस्तु-सूची"
+  },
+  {
+    "id": 1069,
+    "word": "Invertebrate (N.)",
+    "english_meaning": "An animal that lacks a backbone",
+    "hindi_meaning": "अकशेरुकी"
+  },
+  {
+    "id": 1072,
+    "word": "Invigorate (V.)",
+    "english_meaning": "To fill someone with energy and liveliness",
+    "hindi_meaning": "सजीव करना"
+  },
+  {
+    "id": 1074,
+    "word": "Invocation (N.)",
+    "english_meaning": "A call upon God for help or protection",
+    "hindi_meaning": "आवाहन"
+  },
+  {
+    "id": 1075,
+    "word": "Invoice (N.)",
+    "english_meaning": "A detailed list of goods with prices",
+    "hindi_meaning": "बीजक"
+  },
+  {
+    "id": 1076,
+    "word": "Involuntary (Adj.)",
+    "english_meaning": "Done without conscious control",
+    "hindi_meaning": "अनैच्छिक"
+  },
+  {
+    "id": 1079,
+    "word": "Irony (N.)",
+    "english_meaning": "A device in which the opposite of what is expected occurs",
+    "hindi_meaning": "व्यंग्य"
+  },
+  {
+    "id": 1080,
+    "word": "Irrefutable (Adj.)",
+    "english_meaning": "A statement that cannot be disproved",
+    "hindi_meaning": "अखंडनीय"
+  },
+  {
+    "id": 1081,
+    "word": "Irreverent (Adj.)",
+    "english_meaning": "Showing a lack of respect for sacred things",
+    "hindi_meaning": "अनादरपूर्ण"
+  },
+  {
+    "id": 1083,
+    "word": "Irrigate (V.)",
+    "english_meaning": "To supply land with water",
+    "hindi_meaning": "सिंचाई करना"
+  },
+  {
+    "id": 1084,
+    "word": "Island (N.)",
+    "english_meaning": "A piece of land entirely surrounded by water",
+    "hindi_meaning": "द्वीप"
+  },
+  {
+    "id": 1085,
+    "word": "Islet (N.)",
+    "english_meaning": "A small island",
+    "hindi_meaning": "छोटा द्वीप"
+  },
+  {
+    "id": 1086,
+    "word": "Isolated (Adj.)",
+    "english_meaning": "Far away from other places",
+    "hindi_meaning": "अलग-थलग"
+  },
+  {
+    "id": 1087,
+    "word": "Isthmus (N.)",
+    "english_meaning": "A narrow strip of land connecting two larger land areas",
+    "hindi_meaning": "जलडमरूमध्य"
+  },
+  {
+    "id": 1088,
+    "word": "Itinerant (Adj.)",
+    "english_meaning": "Travelling from place to place to find work",
+    "hindi_meaning": "भ्रमणकारी"
+  },
+  {
+    "id": 1090,
+    "word": "Janitor (N.)",
+    "english_meaning": "A person employed to clean and maintain a building",
+    "hindi_meaning": "दरबान, सफाईकर्मी"
+  },
+  {
+    "id": 1092,
+    "word": "Jaunt (N.)",
+    "english_meaning": "A short journey made for pleasure",
+    "hindi_meaning": "सैर-सपाटा"
+  },
+  {
+    "id": 1093,
+    "word": "Jauntily (Adv.)",
+    "english_meaning": "In a lively and self-confident manner",
+    "hindi_meaning": "उल्लासपूर्वक"
+  },
+  {
+    "id": 1094,
+    "word": "Jaywalk (V.)",
+    "english_meaning": "To cross streets on foot carelessly",
+    "hindi_meaning": "लापरवाही से सड़क पार करना"
+  },
+  {
+    "id": 1095,
+    "word": "Jingoism (N.)",
+    "english_meaning": "An extreme form of patriotism",
+    "hindi_meaning": "अंध-देशभक्ति"
+  },
+  {
+    "id": 1096,
+    "word": "Jinx (N.)",
+    "english_meaning": "A person or thing believed to bring bad luck",
+    "hindi_meaning": "मनहूस"
+  },
+  {
+    "id": 1100,
+    "word": "Jovial (Adj.)",
+    "english_meaning": "Cheerful and friendly in manner",
+    "hindi_meaning": "प्रसन्नमुख"
+  },
+  {
+    "id": 1101,
+    "word": "Judiciary (N.)",
+    "english_meaning": "The part of government responsible for legal system",
+    "hindi_meaning": "न्यायपालिका"
+  },
+  {
+    "id": 1102,
+    "word": "Junta (N.)",
+    "english_meaning": "A military group that rules a country by force",
+    "hindi_meaning": "सैन्य शासन"
+  },
+  {
+    "id": 1103,
+    "word": "Jurisprudence (N.)",
+    "english_meaning": "The science or philosophy of law",
+    "hindi_meaning": "विधि शास्त्र"
+  },
+  {
+    "id": 1105,
+    "word": "Juvenile (Adj.)",
+    "english_meaning": "Relating to young people not yet adults",
+    "hindi_meaning": "किशोर"
+  },
+  {
+    "id": 1106,
+    "word": "Juxtapose (V.)",
+    "english_meaning": "To place things side by side for comparison",
+    "hindi_meaning": "नजदीक रखना"
+  },
+  {
+    "id": 1107,
+    "word": "Kantianism (N.)",
+    "english_meaning": "Philosophy that human knowledge is limited by the mind",
+    "hindi_meaning": "कांट का दर्शन"
+  },
+  {
+    "id": 1108,
+    "word": "Kennel (N.)",
+    "english_meaning": "A small shelter for a dog",
+    "hindi_meaning": "कुत्ता-घर"
+  },
+  {
+    "id": 1109,
+    "word": "Kernel (N.)",
+    "english_meaning": "The inner soft part of a seed or nut",
+    "hindi_meaning": "गिरी, दाना"
+  },
+  {
+    "id": 1110,
+    "word": "Kin (N.)",
+    "english_meaning": "One's relatives or family",
+    "hindi_meaning": "सगे-संबंधी"
+  },
+  {
+    "id": 1111,
+    "word": "Kiosk (N.)",
+    "english_meaning": "A small structure used to sell merchandise",
+    "hindi_meaning": "गुमटी"
+  },
+  {
+    "id": 1113,
+    "word": "Kleptomania (N.)",
+    "english_meaning": "A mental condition involving an urge to steal",
+    "hindi_meaning": "चोरी करने की बीमारी"
+  },
+  {
+    "id": 1115,
+    "word": "Knack (N.)",
+    "english_meaning": "A natural skill at doing something",
+    "hindi_meaning": "कुशलता, हुनर"
+  },
+  {
+    "id": 1117,
+    "word": "Labyrinthine (Adj.)",
+    "english_meaning": "Confusingly complex and difficult to navigate",
+    "hindi_meaning": "जटिल"
+  },
+  {
+    "id": 1118,
+    "word": "Laceration (N.)",
+    "english_meaning": "A deep cut or tear in skin",
+    "hindi_meaning": "गहरा घाव"
+  },
+  {
+    "id": 1119,
+    "word": "Ladder (N.)",
+    "english_meaning": "A structure with rungs used for climbing",
+    "hindi_meaning": "सीढ़ी"
+  },
+  {
+    "id": 1120,
+    "word": "Lagoon (N.)",
+    "english_meaning": "A saltwater lake separated from the sea",
+    "hindi_meaning": "खारे पानी की झील"
+  },
+  {
+    "id": 1123,
+    "word": "Lament (N.)",
+    "english_meaning": "An expression of grief",
+    "hindi_meaning": "शोक, विलाप"
+  },
+  {
+    "id": 1125,
+    "word": "Lapidist (N.)",
+    "english_meaning": "The person who cuts, polishes, and engraves precious stones",
+    "hindi_meaning": "रत्न तराशने वाला"
+  },
+  {
+    "id": 1127,
+    "word": "Latter (Adj.)",
+    "english_meaning": "Denoting the second mentioned of two things",
+    "hindi_meaning": "बाद वाला"
+  },
+  {
+    "id": 1128,
+    "word": "Laudable (Adj.)",
+    "english_meaning": "Worthy of high praise",
+    "hindi_meaning": "प्रशंसनीय"
+  },
+  {
+    "id": 1130,
+    "word": "Laurel (N.)",
+    "english_meaning": "An honour given for some achievement",
+    "hindi_meaning": "प्रतिष्ठा, सम्मान"
+  },
+  {
+    "id": 1131,
+    "word": "Lax (Adj.)",
+    "english_meaning": "Failing to give proper care or attention",
+    "hindi_meaning": "ढीला, लापरवाह"
+  },
+  {
+    "id": 1133,
+    "word": "Lease (N.)",
+    "english_meaning": "A legal agreement to use a building or land for a period in return for rent",
+    "hindi_meaning": "पट्टा, किरायानामा"
+  },
+  {
+    "id": 1134,
+    "word": "Leer (N.)",
+    "english_meaning": "A sly, lustful look",
+    "hindi_meaning": "वासनापूर्ण नजर"
+  },
+  {
+    "id": 1136,
+    "word": "Legal (Adj.)",
+    "english_meaning": "That which is lawful",
+    "hindi_meaning": "कानूनी"
+  },
+  {
+    "id": 1137,
+    "word": "Leisure (N.)",
+    "english_meaning": "Free time when one is not working",
+    "hindi_meaning": "खाली समय"
+  },
+  {
+    "id": 1138,
+    "word": "Leonine (Adj.)",
+    "english_meaning": "Resembling a lion",
+    "hindi_meaning": "सिंह जैसा"
+  },
+  {
+    "id": 1143,
+    "word": "Liable (Adj.)",
+    "english_meaning": "Responsible according to law",
+    "hindi_meaning": "उत्तरदायी"
+  },
+  {
+    "id": 1146,
+    "word": "Ligament (N.)",
+    "english_meaning": "A strong band of tissue that connects bones to each other",
+    "hindi_meaning": "अस्थिबंध"
+  },
+  {
+    "id": 1147,
+    "word": "Limelight (N.)",
+    "english_meaning": "The centre of public attention",
+    "hindi_meaning": "चर्चा का विषय"
+  },
+  {
+    "id": 1150,
+    "word": "Linchpin (N.)",
+    "english_meaning": "The essential part that holds everything together",
+    "hindi_meaning": "मुख्य आधार"
+  },
+  {
+    "id": 1151,
+    "word": "Linger (V.)",
+    "english_meaning": "To stay longer than necessary",
+    "hindi_meaning": "देर तक रुकना"
+  },
+  {
+    "id": 1154,
+    "word": "Litotes (N.)",
+    "english_meaning": "An understatement where a positive is expressed by denying its opposite",
+    "hindi_meaning": "अल्पोक्ति"
+  },
+  {
+    "id": 1155,
+    "word": "Livestock (N.)",
+    "english_meaning": "Farm animals raised for use or profit",
+    "hindi_meaning": "पशुधन"
+  },
+  {
+    "id": 1156,
+    "word": "Loquacious (Adj.)",
+    "english_meaning": "Very talkative",
+    "hindi_meaning": "बातूनी"
+  },
+  {
+    "id": 1157,
+    "word": "Lucid (Adj.)",
+    "english_meaning": "Easy to understand",
+    "hindi_meaning": "स्पष्ट"
+  },
+  {
+    "id": 1160,
+    "word": "Lumen (N.)",
+    "english_meaning": "A unit to measure light",
+    "hindi_meaning": "ल्यूमेन (प्रकाश की इकाई)"
+  },
+  {
+    "id": 1163,
+    "word": "Lunar (Adj.)",
+    "english_meaning": "Related to the moon",
+    "hindi_meaning": "चंद्र संबंधी"
+  },
+  {
+    "id": 1165,
+    "word": "Lurch (V.)",
+    "english_meaning": "To make an abrupt, unsteady movement",
+    "hindi_meaning": "लड़खड़ाना"
+  },
+  {
+    "id": 1168,
+    "word": "Magnanimous (Adj.)",
+    "english_meaning": "Kind, generous, and forgiving, especially towards an enemy",
+    "hindi_meaning": "उदार"
+  },
+  {
+    "id": 1169,
+    "word": "Magnificent (Adj.)",
+    "english_meaning": "Extremely beautiful, elaborate, or impressive",
+    "hindi_meaning": "शानदार"
+  },
+  {
+    "id": 1174,
+    "word": "Malevolence (N.)",
+    "english_meaning": "A feeling of ill will or desire to harm others",
+    "hindi_meaning": "दुर्भावना"
+  },
+  {
+    "id": 1176,
+    "word": "Malfunction (N.)",
+    "english_meaning": "A failure to function normally",
+    "hindi_meaning": "खराबी"
+  },
+  {
+    "id": 1177,
+    "word": "Malleable (Adj.)",
+    "english_meaning": "Easy to shape in any desired form",
+    "hindi_meaning": "लचीला"
+  },
+  {
+    "id": 1178,
+    "word": "Malnutrition (N.)",
+    "english_meaning": "Insufficient nourishment",
+    "hindi_meaning": "कुपोषण"
+  },
+  {
+    "id": 1179,
+    "word": "Mammal (N.)",
+    "english_meaning": "An animal that feeds its young with milk from the mother's body",
+    "hindi_meaning": "स्तनपायी"
+  },
+  {
+    "id": 1180,
+    "word": "Manifestly (Adv.)",
+    "english_meaning": "In a way that is clear or obvious to the eye or mind",
+    "hindi_meaning": "स्पष्ट रूप से"
+  },
+  {
+    "id": 1181,
+    "word": "Manifesto (N.)",
+    "english_meaning": "A written statement explaining political intentions",
+    "hindi_meaning": "घोषणापत्र"
+  },
+  {
+    "id": 1182,
+    "word": "Mannequin (N.)",
+    "english_meaning": "A dummy used to display clothes in a shop window",
+    "hindi_meaning": "पुतला"
+  },
+  {
+    "id": 1183,
+    "word": "Manoeuvre (N.)",
+    "english_meaning": "A carefully planned action or movement",
+    "hindi_meaning": "चालाकी, सैन्य-संचालन"
+  },
+  {
+    "id": 1184,
+    "word": "Manometer (N.)",
+    "english_meaning": "An instrument used for measuring the pressure of liquids",
+    "hindi_meaning": "दाबमापी"
+  },
+  {
+    "id": 1187,
+    "word": "Marine (Adj.)",
+    "english_meaning": "Relating to the sea",
+    "hindi_meaning": "समुद्री"
+  },
+  {
+    "id": 1188,
+    "word": "Martial (Adj.)",
+    "english_meaning": "Relating to soldiers or war",
+    "hindi_meaning": "युद्ध संबंधी"
+  },
+  {
+    "id": 1192,
+    "word": "Mason (N.)",
+    "english_meaning": "A person skilled in laying stone in buildings",
+    "hindi_meaning": "राजमिस्त्री"
+  },
+  {
+    "id": 1198,
+    "word": "Mausoleum (N.)",
+    "english_meaning": "A stately building housing a tomb",
+    "hindi_meaning": "मकबरा"
+  },
+  {
+    "id": 1199,
+    "word": "Maxim (N.)",
+    "english_meaning": "A short statement expressing a general truth",
+    "hindi_meaning": "कहावत, सूत्र"
+  },
+  {
+    "id": 1200,
+    "word": "Meadow (N.)",
+    "english_meaning": "An area of grassland where animals graze",
+    "hindi_meaning": "घास का मैदान"
+  },
+  {
+    "id": 1201,
+    "word": "Meander (V.)",
+    "english_meaning": "To move about from place to place aimlessly",
+    "hindi_meaning": "घुमावदार रास्ते पर चलना"
+  },
+  {
+    "id": 1204,
+    "word": "Mediate (V.)",
+    "english_meaning": "To try to settle a dispute between two other parties",
+    "hindi_meaning": "मध्यस्थता करना"
+  },
+  {
+    "id": 1205,
+    "word": "Medieval (Adj.)",
+    "english_meaning": "Belonging to the Middle Ages",
+    "hindi_meaning": "मध्यकालीन"
+  },
+  {
+    "id": 1207,
+    "word": "Medley (N.)",
+    "english_meaning": "A musical composition made up of a series of songs",
+    "hindi_meaning": "गीत-संग्रह, मिश्रण"
+  },
+  {
+    "id": 1208,
+    "word": "Melancholic (Adj.)",
+    "english_meaning": "Feeling or expressing pensive sadness",
+    "hindi_meaning": "उदास"
+  },
+  {
+    "id": 1209,
+    "word": "Melancholy (N.)",
+    "english_meaning": "A feeling of deep, lasting sadness",
+    "hindi_meaning": "उदासी"
+  },
+  {
+    "id": 1213,
+    "word": "Memento (N.)",
+    "english_meaning": "An object kept as a reminder of an event",
+    "hindi_meaning": "स्मृति चिन्ह"
+  },
+  {
+    "id": 1214,
+    "word": "Memoir (N.)",
+    "english_meaning": "A written account of personal experiences",
+    "hindi_meaning": "संस्मरण"
+  },
+  {
+    "id": 1215,
+    "word": "Menace (N./V.)",
+    "english_meaning": "A person or thing likely to cause harm; To threaten",
+    "hindi_meaning": "खतरा, धमकी"
+  },
+  {
+    "id": 1219,
+    "word": "Metafiction (N.)",
+    "english_meaning": "Fiction where reality and fantasy are blurred",
+    "hindi_meaning": "पराकथा"
+  },
+  {
+    "id": 1221,
+    "word": "Metamorphosis (N.)",
+    "english_meaning": "A change in the form or nature of something",
+    "hindi_meaning": "कायापलट"
+  },
+  {
+    "id": 1222,
+    "word": "Meticulous (Adj.)",
+    "english_meaning": "Paying careful attention to every detail",
+    "hindi_meaning": "अति सावधान"
+  },
+  {
+    "id": 1223,
+    "word": "Microenterprise (N.)",
+    "english_meaning": "A very small business, typically with fewer than ten employees",
+    "hindi_meaning": "सूक्ष्म उद्यम"
+  },
+  {
+    "id": 1225,
+    "word": "Microscope (N.)",
+    "english_meaning": "An instrument for magnifying very small objects",
+    "hindi_meaning": "सूक्ष्मदर्शी"
+  },
+  {
+    "id": 1227,
+    "word": "Migration (N.)",
+    "english_meaning": "The movement of people or animals from one area to another",
+    "hindi_meaning": "प्रवासन"
+  },
+  {
+    "id": 1228,
+    "word": "Millennium (N.)",
+    "english_meaning": "A period of one thousand years",
+    "hindi_meaning": "सहस्राब्दी"
+  },
+  {
+    "id": 1230,
+    "word": "Mimicry (N.)",
+    "english_meaning": "The act of copying the behaviour of others",
+    "hindi_meaning": "अनुकरण"
+  },
+  {
+    "id": 1231,
+    "word": "Mindful (Adj.)",
+    "english_meaning": "Being conscious and attentive",
+    "hindi_meaning": "सचेत"
+  },
+  {
+    "id": 1235,
+    "word": "Misanthropy (N.)",
+    "english_meaning": "A general contempt towards mankind",
+    "hindi_meaning": "मानव-द्वेष"
+  },
+  {
+    "id": 1236,
+    "word": "Misappropriate (V.)",
+    "english_meaning": "To unfairly take something belonging to another for one's use",
+    "hindi_meaning": "गबन करना"
+  },
+  {
+    "id": 1243,
+    "word": "Mnemonic (Adj.)",
+    "english_meaning": "Helping you to remember something",
+    "hindi_meaning": "स्मृति सहायक"
+  },
+  {
+    "id": 1244,
+    "word": "Mob (N.)",
+    "english_meaning": "A large crowd of people, especially one that may become violent",
+    "hindi_meaning": "भीड़"
+  },
+  {
+    "id": 1246,
+    "word": "Momentary (Adj.)",
+    "english_meaning": "Lasting for a very short time",
+    "hindi_meaning": "क्षणिक"
+  },
+  {
+    "id": 1247,
+    "word": "Momentous (Adj.)",
+    "english_meaning": "Of great importance or significance",
+    "hindi_meaning": "महत्वपूर्ण"
+  },
+  {
+    "id": 1248,
+    "word": "Monarch (N.)",
+    "english_meaning": "A supreme ruler",
+    "hindi_meaning": "सम्राट"
+  },
+  {
+    "id": 1251,
+    "word": "Monition (N.)",
+    "english_meaning": "A warning of impending danger",
+    "hindi_meaning": "चेतावनी"
+  },
+  {
+    "id": 1255,
+    "word": "Monograph (N.)",
+    "english_meaning": "A detailed written study on a single subject",
+    "hindi_meaning": "प्रबंध"
+  },
+  {
+    "id": 1257,
+    "word": "Monomania (N.)",
+    "english_meaning": "An obsession with one particular thing",
+    "hindi_meaning": "एकसोन्माद"
+  },
+  {
+    "id": 1258,
+    "word": "Monopoly (N.)",
+    "english_meaning": "The complete control of trade in particular goods",
+    "hindi_meaning": "एकाधिकार"
+  },
+  {
+    "id": 1259,
+    "word": "Monosomy (N.)",
+    "english_meaning": "A condition of having only one copy of a chromosome",
+    "hindi_meaning": "एकसूत्रता"
+  },
+  {
+    "id": 1261,
+    "word": "Monotonous (Adj.)",
+    "english_meaning": "Boring due to lack of variety",
+    "hindi_meaning": "नीरस"
+  },
+  {
+    "id": 1262,
+    "word": "Montage (N.)",
+    "english_meaning": "A series of shots put together to narrate something in a film",
+    "hindi_meaning": "चित्रांकन"
+  },
+  {
+    "id": 1263,
+    "word": "Monument (N.)",
+    "english_meaning": "A structure built to commemorate a person",
+    "hindi_meaning": "स्मारक"
+  },
+  {
+    "id": 1264,
+    "word": "Moor (V.)",
+    "english_meaning": "To secure a boat by attaching it to an anchor",
+    "hindi_meaning": "जहाज लंगर डालना"
+  },
+  {
+    "id": 1265,
+    "word": "Mores (N.)",
+    "english_meaning": "The customs and habits of a particular group",
+    "hindi_meaning": "रीति-रिवाज"
+  },
+  {
+    "id": 1268,
+    "word": "Mortality (N.)",
+    "english_meaning": "The state of being subject to death",
+    "hindi_meaning": "मृत्यु दर"
+  },
+  {
+    "id": 1271,
+    "word": "Mosaic (N.)",
+    "english_meaning": "A picture made by arranging small pieces of coloured stone",
+    "hindi_meaning": "पच्चीकारी"
+  },
+  {
+    "id": 1272,
+    "word": "Mottle (V.)",
+    "english_meaning": "To mark with spots or smears of colour",
+    "hindi_meaning": "चितकबरा बनाना"
+  },
+  {
+    "id": 1273,
+    "word": "Mouth-watering (Adj.)",
+    "english_meaning": "Looking or smelling extremely appetizing",
+    "hindi_meaning": "ललचाने वाला"
+  },
+  {
+    "id": 1276,
+    "word": "Multilingual (Adj.)",
+    "english_meaning": "Proficient in speaking many languages",
+    "hindi_meaning": "बहुभाषी"
+  },
+  {
+    "id": 1277,
+    "word": "Multitasking (N.)",
+    "english_meaning": "The ability to do several things at the same time",
+    "hindi_meaning": "बहुकार्यण"
+  },
+  {
+    "id": 1278,
+    "word": "Multitudinous (Adj.)",
+    "english_meaning": "Consisting of many things or parts",
+    "hindi_meaning": "असंख्य"
+  },
+  {
+    "id": 1279,
+    "word": "Mummy (N.)",
+    "english_meaning": "A body preserved by treating it with special oils",
+    "hindi_meaning": "मम्मी"
+  },
+  {
+    "id": 1280,
+    "word": "Mundane (Adj.)",
+    "english_meaning": "Ordinary and dull",
+    "hindi_meaning": "साधारण"
+  },
+  {
+    "id": 1282,
+    "word": "Mutiny (N.)",
+    "english_meaning": "Refusal to obey orders, especially by soldiers",
+    "hindi_meaning": "बगावत"
+  },
+  {
+    "id": 1283,
+    "word": "Myopic (Adj.)",
+    "english_meaning": "Short-sighted; Lacking foresight",
+    "hindi_meaning": "निकट-दृष्टि दोष"
+  },
+  {
+    "id": 1284,
+    "word": "Mystery (N.)",
+    "english_meaning": "Something that is difficult to understand",
+    "hindi_meaning": "रहस्य"
+  },
+  {
+    "id": 1285,
+    "word": "Mythomania (N.)",
+    "english_meaning": "The compulsion to tell lies",
+    "hindi_meaning": "झूठ बोलने का रोग"
+  },
+  {
+    "id": 1287,
+    "word": "Naive (Adj.)",
+    "english_meaning": "Showing a lack of experience or judgement",
+    "hindi_meaning": "अनुभवहीन"
+  },
+  {
+    "id": 1289,
+    "word": "Narcissism (N.)",
+    "english_meaning": "Excessive admiration for oneself",
+    "hindi_meaning": "आत्ममुग्धता"
+  },
+  {
+    "id": 1292,
+    "word": "Nascent (Adj.)",
+    "english_meaning": "Just beginning to exist or develop",
+    "hindi_meaning": "नवजात"
+  },
+  {
+    "id": 1293,
+    "word": "Nasty (Adj.)",
+    "english_meaning": "Highly unpleasant or offensive",
+    "hindi_meaning": "गंदा, अप्रिय"
+  },
+  {
+    "id": 1294,
+    "word": "Native (N.)",
+    "english_meaning": "A person belonging originally to a particular place",
+    "hindi_meaning": "मूल निवासी"
+  },
+  {
+    "id": 1295,
+    "word": "Navigate (V.)",
+    "english_meaning": "To direct the course of a ship or aircraft using instruments",
+    "hindi_meaning": "मार्ग-दर्शन करना"
+  },
+  {
+    "id": 1296,
+    "word": "Nectar (N.)",
+    "english_meaning": "A fluid secreted by flowers collected by bees",
+    "hindi_meaning": "पुष्प-रस, अमृत"
+  },
+  {
+    "id": 1297,
+    "word": "Negotiate (V.)",
+    "english_meaning": "To discuss something in order to reach an agreement",
+    "hindi_meaning": "मोल-तोल करना"
+  },
+  {
+    "id": 1300,
+    "word": "Nemesis (N.)",
+    "english_meaning": "A deserved and unavoidable punishment for wrongdoing",
+    "hindi_meaning": "प्रतिशोध"
+  },
+  {
+    "id": 1304,
+    "word": "Nepotism (N.)",
+    "english_meaning": "The practice of giving unfair advantages to one's relatives",
+    "hindi_meaning": "भाई-भतीजावाद"
+  },
+  {
+    "id": 1308,
+    "word": "Niche (N.)",
+    "english_meaning": "A hollow space in a wall for a statue or ornament",
+    "hindi_meaning": "ताख, आला"
+  },
+  {
+    "id": 1310,
+    "word": "Nirvana (N.)",
+    "english_meaning": "A transcendent state free from suffering",
+    "hindi_meaning": "निर्वाण"
+  },
+  {
+    "id": 1311,
+    "word": "Nocturnal (Adj.)",
+    "english_meaning": "Occurring at night",
+    "hindi_meaning": "निशाचर"
+  },
+  {
+    "id": 1313,
+    "word": "Nomenclature (N.)",
+    "english_meaning": "A system of naming things",
+    "hindi_meaning": "नामकरण पद्धति"
+  },
+  {
+    "id": 1316,
+    "word": "Nonentity (N.)",
+    "english_meaning": "An unimportant person",
+    "hindi_meaning": "तुच्छ व्यक्ति"
+  },
+  {
+    "id": 1319,
+    "word": "Notorious (Adj.)",
+    "english_meaning": "Well-known for being bad",
+    "hindi_meaning": "कुख्यात"
+  },
+  {
+    "id": 1320,
+    "word": "Novelty (N.)",
+    "english_meaning": "The quality of being new and original",
+    "hindi_meaning": "नवीनता"
+  },
+  {
+    "id": 1327,
+    "word": "Oaf (N.)",
+    "english_meaning": "A big, clumsy, often slow-witted person",
+    "hindi_meaning": "अनाड़ी व्यक्ति"
+  },
+  {
+    "id": 1328,
+    "word": "Oasis (N.)",
+    "english_meaning": "A fertile tract in a desert",
+    "hindi_meaning": "मरूद्यान"
+  },
+  {
+    "id": 1330,
+    "word": "Oblivious (Adj.)",
+    "english_meaning": "Not aware of or not informed about something",
+    "hindi_meaning": "बेखबर"
+  },
+  {
+    "id": 1331,
+    "word": "Obscure (Adj.)",
+    "english_meaning": "Not clearly expressed or easily understood",
+    "hindi_meaning": "अस्पष्ट"
+  },
+  {
+    "id": 1332,
+    "word": "Observatory (N.)",
+    "english_meaning": "A place equipped for observing celestial bodies",
+    "hindi_meaning": "वेधशाला"
+  },
+  {
+    "id": 1333,
+    "word": "Obsession (N.)",
+    "english_meaning": "An intense and unhealthy fixation on something",
+    "hindi_meaning": "जुनून"
+  },
+  {
+    "id": 1334,
+    "word": "Obsolescence (N.)",
+    "english_meaning": "The state of becoming outdated or no longer used",
+    "hindi_meaning": "अप्रचलन"
+  },
+  {
+    "id": 1335,
+    "word": "Obsolescent (Adj.)",
+    "english_meaning": "Becoming outdated or passing out of use",
+    "hindi_meaning": "पुराना पड़ता हुआ"
+  },
+  {
+    "id": 1337,
+    "word": "Occidental (Adj.)",
+    "english_meaning": "Relating to the countries of the west",
+    "hindi_meaning": "पश्चिमी"
+  },
+  {
+    "id": 1338,
+    "word": "Octagon (N.)",
+    "english_meaning": "A geometrical figure with eight sides",
+    "hindi_meaning": "अष्टभुज"
+  },
+  {
+    "id": 1340,
+    "word": "Octopus (N.)",
+    "english_meaning": "An eight-armed sea creature",
+    "hindi_meaning": "अष्टबाहु"
+  },
+  {
+    "id": 1342,
+    "word": "Odyssey (N.)",
+    "english_meaning": "A long adventurous journey marked by many changes of fortune",
+    "hindi_meaning": "लंबी यात्रा"
+  },
+  {
+    "id": 1343,
+    "word": "Oenomania (N.)",
+    "english_meaning": "An excessive craving for wine or alcoholic drinks",
+    "hindi_meaning": "शराब की लत"
+  },
+  {
+    "id": 1344,
+    "word": "Off-Centre (Adj.)",
+    "english_meaning": "Not quite coinciding with a central position",
+    "hindi_meaning": "केंद्र से हटा हुआ"
+  },
+  {
+    "id": 1348,
+    "word": "Omnibus (N.)",
+    "english_meaning": "A volume containing several books previously published separately",
+    "hindi_meaning": "संग्रह ग्रंथ"
+  },
+  {
+    "id": 1349,
+    "word": "Omnipotent (Adj.)",
+    "english_meaning": "Having unlimited power",
+    "hindi_meaning": "सर्वशक्तिमान"
+  },
+  {
+    "id": 1350,
+    "word": "Omnipresent (Adj.)",
+    "english_meaning": "Present everywhere",
+    "hindi_meaning": "सर्वव्यापी"
+  },
+  {
+    "id": 1351,
+    "word": "Omniscient (Adj.)",
+    "english_meaning": "Knowing everything",
+    "hindi_meaning": "सर्वज्ञ"
+  },
+  {
+    "id": 1358,
+    "word": "Opinionated (Adj.)",
+    "english_meaning": "Stubborn about holding to one's own opinions",
+    "hindi_meaning": "हठी"
+  },
+  {
+    "id": 1359,
+    "word": "Opprobrium (N.)",
+    "english_meaning": "Public disgrace arising from shameful conduct",
+    "hindi_meaning": "तिरस्कार"
+  },
+  {
+    "id": 1361,
+    "word": "Opus (N.)",
+    "english_meaning": "A musical composition, especially one on a large scale",
+    "hindi_meaning": "कृति"
+  },
+  {
+    "id": 1365,
+    "word": "Orchestra (N.)",
+    "english_meaning": "A large body of people playing musical instruments",
+    "hindi_meaning": "वाद्यवृन्द"
+  },
+  {
+    "id": 1366,
+    "word": "Ordeal (N.)",
+    "english_meaning": "A very unpleasant or difficult experience",
+    "hindi_meaning": "कठिन परीक्षा"
+  },
+  {
+    "id": 1367,
+    "word": "Orifice (N.)",
+    "english_meaning": "An opening or hole, particularly one in the body",
+    "hindi_meaning": "छिद्र"
+  },
+  {
+    "id": 1372,
+    "word": "Orphan (N.)",
+    "english_meaning": "A child whose parents are dead",
+    "hindi_meaning": "अनाथ"
+  },
+  {
+    "id": 1373,
+    "word": "Orphanage (N.)",
+    "english_meaning": "A public institution for the protection of children without parents",
+    "hindi_meaning": "अनाथालय"
+  },
+  {
+    "id": 1374,
+    "word": "Orthodox (Adj.)",
+    "english_meaning": "Holding conventional beliefs, especially in religion",
+    "hindi_meaning": "रूढ़िवादी"
+  },
+  {
+    "id": 1377,
+    "word": "Ossify (V.)",
+    "english_meaning": "To make or become like a bone",
+    "hindi_meaning": "हड्डी बन जाना"
+  },
+  {
+    "id": 1379,
+    "word": "Ostracise (V.)",
+    "english_meaning": "To banish or turn out of society",
+    "hindi_meaning": "समाज से बाहर निकालना"
+  },
+  {
+    "id": 1380,
+    "word": "Outdo (V.)",
+    "english_meaning": "To be more successful than someone",
+    "hindi_meaning": "मात देना"
+  },
+  {
+    "id": 1381,
+    "word": "Outlandish (Adj.)",
+    "english_meaning": "Looking bizarre, strange, or unfamiliar",
+    "hindi_meaning": "अजीब, विदेशी"
+  },
+  {
+    "id": 1383,
+    "word": "Outreach (N.)",
+    "english_meaning": "The extent of involvement with the community",
+    "hindi_meaning": "प्रसार"
+  },
+  {
+    "id": 1384,
+    "word": "Overhead (N.)",
+    "english_meaning": "Ongoing expenses of operating a business",
+    "hindi_meaning": "ऊपर का खर्च"
+  },
+  {
+    "id": 1385,
+    "word": "Overlook (V.)",
+    "english_meaning": "To fail to notice something",
+    "hindi_meaning": "अनदेखा करना"
+  },
+  {
+    "id": 1386,
+    "word": "Overwhelm (V.)",
+    "english_meaning": "To have a strong emotional effect on someone",
+    "hindi_meaning": "अभिभूत करना"
+  },
+  {
+    "id": 1387,
+    "word": "Ovine (Adj.)",
+    "english_meaning": "Pertaining to sheep",
+    "hindi_meaning": "भेड़ जैसा"
+  },
+  {
+    "id": 1388,
+    "word": "Pacifism (N.)",
+    "english_meaning": "The belief that war and violence are unjustified",
+    "hindi_meaning": "शांतिवाद"
+  },
+  {
+    "id": 1391,
+    "word": "Pact (N.)",
+    "english_meaning": "A formal agreement between two nations",
+    "hindi_meaning": "समझौता"
+  },
+  {
+    "id": 1396,
+    "word": "Palliation (N.)",
+    "english_meaning": "Temporary relief from pain without curing the cause",
+    "hindi_meaning": "उपशमन"
+  },
+  {
+    "id": 1397,
+    "word": "Palpable (Adj.)",
+    "english_meaning": "Able to be felt or touched",
+    "hindi_meaning": "स्पर्शनीय"
+  },
+  {
+    "id": 1401,
+    "word": "Pander (V.)",
+    "english_meaning": "To gratify an immoral desire",
+    "hindi_meaning": "बढ़ावा देना (बुरी इच्छा को)"
+  },
+  {
+    "id": 1403,
+    "word": "Panic (N.)",
+    "english_meaning": "Sudden uncontrollable fear",
+    "hindi_meaning": "आतंक, भगदड़"
+  },
+  {
+    "id": 1404,
+    "word": "Panorama (N.)",
+    "english_meaning": "A wide, uninterrupted view",
+    "hindi_meaning": "परिदृश्य"
+  },
+  {
+    "id": 1405,
+    "word": "Pant (V.)",
+    "english_meaning": "To breathe hard and with difficulty",
+    "hindi_meaning": "हाँपना"
+  },
+  {
+    "id": 1406,
+    "word": "Pantheism (N.)",
+    "english_meaning": "The belief that God is in everything",
+    "hindi_meaning": "सर्वेश्वरवाद"
+  },
+  {
+    "id": 1408,
+    "word": "Pantheon (N.)",
+    "english_meaning": "A temple dedicated to all the gods",
+    "hindi_meaning": "देव-मंदिर"
+  },
+  {
+    "id": 1410,
+    "word": "Paparazzi (N.)",
+    "english_meaning": "Photographers who pursuit celebrities",
+    "hindi_meaning": "पापाराज़ी"
+  },
+  {
+    "id": 1416,
+    "word": "Parochial (Adj.)",
+    "english_meaning": "Having a limited or narrow outlook",
+    "hindi_meaning": "संकीर्ण"
+  },
+  {
+    "id": 1417,
+    "word": "Parole (N.)",
+    "english_meaning": "The early release of a prisoner on condition of good behaviour",
+    "hindi_meaning": "कारावास मुक्ति"
+  },
+  {
+    "id": 1420,
+    "word": "Patent (N.)",
+    "english_meaning": "The sole right to make and sell an invention",
+    "hindi_meaning": "एकाधिकार"
+  },
+  {
+    "id": 1424,
+    "word": "Patrilineal (Adj.)",
+    "english_meaning": "Relating to inheritance or descent through the male line",
+    "hindi_meaning": "पितृवंशीय"
+  },
+  {
+    "id": 1425,
+    "word": "Patrimony (N.)",
+    "english_meaning": "Property that is inherited from one's father or ancestors",
+    "hindi_meaning": "पैतृक संपत्ति"
+  },
+  {
+    "id": 1427,
+    "word": "Patrol (V.)",
+    "english_meaning": "To go around an area to keep a watch",
+    "hindi_meaning": "गश्त लगाना"
+  },
+  {
+    "id": 1430,
+    "word": "Pedagogy (N.)",
+    "english_meaning": "The method and practice of teaching",
+    "hindi_meaning": "शिक्षण शास्त्र"
+  },
+  {
+    "id": 1432,
+    "word": "Pedantic (Adj.)",
+    "english_meaning": "Excessively concerned with minor details or rules",
+    "hindi_meaning": "पांडित्य-प्रदर्शक"
+  },
+  {
+    "id": 1436,
+    "word": "Penalty (N.)",
+    "english_meaning": "A punishment imposed for breaking a law, rule, or contract",
+    "hindi_meaning": "दंड, जुर्माना"
+  },
+  {
+    "id": 1437,
+    "word": "Penchant (N.)",
+    "english_meaning": "A special fondness or liking for something",
+    "hindi_meaning": "विशेष रुचि"
+  },
+  {
+    "id": 1438,
+    "word": "Pendant (N.)",
+    "english_meaning": "A small ornament which hangs down especially from a necklace",
+    "hindi_meaning": "लटकन"
+  },
+  {
+    "id": 1439,
+    "word": "Penetrate (V.)",
+    "english_meaning": "To move into or through something",
+    "hindi_meaning": "प्रवेश करना, भेदना"
+  },
+  {
+    "id": 1440,
+    "word": "Peninsula (N.)",
+    "english_meaning": "A large mass of land projecting into a body of water",
+    "hindi_meaning": "प्रायद्वीप"
+  },
+  {
+    "id": 1441,
+    "word": "Penitence (N.)",
+    "english_meaning": "The state of feeling sorry for wrongdoing",
+    "hindi_meaning": "पछतावा"
+  },
+  {
+    "id": 1444,
+    "word": "Perennial (Adj.)",
+    "english_meaning": "Lasting for an indefinitely long time",
+    "hindi_meaning": "सदाबहार"
+  },
+  {
+    "id": 1446,
+    "word": "Perfunctory (Adj.)",
+    "english_meaning": "Done as a routine but without interest",
+    "hindi_meaning": "लापरवाह, बेमन से"
+  },
+  {
+    "id": 1447,
+    "word": "Pergola (N.)",
+    "english_meaning": "A structure in the garden where climbing plants can grow",
+    "hindi_meaning": "कुंज, मंडप"
+  },
+  {
+    "id": 1448,
+    "word": "Perpetual (Adj.)",
+    "english_meaning": "Continuing for a long period without interruption",
+    "hindi_meaning": "निरंतर"
+  },
+  {
+    "id": 1449,
+    "word": "Perplexed (Adj.)",
+    "english_meaning": "Confused or puzzled",
+    "hindi_meaning": "हैरान"
+  },
+  {
+    "id": 1451,
+    "word": "Persecute (V.)",
+    "english_meaning": "To subject someone to hostility, especially for their beliefs",
+    "hindi_meaning": "सताना, प्रताड़ित करना"
+  },
+  {
+    "id": 1452,
+    "word": "Perseverance (N.)",
+    "english_meaning": "Constant effort to achieve something",
+    "hindi_meaning": "दृढ़ता"
+  },
+  {
+    "id": 1453,
+    "word": "Personnel (N.)",
+    "english_meaning": "The people employed in an organization",
+    "hindi_meaning": "कार्मिक, कर्मचारी"
+  },
+  {
+    "id": 1454,
+    "word": "Perusal (N.)",
+    "english_meaning": "Careful reading or examination",
+    "hindi_meaning": "अनुशीलन"
+  },
+  {
+    "id": 1457,
+    "word": "Pestiferous (Adj.)",
+    "english_meaning": "Morally harmful or spreading evil influence",
+    "hindi_meaning": "हानिकारक"
+  },
+  {
+    "id": 1458,
+    "word": "Pestle (N.)",
+    "english_meaning": "A stick with a thick end used in a mortar for pounding",
+    "hindi_meaning": "मूसल"
+  },
+  {
+    "id": 1459,
+    "word": "Pew (N.)",
+    "english_meaning": "A long wooden seat with a back in a church",
+    "hindi_meaning": "गिरजाघर की बेंच"
+  },
+  {
+    "id": 1461,
+    "word": "Phenomenon (N.)",
+    "english_meaning": "An observable fact or event",
+    "hindi_meaning": "घटना"
+  },
+  {
+    "id": 1477,
+    "word": "Pile (N.)",
+    "english_meaning": "A large number of things placed one on top of another",
+    "hindi_meaning": "ढेर"
+  },
+  {
+    "id": 1478,
+    "word": "Pilferage (N.)",
+    "english_meaning": "The act of stealing something in small quantities",
+    "hindi_meaning": "उचक्कापन, छोटी चोरी"
+  },
+  {
+    "id": 1479,
+    "word": "Pillion (N.)",
+    "english_meaning": "A seat for a passenger on a bicycle or motorbike",
+    "hindi_meaning": "पिछली सीट"
+  },
+  {
+    "id": 1482,
+    "word": "Pirated (Adj.)",
+    "english_meaning": "Illegally copied without the owner's permission",
+    "hindi_meaning": "नकल किया हुआ"
+  },
+  {
+    "id": 1483,
+    "word": "Piscivorous (Adj.)",
+    "english_meaning": "Feeding on fish",
+    "hindi_meaning": "मत्स्याहारी"
+  },
+  {
+    "id": 1484,
+    "word": "Pivotal (Adj.)",
+    "english_meaning": "Playing a crucial role",
+    "hindi_meaning": "महत्वपूर्ण, केंद्रीय"
+  },
+  {
+    "id": 1485,
+    "word": "Placate (V.)",
+    "english_meaning": "To make someone less angry or hostile",
+    "hindi_meaning": "शांत करना"
+  },
+  {
+    "id": 1487,
+    "word": "Placid (Adj.)",
+    "english_meaning": "Not easily excited or upset",
+    "hindi_meaning": "सौम्य, शांत"
+  },
+  {
+    "id": 1488,
+    "word": "Plagiarise (V.)",
+    "english_meaning": "To use another person's ideas or work as one's own",
+    "hindi_meaning": "साहित्यिक चोरी करना"
+  },
+  {
+    "id": 1492,
+    "word": "Plaque (N.)",
+    "english_meaning": "A flat metal plate fixed on a wall as an ornament",
+    "hindi_meaning": "फलक"
+  },
+  {
+    "id": 1493,
+    "word": "Plausible (Adj.)",
+    "english_meaning": "Seeming reasonable or probable",
+    "hindi_meaning": "विश्वसनीय"
+  },
+  {
+    "id": 1494,
+    "word": "Plebiscite (N.)",
+    "english_meaning": "A decision made by public voting",
+    "hindi_meaning": "जनमत संग्रह"
+  },
+  {
+    "id": 1495,
+    "word": "Pledge (N.)",
+    "english_meaning": "A solemn promise or undertaking",
+    "hindi_meaning": "प्रतिज्ञा"
+  },
+  {
+    "id": 1496,
+    "word": "Plenitude (N.)",
+    "english_meaning": "The state of being full or complete",
+    "hindi_meaning": "प्रचुरता"
+  },
+  {
+    "id": 1497,
+    "word": "Pliable (Adj.)",
+    "english_meaning": "Capable of being bent or shaped easily",
+    "hindi_meaning": "लचीला"
+  },
+  {
+    "id": 1500,
+    "word": "Podium (N.)",
+    "english_meaning": "A speaker's platform",
+    "hindi_meaning": "मंच"
+  },
+  {
+    "id": 1501,
+    "word": "Poignant (Adj.)",
+    "english_meaning": "Evoking a keen sense of sadness or regret",
+    "hindi_meaning": "मार्मिक"
+  },
+  {
+    "id": 1502,
+    "word": "Poise (N.)",
+    "english_meaning": "Graceful and balanced behaviour",
+    "hindi_meaning": "संतुलन"
+  },
+  {
+    "id": 1503,
+    "word": "Polemical (Adj.)",
+    "english_meaning": "Pertaining to controversy or critical argument",
+    "hindi_meaning": "विवादात्मक"
+  },
+  {
+    "id": 1504,
+    "word": "Politics (N.)",
+    "english_meaning": "The science or art of governing a country",
+    "hindi_meaning": "राजनीति"
+  },
+  {
+    "id": 1509,
+    "word": "Polygon (N.)",
+    "english_meaning": "A flat shape with three or more straight sides",
+    "hindi_meaning": "बहुभुज"
+  },
+  {
+    "id": 1512,
+    "word": "Ponder (V.)",
+    "english_meaning": "To think carefully and thoroughly",
+    "hindi_meaning": "विचार करना"
+  },
+  {
+    "id": 1513,
+    "word": "Populous (Adj.)",
+    "english_meaning": "Full of people",
+    "hindi_meaning": "घनी आबादी वाला"
+  },
+  {
+    "id": 1515,
+    "word": "Portable (Adj.)",
+    "english_meaning": "Something that can be carried easily",
+    "hindi_meaning": "सुवाह्य, ले जाने योग्य"
+  },
+  {
+    "id": 1516,
+    "word": "Portfolio (N.)",
+    "english_meaning": "A collection of documents showing abilities",
+    "hindi_meaning": "विभाग, निवेश-सूची"
+  },
+  {
+    "id": 1518,
+    "word": "Postmortem (N.)",
+    "english_meaning": "A medical examination of a dead body",
+    "hindi_meaning": "शव-परीक्षा"
+  },
+  {
+    "id": 1519,
+    "word": "Postpone (V.)",
+    "english_meaning": "To delay an event to a later date",
+    "hindi_meaning": "स्थगित करना"
+  },
+  {
+    "id": 1520,
+    "word": "Postscript (N.)",
+    "english_meaning": "A note appended to a letter after the signature",
+    "hindi_meaning": "पुनश्च"
+  },
+  {
+    "id": 1522,
+    "word": "Potion (N.)",
+    "english_meaning": "A liquid with healing, magical, or poisonous properties",
+    "hindi_meaning": "अर्क, काढ़ा"
+  },
+  {
+    "id": 1523,
+    "word": "Potpourri (N.)",
+    "english_meaning": "A mixture of dried flowers used for fragrance",
+    "hindi_meaning": "मिश्रण"
+  },
+  {
+    "id": 1524,
+    "word": "Practice (N.)",
+    "english_meaning": "The actual application of an idea, belief, or method",
+    "hindi_meaning": "अभ्यास"
+  },
+  {
+    "id": 1525,
+    "word": "Pragmatic (Adj.)",
+    "english_meaning": "Dealing with things in a practical way",
+    "hindi_meaning": "व्यावहारिक"
+  },
+  {
+    "id": 1527,
+    "word": "Precarious (Adj.)",
+    "english_meaning": "Uncertain and risky",
+    "hindi_meaning": "अनिश्चित"
+  },
+  {
+    "id": 1528,
+    "word": "Precedent (N.)",
+    "english_meaning": "A previous case that serves as an example",
+    "hindi_meaning": "मिसाल, पूर्व उदाहरण"
+  },
+  {
+    "id": 1529,
+    "word": "Precipice (N.)",
+    "english_meaning": "A very steep or overhanging rock face",
+    "hindi_meaning": "खड़ी चट्टान"
+  },
+  {
+    "id": 1533,
+    "word": "Predict (V.)",
+    "english_meaning": "To say or estimate that something will happen",
+    "hindi_meaning": "पूर्वानुमान लगाना"
+  },
+  {
+    "id": 1534,
+    "word": "Predilection (N.)",
+    "english_meaning": "A special liking or preference for something",
+    "hindi_meaning": "रुझान"
+  },
+  {
+    "id": 1536,
+    "word": "Prejudiced (Adj.)",
+    "english_meaning": "Having a bias against others",
+    "hindi_meaning": "पक्षपाती"
+  },
+  {
+    "id": 1537,
+    "word": "Prelude (N.)",
+    "english_meaning": "An action or event that happens before another important one",
+    "hindi_meaning": "प्रस्तावना, भूमिका"
+  },
+  {
+    "id": 1538,
+    "word": "Premiere (N.)",
+    "english_meaning": "The first public performance of a theatrical work",
+    "hindi_meaning": "प्रथम प्रदर्शन"
+  },
+  {
+    "id": 1539,
+    "word": "Premonition (N.)",
+    "english_meaning": "A strong feeling that something unpleasant is about to happen",
+    "hindi_meaning": "पूर्वाभास"
+  },
+  {
+    "id": 1540,
+    "word": "Prescribe (V.)",
+    "english_meaning": "To recommend or order a medicine",
+    "hindi_meaning": "नुस्खा लिखना"
+  },
+  {
+    "id": 1541,
+    "word": "Presumption (N.)",
+    "english_meaning": "An assumption made without proof",
+    "hindi_meaning": "धारणा"
+  },
+  {
+    "id": 1543,
+    "word": "Prevaricate (V.)",
+    "english_meaning": "To make evasive statements instead of telling the truth",
+    "hindi_meaning": "टाल-मटोल करना"
+  },
+  {
+    "id": 1545,
+    "word": "Privilege (N.)",
+    "english_meaning": "A right or advantage available to a person",
+    "hindi_meaning": "विशेषाधिकार"
+  },
+  {
+    "id": 1546,
+    "word": "Probationer (N.)",
+    "english_meaning": "A person working on a trial period",
+    "hindi_meaning": "परिवीक्षाधीन"
+  },
+  {
+    "id": 1547,
+    "word": "Procrastinate (V.)",
+    "english_meaning": "To put off doing something, especially out of laziness",
+    "hindi_meaning": "टाल-मटोल करना"
+  },
+  {
+    "id": 1550,
+    "word": "Prodigy (N.)",
+    "english_meaning": "A person with exceptional abilities",
+    "hindi_meaning": "विलक्षण प्रतिभावाला बालक"
+  },
+  {
+    "id": 1551,
+    "word": "Proficiency (N.)",
+    "english_meaning": "A high degree of skill",
+    "hindi_meaning": "निपुणता"
+  },
+  {
+    "id": 1552,
+    "word": "Profile (N.)",
+    "english_meaning": "A general outline of a person's character",
+    "hindi_meaning": "रूपरेखा"
+  },
+  {
+    "id": 1553,
+    "word": "Profligate (Adj.)",
+    "english_meaning": "Recklessly extravagant or wasteful",
+    "hindi_meaning": "अति अपव्ययी"
+  },
+  {
+    "id": 1554,
+    "word": "Proletariat (N.)",
+    "english_meaning": "Working-class people regarded collectively",
+    "hindi_meaning": "श्रमिक वर्ग"
+  },
+  {
+    "id": 1555,
+    "word": "Proliferate (V.)",
+    "english_meaning": "To increase rapidly in number or spread",
+    "hindi_meaning": "संख्या में बढ़ना"
+  },
+  {
+    "id": 1556,
+    "word": "Proliferation (N.)",
+    "english_meaning": "A rapid increase in the number or amount of something",
+    "hindi_meaning": "प्रसार"
+  },
+  {
+    "id": 1558,
+    "word": "Prolonged (Adj.)",
+    "english_meaning": "Continuing for a long time",
+    "hindi_meaning": "दीर्घकालिक"
+  },
+  {
+    "id": 1559,
+    "word": "Prop (N.)",
+    "english_meaning": "A piece of wood or metal used for support",
+    "hindi_meaning": "सहारा, टेक"
+  },
+  {
+    "id": 1560,
+    "word": "Propaganda (N.)",
+    "english_meaning": "Biased information used to promote a political cause",
+    "hindi_meaning": "प्रचार"
+  },
+  {
+    "id": 1561,
+    "word": "Prophet (N.)",
+    "english_meaning": "A person sent by God to teach people",
+    "hindi_meaning": "पैगंबर"
+  },
+  {
+    "id": 1562,
+    "word": "Propulsion (N.)",
+    "english_meaning": "The force that drives something forward",
+    "hindi_meaning": "प्रणोदन"
+  },
+  {
+    "id": 1563,
+    "word": "Proscribe (V.)",
+    "english_meaning": "To officially forbid something, especially by law",
+    "hindi_meaning": "बहिष्कृत करना"
+  },
+  {
+    "id": 1566,
+    "word": "Protocol (N.)",
+    "english_meaning": "A system of fixed rules at official meetings",
+    "hindi_meaning": "प्रोटोकॉल, शिष्टाचार"
+  },
+  {
+    "id": 1567,
+    "word": "Prototype (N.)",
+    "english_meaning": "The first design of something from which others are copied",
+    "hindi_meaning": "नमूना, प्रोटोटाइप"
+  },
+  {
+    "id": 1569,
+    "word": "Provincialism (N.)",
+    "english_meaning": "Narrow-mindedness or concern for one's own region",
+    "hindi_meaning": "प्रांतीयता"
+  },
+  {
+    "id": 1576,
+    "word": "Pulchritude (N.)",
+    "english_meaning": "Physical beauty, especially of a person",
+    "hindi_meaning": "शारीरिक सुंदरता"
+  },
+  {
+    "id": 1577,
+    "word": "Punctilious (Adj.)",
+    "english_meaning": "Very careful about details and correct behaviour",
+    "hindi_meaning": "नियमनिष्ठ"
+  },
+  {
+    "id": 1578,
+    "word": "Pungent (Adj.)",
+    "english_meaning": "Having a sharply strong taste or smell",
+    "hindi_meaning": "तीखा, कड़वा"
+  },
+  {
+    "id": 1581,
+    "word": "Pursue (V.)",
+    "english_meaning": "To follow or chase",
+    "hindi_meaning": "पीछा करना"
+  },
+  {
+    "id": 1583,
+    "word": "Putrefy (V.)",
+    "english_meaning": "To decay with a foul smell",
+    "hindi_meaning": "सड़ना"
+  },
+  {
+    "id": 1584,
+    "word": "Pyromania (N.)",
+    "english_meaning": "An obsessive desire to set fire to things",
+    "hindi_meaning": "आग लगाने का पागलपन"
+  },
+  {
+    "id": 1587,
+    "word": "Quadrangle (N.)",
+    "english_meaning": "A court enclosed by a building",
+    "hindi_meaning": "आंगन"
+  },
+  {
+    "id": 1588,
+    "word": "Quadruped (N.)",
+    "english_meaning": "A creature with four feet",
+    "hindi_meaning": "चौपाया"
+  },
+  {
+    "id": 1589,
+    "word": "Quash (V.)",
+    "english_meaning": "To reject as invalid, especially by legal procedure",
+    "hindi_meaning": "रद्द करना"
+  },
+  {
+    "id": 1590,
+    "word": "Quaver (V.)",
+    "english_meaning": "To shake or tremble in voice",
+    "hindi_meaning": "काँपना"
+  },
+  {
+    "id": 1591,
+    "word": "Quest (N.)",
+    "english_meaning": "A search for something",
+    "hindi_meaning": "खोज"
+  },
+  {
+    "id": 1592,
+    "word": "Quicksilver (Adj.)",
+    "english_meaning": "Changing quickly and unpredictably",
+    "hindi_meaning": "अस्थिर"
+  },
+  {
+    "id": 1593,
+    "word": "Quill (N.)",
+    "english_meaning": "A feather used as a pen",
+    "hindi_meaning": "पर, लेखनी"
+  },
+  {
+    "id": 1594,
+    "word": "Quinquennial (Adj.)",
+    "english_meaning": "Occurring once every five years",
+    "hindi_meaning": "पंचवर्षीय"
+  },
+  {
+    "id": 1595,
+    "word": "Quite (Adv.)",
+    "english_meaning": "To the utmost or most absolute extent",
+    "hindi_meaning": "काफी, पूर्ण रूप से"
+  },
+  {
+    "id": 1596,
+    "word": "Quixotic (Adj.)",
+    "english_meaning": "Unrealistically optimistic or idealistic",
+    "hindi_meaning": "विलक्षण, खयाली"
+  },
+  {
+    "id": 1597,
+    "word": "Quorum (N.)",
+    "english_meaning": "The minimum number of people needed for a meeting",
+    "hindi_meaning": "गणपूर्ति"
+  },
+  {
+    "id": 1599,
+    "word": "Radiation (N.)",
+    "english_meaning": "The act of spreading outward from a source",
+    "hindi_meaning": "विकिरण"
+  },
+  {
+    "id": 1602,
+    "word": "Radiology (N.)",
+    "english_meaning": "Science dealing with X-rays for medical diagnosis",
+    "hindi_meaning": "विकिरण विज्ञान"
+  },
+  {
+    "id": 1603,
+    "word": "Rambling (Adj.)",
+    "english_meaning": "Speaking at length about trivial things",
+    "hindi_meaning": "भटका हुआ"
+  },
+  {
+    "id": 1604,
+    "word": "Ramification (N.)",
+    "english_meaning": "A complex or unwanted consequence of an action",
+    "hindi_meaning": "प्रभाव"
+  },
+  {
+    "id": 1606,
+    "word": "Rancid (Adj.)",
+    "english_meaning": "Having a stale smell or taste",
+    "hindi_meaning": "बासी, बदबूदार"
+  },
+  {
+    "id": 1607,
+    "word": "Rancorous (Adj.)",
+    "english_meaning": "Characterized by bitterness or resentment",
+    "hindi_meaning": "विद्वेषपूर्ण"
+  },
+  {
+    "id": 1610,
+    "word": "Rationale (N.)",
+    "english_meaning": "The reasons or intentions behind a belief",
+    "hindi_meaning": "तर्कसंगत आधार"
+  },
+  {
+    "id": 1613,
+    "word": "Recant (V.)",
+    "english_meaning": "To withdraw a statement or belief publicly",
+    "hindi_meaning": "त्यागना"
+  },
+  {
+    "id": 1614,
+    "word": "Receptacle (N.)",
+    "english_meaning": "A hollow object used to contain something",
+    "hindi_meaning": "पात्र"
+  },
+  {
+    "id": 1615,
+    "word": "Reciprocate (V.)",
+    "english_meaning": "To give and receive mutually",
+    "hindi_meaning": "आदान-प्रदान करना"
+  },
+  {
+    "id": 1617,
+    "word": "Reclusive (Adj.)",
+    "english_meaning": "Preferring to live alone",
+    "hindi_meaning": "वैरागी"
+  },
+  {
+    "id": 1618,
+    "word": "Rectify (V.)",
+    "english_meaning": "To set right what is wrong or inaccurate",
+    "hindi_meaning": "सुधारना"
+  },
+  {
+    "id": 1619,
+    "word": "Rectilinear (Adj.)",
+    "english_meaning": "Moving in or formed by straight lines",
+    "hindi_meaning": "सीधी रेखाओं में"
+  },
+  {
+    "id": 1620,
+    "word": "Recurrent (Adj.)",
+    "english_meaning": "Happening repeatedly",
+    "hindi_meaning": "बार-बार होने वाला"
+  },
+  {
+    "id": 1621,
+    "word": "Red-Tapism (N.)",
+    "english_meaning": "A process involving too much official formality",
+    "hindi_meaning": "लाल फीताशाही"
+  },
+  {
+    "id": 1622,
+    "word": "Redundant (Adj.)",
+    "english_meaning": "That which is no longer useful",
+    "hindi_meaning": "अनावश्यक"
+  },
+  {
+    "id": 1623,
+    "word": "Referendum (N.)",
+    "english_meaning": "A direct vote by citizens on a political issue",
+    "hindi_meaning": "जनमत संग्रह"
+  },
+  {
+    "id": 1624,
+    "word": "Reflex (N.)",
+    "english_meaning": "An involuntary action under a stimulus",
+    "hindi_meaning": "प्रतिवर्त"
+  },
+  {
+    "id": 1626,
+    "word": "Reformism (N.)",
+    "english_meaning": "The belief in bringing about gradual changes to improve a system",
+    "hindi_meaning": "सुधारवाद"
+  },
+  {
+    "id": 1627,
+    "word": "Refugee (N.)",
+    "english_meaning": "A person forced to leave their country due to war",
+    "hindi_meaning": "शरणार्थी"
+  },
+  {
+    "id": 1631,
+    "word": "Rejuvenate (V.)",
+    "english_meaning": "To make someone look or feel younger",
+    "hindi_meaning": "फिर से जीवंत करना"
+  },
+  {
+    "id": 1632,
+    "word": "Relapse (V.)",
+    "english_meaning": "To fall back into a worse state after an improvement",
+    "hindi_meaning": "फिर से बीमार पड़ना"
+  },
+  {
+    "id": 1633,
+    "word": "Relic (N.)",
+    "english_meaning": "A holy person's remains kept for reverence",
+    "hindi_meaning": "अवशेष"
+  },
+  {
+    "id": 1634,
+    "word": "Reluctant (Adj.)",
+    "english_meaning": "Unwilling or hesitant to do something",
+    "hindi_meaning": "अनिच्छुक"
+  },
+  {
+    "id": 1636,
+    "word": "Reminiscence (N.)",
+    "english_meaning": "The act of recalling past experiences with fondness",
+    "hindi_meaning": "संस्मरण"
+  },
+  {
+    "id": 1638,
+    "word": "Remorse (N.)",
+    "english_meaning": "A deep feeling of guilt and regret",
+    "hindi_meaning": "ग्लानि, पछतावा"
+  },
+  {
+    "id": 1639,
+    "word": "Remuneration (N.)",
+    "english_meaning": "The amount paid to a person for their work",
+    "hindi_meaning": "पारिश्रमिक"
+  },
+  {
+    "id": 1640,
+    "word": "Rendition (N.)",
+    "english_meaning": "Artistic, musical, or dramatic interpretation",
+    "hindi_meaning": "प्रस्तुति"
+  },
+  {
+    "id": 1642,
+    "word": "Renovate (V.)",
+    "english_meaning": "To restore something to a better condition",
+    "hindi_meaning": "नवीनीकरण"
+  },
+  {
+    "id": 1643,
+    "word": "Repatriation (N.)",
+    "english_meaning": "The return of someone to their own country",
+    "hindi_meaning": "स्वदेश वापसी"
+  },
+  {
+    "id": 1644,
+    "word": "Repentance (N.)",
+    "english_meaning": "The feeling of sincere regret for one's sins",
+    "hindi_meaning": "पछतावा"
+  },
+  {
+    "id": 1645,
+    "word": "Replenish (V.)",
+    "english_meaning": "To fill up again",
+    "hindi_meaning": "फिर से भरना"
+  },
+  {
+    "id": 1646,
+    "word": "Replica (N.)",
+    "english_meaning": "An exact or very close copy of something",
+    "hindi_meaning": "प्रतिकृति"
+  },
+  {
+    "id": 1647,
+    "word": "Reprieve (N.)",
+    "english_meaning": "A temporary delay of punishment",
+    "hindi_meaning": "दंडविराम"
+  },
+  {
+    "id": 1648,
+    "word": "Reptile (N.)",
+    "english_meaning": "A cold-blooded vertebrate animal",
+    "hindi_meaning": "रेंगनेवाला जीव"
+  },
+  {
+    "id": 1649,
+    "word": "Repulsive (Adj.)",
+    "english_meaning": "Causing a strong dislike",
+    "hindi_meaning": "घृणास्पद"
+  },
+  {
+    "id": 1650,
+    "word": "Requiem (N.)",
+    "english_meaning": "A mass held to pray for the peace of the departed soul",
+    "hindi_meaning": "मृतक के लिए प्रार्थना"
+  },
+  {
+    "id": 1652,
+    "word": "Reservoir (N.)",
+    "english_meaning": "A large natural or artificial lake used as a source of water supply",
+    "hindi_meaning": "जलाशय"
+  },
+  {
+    "id": 1653,
+    "word": "Resilience (N.)",
+    "english_meaning": "The ability to deal with any kind of hardship",
+    "hindi_meaning": "लचीलापन"
+  },
+  {
+    "id": 1654,
+    "word": "Resilient (Adj.)",
+    "english_meaning": "Able to recover quickly from difficulties",
+    "hindi_meaning": "पुनः शक्ति प्राप्त करनेवाला"
+  },
+  {
+    "id": 1655,
+    "word": "Respiration (N.)",
+    "english_meaning": "The process by means of which plants and animals breathe",
+    "hindi_meaning": "श्वसन"
+  },
+  {
+    "id": 1656,
+    "word": "Respite (N.)",
+    "english_meaning": "A short period of rest or relief",
+    "hindi_meaning": "विश्राम"
+  },
+  {
+    "id": 1657,
+    "word": "Retaliate (V.)",
+    "english_meaning": "To return the same sort of attack",
+    "hindi_meaning": "बदला लेना"
+  },
+  {
+    "id": 1659,
+    "word": "Retrace (V.)",
+    "english_meaning": "To go back over the same route",
+    "hindi_meaning": "पीछा करना"
+  },
+  {
+    "id": 1660,
+    "word": "Retreat (V.)",
+    "english_meaning": "To withdraw from a forward position in battle",
+    "hindi_meaning": "पीछे हटना"
+  },
+  {
+    "id": 1661,
+    "word": "Retrospection (N.)",
+    "english_meaning": "The action of reviewing past events in one's life",
+    "hindi_meaning": "पुनरावलोकन"
+  },
+  {
+    "id": 1662,
+    "word": "Revamp (V.)",
+    "english_meaning": "To renovate or improve",
+    "hindi_meaning": "सुधारना"
+  },
+  {
+    "id": 1663,
+    "word": "Reveille (N.)",
+    "english_meaning": "A tune that is played to wake soldiers in the morning",
+    "hindi_meaning": "प्रातःकाल का बिगुल"
+  },
+  {
+    "id": 1664,
+    "word": "Revel (V.)",
+    "english_meaning": "To take great pleasure in something",
+    "hindi_meaning": "आनंद लेना"
+  },
+  {
+    "id": 1666,
+    "word": "Reverie (N.)",
+    "english_meaning": "A state of absent-minded daydreaming",
+    "hindi_meaning": "दिवास्वप्न"
+  },
+  {
+    "id": 1667,
+    "word": "Revile (V.)",
+    "english_meaning": "To criticize in an abusive manner",
+    "hindi_meaning": "गाली देना"
+  },
+  {
+    "id": 1671,
+    "word": "Ridicule (V.)",
+    "english_meaning": "To subject to mockery",
+    "hindi_meaning": "उपहास करना"
+  },
+  {
+    "id": 1672,
+    "word": "Rigid (Adj.)",
+    "english_meaning": "Hard and difficult to bend",
+    "hindi_meaning": "कठोर"
+  },
+  {
+    "id": 1673,
+    "word": "Rite (N.)",
+    "english_meaning": "A solemn religious act",
+    "hindi_meaning": "धार्मिक कृत्य"
+  },
+  {
+    "id": 1674,
+    "word": "Rotunda (N.)",
+    "english_meaning": "A circular building or hall with a dome",
+    "hindi_meaning": "गुंबददार भवन"
+  },
+  {
+    "id": 1675,
+    "word": "Ruin (N.)",
+    "english_meaning": "The broken remains of a building",
+    "hindi_meaning": "खंडहर"
+  },
+  {
+    "id": 1676,
+    "word": "Sabotage (N.)",
+    "english_meaning": "The deliberate destruction of something for military advantage",
+    "hindi_meaning": "तोड़-फोड़"
+  },
+  {
+    "id": 1678,
+    "word": "Sadistic (Adj.)",
+    "english_meaning": "Deriving pleasure from inflicting pain",
+    "hindi_meaning": "परपीडक"
+  },
+  {
+    "id": 1679,
+    "word": "Safe haven (N.)",
+    "english_meaning": "A place of safety or refuge",
+    "hindi_meaning": "सुरक्षित स्थान"
+  },
+  {
+    "id": 1680,
+    "word": "Saga (N.)",
+    "english_meaning": "A detailed account of real or fictional events over a long period",
+    "hindi_meaning": "वीरगाथा"
+  },
+  {
+    "id": 1681,
+    "word": "Salience (N.)",
+    "english_meaning": "The quality of being particularly noticeable",
+    "hindi_meaning": "प्रमुखता"
+  },
+  {
+    "id": 1682,
+    "word": "Salvo (N.)",
+    "english_meaning": "A simultaneous firing of many guns to mark an occasion",
+    "hindi_meaning": "सलामी"
+  },
+  {
+    "id": 1685,
+    "word": "Sanatorium (N.)",
+    "english_meaning": "A place of good climate for invalids",
+    "hindi_meaning": "स्वास्थ्य निवास"
+  },
+  {
+    "id": 1686,
+    "word": "Sanctity (N.)",
+    "english_meaning": "The state or quality of being holy",
+    "hindi_meaning": "पवित्रता"
+  },
+  {
+    "id": 1688,
+    "word": "Sanctum (N.)",
+    "english_meaning": "A sacred place",
+    "hindi_meaning": "पवित्र स्थान"
+  },
+  {
+    "id": 1689,
+    "word": "Sanguinary (Adj.)",
+    "english_meaning": "Involving or causing much bloodshed",
+    "hindi_meaning": "रक्तपातपूर्ण"
+  },
+  {
+    "id": 1690,
+    "word": "Sanguine (Adj.)",
+    "english_meaning": "Optimistic in an apparently difficult situation",
+    "hindi_meaning": "आशावादी"
+  },
+  {
+    "id": 1691,
+    "word": "Sarcasm (N.)",
+    "english_meaning": "The use of irony to mock or convey contempt",
+    "hindi_meaning": "कटाक्ष"
+  },
+  {
+    "id": 1692,
+    "word": "Satire (N.)",
+    "english_meaning": "The use of humour to criticize or mock",
+    "hindi_meaning": "व्यंग्य"
+  },
+  {
+    "id": 1694,
+    "word": "Scabbard (N.)",
+    "english_meaning": "A sheath for the blade of a sword",
+    "hindi_meaning": "म्यान"
+  },
+  {
+    "id": 1695,
+    "word": "Scandal (N.)",
+    "english_meaning": "An event that brings bad reputation to somebody",
+    "hindi_meaning": "कलंक"
+  },
+  {
+    "id": 1696,
+    "word": "Scant (Adj.)",
+    "english_meaning": "Barely sufficient or adequate",
+    "hindi_meaning": "अल्प"
+  },
+  {
+    "id": 1698,
+    "word": "Scarcity (N.)",
+    "english_meaning": "The state of being in short supply",
+    "hindi_meaning": "अभाव"
+  },
+  {
+    "id": 1700,
+    "word": "Scavenge (V.)",
+    "english_meaning": "To search for anything usable from discarded waste",
+    "hindi_meaning": "कचरे में तलाशना"
+  },
+  {
+    "id": 1701,
+    "word": "Sceptic (N.)",
+    "english_meaning": "A person who habitually doubts accepted beliefs",
+    "hindi_meaning": "संदेहवादी"
+  },
+  {
+    "id": 1702,
+    "word": "Sceptre (N.)",
+    "english_meaning": "An ornamented staff carried by rulers",
+    "hindi_meaning": "राजदंड"
+  },
+  {
+    "id": 1703,
+    "word": "Schedule (N.)",
+    "english_meaning": "A plan of what is to be done and when",
+    "hindi_meaning": "समय-सारणी"
+  },
+  {
+    "id": 1705,
+    "word": "Scholarship (N.)",
+    "english_meaning": "A grant or payment to support a student's education",
+    "hindi_meaning": "छात्रवृत्ति"
+  },
+  {
+    "id": 1707,
+    "word": "Scintillating (Adj.)",
+    "english_meaning": "Sparkling, brilliantly lively and exciting",
+    "hindi_meaning": "बहुत ही शानदार"
+  },
+  {
+    "id": 1708,
+    "word": "Score (N.)",
+    "english_meaning": "A set of twenty",
+    "hindi_meaning": "कौड़ी (संख्या 20)"
+  },
+  {
+    "id": 1709,
+    "word": "Screech (N.)",
+    "english_meaning": "A loud, harsh, piercing cry",
+    "hindi_meaning": "चीख"
+  },
+  {
+    "id": 1713,
+    "word": "Scurrilous (Adj.)",
+    "english_meaning": "Making false and damaging claims to harm reputation",
+    "hindi_meaning": "अपमानजनक"
+  },
+  {
+    "id": 1714,
+    "word": "Secular (Adj.)",
+    "english_meaning": "Not connected with religious or spiritual matters",
+    "hindi_meaning": "धर्मनिरपेक्ष"
+  },
+  {
+    "id": 1716,
+    "word": "Sedulous (Adj.)",
+    "english_meaning": "Marked by care and persistent effort",
+    "hindi_meaning": "परिश्रमी"
+  },
+  {
+    "id": 1718,
+    "word": "Seismograph (N.)",
+    "english_meaning": "An instrument for detecting and recording earthquakes",
+    "hindi_meaning": "भूकंपमापी"
+  },
+  {
+    "id": 1720,
+    "word": "Seize (V.)",
+    "english_meaning": "To take hold of something suddenly and forcibly",
+    "hindi_meaning": "जब्त करना"
+  },
+  {
+    "id": 1721,
+    "word": "Seminar (N.)",
+    "english_meaning": "A meeting for discussion or training on a specific topic",
+    "hindi_meaning": "संगोष्ठी"
+  },
+  {
+    "id": 1722,
+    "word": "Senile (Adj.)",
+    "english_meaning": "Showing the weaknesses of old age, especially mental decline",
+    "hindi_meaning": "सठियाया हुआ"
+  },
+  {
+    "id": 1723,
+    "word": "Sensitive (Adj.)",
+    "english_meaning": "Aware of and able to understand other people and their feelings",
+    "hindi_meaning": "संवेदनशील"
+  },
+  {
+    "id": 1725,
+    "word": "Sepulchre (N.)",
+    "english_meaning": "A small room or monument, cut in rock or built of stone, in which a dead person is buried",
+    "hindi_meaning": "कब्र, समाधि"
+  },
+  {
+    "id": 1726,
+    "word": "Serendipity (N.)",
+    "english_meaning": "The occurrence of events by chance in a happy or beneficial way",
+    "hindi_meaning": "नसीब, आकस्मिक लाभ"
+  },
+  {
+    "id": 1727,
+    "word": "Serial (Adj.)",
+    "english_meaning": "Occurring in a series rather than all at once",
+    "hindi_meaning": "धारावाहिक, क्रमिक"
+  },
+  {
+    "id": 1728,
+    "word": "Sericulture (N.)",
+    "english_meaning": "The production of silk and the rearing of silkworms for this purpose",
+    "hindi_meaning": "रेशम उत्पादन"
+  },
+  {
+    "id": 1731,
+    "word": "Sever (V.)",
+    "english_meaning": "To divide by cutting or slicing, especially suddenly and forcibly",
+    "hindi_meaning": "काट कर अलग करना"
+  },
+  {
+    "id": 1733,
+    "word": "Shaft (N.)",
+    "english_meaning": "A long, narrow, typical vertical passage allowed for access to a mine",
+    "hindi_meaning": "हत्था, खदान का रास्ता"
+  },
+  {
+    "id": 1735,
+    "word": "Shield (N.)",
+    "english_meaning": "A broad piece of metal held by guards or police as a protection",
+    "hindi_meaning": "ढाल"
+  },
+  {
+    "id": 1736,
+    "word": "Shoal (N.)",
+    "english_meaning": "A large number of fish swimming together",
+    "hindi_meaning": "मछलियों का झुंड"
+  },
+  {
+    "id": 1737,
+    "word": "Shrapnel (N.)",
+    "english_meaning": "Fragments of a bomb, shell, or other object thrown out by an explosion",
+    "hindi_meaning": "गोले के टुकड़े"
+  },
+  {
+    "id": 1738,
+    "word": "Shrewd (Adj.)",
+    "english_meaning": "Having or showing sharp powers of judgement; astute",
+    "hindi_meaning": "चतुर, चालाक"
+  },
+  {
+    "id": 1739,
+    "word": "Shun (V.)",
+    "english_meaning": "Persistently avoid, ignore, or reject through antipathy or caution",
+    "hindi_meaning": "किनारा करना, टालना"
+  },
+  {
+    "id": 1740,
+    "word": "Shuttle (N.)",
+    "english_meaning": "A form of transport that travels regularly between two places",
+    "hindi_meaning": "आवागमन का साधन"
+  },
+  {
+    "id": 1742,
+    "word": "Silhouette (N.)",
+    "english_meaning": "The dark shape and outline of someone visible against a lighter background",
+    "hindi_meaning": "छायाकृति"
+  },
+  {
+    "id": 1744,
+    "word": "Simultaneous (Adj.)",
+    "english_meaning": "Occurring, operating, or done at the same time",
+    "hindi_meaning": "एक ही समय में होने वाला"
+  },
+  {
+    "id": 1746,
+    "word": "Sink (N.)",
+    "english_meaning": "A fixed basin with a water supply and a drain",
+    "hindi_meaning": "हौदी, सिंक"
+  },
+  {
+    "id": 1747,
+    "word": "Skeleton (N.)",
+    "english_meaning": "An internal or external framework of bone or cartilage",
+    "hindi_meaning": "कंकाल"
+  },
+  {
+    "id": 1748,
+    "word": "Slacken (V.)",
+    "english_meaning": "To make or become less active or intense",
+    "hindi_meaning": "ढीला करना, धीमा करना"
+  },
+  {
+    "id": 1749,
+    "word": "Slanderous (Adj.)",
+    "english_meaning": "Characterized by false and malicious spoken statements about someone",
+    "hindi_meaning": "अपवादात्मक"
+  },
+  {
+    "id": 1750,
+    "word": "Slobber (V.)",
+    "english_meaning": "Have saliva dripping from the mouth",
+    "hindi_meaning": "लार टपकाना"
+  },
+  {
+    "id": 1751,
+    "word": "Slot (N.)",
+    "english_meaning": "A long, narrow aperture or slit in a machine for something to be inserted",
+    "hindi_meaning": "निर्धारित समय या स्थान"
+  },
+  {
+    "id": 1752,
+    "word": "Smother (V.)",
+    "english_meaning": "Kill (someone) by covering their nose and mouth so that they suffocate",
+    "hindi_meaning": "गला घोंटना"
+  },
+  {
+    "id": 1754,
+    "word": "Snug (Adj.)",
+    "english_meaning": "Comfortable, warm, and cozy",
+    "hindi_meaning": "आरामदेह"
+  },
+  {
+    "id": 1757,
+    "word": "Sojourn (N.)",
+    "english_meaning": "A temporary stay",
+    "hindi_meaning": "डेरा डालना, अल्प प्रवास"
+  },
+  {
+    "id": 1758,
+    "word": "Solarium (N.)",
+    "english_meaning": "A room with glass walls and roof to provide exposure to sunlight",
+    "hindi_meaning": "प्रकाश-कक्ष"
+  },
+  {
+    "id": 1759,
+    "word": "Solecism (N.)",
+    "english_meaning": "A grammatical mistake or intentional break from standard usage",
+    "hindi_meaning": "भाषा संबंधी अशुद्धि"
+  },
+  {
+    "id": 1761,
+    "word": "Soliloquy (N.)",
+    "english_meaning": "An act of speaking one's thoughts aloud when by oneself, especially by a character in a play",
+    "hindi_meaning": "आत्मभाषण"
+  },
+  {
+    "id": 1762,
+    "word": "Solitude (N.)",
+    "english_meaning": "The state or situation of being alone",
+    "hindi_meaning": "एकांत"
+  },
+  {
+    "id": 1763,
+    "word": "Solvent (Adj.)",
+    "english_meaning": "Having assets in excess of liabilities; able to pay one's debts",
+    "hindi_meaning": "ऋण चुकाने में समर्थ"
+  },
+  {
+    "id": 1764,
+    "word": "Somnambulism (N.)",
+    "english_meaning": "The act of walking while asleep",
+    "hindi_meaning": "नींद में चलने की बीमारी"
+  },
+  {
+    "id": 1767,
+    "word": "Somniloquy (N.)",
+    "english_meaning": "The act of talking while asleep",
+    "hindi_meaning": "नींद में बोलना"
+  },
+  {
+    "id": 1770,
+    "word": "Sorcery (N.)",
+    "english_meaning": "The use of magic, especially involving the aid of evil spirits",
+    "hindi_meaning": "जादू-टोना"
+  },
+  {
+    "id": 1772,
+    "word": "Souvenir (N.)",
+    "english_meaning": "A thing that is kept as a reminder of a person, place, or event",
+    "hindi_meaning": "यादगार वस्तु"
+  },
+  {
+    "id": 1773,
+    "word": "Sovereign (N.)",
+    "english_meaning": "A supreme ruler, especially a monarch",
+    "hindi_meaning": "संप्रभु"
+  },
+  {
+    "id": 1774,
+    "word": "Spasm (N.)",
+    "english_meaning": "A sudden involuntary muscular contraction or convulsive movement",
+    "hindi_meaning": "ऐंठन"
+  },
+  {
+    "id": 1775,
+    "word": "Specimen (N.)",
+    "english_meaning": "An individual animal, plant, or piece of a mineral used as an example of its species",
+    "hindi_meaning": "नमूना"
+  },
+  {
+    "id": 1776,
+    "word": "Speculation (N.)",
+    "english_meaning": "The forming of a theory or conjecture without firm evidence",
+    "hindi_meaning": "अनुमान, सट्टेबाजी"
+  },
+  {
+    "id": 1780,
+    "word": "Spoiler (N.)",
+    "english_meaning": "A description of an important plot development in a film that might take away the suspense",
+    "hindi_meaning": "उत्साहभंग करने वाला"
+  },
+  {
+    "id": 1782,
+    "word": "Spontaneous (Adj.)",
+    "english_meaning": "Performed or occurring as a result of a sudden impulse",
+    "hindi_meaning": "स्वाभाविक, स्वैच्छिक"
+  },
+  {
+    "id": 1783,
+    "word": "Sporadic (Adj.)",
+    "english_meaning": "Occurring at irregular intervals or only in a few places; scattered",
+    "hindi_meaning": "छिटपुट"
+  },
+  {
+    "id": 1784,
+    "word": "Spurious (Adj.)",
+    "english_meaning": "Not being what it purports to be; false or fake",
+    "hindi_meaning": "नकली, जाली"
+  },
+  {
+    "id": 1785,
+    "word": "Squabble (N.)",
+    "english_meaning": "A noisy quarrel about a petty matter",
+    "hindi_meaning": "छोटा झगड़ा"
+  },
+  {
+    "id": 1786,
+    "word": "Stagger (V.)",
+    "english_meaning": "Walk or move unsteadily, as if about to fall",
+    "hindi_meaning": "लड़खड़ाना"
+  },
+  {
+    "id": 1788,
+    "word": "Stampede (N.)",
+    "english_meaning": "A sudden panicked rush of a number of horses, cattle, or people",
+    "hindi_meaning": "भगदड़"
+  },
+  {
+    "id": 1789,
+    "word": "Stanchion (N.)",
+    "english_meaning": "An upright bar, post, or frame forming a support or barrier",
+    "hindi_meaning": "सहारा देने वाला खंभा"
+  },
+  {
+    "id": 1791,
+    "word": "Statuesque (Adj.)",
+    "english_meaning": "Attractively tall and dignified, like a statue",
+    "hindi_meaning": "मूर्तिमय, भव्य"
+  },
+  {
+    "id": 1792,
+    "word": "Status quo (N.)",
+    "english_meaning": "The existing state of affairs, especially regarding social or political issues",
+    "hindi_meaning": "यथास्थिति"
+  },
+  {
+    "id": 1793,
+    "word": "Statute (N.)",
+    "english_meaning": "A written law passed by a legislative body",
+    "hindi_meaning": "विधान, कानून"
+  },
+  {
+    "id": 1794,
+    "word": "Sterile (Adj.)",
+    "english_meaning": "Not able to produce children or young",
+    "hindi_meaning": "बाँझ, निष्फल"
+  },
+  {
+    "id": 1797,
+    "word": "Stoicism (N.)",
+    "english_meaning": "The endurance of pain or hardship without the display of feelings and without complaint",
+    "hindi_meaning": "उदासीनता, सहनशीलता"
+  },
+  {
+    "id": 1798,
+    "word": "Stopover (N.)",
+    "english_meaning": "A break in a journey",
+    "hindi_meaning": "यात्रा के दौरान ठहराव"
+  },
+  {
+    "id": 1799,
+    "word": "Storeroom (N.)",
+    "english_meaning": "A room in which items are stored",
+    "hindi_meaning": "भंडार कक्ष"
+  },
+  {
+    "id": 1801,
+    "word": "Stranded (Adj.)",
+    "english_meaning": "Left aground on a shore; left without the means to move from anywhere",
+    "hindi_meaning": "फंसा हुआ"
+  },
+  {
+    "id": 1803,
+    "word": "Stress (N.)",
+    "english_meaning": "A state of mental or emotional strain resulting from adverse or demanding circumstances",
+    "hindi_meaning": "तनाव"
+  },
+  {
+    "id": 1804,
+    "word": "Stricken (Adj.)",
+    "english_meaning": "Seriously affected by an undesirable condition or unpleasant feeling",
+    "hindi_meaning": "पीड़ित"
+  },
+  {
+    "id": 1805,
+    "word": "Strict (Adj.)",
+    "english_meaning": "Demanding that rules concerning behaviour are obeyed and observed",
+    "hindi_meaning": "सख्त"
+  },
+  {
+    "id": 1806,
+    "word": "Strife (N.)",
+    "english_meaning": "Angry or bitter disagreement over fundamental issues",
+    "hindi_meaning": "कलह, संघर्ष"
+  },
+  {
+    "id": 1809,
+    "word": "Subscribe (V.)",
+    "english_meaning": "Arrange to receive something regularly, typically a publication, by paying in advance",
+    "hindi_meaning": "सदस्यता लेना"
+  },
+  {
+    "id": 1810,
+    "word": "Subservient (Adj.)",
+    "english_meaning": "Too willing to obey other people",
+    "hindi_meaning": "चापलूसी करने वाला, अधीन"
+  },
+  {
+    "id": 1811,
+    "word": "Subsistence (N.)",
+    "english_meaning": "The action or fact of maintaining or supporting oneself at a minimum level",
+    "hindi_meaning": "जीविका"
+  },
+  {
+    "id": 1812,
+    "word": "Subterranean (Adj.)",
+    "english_meaning": "Existing, occurring, or done under the earth's surface",
+    "hindi_meaning": "भूमिगत"
+  },
+  {
+    "id": 1813,
+    "word": "Subtle (Adj.)",
+    "english_meaning": "So delicate or precise as to be difficult to analyse or describe",
+    "hindi_meaning": "सूक्ष्म, कोमल"
+  },
+  {
+    "id": 1814,
+    "word": "Succinct (Adj.)",
+    "english_meaning": "Briefly and clearly expressed",
+    "hindi_meaning": "संक्षिप्त"
+  },
+  {
+    "id": 1815,
+    "word": "Succulent (Adj.)",
+    "english_meaning": "Tender, juicy, and tasty",
+    "hindi_meaning": "रसीला"
+  },
+  {
+    "id": 1816,
+    "word": "Suffrage (N.)",
+    "english_meaning": "The right to vote in political elections",
+    "hindi_meaning": "मताधिकार"
+  },
+  {
+    "id": 1819,
+    "word": "Suite (N.)",
+    "english_meaning": "A set of rooms designated for one person's or family's use or for a particular purpose",
+    "hindi_meaning": "कमरों का सेट"
+  },
+  {
+    "id": 1820,
+    "word": "Summary (N.)",
+    "english_meaning": "A brief statement or account of the main points of something",
+    "hindi_meaning": "सारांश"
+  },
+  {
+    "id": 1821,
+    "word": "Sumptuous (Adj.)",
+    "english_meaning": "Splendid and expensive-looking",
+    "hindi_meaning": "वैभवशाली"
+  },
+  {
+    "id": 1822,
+    "word": "Superannuation (N.)",
+    "english_meaning": "Regular payment made into a fund by an employee towards a future pension",
+    "hindi_meaning": "पेंशन योजना"
+  },
+  {
+    "id": 1823,
+    "word": "Superficial (Adj.)",
+    "english_meaning": "Existing or occurring at or on the surface",
+    "hindi_meaning": "सतही"
+  },
+  {
+    "id": 1824,
+    "word": "Superlative (Adj.)",
+    "english_meaning": "Of the highest quality or degree",
+    "hindi_meaning": "सर्वोच्च"
+  },
+  {
+    "id": 1826,
+    "word": "Superstition (N.)",
+    "english_meaning": "Excessively credulous belief in and reverence for supernatural beings",
+    "hindi_meaning": "अंधविश्वास"
+  },
+  {
+    "id": 1827,
+    "word": "Supplicate (V.)",
+    "english_meaning": "To ask or beg for something earnestly or humbly",
+    "hindi_meaning": "प्रार्थना करना"
+  },
+  {
+    "id": 1828,
+    "word": "Supremacy (N.)",
+    "english_meaning": "The state or condition of being superior to all others in authority",
+    "hindi_meaning": "सर्वोच्चता"
+  },
+  {
+    "id": 1829,
+    "word": "Surge (N.)",
+    "english_meaning": "A sudden powerful forward or upward movement",
+    "hindi_meaning": "उछाल"
+  },
+  {
+    "id": 1830,
+    "word": "Surplus (N.)",
+    "english_meaning": "An amount of something left over when requirements have been met",
+    "hindi_meaning": "अतिरिक्त, अधिशेष"
+  },
+  {
+    "id": 1831,
+    "word": "Surrender (N.)",
+    "english_meaning": "The act of giving up after a struggle",
+    "hindi_meaning": "आत्मसमर्पण"
+  },
+  {
+    "id": 1832,
+    "word": "Surreptitious (Adj.)",
+    "english_meaning": "Kept secret, especially because it would not be approved of",
+    "hindi_meaning": "गुप्त"
+  },
+  {
+    "id": 1834,
+    "word": "Swan Song (N.)",
+    "english_meaning": "The final performance or activity of a person's career",
+    "hindi_meaning": "अंतिम कृति"
+  },
+  {
+    "id": 1835,
+    "word": "Swarm (N.)",
+    "english_meaning": "A large or dense group of insects, especially flying ones",
+    "hindi_meaning": "झुंड"
+  },
+  {
+    "id": 1839,
+    "word": "Syllogism (N.)",
+    "english_meaning": "A form of reasoning in which a conclusion is drawn from two given propositions",
+    "hindi_meaning": "न्याय वाक्य"
+  },
+  {
+    "id": 1841,
+    "word": "Synagogue (N.)",
+    "english_meaning": "The building where a Jewish assembly or congregation meets for religious worship",
+    "hindi_meaning": "यहूदी उपासनागृह"
+  },
+  {
+    "id": 1844,
+    "word": "Taboo (N.)",
+    "english_meaning": "A social or religious custom prohibiting or restricting a particular practice",
+    "hindi_meaning": "वर्जित"
+  },
+  {
+    "id": 1845,
+    "word": "Tacky (Adj.)",
+    "english_meaning": "Showing poor taste and quality",
+    "hindi_meaning": "भद्दा"
+  },
+  {
+    "id": 1846,
+    "word": "Tactile (Adj.)",
+    "english_meaning": "Of or connected with the sense of touch",
+    "hindi_meaning": "स्पर्श-संबंधी"
+  },
+  {
+    "id": 1847,
+    "word": "Tadpole (N.)",
+    "english_meaning": "The limbless aquatic larva of a frog or toad",
+    "hindi_meaning": "मेंढक का बच्चा"
+  },
+  {
+    "id": 1848,
+    "word": "Tangible (Adj.)",
+    "english_meaning": "Perceptible by touch",
+    "hindi_meaning": "स्पर्शनीय"
+  },
+  {
+    "id": 1849,
+    "word": "Tartar (N.)",
+    "english_meaning": "A rough, violent, troublesome person",
+    "hindi_meaning": "उग्र व्यक्ति"
+  },
+  {
+    "id": 1850,
+    "word": "Tattoo (N.)",
+    "english_meaning": "A form of body modification where a design is made by inserting ink",
+    "hindi_meaning": "गोदना"
+  },
+  {
+    "id": 1853,
+    "word": "Taxidermy (N.)",
+    "english_meaning": "The art of preparing, stuffing, and mounting the skins of animals",
+    "hindi_meaning": "चर्म-प्रसाधन"
+  },
+  {
+    "id": 1856,
+    "word": "Telepathy (N.)",
+    "english_meaning": "The supposed communication of thoughts or ideas by means other than the known senses",
+    "hindi_meaning": "मानसिक संचार"
+  },
+  {
+    "id": 1857,
+    "word": "Telescope (N.)",
+    "english_meaning": "An optical instrument designed to make distant objects appear nearer",
+    "hindi_meaning": "दूरबीन"
+  },
+  {
+    "id": 1859,
+    "word": "Temporary (Adj.)",
+    "english_meaning": "Lasting for only a limited period of time",
+    "hindi_meaning": "अस्थायी"
+  },
+  {
+    "id": 1860,
+    "word": "Tenacious (Adj.)",
+    "english_meaning": "Tending to keep a firm hold of something",
+    "hindi_meaning": "दृढ़"
+  },
+  {
+    "id": 1861,
+    "word": "Termagant (N.)",
+    "english_meaning": "A harsh-tempered or overbearing woman",
+    "hindi_meaning": "झगड़ालू स्त्री"
+  },
+  {
+    "id": 1862,
+    "word": "Terminus (N.)",
+    "english_meaning": "A station at the end of a railway or bus route",
+    "hindi_meaning": "अंतिम स्टेशन"
+  },
+  {
+    "id": 1863,
+    "word": "Testimonial (N.)",
+    "english_meaning": "A formal statement testifying to someone's character",
+    "hindi_meaning": "प्रशंसापत्र"
+  },
+  {
+    "id": 1869,
+    "word": "Theomania (N.)",
+    "english_meaning": "The belief that one is God or chosen by God",
+    "hindi_meaning": "ईश्वरोन्माद"
+  },
+  {
+    "id": 1872,
+    "word": "Thorough (Adj.)",
+    "english_meaning": "Complete with regard to every detail; not superficial",
+    "hindi_meaning": "संपूर्ण"
+  },
+  {
+    "id": 1873,
+    "word": "Thoroughfare (N.)",
+    "english_meaning": "A road or path forming a route between two places",
+    "hindi_meaning": "आम रास्ता"
+  },
+  {
+    "id": 1874,
+    "word": "Timid (Adj.)",
+    "english_meaning": "Showing a lack of courage or confidence; easily frightened",
+    "hindi_meaning": "डरपोक"
+  },
+  {
+    "id": 1876,
+    "word": "Titular (Adj.)",
+    "english_meaning": "Holding or constituting a purely formal title without real power",
+    "hindi_meaning": "नाममात्र का"
+  },
+  {
+    "id": 1877,
+    "word": "Toddler (N.)",
+    "english_meaning": "A young child who is just beginning to walk",
+    "hindi_meaning": "नन्हा बच्चा"
+  },
+  {
+    "id": 1878,
+    "word": "Torrent (N.)",
+    "english_meaning": "A strong and fast-moving stream of water or other liquid",
+    "hindi_meaning": "मूसलाधार धारा"
+  },
+  {
+    "id": 1879,
+    "word": "Tortuous (Adj.)",
+    "english_meaning": "Full of twists and turns",
+    "hindi_meaning": "घुमावदार"
+  },
+  {
+    "id": 1880,
+    "word": "Totalitarianism (N.)",
+    "english_meaning": "A system of government that is centralized and dictatorial",
+    "hindi_meaning": "सर्वसत्तावाद"
+  },
+  {
+    "id": 1881,
+    "word": "Totem (N.)",
+    "english_meaning": "A natural object believed to have spiritual significance",
+    "hindi_meaning": "कुल-चिन्ह"
+  },
+  {
+    "id": 1882,
+    "word": "Toxic (Adj.)",
+    "english_meaning": "Poisonous",
+    "hindi_meaning": "विषैला"
+  },
+  {
+    "id": 1884,
+    "word": "Tranquil (Adj.)",
+    "english_meaning": "Free from disturbance; calm",
+    "hindi_meaning": "शांत"
+  },
+  {
+    "id": 1885,
+    "word": "Transcendent (Adj.)",
+    "english_meaning": "Beyond or above the range of normal physical human experience",
+    "hindi_meaning": "अतीन्द्रिय"
+  },
+  {
+    "id": 1886,
+    "word": "Transcribe (V.)",
+    "english_meaning": "To make a written copy of spoken material",
+    "hindi_meaning": "लिखना"
+  },
+  {
+    "id": 1887,
+    "word": "Transformer (N.)",
+    "english_meaning": "An apparatus for reducing or increasing the voltage of a current",
+    "hindi_meaning": "ट्रांसफार्मर"
+  },
+  {
+    "id": 1889,
+    "word": "Transient (Adj.)",
+    "english_meaning": "Lasting only for a short time; impermanent",
+    "hindi_meaning": "क्षणिक"
+  },
+  {
+    "id": 1890,
+    "word": "Transitory (Adj.)",
+    "english_meaning": "Not permanent",
+    "hindi_meaning": "अस्थायी"
+  },
+  {
+    "id": 1891,
+    "word": "Transmute (V.)",
+    "english_meaning": "To change in form, nature, or substance",
+    "hindi_meaning": "बदलना"
+  },
+  {
+    "id": 1893,
+    "word": "Transparent (Adj.)",
+    "english_meaning": "Allowing light to pass through so that objects behind can be distinctly seen",
+    "hindi_meaning": "पारदर्शी"
+  },
+  {
+    "id": 1894,
+    "word": "Traverse (V.)",
+    "english_meaning": "Travel across or through",
+    "hindi_meaning": "पार करना"
+  },
+  {
+    "id": 1895,
+    "word": "Travesty (N.)",
+    "english_meaning": "A false, absurd, or distorted representation of something",
+    "hindi_meaning": "हास्यास्पद"
+  },
+  {
+    "id": 1897,
+    "word": "Tremor (N.)",
+    "english_meaning": "An involuntary shaking of the body",
+    "hindi_meaning": "कंपन"
+  },
+  {
+    "id": 1898,
+    "word": "Tremulous (Adj.)",
+    "english_meaning": "Shaking or quivering slightly",
+    "hindi_meaning": "कांपता हुआ"
+  },
+  {
+    "id": 1900,
+    "word": "Trespass (V.)",
+    "english_meaning": "To enter the owner's land or property without permission",
+    "hindi_meaning": "अनाधिकार प्रवेश करना"
+  },
+  {
+    "id": 1901,
+    "word": "Trespasser (N.)",
+    "english_meaning": "A person entering someone's land or property without permission",
+    "hindi_meaning": "घुसपैठिया"
+  },
+  {
+    "id": 1902,
+    "word": "Tributary (N.)",
+    "english_meaning": "A river or stream flowing into a larger river or lake",
+    "hindi_meaning": "सहायक नदी"
+  },
+  {
+    "id": 1903,
+    "word": "Triennial (Adj.)",
+    "english_meaning": "Occurring every three years",
+    "hindi_meaning": "त्रिवार्षिक"
+  },
+  {
+    "id": 1905,
+    "word": "Tripod (N.)",
+    "english_meaning": "A three-legged stand for supporting a camera or other apparatus",
+    "hindi_meaning": "तिपाई"
+  },
+  {
+    "id": 1907,
+    "word": "Trivial (Adj.)",
+    "english_meaning": "Of little value or importance",
+    "hindi_meaning": "मामूली, तुच्छ"
+  },
+  {
+    "id": 1908,
+    "word": "Trophy (N.)",
+    "english_meaning": "A cup or other decorative object awarded as a prize for a victory",
+    "hindi_meaning": "ट्रॉफी, विजय-उपहार"
+  },
+  {
+    "id": 1910,
+    "word": "Trousseau (N.)",
+    "english_meaning": "The clothes, household linen, and other belongings collected by a bride for her marriage",
+    "hindi_meaning": "दहेज के कपड़े"
+  },
+  {
+    "id": 1912,
+    "word": "Truce (N.)",
+    "english_meaning": "An agreement between enemies or opponents to stop fighting or arguing for a certain period",
+    "hindi_meaning": "युद्धविराम"
+  },
+  {
+    "id": 1913,
+    "word": "Truculent (Adj.)",
+    "english_meaning": "Eager or quick to argue or fight; aggressively defiant",
+    "hindi_meaning": "लड़ाकू, निष्ठुर"
+  },
+  {
+    "id": 1914,
+    "word": "Truism (N.)",
+    "english_meaning": "A statement that is obviously true and says nothing new or interesting",
+    "hindi_meaning": "स्वयंसिद्ध सत्य"
+  },
+  {
+    "id": 1918,
+    "word": "Turbulence (N.)",
+    "english_meaning": "Violent or unsteady movement of air or water",
+    "hindi_meaning": "अशांति, उथल-पुथल"
+  },
+  {
+    "id": 1920,
+    "word": "Tutelage (N.)",
+    "english_meaning": "Protection of or authority over someone or something; guardianship",
+    "hindi_meaning": "संरक्षण"
+  },
+  {
+    "id": 1921,
+    "word": "Twin (N.)",
+    "english_meaning": "One of two children born at the same birth",
+    "hindi_meaning": "जुड़वाँ"
+  },
+  {
+    "id": 1922,
+    "word": "Tycoon (N.)",
+    "english_meaning": "A wealthy, powerful person in business or industry",
+    "hindi_meaning": "धनी उद्योगपति"
+  },
+  {
+    "id": 1923,
+    "word": "Tyrant (N.)",
+    "english_meaning": "A cruel and oppressive ruler",
+    "hindi_meaning": "तानाशाह"
+  },
+  {
+    "id": 1924,
+    "word": "Tyro (N.)",
+    "english_meaning": "A beginner or novice",
+    "hindi_meaning": "नौसिखिया"
+  },
+  {
+    "id": 1925,
+    "word": "Unanimously (Adv.)",
+    "english_meaning": "Without opposition; with the agreement of all people involved",
+    "hindi_meaning": "सर्वसम्मति से"
+  },
+  {
+    "id": 1926,
+    "word": "Unicorn (N.)",
+    "english_meaning": "A mythical animal represented as a horse with a single straight horn",
+    "hindi_meaning": "एक सींग वाला घोड़ा"
+  },
+  {
+    "id": 1927,
+    "word": "Uninitiated (Adj.)",
+    "english_meaning": "Without special knowledge or experience",
+    "hindi_meaning": "अनभिज्ञ"
+  },
+  {
+    "id": 1928,
+    "word": "Universal (Adj.)",
+    "english_meaning": "Of, affecting, or done by all people or things in the world or in a particular group",
+    "hindi_meaning": "सार्वभौमिक"
+  },
+  {
+    "id": 1929,
+    "word": "Unprecedented (Adj.)",
+    "english_meaning": "Never done or known before",
+    "hindi_meaning": "अभूतपूर्व"
+  },
+  {
+    "id": 1930,
+    "word": "Unscrupulous (Adj.)",
+    "english_meaning": "Having or showing no moral principles; not honest or fair",
+    "hindi_meaning": "अनैतिक"
+  },
+  {
+    "id": 1931,
+    "word": "Untapped (Adj.)",
+    "english_meaning": "Not yet exploited or used",
+    "hindi_meaning": "अप्रयुक्त"
+  },
+  {
+    "id": 1932,
+    "word": "Unwieldy (Adj.)",
+    "english_meaning": "Difficult to carry or move because of its size, shape, or weight",
+    "hindi_meaning": "संभालने में कठिन"
+  },
+  {
+    "id": 1933,
+    "word": "Upskill (V.)",
+    "english_meaning": "Teach (an employee) additional skills or teach them new ones",
+    "hindi_meaning": "कौशल बढ़ाना"
+  },
+  {
+    "id": 1934,
+    "word": "Upsurge (N.)",
+    "english_meaning": "An upward surge in the strength or quantity of something; an increase",
+    "hindi_meaning": "उछाल"
+  },
+  {
+    "id": 1935,
+    "word": "Upthrust (N.)",
+    "english_meaning": "The upward force that a fluid exerts on a body floating in it",
+    "hindi_meaning": "उत्क्षेप बल"
+  },
+  {
+    "id": 1936,
+    "word": "Urn (N.)",
+    "english_meaning": "A tall, rounded vase with a base, used for storing the ashes of a cremated person",
+    "hindi_meaning": "अस्थि-कलश"
+  },
+  {
+    "id": 1940,
+    "word": "Utility (N.)",
+    "english_meaning": "The state of being useful, profitable, or beneficial",
+    "hindi_meaning": "उपयोगिता"
+  },
+  {
+    "id": 1941,
+    "word": "Utopia (N.)",
+    "english_meaning": "An imagined place or state of things in which everything is perfect",
+    "hindi_meaning": "आदर्श लोक"
+  },
+  {
+    "id": 1943,
+    "word": "Vacillate (V.)",
+    "english_meaning": "Waver between different opinions or actions; be indecisive",
+    "hindi_meaning": "हिचकिचाना"
+  },
+  {
+    "id": 1945,
+    "word": "Vagrant (N.)",
+    "english_meaning": "A person without a settled home or regular work who wanders from place to place",
+    "hindi_meaning": "आवारा"
+  },
+  {
+    "id": 1946,
+    "word": "Vain (Adj.)",
+    "english_meaning": "Having or showing an excessively high opinion of one's appearance, abilities, or worth",
+    "hindi_meaning": "अहंकारी"
+  },
+  {
+    "id": 1948,
+    "word": "Valley (N.)",
+    "english_meaning": "A low area of land between hills or mountains, typically with a river or stream flowing through it",
+    "hindi_meaning": "घाटी"
+  },
+  {
+    "id": 1953,
+    "word": "Vehement (Adj.)",
+    "english_meaning": "Showing strong feeling; forceful, passionate, or intense",
+    "hindi_meaning": "उग्र, पुरजोर"
+  },
+  {
+    "id": 1954,
+    "word": "Velocity (N.)",
+    "english_meaning": "The speed of something in a given direction",
+    "hindi_meaning": "वेग"
+  },
+  {
+    "id": 1955,
+    "word": "Vendetta (N.)",
+    "english_meaning": "A prolonged bitter quarrel with or campaign against someone",
+    "hindi_meaning": "पुश्तैनी झगड़ा"
+  },
+  {
+    "id": 1956,
+    "word": "Venerable (Adj.)",
+    "english_meaning": "Accorded a great deal of respect, especially because of age, wisdom, or character",
+    "hindi_meaning": "आदरणीय"
+  },
+  {
+    "id": 1957,
+    "word": "Venerate (V.)",
+    "english_meaning": "Regard with great respect; revere",
+    "hindi_meaning": "सम्मान करना"
+  },
+  {
+    "id": 1958,
+    "word": "Vengeful (Adj.)",
+    "english_meaning": "Seeking to harm someone in return for a perceived injury",
+    "hindi_meaning": "बदला लेने वाला"
+  },
+  {
+    "id": 1959,
+    "word": "Venial (Adj.)",
+    "english_meaning": "Denoting a sin that is not regarded as depriving the soul of divine grace",
+    "hindi_meaning": "क्षम्य"
+  },
+  {
+    "id": 1961,
+    "word": "Venture (N.)",
+    "english_meaning": "A risky or daring journey or undertaking",
+    "hindi_meaning": "जोखिम भरा काम"
+  },
+  {
+    "id": 1962,
+    "word": "Veracity (N.)",
+    "english_meaning": "Conformity to facts; accuracy",
+    "hindi_meaning": "सच्चाई"
+  },
+  {
+    "id": 1964,
+    "word": "Verbiage (N.)",
+    "english_meaning": "Excessively lengthy or complex diction",
+    "hindi_meaning": "शब्दों का आडंबर"
+  },
+  {
+    "id": 1969,
+    "word": "Vertebrate (N.)",
+    "english_meaning": "An animal of a large group distinguished by the possession of a backbone",
+    "hindi_meaning": "कशेरुकी"
+  },
+  {
+    "id": 1970,
+    "word": "Vespers (N.)",
+    "english_meaning": "A service of evening prayer in the Divine Office of the Western Christian Church",
+    "hindi_meaning": "सायंकालीन प्रार्थना"
+  },
+  {
+    "id": 1971,
+    "word": "Vestige (N.)",
+    "english_meaning": "A trace or remnant of something that is disappearing or no longer exists",
+    "hindi_meaning": "अवशेष"
+  },
+  {
+    "id": 1974,
+    "word": "Vicinity (N.)",
+    "english_meaning": "The area near or surrounding a particular place",
+    "hindi_meaning": "आस-पास"
+  },
+  {
+    "id": 1975,
+    "word": "Villain (N.)",
+    "english_meaning": "A character whose evil actions or motives are important to the plot",
+    "hindi_meaning": "खलनायक"
+  },
+  {
+    "id": 1976,
+    "word": "Vindicate (V.)",
+    "english_meaning": "Clear (someone) of blame or suspicion",
+    "hindi_meaning": "साबित करना, निर्दोष ठहराना"
+  },
+  {
+    "id": 1977,
+    "word": "Vindictive (Adj.)",
+    "english_meaning": "Having or showing a strong or unreasoning desire for revenge",
+    "hindi_meaning": "प्रतिशोधी"
+  },
+  {
+    "id": 1978,
+    "word": "Vintage (Adj.)",
+    "english_meaning": "Denoting something from the past of high quality",
+    "hindi_meaning": "उत्कृष्ट और पुराना"
+  },
+  {
+    "id": 1979,
+    "word": "Virtue (N.)",
+    "english_meaning": "Behaviour showing high moral standards",
+    "hindi_meaning": "गुण"
+  },
+  {
+    "id": 1981,
+    "word": "Virulent (Adj.)",
+    "english_meaning": "Extremely severe or harmful in its effects",
+    "hindi_meaning": "विषैला"
+  },
+  {
+    "id": 1982,
+    "word": "Vis-a-vis (Adv.)",
+    "english_meaning": "In relation to; with regard to",
+    "hindi_meaning": "के आमने-सामने"
+  },
+  {
+    "id": 1984,
+    "word": "Viticulture (N.)",
+    "english_meaning": "The cultivation of grapevines",
+    "hindi_meaning": "अंगूर की खेती"
+  },
+  {
+    "id": 1985,
+    "word": "Vivacious (Adj.)",
+    "english_meaning": "Attractively lively and animated",
+    "hindi_meaning": "जिंदादिल"
+  },
+  {
+    "id": 1986,
+    "word": "Volatile (Adj.)",
+    "english_meaning": "Liable to change rapidly and unpredictably, especially for the worse",
+    "hindi_meaning": "परिवर्तनशील"
+  },
+  {
+    "id": 1987,
+    "word": "Volition (N.)",
+    "english_meaning": "The faculty or power of using one's will",
+    "hindi_meaning": "इच्छाशक्ति"
+  },
+  {
+    "id": 1988,
+    "word": "Volley (N.)",
+    "english_meaning": "A number of bullets, arrows, or other projectiles discharged at one time",
+    "hindi_meaning": "बौछार"
+  },
+  {
+    "id": 1989,
+    "word": "Voluntary (Adj.)",
+    "english_meaning": "Done, given, or acting of one's own free will",
+    "hindi_meaning": "स्वैच्छिक"
+  },
+  {
+    "id": 1992,
+    "word": "Voyage (N.)",
+    "english_meaning": "A long journey involving travel by sea or in space",
+    "hindi_meaning": "समुद्री यात्रा"
+  },
+  {
+    "id": 1994,
+    "word": "Vulnerable (Adj.)",
+    "english_meaning": "Exposed to the possibility of being attacked or harmed",
+    "hindi_meaning": "असुरक्षित"
+  },
+  {
+    "id": 1996,
+    "word": "Waif (N.)",
+    "english_meaning": "A homeless and helpless person, especially a neglected or abandoned child",
+    "hindi_meaning": "लावारिस"
+  },
+  {
+    "id": 1997,
+    "word": "Walkway (N.)",
+    "english_meaning": "A passage or path for walking along, especially a raised or covered one",
+    "hindi_meaning": "पैदल रास्ता"
+  },
+  {
+    "id": 1998,
+    "word": "Wander (V.)",
+    "english_meaning": "Walk or move in a leisurely or aimless way",
+    "hindi_meaning": "भटकना"
+  },
+  {
+    "id": 1999,
+    "word": "Warden (N.)",
+    "english_meaning": "A person responsible for the supervision of a particular place",
+    "hindi_meaning": "अधीक्षक"
+  },
+  {
+    "id": 2000,
+    "word": "Wardrobe (N.)",
+    "english_meaning": "A large, tall cupboard in which clothes may be hung or stored",
+    "hindi_meaning": "अलमारी"
+  },
+  {
+    "id": 2001,
+    "word": "Warrant (N.)",
+    "english_meaning": "A document issued by a legal official authorizing the police to make an arrest",
+    "hindi_meaning": "अधिपत्र"
+  },
+  {
+    "id": 2002,
+    "word": "Waybill (N.)",
+    "english_meaning": "A list of passengers or goods being carried on a vehicle",
+    "hindi_meaning": "मार्ग-पत्र"
+  },
+  {
+    "id": 2003,
+    "word": "Weary (Adj.)",
+    "english_meaning": "Feeling or showing extreme tiredness",
+    "hindi_meaning": "थका हुआ"
+  },
+  {
+    "id": 2004,
+    "word": "Whisk (V.)",
+    "english_meaning": "Take or move (someone or something) in a particular direction suddenly and quickly",
+    "hindi_meaning": "तेजी से ले जाना"
+  },
+  {
+    "id": 2006,
+    "word": "Whittle (V.)",
+    "english_meaning": "Carve (wood) into an object by repeatedly cutting small slices from it",
+    "hindi_meaning": "छीलना"
+  },
+  {
+    "id": 2009,
+    "word": "Wilfully (Adv.)",
+    "english_meaning": "With a stubborn and determined intention to do as one wants",
+    "hindi_meaning": "जानबूझकर"
+  },
+  {
+    "id": 2010,
+    "word": "Wilt (V.)",
+    "english_meaning": "To become limp and drooping (of a plant)",
+    "hindi_meaning": "मुरझाना"
+  },
+  {
+    "id": 2011,
+    "word": "Windfall (N.)",
+    "english_meaning": "An unexpected piece of good fortune",
+    "hindi_meaning": "अचानक मिला लाभ"
+  },
+  {
+    "id": 2012,
+    "word": "Winnow (V.)",
+    "english_meaning": "To separate the chaff from grain by using a current of air",
+    "hindi_meaning": "ओसाना, फटकना"
+  },
+  {
+    "id": 2013,
+    "word": "Witchery (N.)",
+    "english_meaning": "The practice of magic; sorcery",
+    "hindi_meaning": "जादू-टोना"
+  },
+  {
+    "id": 2014,
+    "word": "Woe (N.)",
+    "english_meaning": "Great sorrow or distress",
+    "hindi_meaning": "शोक, दुख"
+  },
+  {
+    "id": 2015,
+    "word": "Wrangle (V.)",
+    "english_meaning": "Have a long and complicated dispute",
+    "hindi_meaning": "तकरार करना"
+  },
+  {
+    "id": 2017,
+    "word": "Wreckage (N.)",
+    "english_meaning": "The remains of something that has been badly damaged",
+    "hindi_meaning": "मलबा"
+  },
+  {
+    "id": 2018,
+    "word": "Wriggle (V.)",
+    "english_meaning": "Twist and turn with quick writhing movements",
+    "hindi_meaning": "छटपटाना"
+  },
+  {
+    "id": 2020,
+    "word": "Yearning (N.)",
+    "english_meaning": "A feeling of intense longing for something",
+    "hindi_meaning": "लालसा"
+  },
+  {
+    "id": 2021,
+    "word": "Yoke (N.)",
+    "english_meaning": "A wooden crosspiece that is fastened over the necks of two animals",
+    "hindi_meaning": "जुआ"
+  },
+  {
+    "id": 2023,
+    "word": "Zenith (N.)",
+    "english_meaning": "The time at which something is most powerful or successful; the highest point",
+    "hindi_meaning": "शीर्षबिंदु"
+  },
+  {
+    "id": 2024,
+    "word": "Zodiac (N.)",
+    "english_meaning": "A belt of the heavens within about 8° either side of the ecliptic",
+    "hindi_meaning": "राशिचक्र"
+  },
+  {
+    "id": 2025,
+    "word": "Zoo (N.)",
+    "english_meaning": "An establishment which maintains a collection of wild animals",
+    "hindi_meaning": "चिड़ियाघर"
+  }
+]

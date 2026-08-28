@@ -1,0 +1,902 @@
+[
+  {
+    "id": "Q1",
+    "word": "Genuine",
+    "hindi": "असली",
+    "answer": "Authentic",
+    "answer_hindi": "प्रामाणिक",
+    "trick": "GENU + INE = जेन्युइन चीज़हमेशा असली होती है",
+    "sentence": "The antique dealer confirmed that the paintingwas genuine."
+  },
+  {
+    "id": "Q2",
+    "word": "Glorify",
+    "hindi": "गुणगान करना",
+    "answer": "Praise",
+    "answer_hindi": "प्रशंसा करना",
+    "trick": "GLORY + FY = किसीकी ग्लोरी (शान) बढ़ाना",
+    "sentence": "The poems glorify the courage of the fallensoldiers."
+  },
+  {
+    "id": "Q3",
+    "word": "Guile",
+    "hindi": "छल-कपट",
+    "answer": "Deceit",
+    "answer_hindi": "धोखा",
+    "trick": "GUILE sounds like GAYAL = धोखे सेकिसी को घायल करना",
+    "sentence": "He used his guile to cheat the innocentvillagers out of their money."
+  },
+  {
+    "id": "Q4",
+    "word": "Generic",
+    "hindi": "सामान्य",
+    "answer": "Universal",
+    "answer_hindi": "सार्वभौमिक",
+    "trick": "GENERAL + IC = जो सबके लिए सामान्य हो",
+    "sentence": "The doctor prescribed ageneric version of the expensive medicine."
+  },
+  {
+    "id": "Q5",
+    "word": "Grumble",
+    "hindi": "बड़बड़ाना",
+    "answer": "Groan",
+    "answer_hindi": "कराहना या शिकायतकरना",
+    "trick": "GRUMBLE sounds like GARAM = गुस्से में गरम होकर बड़बड़ाना",
+    "sentence": "The students often grumble about the heavy workload."
+  },
+  {
+    "id": "Q6",
+    "word": "Glorious",
+    "hindi": "शानदार",
+    "answer": "Splendid",
+    "answer_hindi": "उत्कृष्ट",
+    "trick": "GLORY + OUS = जो शान से भरा और शानदार हो",
+    "sentence": "The team celebrated their glorious victory in the finals."
+  },
+  {
+    "id": "Q7",
+    "word": "Gallivant",
+    "hindi": "मौज-मस्ती के लिए घूमना",
+    "answer": "Wander",
+    "answer_hindi": "इधर-उधर घूमना",
+    "trick": "GALLI + VANT = गली-गली मेंघूमना",
+    "sentence": "Instead of studying, he spent the whole day gallivantingaround town."
+  },
+  {
+    "id": "Q8",
+    "word": "Glib",
+    "hindi": "फिसलनदार या चिकनी चुपड़ीबातें",
+    "answer": "Articulate",
+    "answer_hindi": "साफ बोलने वाला",
+    "trick": "GLIBsounds like GHALIB = मिर्ज़ा ग़ालिब बहुत प्रभावशाली बोलते थे",
+    "sentence": "Theglib salesman managed to convince her to buy the unnecessary product."
+  },
+  {
+    "id": "Q9",
+    "word": "Genial",
+    "hindi": "मिलनसार",
+    "answer": "Convivial",
+    "answer_hindi": "खुशमिजाज",
+    "trick": "GENIAL sounds like GENIE = जिन्न हमेशाखुशमिजाज और मददगार होता है",
+    "sentence": "Our host was very genial and made usfeel at home immediately."
+  },
+  {
+    "id": "Q10",
+    "word": "Greed",
+    "hindi": "लालच",
+    "answer": "Cupidity",
+    "answer_hindi": "धन का लालच",
+    "trick": "CUPIDITY = CUP(कप) जीतने का लालच",
+    "sentence": "His greed for power eventually led to hisdownfall."
+  },
+  {
+    "id": "Q11",
+    "word": "Giddiness",
+    "hindi": "चक्कर आना",
+    "answer": "Unsteadiness",
+    "answer_hindi": "अस्थिरता",
+    "trick": "GIDDY sounds like GIRTY =चक्कर आने पर इंसान गिरती (गिर जाता) है",
+    "sentence": "She experienced a suddenwave of giddiness after standing up quickly."
+  },
+  {
+    "id": "Q12",
+    "word": "Grief",
+    "hindi": "दुख",
+    "answer": "Pain",
+    "answer_hindi": "दर्द या संताप",
+    "trick": "GRIEF sounds like GARIB = गरीब इंसान अक्सर दुख में रहता है",
+    "sentence": "Theentire nation shared the grief of the tragedy."
+  },
+  {
+    "id": "Q13",
+    "word": "Glimpse",
+    "hindi": "झलक",
+    "answer": "Glance",
+    "answer_hindi": "सरसरी नज़र",
+    "trick": "GLI + MPSE = गली में किसी की झलक देखना",
+    "sentence": "I only managedto catch a quick glimpse of the celebrity."
+  },
+  {
+    "id": "Q14",
+    "word": "Gauge",
+    "hindi": "मापना",
+    "answer": "Measure",
+    "answer_hindi": "माप",
+    "trick": "GAUGEsounds like CAGE = पिंजरे का साइज़ मापना",
+    "sentence": "It is difficult to gaugethe success of the new policy so early."
+  },
+  {
+    "id": "Q15",
+    "word": "Gust",
+    "hindi": "झोंका",
+    "answer": "Blow",
+    "answer_hindi": "हवा का झोंका",
+    "trick": "GUST sounds like GAS = गैस का झोंका तेज़ी से बाहर आया",
+    "sentence": "A suddengust of wind blew my hat away."
+  },
+  {
+    "id": "Q16",
+    "word": "Golden",
+    "hindi": "सुनहरा",
+    "answer": "Shining",
+    "answer_hindi": "चमकता हुआ",
+    "trick": "GOLD + EN= जो सोने की तरह चमकता हो",
+    "sentence": "She was offered a golden opportunity tostudy abroad."
+  },
+  {
+    "id": "Q17",
+    "word": "Gloomy",
+    "hindi": "उदासी भरा",
+    "answer": "Depressing",
+    "answer_hindi": "निराशाजनक",
+    "trick": "GLOOMY sounds like GUL +MUMMY = मम्मी के डांटने पर चेहरा उदास हो गया",
+    "sentence": "The rainy weathermade the afternoon feel very gloomy."
+  },
+  {
+    "id": "Q18",
+    "word": "Garnish",
+    "hindi": "सजाना",
+    "answer": "Embellish",
+    "answer_hindi": "संवारना",
+    "trick": "GARNISH sounds like FURNISH = घर को सजाना",
+    "sentence": "The chef used freshparsley to garnish the dish."
+  },
+  {
+    "id": "Q19",
+    "word": "Graceful",
+    "hindi": "सुंदर और शालीन",
+    "answer": "Elegant",
+    "answer_hindi": "सुरुचिपूर्ण",
+    "trick": "GRACE + FUL = जो ग्रेस (शान) से भरा हो",
+    "sentence": "The dancer's movementswere smooth and graceful."
+  },
+  {
+    "id": "Q20",
+    "word": "Grandeur",
+    "hindi": "शान-शौकत",
+    "answer": "Magnificence",
+    "answer_hindi": "भव्यता",
+    "trick": "GRAND+ EUR = जो ग्रैंड (बड़ा) और भव्य हो",
+    "sentence": "We were amazed by the grandeurof the ancient palace."
+  },
+  {
+    "id": "Q21",
+    "word": "Graphic",
+    "hindi": "स्पष्ट",
+    "answer": "Clear",
+    "answer_hindi": "साफ-साफ",
+    "trick": "GRAPH + IC = जो ग्राफ कीतरह बिल्कुल साफ दिखे",
+    "sentence": "The witness gave a graphic description ofthe accident."
+  },
+  {
+    "id": "Q22",
+    "word": "Gigantic",
+    "hindi": "विशाल",
+    "answer": "Huge",
+    "answer_hindi": "बहुत बड़ा",
+    "trick": "GIANT + IC = जो दानव (Giant) जैसाविशाल हो",
+    "sentence": "The ship hit a gigantic iceberg in the middle of theocean."
+  },
+  {
+    "id": "Q23",
+    "word": "Glee",
+    "hindi": "खुशी",
+    "answer": "Mirth",
+    "answer_hindi": "प्रसन्नता",
+    "trick": "GLEE sounds like GLEE (गली) = गली मेंखेलकर खुशी मिलना",
+    "sentence": "The children laughed with glee as they openedtheir presents."
+  },
+  {
+    "id": "Q24",
+    "word": "Guilt",
+    "hindi": "दोष या पछतावा",
+    "answer": "Remorse",
+    "answer_hindi": "ग्लानि",
+    "trick": "GUILT = गलती होने पर जोमहसूस हो",
+    "sentence": "The thief finally admitted his guilt to the police."
+  },
+  {
+    "id": "Q25",
+    "word": "Gourmet",
+    "hindi": "भोजन प्रेमी",
+    "answer": "Epicure",
+    "answer_hindi": "चटोरा या स्वाद का पारखी",
+    "trick": "GOURMET sounds likeGARAMA-GARAM = जिसे गरमा-गरम बढ़िया खाना पसंद हो",
+    "sentence": "He is a gourmetwho travels the world to find the best restaurants."
+  },
+  {
+    "id": "Q26",
+    "word": "Gaudy",
+    "hindi": "भड़कीला",
+    "answer": "Flashy",
+    "answer_hindi": "चमक-धमक वाला",
+    "trick": "GAUDY sounds like GAADI = बहुत चमक-धमक वाली सजावट की गाड़ी",
+    "sentence": "She wore a gaudy dress with too many sequins."
+  },
+  {
+    "id": "Q27",
+    "word": "Gradual",
+    "hindi": "क्रमिक",
+    "answer": "Continuous",
+    "answer_hindi": "लगातार",
+    "trick": "GRADE + UAL = जैसे ग्रेड धीरे-धीरे बढ़ते हैं",
+    "sentence": "There has been a gradual improvement in his health."
+  },
+  {
+    "id": "Q28",
+    "word": "Gregarious",
+    "hindi": "मिलनसार",
+    "answer": "Sociable",
+    "answer_hindi": "सामाजिक",
+    "trick": "GRE + GARI + OUS = जो ग्रुप (Group) में रहना पसंद करे",
+    "sentence": "Parrots are gregarious birds that live in large flocks."
+  },
+  {
+    "id": "Q29",
+    "word": "Grab",
+    "hindi": "पकड़ना",
+    "answer": "Seize",
+    "answer_hindi": "झपट लेना",
+    "trick": "GRAB = किसी चीज़ को तेज़ी से ग्रैब करना",
+    "sentence": "Ihad to grab my bag and run to catch the bus."
+  },
+  {
+    "id": "Q30",
+    "word": "Grotesque",
+    "hindi": "विचित्र या भद्दा",
+    "answer": "Ugly",
+    "answer_hindi": "बदसूरत",
+    "trick": "GROTESQUE sounds like GHOST + QUE = भूत जैसा डरावना औरभद्दा",
+    "sentence": "The actor wore a grotesque mask for the horror movie."
+  },
+  {
+    "id": "Q31",
+    "word": "Gracious",
+    "hindi": "दयालु या विनीत",
+    "answer": "Nice",
+    "answer_hindi": "अच्छा या सौम्य",
+    "trick": "GRACE + IOUS = जिसमें बहुत ज़्यादाग्रेस (विनम्रता) हो",
+    "sentence": "She was very gracious to her guests duringthe party."
+  },
+  {
+    "id": "Q32",
+    "word": "Grisly",
+    "hindi": "भयानक",
+    "answer": "Atrocious",
+    "answer_hindi": "घिनौना",
+    "trick": "GRIZZLY = ग्रिजली भालू बहुतभयानक होता है",
+    "sentence": "The police discovered a grisly scene at the crimespot."
+  },
+  {
+    "id": "Q33",
+    "word": "Garrulous",
+    "hindi": "बातूनी",
+    "answer": "Talkative",
+    "answer_hindi": "बहुत बोलने वाला",
+    "trick": "GARRULOUS sounds likeGARR-GARR = मशीन की तरह बोलने वाला",
+    "sentence": "My garrulous neighbor kept metalking for an hour."
+  },
+  {
+    "id": "Q34",
+    "word": "Gluttony",
+    "hindi": "पेटू होना",
+    "answer": "Greed",
+    "answer_hindi": "लालच",
+    "trick": "GLUT + TONY = टोनी बहुतज़्यादा (Glut) खाना खाता है",
+    "sentence": "Gluttony is considered one of theseven deadly sins."
+  },
+  {
+    "id": "Q35",
+    "word": "Grubby",
+    "hindi": "मैला",
+    "answer": "Dirty",
+    "answer_hindi": "गंदा",
+    "trick": "GRUBBY sounds like RUB = रगड़कर गंदगीसाफ करना",
+    "sentence": "Don't touch the white walls with your grubby hands."
+  },
+  {
+    "id": "Q36",
+    "word": "Glimmer",
+    "hindi": "टिमटिमाहट",
+    "answer": "Shine",
+    "answer_hindi": "चमक",
+    "trick": "GLIMMER sounds like GLITTER = चमकने वाली चीज़",
+    "sentence": "There was a glimmer of hope in her eyes."
+  },
+  {
+    "id": "Q37",
+    "word": "Grant",
+    "hindi": "अनुमति देना",
+    "answer": "Allow",
+    "answer_hindi": "स्वीकारकरना",
+    "trick": "GRANT = सरकार से ग्रांट (पैसा) मिलना यानी अनुमति मिलना",
+    "sentence": "The principal decided to grant the students' request."
+  },
+  {
+    "id": "Q38",
+    "word": "Grave",
+    "hindi": "गंभीर",
+    "answer": "Serious",
+    "answer_hindi": "संगीन",
+    "trick": "GRAVE = कब्र के पास लोग बहुत गंभीर होते हैं",
+    "sentence": "The doctor had a grave expression on his face."
+  },
+  {
+    "id": "Q39",
+    "word": "Gentle",
+    "hindi": "सज्जन",
+    "answer": "Amiable",
+    "answer_hindi": "मिलनसार",
+    "trick": "GENTLE = जो जेंटलमैन (Gentleman) की तरह हो",
+    "sentence": "He was agentle man who never raised his voice."
+  },
+  {
+    "id": "Q40",
+    "word": "Gallant",
+    "hindi": "वीर",
+    "answer": "Brave",
+    "answer_hindi": "बहादुर",
+    "trick": "GALLANTsounds like GUJRAT = गुजरात के वीर जवान",
+    "sentence": "The gallant soldier wasawarded a medal for his bravery."
+  },
+  {
+    "id": "Q41",
+    "word": "Glance",
+    "hindi": "नज़र डालना",
+    "answer": "Peek",
+    "answer_hindi": "झलक",
+    "trick": "GLANCE = एकग्लान्स में पूरी फोटो देख लेना",
+    "sentence": "He took a quick glance at hiswatch."
+  },
+  {
+    "id": "Q42",
+    "word": "Glut",
+    "hindi": "भरमार",
+    "answer": "Excess",
+    "answer_hindi": "अधिकता",
+    "trick": "GLUT sounds like GALAT = गलत तरीके से बहुतज़्यादा भर लेना",
+    "sentence": "There is a glut of engineers in the market rightnow."
+  },
+  {
+    "id": "Q43",
+    "word": "Grim",
+    "hindi": "कठोर",
+    "answer": "Stern",
+    "answer_hindi": "सख्त",
+    "trick": "GRIM sounds like GARAM = गरम मिजाज वाला सख्तइंसान",
+    "sentence": "The outlook for the company's future remains grim."
+  },
+  {
+    "id": "Q44",
+    "word": "Grudge",
+    "hindi": "ईर्ष्या या द्वेष",
+    "answer": "Resentment",
+    "answer_hindi": "नाराज़गी",
+    "trick": "GRUDGE sounds like JUDGE =जज के फैसले के खिलाफ मन में द्वेष रखना",
+    "sentence": "He still holds a grudgeagainst me for the old argument."
+  },
+  {
+    "id": "Q45",
+    "word": "Gumption",
+    "hindi": "बुद्धिमानी",
+    "answer": "Acumen",
+    "answer_hindi": "कुशाग्रता",
+    "trick": "GUM +PTION = जो 'गम' (GUM) की तरह चिपके रहकर काम पूरा करने की अकल रखे",
+    "sentence": "It takes a lot of gumption to start your own business."
+  },
+  {
+    "id": "Q46",
+    "word": "Gullible",
+    "hindi": "भोला-भाला",
+    "answer": "Simple",
+    "answer_hindi": "आसानी सेविश्वास करने वाला",
+    "trick": "GULL + IBLE = जिसे 'गुल' (मूर्ख) बनाना आसान हो",
+    "sentence": "He is so gullible that he believes everything he reads online."
+  },
+  {
+    "id": "Q47",
+    "word": "Garble",
+    "hindi": "उलझाना",
+    "answer": "Confuse",
+    "answer_hindi": "भ्रमित करना",
+    "trick": "GARBLE sounds like MARBLE = मार्बल्स कीतरह बातों को मिला देना",
+    "sentence": "The bad telephone connection garbled themessage."
+  },
+  {
+    "id": "Q48",
+    "word": "Genre",
+    "hindi": "शैली",
+    "answer": "Category",
+    "answer_hindi": "श्रेणी",
+    "trick": "GENRE sounds like GENERATION =हर जनरेशन की अपनी श्रेणी होती है",
+    "sentence": "Science fiction is my favoritegenre of movies."
+  },
+  {
+    "id": "Q49",
+    "word": "Gripe",
+    "hindi": "शिकायत करना",
+    "answer": "Complain",
+    "answer_hindi": "कराहना",
+    "trick": "GRIPE sounds likeGRAPE = अंगूर खट्टे हैं वाली शिकायत",
+    "sentence": "My only gripe is that thehotel room was too small."
+  },
+  {
+    "id": "Q50",
+    "word": "Genial",
+    "hindi": "मित्रवत",
+    "answer": "Cordial",
+    "answer_hindi": "सौहार्दपूर्ण",
+    "trick": "GENIAL soundslike GENUINE = जो असली मित्र हो",
+    "sentence": "We enjoyed the genial atmosphereof the party."
+  },
+  {
+    "id": "Q51",
+    "word": "Gaffe",
+    "hindi": "चूक",
+    "answer": "Blunder",
+    "answer_hindi": "बड़ी गलती",
+    "trick": "GAFFE sounds like GUFFA = गुफामें गिर जाना एक बड़ी गलती है",
+    "sentence": "The politician made a social gaffeduring the dinner."
+  },
+  {
+    "id": "Q52",
+    "word": "Grisly",
+    "hindi": "डरावना",
+    "answer": "Gruesome",
+    "answer_hindi": "भीषण",
+    "trick": "GRISLY = ग्रिजली भालूडरावना होता है",
+    "sentence": "The newspaper published the grisly details of thecrime."
+  },
+  {
+    "id": "Q53",
+    "word": "Guzzle",
+    "hindi": "जल्दबाजी में पीना",
+    "answer": "Swallow",
+    "answer_hindi": "निगलना",
+    "trick": "GUZZLE sounds likeMUZZLE = मुँह लगाकर गपागप पीना",
+    "sentence": "He guzzled down the cold waterafter the race."
+  },
+  {
+    "id": "Q54",
+    "word": "Gleam",
+    "hindi": "चमक",
+    "answer": "Shine",
+    "answer_hindi": "प्रकाश",
+    "trick": "GLEAM = क्रीम लगाने के बाद चेहरे परचमक",
+    "sentence": "The sun began to gleam through the clouds."
+  },
+  {
+    "id": "Q55",
+    "word": "Gala",
+    "hindi": "उत्सव",
+    "answer": "Celebration",
+    "answer_hindi": "समारोह",
+    "trick": "GALA = गला फाड़ कर गाने वाला उत्सव",
+    "sentence": "The schoolorganized a gala event for its anniversary."
+  },
+  {
+    "id": "Q56",
+    "word": "Gambol",
+    "hindi": "उछल-कूद करना",
+    "answer": "Frolic",
+    "answer_hindi": "आमोद-प्रमोद",
+    "trick": "GAMBOL sounds like GAME + BALL = बॉल के साथ उछल-कूद कर खेलना",
+    "sentence": "The lambs were seen to gambol in the green fields."
+  },
+  {
+    "id": "Q57",
+    "word": "Gasp",
+    "hindi": "हाफंना",
+    "answer": "Pant",
+    "answer_hindi": "सांसफूलना",
+    "trick": "GASP = सांप देखकर जोर से सांस खींचना",
+    "sentence": "She gave agasp of surprise when she saw the gift."
+  },
+  {
+    "id": "Q58",
+    "word": "Gather",
+    "hindi": "इकट्ठा करना",
+    "answer": "Accumulate",
+    "answer_hindi": "जमा करना",
+    "trick": "GATHER = एक जगह टूगेदर (Together) होना",
+    "sentence": "The clouds beganto gather before the rain."
+  },
+  {
+    "id": "Q59",
+    "word": "Gaunt",
+    "hindi": "दुबला-पतला",
+    "answer": "Emaciated",
+    "answer_hindi": "क्षीण",
+    "trick": "GAUNTsounds like GOWN = गाउन में वो बहुत पतली लग रही थी",
+    "sentence": "After monthsof illness, he looked gaunt and tired."
+  },
+  {
+    "id": "Q60",
+    "word": "Grouse",
+    "hindi": "शिकायत",
+    "answer": "Complaint",
+    "answer_hindi": "असन्तोष",
+    "trick": "GROUSE sounds like HOUSE = घर के कामों की हमेशा शिकायत करना",
+    "sentence": "Hismain grouse is that the salary is too low."
+  },
+  {
+    "id": "Q61",
+    "word": "Gaol",
+    "hindi": "जेल",
+    "answer": "Jail",
+    "answer_hindi": "कारावास",
+    "trick": "GAOLsounds exactly like JAIL",
+    "sentence": "He was sent to the gaol for hiscrimes."
+  },
+  {
+    "id": "Q62",
+    "word": "Gusto",
+    "hindi": "उत्साह",
+    "answer": "Enthusiasm",
+    "answer_hindi": "जोश",
+    "trick": "GUSTO sounds like GUST (हवा काझोंका) = जोश का झोंका आना",
+    "sentence": "He played the violin with greatgusto."
+  },
+  {
+    "id": "Q63",
+    "word": "Gainsay",
+    "hindi": "अस्वीकार करना",
+    "answer": "Deny",
+    "answer_hindi": "नकारना",
+    "trick": "AGAIN + SAY = किसी बात के खिलाफदोबारा बोलना",
+    "sentence": "No one could gainsay the truth of her statement."
+  },
+  {
+    "id": "Q64",
+    "word": "Garish",
+    "hindi": "भड़कीला",
+    "answer": "Showy",
+    "answer_hindi": "दिखावटी",
+    "trick": "GARISH sounds like GARNISH = बहुत ज़्यादासजावट",
+    "sentence": "The room was decorated in garish colors."
+  },
+  {
+    "id": "Q65",
+    "word": "Gait",
+    "hindi": "चाल",
+    "answer": "Walk",
+    "answer_hindi": "चलने कातरीका",
+    "trick": "GAIT sounds like GATE = गेट तक जाने की चाल",
+    "sentence": "Thehorse had a very smooth and steady gait."
+  },
+  {
+    "id": "Q66",
+    "word": "Ghastly",
+    "hindi": "भयानक",
+    "answer": "Horrible",
+    "answer_hindi": "डरावना",
+    "trick": "GHASTLY sounds like GHOSTLY = भूत जैसा डरावना",
+    "sentence": "The accident was aghastly sight to behold."
+  },
+  {
+    "id": "Q67",
+    "word": "Grasp",
+    "hindi": "समझना यापकड़ना",
+    "answer": "Understand",
+    "answer_hindi": "पकड़ में आना",
+    "trick": "GRASP= किसी बात को दिमाग से पकड़ लेना",
+    "sentence": "It took me a while to grasp themeaning of the poem."
+  },
+  {
+    "id": "Q68",
+    "word": "Gratis",
+    "hindi": "मुफ्त",
+    "answer": "Free",
+    "answer_hindi": "निःशुल्क",
+    "trick": "GRATIS sounds likeGRATITUDE = एहसान के बदले चीज़ मुफ्त देना",
+    "sentence": "The hotel provides ashuttle service to the airport gratis."
+  },
+  {
+    "id": "Q69",
+    "word": "Gruelling",
+    "hindi": "थकाऊ",
+    "answer": "Tiring",
+    "answer_hindi": "कष्टसाध्य",
+    "trick": "GRUELLING sounds like DRILLING = ड्रिलिंग का काम बहुत थकाऊ होता है",
+    "sentence": "The athletes finished a gruelling training session."
+  },
+  {
+    "id": "Q70",
+    "word": "Gauche",
+    "hindi": "अनाड़ी",
+    "answer": "Awkward",
+    "answer_hindi": "भद्दा",
+    "trick": "GAUCHE sounds like GHAAS = जो घास की तरह अनगढ़ हो",
+    "sentence": "The young man felt gauche at the formal dinner party."
+  },
+  {
+    "id": "Q71",
+    "word": "Germane",
+    "hindi": "सार्थक",
+    "answer": "Relevant",
+    "answer_hindi": "प्रासंगिक",
+    "trick": "GERMANE sounds like GERMANY = जर्मनी कीबातें टॉपिक के लिए सार्थक हैं",
+    "sentence": "Please keep your comments germaneto the topic."
+  },
+  {
+    "id": "Q72",
+    "word": "Goad",
+    "hindi": "उकसाना",
+    "answer": "Provoke",
+    "answer_hindi": "प्रेरित करना",
+    "trick": "GOAD sounds like GOD =भगवान ने काम करने के लिए उकसाया",
+    "sentence": "His teammates tried to goad himinto joining the race."
+  },
+  {
+    "id": "Q73",
+    "word": "Gratuitous",
+    "hindi": "अनावश्यक",
+    "answer": "Unnecessary",
+    "answer_hindi": "फालतू",
+    "trick": "GRATUITOUS sounds like GRATIS = जो चीज़ फालतू में मुफ्त दी जाए",
+    "sentence": "The movie contained too much gratuitous violence."
+  },
+  {
+    "id": "Q74",
+    "word": "Grievance",
+    "hindi": "शिकायत",
+    "answer": "Complaint",
+    "answer_hindi": "व्यथा",
+    "trick": "GRIEF + ANCE = दुख के कारण की जाने वाली शिकायत",
+    "sentence": "Theworkers submitted their grievance to the management."
+  },
+  {
+    "id": "Q75",
+    "word": "Grandiose",
+    "hindi": "भव्य",
+    "answer": "Magnificent",
+    "answer_hindi": "बड़ा",
+    "trick": "GRAND + IOSE = बहुत बड़ा और दिखावटी",
+    "sentence": "He had grandioseplans to build a skyscraper."
+  },
+  {
+    "id": "Q76",
+    "word": "Glean",
+    "hindi": "बटोरना",
+    "answer": "Gather",
+    "answer_hindi": "संग्रह करना",
+    "trick": "GLEANsounds like CLEAN = सफाई करते समय चीज़ें बटोरना",
+    "sentence": "I managed toglean some useful information from the report."
+  },
+  {
+    "id": "Q77",
+    "word": "Garner",
+    "hindi": "इकट्ठा करना",
+    "answer": "Accumulate",
+    "answer_hindi": "जमाकरना",
+    "trick": "GARNER sounds like GARDENER = माली का फूलों को इकट्ठा करना",
+    "sentence": "The film garnered several awards at the festival."
+  },
+  {
+    "id": "Q78",
+    "word": "Galvanize",
+    "hindi": "प्रेरित करना",
+    "answer": "Motivate",
+    "answer_hindi": "उत्तेजित करना",
+    "trick": "GALVANIZE = किसी को झटका देकर काम केलिए जगाना",
+    "sentence": "The leader's speech served to galvanize the crowd."
+  },
+  {
+    "id": "Q79",
+    "word": "Gamut",
+    "hindi": "विस्तार",
+    "answer": "Range",
+    "answer_hindi": "क्षेत्र",
+    "trick": "GAMUT sounds like GAME = गेम के सभी लेवल काविस्तार",
+    "sentence": "Her emotions ran the gamut from joy to despair."
+  },
+  {
+    "id": "Q80",
+    "word": "Gesticulate",
+    "hindi": "इशारे करना",
+    "answer": "Gesture",
+    "answer_hindi": "हाव-भाव दिखाना",
+    "trick": "GESTURE + ICULATE = हाथों से इशाराकरना",
+    "sentence": "He was so excited that he began to gesticulate wildly."
+  },
+  {
+    "id": "Q81",
+    "word": "Gist",
+    "hindi": "सार",
+    "answer": "Essence",
+    "answer_hindi": "मुख्य भाग",
+    "trick": "GIST sounds like JUST = बस (Just) मुख्यबात बताओ",
+    "sentence": "I didn't read the whole book, but I got the gist ofit."
+  },
+  {
+    "id": "Q82",
+    "word": "Gossamer",
+    "hindi": "अत्यंत बारीक",
+    "answer": "Delicate",
+    "answer_hindi": "कोमल",
+    "trick": "GOSSAMER sounds like GOSSA(गुस्सा) = गुस्से में बारीक धागा टूट जाता है",
+    "sentence": "The bride wore aveil made of gossamer silk."
+  },
+  {
+    "id": "Q83",
+    "word": "Gratitude",
+    "hindi": "कृतज्ञता",
+    "answer": "Thanks",
+    "answer_hindi": "आभार",
+    "trick": "GRATITUDE =ग्रेट (Great) महसूस करना किसी की मदद के लिए",
+    "sentence": "I would like toexpress my gratitude for your help."
+  },
+  {
+    "id": "Q84",
+    "word": "Gull",
+    "hindi": "धोखा देना",
+    "answer": "Fool",
+    "answer_hindi": "मूर्ख बनाना",
+    "trick": "GULLsounds like GULLY = गली के लड़कों को धोखा देना",
+    "sentence": "The con artisttried to gull the tourists into buying fake gems."
+  },
+  {
+    "id": "Q85",
+    "word": "Gyration",
+    "hindi": "घूर्णन",
+    "answer": "Rotation",
+    "answer_hindi": "चक्कर",
+    "trick": "GYRA + TION = जायरोस्कोप की तरह घूमना",
+    "sentence": "The dancers movedin a fast gyration around the floor."
+  },
+  {
+    "id": "Q86",
+    "word": "Gaze",
+    "hindi": "एकटक देखना",
+    "answer": "Look",
+    "answer_hindi": "घूरना",
+    "trick": "GAZE soundslike GAZEB = गजब की चीज़ को एकटक देखना",
+    "sentence": "He stood on the balcony togaze at the stars."
+  },
+  {
+    "id": "Q87",
+    "word": "Gargantuan",
+    "hindi": "विशालकाय",
+    "answer": "Huge",
+    "answer_hindi": "अति विशाल",
+    "trick": "GAGAN + TAN = गगन जितनाबड़ा शरीर",
+    "sentence": "The company has a gargantuan task ahead of it."
+  },
+  {
+    "id": "Q88",
+    "word": "Garner",
+    "hindi": "संग्रह करना",
+    "answer": "Collect",
+    "answer_hindi": "बटोरना",
+    "trick": "GARNER = माली द्वारा बगीचे की चीज़ें इकट्ठाकरना",
+    "sentence": "She managed to garner enough support to win the election."
+  },
+  {
+    "id": "Q89",
+    "word": "Gelid",
+    "hindi": "बहुत ठंडा",
+    "answer": "Cold",
+    "answer_hindi": "बर्फीला",
+    "trick": "GELID sounds like GEL (जेल) = जो जम कर ठंडाहो गया हो",
+    "sentence": "The gelid winds of the Arctic blew across the plain."
+  },
+  {
+    "id": "Q90",
+    "word": "Genteel",
+    "hindi": "सभ्य",
+    "answer": "Polite",
+    "answer_hindi": "शिष्ट",
+    "trick": "GENTLE + EEL = जो बहुत जेंटलमैन की तरह सभ्यहो",
+    "sentence": "She was born into a genteel family of high standing."
+  },
+  {
+    "id": "Q91",
+    "word": "Generous",
+    "hindi": "उदार",
+    "answer": "Kind",
+    "answer_hindi": "दयालु",
+    "trick": "GENERAL + OUS = जो जन-जन के लिए उदार हो",
+    "sentence": "He isvery generous with his time and money."
+  },
+  {
+    "id": "Q92",
+    "word": "Germinate",
+    "hindi": "अंकुरित होना",
+    "answer": "Grow",
+    "answer_hindi": "बढ़ना",
+    "trick": "GERM + INATE = बीज से नया पौधा निकलना",
+    "sentence": "Seeds need water andwarmth to germinate."
+  },
+  {
+    "id": "Q93",
+    "word": "Gruesome",
+    "hindi": "वीभत्स",
+    "answer": "Horrible",
+    "answer_hindi": "भयानक",
+    "trick": "GRU + SOME = कुछ बहुतडरावना होना",
+    "sentence": "The crime scene was a gruesome sight."
+  },
+  {
+    "id": "Q94",
+    "word": "Gawk",
+    "hindi": "घूरना",
+    "answer": "Stare",
+    "answer_hindi": "टकटकी लगाना",
+    "trick": "GAWK sounds like COCK = मुर्गे को अचरज से घूरना",
+    "sentence": "Don't just stand there and gawk at the accident."
+  },
+  {
+    "id": "Q95",
+    "word": "Gnarl",
+    "hindi": "गाँठ",
+    "answer": "Twist",
+    "answer_hindi": "मोड़ना",
+    "trick": "GNARL sounds like NARL (नाल) = मुड़ी हुई नाल",
+    "sentence": "The oldoak tree had gnarled branches."
+  },
+  {
+    "id": "Q96",
+    "word": "Gimmick",
+    "hindi": "हथकंडा",
+    "answer": "Trick",
+    "answer_hindi": "चाल",
+    "trick": "GIM + MICK = मिकीमाउस दिखाने का एक हथकंडा",
+    "sentence": "The free offer was just a marketinggimmick."
+  },
+  {
+    "id": "Q97",
+    "word": "Grand",
+    "hindi": "भव्य",
+    "answer": "Magnificent",
+    "answer_hindi": "शानदार",
+    "trick": "GRAND = जैसा ग्रांड फिनालेहोता है",
+    "sentence": "They held a grand banquet to honor the guests."
+  },
+  {
+    "id": "Q98",
+    "word": "Greenhorn",
+    "hindi": "नौसिखिया",
+    "answer": "Beginner",
+    "answer_hindi": "अननुभवी",
+    "trick": "GREEN + HORN = जिसके सींग अभी हरे (कच्चे)हैं",
+    "sentence": "The company hired a greenhorn who needed training."
+  },
+  {
+    "id": "Q99",
+    "word": "Grit",
+    "hindi": "साहस",
+    "answer": "Courage",
+    "answer_hindi": "धैर्य",
+    "trick": "GRIT sounds like GREAT = महान लोग साहसी होते हैं",
+    "sentence": "It takes true grit to overcome such a challenge."
+  },
+  {
+    "id": "Q100",
+    "word": "Grapple",
+    "hindi": "हाथापाई करना",
+    "answer": "Struggle",
+    "answer_hindi": "संघर्ष करना",
+    "trick": "GRAPPLE sounds like APPLE = सेब के लिएसंघर्ष करना",
+    "sentence": "The two wrestlers began to grapple on the mat."
+  }
+]

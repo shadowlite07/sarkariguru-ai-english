@@ -1,0 +1,416 @@
+[
+  {
+    "id": "Q1",
+    "word": "Eager",
+    "hindi": "उत्सुक",
+    "answer": "Keen",
+    "answer_hindi": "इच्छुक",
+    "trick": "Eagersounds like Tiger - Tiger शिकार के लिए हमेशा उत्सुक रहता है।",
+    "sentence": "Thestudents were eager to learn the new magictrick."
+  },
+  {
+    "id": "Q2",
+    "word": "Earnestly",
+    "hindi": "गंभीरतासे",
+    "answer": "Sincerely",
+    "answer_hindi": "ईमानदारी से",
+    "trick": "EARN + NESTLY -घोंसला (Nest) बनाने के लिए चिड़िया ईमानदारी से मेहनत करती है।",
+    "sentence": "Heprayed earnestly for his friend'srecovery."
+  },
+  {
+    "id": "Q3",
+    "word": "Enervated",
+    "hindi": "कमजोर",
+    "answer": "Weaken",
+    "answer_hindi": "कमजोरकरना",
+    "trick": "E (Exit) + ENERGY - शरीर से एनर्जी निकल जाना।",
+    "sentence": "Thelong trek in the sun enervated thehikers."
+  },
+  {
+    "id": "Q4",
+    "word": "Exuberance",
+    "hindi": "जोश",
+    "answer": "Vibrancy",
+    "answer_hindi": "उत्साह",
+    "trick": "EXTRA+ UBER - बहुत ज्यादा ऊर्जा और जोश होना।",
+    "sentence": "The children showed greatexuberance during the school trip."
+  },
+  {
+    "id": "Q5",
+    "word": "Extol",
+    "hindi": "तारीफकरना",
+    "answer": "Praise",
+    "answer_hindi": "प्रशंसा",
+    "trick": "EX + TALL - किसी कोबहुत बड़ा (Tall) बताकर तारीफ करना।",
+    "sentence": "The doctor was extolled for hisselflessservice."
+  },
+  {
+    "id": "Q6",
+    "word": "Extinct",
+    "hindi": "विलुप्त",
+    "answer": "Vanished",
+    "answer_hindi": "गायब",
+    "trick": "EXTINCTsounds like EXIT - जो दुनिया से एग्जिट कर चुके हैं।",
+    "sentence": "Dinosaursbecame extinct millions of yearsago."
+  },
+  {
+    "id": "Q7",
+    "word": "Exaltation",
+    "hindi": "अत्यधिकखुशी",
+    "answer": "Ecstasy",
+    "answer_hindi": "परमानंद",
+    "trick": "EX + ALT (Height) -खुशी में बहुत ऊँचा महसूस करना।",
+    "sentence": "The team was in a state ofexaltation after winning thetrophy."
+  },
+  {
+    "id": "Q8",
+    "word": "Empty",
+    "hindi": "खाली",
+    "answer": "Vacant",
+    "answer_hindi": "रिक्त",
+    "trick": "MT(M-T) sounds like Empty - जिसमें कुछ न हो।",
+    "sentence": "The water bottle wascompletely empty."
+  },
+  {
+    "id": "Q9",
+    "word": "Encountered",
+    "hindi": "सामनाकिया",
+    "answer": "Experience",
+    "answer_hindi": "अनुभव करना",
+    "trick": "ENCOUNTER -अचानक किसी स्थिति या व्यक्ति से मिलना।",
+    "sentence": "We encountered manydifficulties during ourjourney."
+  },
+  {
+    "id": "Q10",
+    "word": "Eccentric",
+    "hindi": "सनकी",
+    "answer": "Peculiar",
+    "answer_hindi": "अजीब",
+    "trick": "EC+ CENTRIC - जिसका सेंटर (दिमाग) थोड़ा हटा हुआ हो।",
+    "sentence": "The old man hassome eccentric habits."
+  },
+  {
+    "id": "Q11",
+    "word": "Eradicate",
+    "hindi": "जड़ सेमिटाना",
+    "answer": "Uproot",
+    "answer_hindi": "उखाड़ फेंकना",
+    "trick": "E + RADI (Ready)+ CATE (Cut) - काटकर पूरी तरह हटाना।",
+    "sentence": "We must work together toeradicate poverty."
+  },
+  {
+    "id": "Q12",
+    "word": "Exceed",
+    "hindi": "सीमा से बाहरजाना",
+    "answer": "Surpass",
+    "answer_hindi": "आगे बढ़ना",
+    "trick": "EX + CEED (Seed) -लिमिट से ज्यादा बढ़ जाना।",
+    "sentence": "The final cost should not exceed fivethousandrupees."
+  },
+  {
+    "id": "Q13",
+    "word": "Evidence",
+    "hindi": "सबूत",
+    "answer": "Indication",
+    "answer_hindi": "संकेत",
+    "trick": "EVI+ DANCE - गवाहों का डांस (सबूत) कोर्ट में दिखाना।",
+    "sentence": "There was noevidence to prove him guilty."
+  },
+  {
+    "id": "Q14",
+    "word": "Estimate",
+    "hindi": "अनुमानलगाना",
+    "answer": "Assess",
+    "answer_hindi": "आकलन",
+    "trick": "ESTIMATE sounds likeSTATS - आकड़ों से अंदाज़ा लगाना।",
+    "sentence": "It is difficult to estimate thenumber of people in thecrowd."
+  },
+  {
+    "id": "Q15",
+    "word": "Efficiency",
+    "hindi": "कार्यक्षमता",
+    "answer": "Capability",
+    "answer_hindi": "योग्यता",
+    "trick": "EFFICIENT- काम को सही से करने की ताकत।",
+    "sentence": "New machines have improved theefficiency of the factory."
+  },
+  {
+    "id": "Q16",
+    "word": "Extortionate",
+    "hindi": "बहुतमहँगा",
+    "answer": "Exorbitant",
+    "answer_hindi": "अत्यधिक",
+    "trick": "EXTRA + PORTION -जरूरत से ज्यादा पैसे माँगना।",
+    "sentence": "The hotel charged extortionate pricesfor simplemeals."
+  },
+  {
+    "id": "Q17",
+    "word": "Efficacy",
+    "hindi": "असर",
+    "answer": "Efficiency",
+    "answer_hindi": "प्रभावकारिता",
+    "trick": "EFFECT- किसी दवा या तरीके का सही असर होना।",
+    "sentence": "The efficacy of the newmedicine is beingtested."
+  },
+  {
+    "id": "Q18",
+    "word": "Edacious",
+    "hindi": "पेटू",
+    "answer": "Gluttonous",
+    "answer_hindi": "लालची",
+    "trick": "EAT+ ACIOUS - जो खाने के लिए हमेशा तैयार रहे।",
+    "sentence": "He has an edaciousappetite for junk food."
+  },
+  {
+    "id": "Q19",
+    "word": "Ecclesial",
+    "hindi": "चर्चसंबंधी",
+    "answer": "Churchly",
+    "answer_hindi": "धार्मिक",
+    "trick": "ECCLE sounds like'Eklavya' (devotee) - मंदिर या चर्च से जुड़ा।",
+    "sentence": "The priest handled allecclesial matters of the town."
+  },
+  {
+    "id": "Q20",
+    "word": "Elucidate",
+    "hindi": "स्पष्टकरना",
+    "answer": "Explicate",
+    "answer_hindi": "समझाना",
+    "trick": "LUCID (Clear) - किसीबात को साफ़-साफ़ बताना।",
+    "sentence": "The teacher tried to elucidate the complextheory."
+  },
+  {
+    "id": "Q21",
+    "word": "Enigmatic",
+    "hindi": "रहस्यमयी",
+    "answer": "Mysterious",
+    "answer_hindi": "गुप्त",
+    "trick": "ENIGMAsounds like 'Ankhon ka chashma' - जिससे पहेली सुलझाएं।",
+    "sentence": "She gave himan enigmatic smile that he couldn'tunderstand."
+  },
+  {
+    "id": "Q22",
+    "word": "Expended",
+    "hindi": "खर्चकिया",
+    "answer": "Exhausted",
+    "answer_hindi": "खत्म करना",
+    "trick": "EXPENSE - पैसे याऊर्जा का इस्तेमाल कर देना।",
+    "sentence": "He expended all his energy in the finalrace."
+  },
+  {
+    "id": "Q23",
+    "word": "Ecstasy",
+    "hindi": "परमानंद",
+    "answer": "Bliss",
+    "answer_hindi": "परमसुख",
+    "trick": "EC + STASY (Stay) - खुशी की स्थिति में ठहरना।",
+    "sentence": "Thefans were in ecstasy when their team scored agoal."
+  },
+  {
+    "id": "Q24",
+    "word": "Excruciating",
+    "hindi": "बहुतकष्टदायक",
+    "answer": "Piercing",
+    "answer_hindi": "तीखा दर्द",
+    "trick": "EX + CRUCIAL(Pain) - बर्दाश्त से बाहर का दर्द।",
+    "sentence": "I had an excruciating headacheall night."
+  },
+  {
+    "id": "Q25",
+    "word": "Exorcise",
+    "hindi": "भूतभगाना",
+    "answer": "Expel",
+    "answer_hindi": "निकाल देना",
+    "trick": "EX + FORCE - बुरीशक्तियों को जबरदस्ती बाहर निकालना।",
+    "sentence": "The priest was called toexorcise the spirits from thehouse."
+  },
+  {
+    "id": "Q26",
+    "word": "Encroach",
+    "hindi": "अतिक्रमणकरना",
+    "answer": "Intrude",
+    "answer_hindi": "दखल देना",
+    "trick": "EN + COACH - ट्रेनके दूसरे कोच में जबरदस्ती घुसना।",
+    "sentence": "The new building encroaches on thepublic park space."
+  },
+  {
+    "id": "Q27",
+    "word": "Emerge",
+    "hindi": "प्रकटहोना",
+    "answer": "Appear",
+    "answer_hindi": "सामने आना",
+    "trick": "E + MERGE (मिलना) -पानी के अंदर से बाहर निकल कर दिखना।",
+    "sentence": "The sun began to emerge frombehind theclouds."
+  },
+  {
+    "id": "Q28",
+    "word": "Elegant",
+    "hindi": "सुरुचिपूर्ण",
+    "answer": "Graceful",
+    "answer_hindi": "शानदार",
+    "trick": "ELE+ GANT (Gentle) - जो देखने में बहुत शालीन और सुंदर हो।",
+    "sentence": "She lookedvery elegant in her silksaree."
+  },
+  {
+    "id": "Q29",
+    "word": "Enchanted",
+    "hindi": "मंत्रमुग्ध",
+    "answer": "Appealing",
+    "answer_hindi": "आकर्षक",
+    "trick": "EN+ CHANT (मन्त्र) - मन्त्रों से किसी को सम्मोहित करना।",
+    "sentence": "He wasenchanted by the beauty of themountains."
+  },
+  {
+    "id": "Q30",
+    "word": "Equivocal",
+    "hindi": "अस्पष्ट",
+    "answer": "Ambiguous",
+    "answer_hindi": "दोअर्थ वाला",
+    "trick": "EQUAL + VOCAL - दो अलग बातें एक समान स्वर में बोलना(उलझाना)।",
+    "sentence": "His equivocal answer left us confused about hisplans."
+  },
+  {
+    "id": "Q31",
+    "word": "Erudite",
+    "hindi": "विद्वान",
+    "answer": "Scholarly",
+    "answer_hindi": "पढ़ा-लिखा",
+    "trick": "RUDE+ DIET - ज्ञान की डाइट लेने वाला व्यक्ति विद्वान होता है।",
+    "sentence": "Theerudite professor shared deep insights onhistory."
+  },
+  {
+    "id": "Q32",
+    "word": "Explicit",
+    "hindi": "साफ़-साफ़",
+    "answer": "Clear",
+    "answer_hindi": "स्पष्ट",
+    "trick": "EX+ PLEASE + IT - जिसे साफ़ तौर पर बता दिया गया हो।",
+    "sentence": "He gave meexplicit instructions on how to use themachine."
+  },
+  {
+    "id": "Q33",
+    "word": "Emblem",
+    "hindi": "प्रतीक",
+    "answer": "Symbol",
+    "answer_hindi": "चिह्न",
+    "trick": "EM+ BLEM sounds like 'Problem solution' - किसी संस्था का खासचिह्न।",
+    "sentence": "The national emblem is printed on all governmentdocuments."
+  },
+  {
+    "id": "Q34",
+    "word": "Eminent",
+    "hindi": "प्रसिद्ध",
+    "answer": "Renowned",
+    "answer_hindi": "विख्यात",
+    "trick": "E+ MINENT (Prominent) - जो अपनी फील्ड में बहुत जाना-माना हो।",
+    "sentence": "Aneminent scientist was invited to theconference."
+  },
+  {
+    "id": "Q35",
+    "word": "Evasive",
+    "hindi": "बचनेवाला",
+    "answer": "Ambiguous",
+    "answer_hindi": "अस्पष्ट",
+    "trick": "EVADE (बचना) - सीधाजवाब देने से बचने वाला।",
+    "sentence": "The politician gave evasive answers to thetoughquestions."
+  },
+  {
+    "id": "Q36",
+    "word": "Ephemeral",
+    "hindi": "क्षणभंगुर",
+    "answer": "Transient",
+    "answer_hindi": "अस्थायी",
+    "trick": "E+ PHEME (Fame) - वह प्रसिद्धि जो बस पल भर के लिए हो।",
+    "sentence": "Success inpolitics is often ephemeral."
+  },
+  {
+    "id": "Q37",
+    "word": "Eulogy",
+    "hindi": "प्रशंसाभाषण",
+    "answer": "Tribute",
+    "answer_hindi": "श्रद्धांजलि",
+    "trick": "EU (Good) + LOGY(Words) - किसी के बारे में अच्छे शब्द कहना।",
+    "sentence": "The best frienddelivered a moving eulogy at thefuneral."
+  },
+  {
+    "id": "Q38",
+    "word": "Enigma",
+    "hindi": "पहेली",
+    "answer": "Mystery",
+    "answer_hindi": "रहस्य",
+    "trick": "E+ NIGMA sounds like 'Niyam' - जिसके नियम समझ न आएं।",
+    "sentence": "The reason forhis sudden departure remains anenigma."
+  },
+  {
+    "id": "Q39",
+    "word": "Emancipate",
+    "hindi": "स्वतंत्रकरना",
+    "answer": "Liberate",
+    "answer_hindi": "आज़ाद करना",
+    "trick": "E + MAN + CIPA(Sipahis) - सिपाहियों की कैद से आदमी को छुड़ाना।",
+    "sentence": "The new law aims toemancipate workers from bondedlabor."
+  },
+  {
+    "id": "Q40",
+    "word": "Exhume",
+    "hindi": "खोद करनिकालना",
+    "answer": "Dig",
+    "answer_hindi": "खोदना",
+    "trick": "EX (Out) + HUMUS (Soil)- मिट्टी के अंदर से बाहर निकालना।",
+    "sentence": "The body was exhumed for a secondautopsy."
+  },
+  {
+    "id": "Q41",
+    "word": "Egalitarian",
+    "hindi": "समानतावादी",
+    "answer": "Equalist",
+    "answer_hindi": "बराबरीचाहने वाला",
+    "trick": "EGAL sounds like EQUAL - जो सबको बराबरसमझे।",
+    "sentence": "He has an egalitarian view of thesociety."
+  },
+  {
+    "id": "Q42",
+    "word": "Exodus",
+    "hindi": "बड़ी संख्या मेंप्रस्थान",
+    "answer": "Migration",
+    "answer_hindi": "पलायन",
+    "trick": "EXIT + US - हमसबका एक साथ बाहर निकल जाना।",
+    "sentence": "The war caused a mass exodus of peoplefrom the country."
+  },
+  {
+    "id": "Q43",
+    "word": "Exonerate",
+    "hindi": "दोषमुक्तकरना",
+    "answer": "Acquit",
+    "answer_hindi": "बरी करना",
+    "trick": "EX + HONOUR (Honor) -सम्मान वापस देना और आरोप हटाना।",
+    "sentence": "The DNA evidence was enough toexonerate thesuspect."
+  },
+  {
+    "id": "Q44",
+    "word": "Ennui",
+    "hindi": "ऊब",
+    "answer": "Boredom",
+    "answer_hindi": "सुस्ती",
+    "trick": "ENNUIsounds like 'Annoy' - बोरियत के कारण चिड़चिड़ा होना।",
+    "sentence": "The long journeyfilled him with a sense of ennui."
+  },
+  {
+    "id": "Q45",
+    "word": "Embrace",
+    "hindi": "गलेलगाना",
+    "answer": "Hug",
+    "answer_hindi": "आलिंगन",
+    "trick": "EM + BRACE (पकड़ना) - किसीको प्यार से बाहों में लेना।",
+    "sentence": "The mother gave her son a warmembrace."
+  },
+  {
+    "id": "Q46",
+    "word": "Expose",
+    "hindi": "खुलासाकरना",
+    "answer": "Publish",
+    "answer_hindi": "प्रकाशित करना",
+    "trick": "EX (Out) + POSE- किसी का असली पोज़ (चेहरा) बाहर लाना।",
+    "sentence": "The journalist worked hard toexpose the corruption."
+  }
+]

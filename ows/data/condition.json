@@ -1,0 +1,198 @@
+[
+  {
+    "id": 1,
+    "word": "Amnesia",
+    "english_meaning": "Loss of memory power due to injury or shock",
+    "hindi_meaning": "स्मृतिभ्रंश/भूलने की बीमारी",
+    "trick": "A = No + MNESIA = Memory — no memory. 'Am-nesia' = am I who?"
+  },
+  {
+    "id": 2,
+    "word": "Amnesty",
+    "english_meaning": "General pardon or forgiveness given by government",
+    "hindi_meaning": "आम माफ़ी/राजक्षमा",
+    "trick": "AM + NESTY (nest) — sab logon ko nest (ghar) wapas milta hai — pardon!"
+  },
+  {
+    "id": 3,
+    "word": "Anachronism",
+    "english_meaning": "Something that is out of its correct historical time",
+    "hindi_meaning": "कालभ्रम/समय की विसंगति",
+    "trick": "ANA = Against + CHRONOS = Time — time ke khilaf cheez (sword in sci-fi film)"
+  },
+  {
+    "id": 4,
+    "word": "Analgesia",
+    "english_meaning": "Loss of the ability to feel pain while remaining conscious",
+    "hindi_meaning": "पीड़ाहर अवस्था/दर्दहीनता",
+    "trick": "AN = No + ALGIA = Pain (nostalgia = ghar ka dard) — no pain"
+  },
+  {
+    "id": 7,
+    "word": "Anemia",
+    "english_meaning": "Medical condition showing lack of blood or haemoglobin",
+    "hindi_meaning": "रक्तअल्पता",
+    "trick": "AN = No + HEMIA = Blood — blood ki kami"
+  },
+  {
+    "id": 8,
+    "word": "Anodyne",
+    "english_meaning": "A medicine or painkiller given to alleviate or soften physical pain",
+    "hindi_meaning": "पीड़ानाशक/दर्द निवारक",
+    "trick": "AN = No + ODYNE = Pain — pain ko no karna"
+  },
+  {
+    "id": 9,
+    "word": "Aphonia",
+    "english_meaning": "Complete loss of voice or the power to speak",
+    "hindi_meaning": "आवाज का जाना/मूकता",
+    "trick": "A = No + PHONE = Voice — no phone signal = no voice"
+  },
+  {
+    "id": 10,
+    "word": "Autopsy",
+    "english_meaning": "Medical examination of a dead body to find the cause of death",
+    "hindi_meaning": "शव-परीक्षा/पोस्टमार्टम",
+    "trick": "AUTO = Self + OPSY = See — khud dekhna (apni aankhon se jaanch)"
+  },
+  {
+    "id": 11,
+    "word": "Biopsy",
+    "english_meaning": "The examination of tissue taken from a living body to detect a disease",
+    "hindi_meaning": "रोग का पता लगाने के लिए जीवित शरीर से ऊतक लेकर उसकी जाँच",
+    "trick": "Bio (Life) + Opsy (Exam) — Living tissue exam"
+  },
+  {
+    "id": 12,
+    "word": "Convalescence",
+    "english_meaning": "The gradual recovery of health and physical strength after illness",
+    "hindi_meaning": "आरोग्यलाभ/स्वास्थ्य-पुनर्प्राप्ति",
+    "trick": "CONVAL = Strong again — con + vale (vale = farewell to illness)"
+  },
+  {
+    "id": 13,
+    "word": "Deaf",
+    "english_meaning": "Unable to hear",
+    "hindi_meaning": "सुनने में असमर्थ",
+    "trick": "One who cannot hear"
+  },
+  {
+    "id": 14,
+    "word": "Dumb",
+    "english_meaning": "Unable to speak",
+    "hindi_meaning": "बोलने में असमर्थ",
+    "trick": "Mute/Silent"
+  },
+  {
+    "id": 15,
+    "word": "Epidemic",
+    "english_meaning": "A widespread outbreak of an infectious disease affecting many people at the same time",
+    "hindi_meaning": "महामारी (क्षेत्रीय)",
+    "trick": "EPI = Upon + DEMOS = People — disease puri abadi par chad gayi"
+  },
+  {
+    "id": 16,
+    "word": "Epilepsy",
+    "english_meaning": "A medical condition that causes repeated seizures",
+    "hindi_meaning": "बार-बार दौरे पड़ने वाली बीमारी",
+    "trick": "Brain disorder causing fits"
+  },
+  {
+    "id": 18,
+    "word": "Necropsy",
+    "english_meaning": "The examination of a dead animal's body to determine the cause of death",
+    "hindi_meaning": "मृत्यु का कारण जानने के लिए मृत पशु के शरीर की जाँच",
+    "trick": "Necro (Death) + Opsy — Animal dead body exam"
+  },
+  {
+    "id": 19,
+    "word": "Pandemic",
+    "english_meaning": "Outbreak of a disease over a whole country or world",
+    "hindi_meaning": "वैश्विक महामारी",
+    "trick": "PAN = All + DEMOS = People — COVID yaad karo, ek classic example"
+  },
+  {
+    "id": 20,
+    "word": "Chronic",
+    "english_meaning": "A disease persisting for a long time or recurring repeatedly",
+    "hindi_meaning": "दीर्घकालिक"
+  },
+  {
+    "id": 21,
+    "word": "Contagion",
+    "english_meaning": "The situation in which a disease is spread by touching",
+    "hindi_meaning": "छूत"
+  },
+  {
+    "id": 22,
+    "word": "Contagious",
+    "english_meaning": "A disease that spreads easily through contact",
+    "hindi_meaning": "संक्रामक"
+  },
+  {
+    "id": 23,
+    "word": "Delirium",
+    "english_meaning": "A disturbed state of mind caused by an illness",
+    "hindi_meaning": "मतिभ्रम"
+  },
+  {
+    "id": 24,
+    "word": "Deranged",
+    "english_meaning": "Unable to think clearly because of a mental illness",
+    "hindi_meaning": "विक्षिप्त"
+  },
+  {
+    "id": 25,
+    "word": "Diagnose",
+    "english_meaning": "To determine the nature of a disease",
+    "hindi_meaning": "रोग पहचानना"
+  },
+  {
+    "id": 26,
+    "word": "Diagnosis",
+    "english_meaning": "The process of deciding the nature of a disease by examination",
+    "hindi_meaning": "रोग निदान"
+  },
+  {
+    "id": 27,
+    "word": "Endemic",
+    "english_meaning": "A disease regularly found in a particular area",
+    "hindi_meaning": "स्थानीय रोग"
+  },
+  {
+    "id": 28,
+    "word": "Immune",
+    "english_meaning": "Resistant to a particular infection",
+    "hindi_meaning": "प्रतिरक्षित"
+  },
+  {
+    "id": 29,
+    "word": "Invalid",
+    "english_meaning": "A person weak and disabled by illness",
+    "hindi_meaning": "रोगी, अशक्त"
+  },
+  {
+    "id": 30,
+    "word": "Nosomania",
+    "english_meaning": "A delusion of suffering from a disease",
+    "hindi_meaning": "बीमारी का भ्रम"
+  },
+  {
+    "id": 31,
+    "word": "Physiotherapy",
+    "english_meaning": "Treatment of disease through physical exercises",
+    "hindi_meaning": "भौतिक चिकित्सा"
+  },
+  {
+    "id": 32,
+    "word": "Rehabilitate",
+    "english_meaning": "To restore someone to health after imprisonment or illness",
+    "hindi_meaning": "पुनर्वास करना"
+  },
+  {
+    "id": 33,
+    "word": "Therapeutic",
+    "english_meaning": "Relating to the healing of disease",
+    "hindi_meaning": "चिकित्सीय"
+  }
+]

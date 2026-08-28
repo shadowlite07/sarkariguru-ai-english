@@ -1,0 +1,506 @@
+[
+  {
+    "id": "Q1",
+    "word": "Mutinous",
+    "hindi": "बागी",
+    "answer": "Rebellious",
+    "answer_hindi": "विद्रोही",
+    "trick": "Mutiny:सैनिकों का विद्रोह",
+    "sentence": "The mutinous crew took over theship."
+  },
+  {
+    "id": "Q2",
+    "word": "Murky",
+    "hindi": "धुंधला",
+    "answer": "Dark",
+    "answer_hindi": "अंधेरा",
+    "trick": "Murky:गंदा और काला पानी",
+    "sentence": "The river water was verymurky."
+  },
+  {
+    "id": "Q3",
+    "word": "Multitude",
+    "hindi": "भीड़",
+    "answer": "Many",
+    "answer_hindi": "अनेक",
+    "trick": "Multi(many) + tude = बहुत सारे लोग",
+    "sentence": "A multitude of people gathered in thepark."
+  },
+  {
+    "id": "Q4",
+    "word": "Molest",
+    "hindi": "तंगकरना",
+    "answer": "Disturb",
+    "answer_hindi": "परेशान करना",
+    "trick": "Molest: किसी कोगलत इरादे से छूना या सताना",
+    "sentence": "Do not molest the wild animals in thezoo."
+  },
+  {
+    "id": "Q5",
+    "word": "Meritorious",
+    "hindi": "सराहनीय",
+    "answer": "Worthy",
+    "answer_hindi": "काबिल",
+    "trick": "Merit(गुण) वाला व्यक्ति Meritorious होता है",
+    "sentence": "He was rewarded for hismeritoriousservice."
+  },
+  {
+    "id": "Q6",
+    "word": "Mendacity",
+    "hindi": "झूठ",
+    "answer": "Falsehood",
+    "answer_hindi": "असत्य",
+    "trick": "Mend(सुधारना) + City: शहर में सब झूठ सुधार रहे हैं",
+    "sentence": "Politicians areoften accused ofmendacity."
+  },
+  {
+    "id": "Q7",
+    "word": "Melodious",
+    "hindi": "मधुर",
+    "answer": "Sweet",
+    "answer_hindi": "सुरीला",
+    "trick": "Melodychocolate: बहुत मीठी और मधुर",
+    "sentence": "She has a very melodiousvoice."
+  },
+  {
+    "id": "Q8",
+    "word": "Manipulate",
+    "hindi": "हेरफेरकरना",
+    "answer": "Handle",
+    "answer_hindi": "चलाकी से संभालना",
+    "trick": "Manipulate:मन को घुमाना",
+    "sentence": "He knows how to manipulate theresults."
+  },
+  {
+    "id": "Q9",
+    "word": "Mend",
+    "hindi": "सुधारना",
+    "answer": "Repair",
+    "answer_hindi": "मरम्मत",
+    "trick": "Mendyour ways: अपनी आदतें सुधारो",
+    "sentence": "The shoemaker can mend yourboots."
+  },
+  {
+    "id": "Q10",
+    "word": "Misery",
+    "hindi": "कष्ट",
+    "answer": "Suffering",
+    "answer_hindi": "पीड़ा",
+    "trick": "Misery:बहुत ज्यादा दुःख की स्थिति",
+    "sentence": "Poverty is a source of greatmisery."
+  },
+  {
+    "id": "Q11",
+    "word": "Monopoly",
+    "hindi": "एकाधिकार",
+    "answer": "Control",
+    "answer_hindi": "नियंत्रण",
+    "trick": "Mono(single) + Poly (seller) = सिर्फ एक का राज",
+    "sentence": "The company has amonopoly over the oilmarket."
+  },
+  {
+    "id": "Q12",
+    "word": "Majestic",
+    "hindi": "शाही",
+    "answer": "Royal",
+    "answer_hindi": "राजसी",
+    "trick": "Majestic:राजा की तरह भव्य",
+    "sentence": "The lion is a majesticanimal."
+  },
+  {
+    "id": "Q13",
+    "word": "Minuscule",
+    "hindi": "बहुतछोटा",
+    "answer": "Tiny",
+    "answer_hindi": "नन्हा",
+    "trick": "Minus (घटाना) = बहुत छोटाकर देना",
+    "sentence": "The ring has minuscule diamonds onit."
+  },
+  {
+    "id": "Q14",
+    "word": "Misconception",
+    "hindi": "गलतफहमी",
+    "answer": "Wrongbelief",
+    "answer_hindi": "भ्रान्ति",
+    "trick": "Mis + Concept: गलतधारणा",
+    "sentence": "It is a common misconception that snakes areslimy."
+  },
+  {
+    "id": "Q15",
+    "word": "Mutiny",
+    "hindi": "बगावत",
+    "answer": "Rebellion",
+    "answer_hindi": "विद्रोह",
+    "trick": "Mutiny:सैनिकों का सेनापति के खिलाफ उठना",
+    "sentence": "The mutiny was crushed by thearmy."
+  },
+  {
+    "id": "Q16",
+    "word": "Malice",
+    "hindi": "ईर्ष्या",
+    "answer": "Hatred",
+    "answer_hindi": "द्वेष",
+    "trick": "Malice:मन में मैल (Mal) होना",
+    "sentence": "He felt no malice towards hiscompetitor."
+  },
+  {
+    "id": "Q17",
+    "word": "Manoeuvre",
+    "hindi": "चालबाज़ी",
+    "answer": "Move",
+    "answer_hindi": "कदम/दांव",
+    "trick": "Manoeuvre:चालाकी भरा कदम",
+    "sentence": "The pilot made a clever manoeuvre toland."
+  },
+  {
+    "id": "Q18",
+    "word": "Materialistic",
+    "hindi": "भौतिकवादी",
+    "answer": "Greedy",
+    "answer_hindi": "लालची",
+    "trick": "Material(सामान) के पीछे भागने वाला",
+    "sentence": "Modern society is becoming toomaterialistic."
+  },
+  {
+    "id": "Q19",
+    "word": "Machiavellian",
+    "hindi": "चालाक",
+    "answer": "Deceitful",
+    "answer_hindi": "धोखेबाज",
+    "trick": "Machiavellian:चालाकी से राज करने वाला",
+    "sentence": "He is a Machiavellianpolitician."
+  },
+  {
+    "id": "Q20",
+    "word": "Malicious",
+    "hindi": "दुर्भावनापूर्ण",
+    "answer": "Harmful",
+    "answer_hindi": "नुकसानदेह",
+    "trick": "Malice(मैल) से भरा हुआ बुरा मन",
+    "sentence": "He deleted the files with a maliciousintent."
+  },
+  {
+    "id": "Q21",
+    "word": "Mutable",
+    "hindi": "परिवर्तनशील",
+    "answer": "Changeable",
+    "answer_hindi": "बदलनेयोग्य",
+    "trick": "Mutable: जो 'Mute' से 'Unmute' हो सके (बदल सके)",
+    "sentence": "Ourplans are mutable depending on theweather."
+  },
+  {
+    "id": "Q22",
+    "word": "Malleable",
+    "hindi": "लचीला",
+    "answer": "Flexible",
+    "answer_hindi": "नरम",
+    "trick": "Malleable:जिसे हथौड़े से पीटकर बदला जा सके",
+    "sentence": "Gold is a very malleablemetal."
+  },
+  {
+    "id": "Q23",
+    "word": "Methodical",
+    "hindi": "व्यवस्थित",
+    "answer": "Planned",
+    "answer_hindi": "योजनाबद्ध",
+    "trick": "Method(तरीका) से काम करने वाला",
+    "sentence": "He is very methodical in hisresearch."
+  },
+  {
+    "id": "Q24",
+    "word": "Mischievous",
+    "hindi": "शरारती",
+    "answer": "Naughty",
+    "answer_hindi": "चंचल",
+    "trick": "Mischief:बच्चों वाली शरारत",
+    "sentence": "The mischievous boy hid his sister'sbook."
+  },
+  {
+    "id": "Q25",
+    "word": "Momentary",
+    "hindi": "क्षणिक",
+    "answer": "Brief",
+    "answer_hindi": "थोड़ेसमय का",
+    "trick": "Moment (पल) के लिए रहने वाला",
+    "sentence": "It was a momentarylapse ofmemory."
+  },
+  {
+    "id": "Q26",
+    "word": "Meek",
+    "hindi": "दब्बू",
+    "answer": "Gentle",
+    "answer_hindi": "विनम्र/सीधा",
+    "trick": "Meek:जो गाय की तरह सीधा हो",
+    "sentence": "He was too meek to argue with theboss."
+  },
+  {
+    "id": "Q27",
+    "word": "Merciful",
+    "hindi": "दयालु",
+    "answer": "Kind",
+    "answer_hindi": "मेहरबान",
+    "trick": "Mercy(दया) से भरा हुआ",
+    "sentence": "The king was merciful to theprisoners."
+  },
+  {
+    "id": "Q28",
+    "word": "Mindful",
+    "hindi": "सचेत",
+    "answer": "Attentive",
+    "answer_hindi": "सावधान",
+    "trick": "Mind(दिमाग) को काम में लगाए रखना",
+    "sentence": "Be mindful of the slipperyfloor."
+  },
+  {
+    "id": "Q29",
+    "word": "Meteoric",
+    "hindi": "अत्यंततीव्र",
+    "answer": "Rapid",
+    "answer_hindi": "बहुत तेज़",
+    "trick": "Meteor (उल्कापिंड)की तरह तेज़ी से आना",
+    "sentence": "He had a meteoric rise tofame."
+  },
+  {
+    "id": "Q30",
+    "word": "Magniloquent",
+    "hindi": "बढ़ा-चढ़ाकरबोलना",
+    "answer": "Grand",
+    "answer_hindi": "शानदार/दिखावटी",
+    "trick": "Magni (बड़ा) +Loquent (बोलना)",
+    "sentence": "He delivered a magniloquent speech toimpress."
+  },
+  {
+    "id": "Q31",
+    "word": "Masquer",
+    "hindi": "ढोंगकरना",
+    "answer": "Pretend",
+    "answer_hindi": "बहाना करना",
+    "trick": "Mask पहनकर नाटक(Pretend) करना",
+    "sentence": "He tried to masquer his truefeelings."
+  },
+  {
+    "id": "Q32",
+    "word": "Meander",
+    "hindi": "इधर-उधरघूमना",
+    "answer": "Wander",
+    "answer_hindi": "भटकना",
+    "trick": "Me-Under (मैं नीचे) नदीकी तरह टेढ़ा-मेढ़ा बहना",
+    "sentence": "The stream meanders through theforest."
+  },
+  {
+    "id": "Q33",
+    "word": "Medley",
+    "hindi": "मिश्रण",
+    "answer": "Mix",
+    "answer_hindi": "मेल",
+    "trick": "Medley:गानों का एक मिक्स वर्जन",
+    "sentence": "The band played a medley of oldsongs."
+  },
+  {
+    "id": "Q34",
+    "word": "Milieu",
+    "hindi": "वातावरण",
+    "answer": "Surroundings",
+    "answer_hindi": "माहौल",
+    "trick": "Milieu:मेरा (Mi) परिवेश (Surroundings)",
+    "sentence": "He grew up in a creativemilieu."
+  },
+  {
+    "id": "Q35",
+    "word": "Misdemeanour",
+    "hindi": "छोटाअपराध",
+    "answer": "Minor offense",
+    "answer_hindi": "दुराचार",
+    "trick": "Mis +Demeanour: बुरा बर्ताव/अपराध",
+    "sentence": "Spitting on the road is amisdemeanour."
+  },
+  {
+    "id": "Q36",
+    "word": "Monumental",
+    "hindi": "विशाल",
+    "answer": "Huge",
+    "answer_hindi": "बहुतबड़ा",
+    "trick": "Monument (स्मारक) जैसा बहुत बड़ा",
+    "sentence": "This discovery is ofmonumentalimportance."
+  },
+  {
+    "id": "Q37",
+    "word": "Mordent",
+    "hindi": "तीखा",
+    "answer": "Sharp",
+    "answer_hindi": "चुभनेवाला",
+    "trick": "Mordent: दांत (dent) से काटने जैसा तीखा",
+    "sentence": "She made amordent comment on themovie."
+  },
+  {
+    "id": "Q38",
+    "word": "Mendicant",
+    "hindi": "भिखारी",
+    "answer": "Beggar",
+    "answer_hindi": "भिक्षुक",
+    "trick": "Mendicant:जो मांगकर अपना जीवन सुधारता (mend) हो",
+    "sentence": "The mendicant sat by thetemplegate."
+  },
+  {
+    "id": "Q39",
+    "word": "Maleficence",
+    "hindi": "बुराई",
+    "answer": "Evil",
+    "answer_hindi": "दुष्टता",
+    "trick": "Male(bad) + ficence = बुराई करना",
+    "sentence": "The villain was known for hismaleficence."
+  },
+  {
+    "id": "Q40",
+    "word": "Measly",
+    "hindi": "बहुतकम",
+    "answer": "Poor",
+    "answer_hindi": "घटिया/तुच्छ",
+    "trick": "Measly: ना के बराबर(बहुत ही तुच्छ)",
+    "sentence": "He offered me a measly fiverupees."
+  },
+  {
+    "id": "Q41",
+    "word": "Maul",
+    "hindi": "बुरी तरहपीटना",
+    "answer": "Pummel",
+    "answer_hindi": "मारना",
+    "trick": "Maul (मॉल) में भीड़ नेउसे पीट दिया",
+    "sentence": "The tiger mauled the poordeer."
+  },
+  {
+    "id": "Q42",
+    "word": "Makeshift",
+    "hindi": "अस्थायी",
+    "answer": "Temporary",
+    "answer_hindi": "थोड़ेसमय का",
+    "trick": "Make + Shift: काम चलाने का जुगाड़",
+    "sentence": "We used a box asa makeshift table."
+  },
+  {
+    "id": "Q43",
+    "word": "Masquerade",
+    "hindi": "मुखौटापहनना",
+    "answer": "Disguise",
+    "answer_hindi": "भेष बदलना",
+    "trick": "Mask पहनकर कियागया नाटक",
+    "sentence": "His kindness was just amasquerade."
+  },
+  {
+    "id": "Q44",
+    "word": "Masticate",
+    "hindi": "चबाना",
+    "answer": "Chew",
+    "answer_hindi": "कुचलना",
+    "trick": "Masti(मस्ती) में खाना चबाना",
+    "sentence": "You should masticate your foodslowly."
+  },
+  {
+    "id": "Q45",
+    "word": "Mayhem",
+    "hindi": "अव्यवस्था",
+    "answer": "Chaos",
+    "answer_hindi": "शोर-शराबा",
+    "trick": "May+ Hem: मई की गर्मी में शोर-शराबा",
+    "sentence": "There was absolute mayhem at theairport."
+  },
+  {
+    "id": "Q46",
+    "word": "Meddle",
+    "hindi": "हस्तक्षेपकरना",
+    "answer": "Interfere",
+    "answer_hindi": "टांग अड़ाना",
+    "trick": "Meddle: बीच(Middle) में दखल देना",
+    "sentence": "Please don't meddle in my privatelife."
+  },
+  {
+    "id": "Q47",
+    "word": "Melee",
+    "hindi": "दंगा",
+    "answer": "Skirmish",
+    "answer_hindi": "हाथापाई",
+    "trick": "Me-Lee:मेले (Melee) में अक्सर भगदड़ मचती है",
+    "sentence": "Several people were hurt in themelee."
+  },
+  {
+    "id": "Q48",
+    "word": "Mendacious",
+    "hindi": "झूठा",
+    "answer": "Dishonest",
+    "answer_hindi": "बेईमान",
+    "trick": "Mend(झूठ सुधारने वाला) व्यक्ति",
+    "sentence": "He is a mendacious person who cannot betrusted."
+  },
+  {
+    "id": "Q49",
+    "word": "Metamorphosis",
+    "hindi": "कायापलट",
+    "answer": "Transformation",
+    "answer_hindi": "पूर्णपरिवर्तन",
+    "trick": "Meta + Morph: रूप (morph) का पूरी तरह बदलना",
+    "sentence": "Acaterpillar undergoes metamorphosis to become abutterfly."
+  },
+  {
+    "id": "Q50",
+    "word": "Misplacement",
+    "hindi": "गलत जगहरखना",
+    "answer": "Dislocation",
+    "answer_hindi": "विस्थापन",
+    "trick": "Mis + Placement:जगह (place) गलत होना",
+    "sentence": "The misplacement of the file caused adelay."
+  },
+  {
+    "id": "Q51",
+    "word": "Moribund",
+    "hindi": "मरणासन्न",
+    "answer": "Declining",
+    "answer_hindi": "अवनति/खत्महोने वाला",
+    "trick": "Mori (मरने वाला) + bund (लगभग)",
+    "sentence": "The localindustry is in a moribundstate."
+  },
+  {
+    "id": "Q52",
+    "word": "Mosey",
+    "hindi": "टहलना",
+    "answer": "Wander",
+    "answer_hindi": "धीरेचलना",
+    "trick": "Mosey: मौज (mouj) में धीरे-धीरे चलना",
+    "sentence": "I think I'llmosey on down to thebeach."
+  },
+  {
+    "id": "Q53",
+    "word": "Multiplicity",
+    "hindi": "बहुलता",
+    "answer": "Variety",
+    "answer_hindi": "विविधता",
+    "trick": "Multi(बहुत) + plicity = कई प्रकार का",
+    "sentence": "There is a multiplicity of choicesavailable."
+  },
+  {
+    "id": "Q54",
+    "word": "Mutter",
+    "hindi": "बड़बड़ाना",
+    "answer": "Whisper",
+    "answer_hindi": "फुसफुसाना",
+    "trick": "Mutter:मन ही मन बोलना",
+    "sentence": "He started to mutter something tohimself."
+  },
+  {
+    "id": "Q55",
+    "word": "Malfeasance",
+    "hindi": "कदाचार",
+    "answer": "Misconduct",
+    "answer_hindi": "गलतव्यवहार",
+    "trick": "Mal (bad) + feasance = गलत काम करना",
+    "sentence": "The officialwas fired formalfeasance."
+  },
+  {
+    "id": "Q56",
+    "word": "Mandate",
+    "hindi": "आदेश",
+    "answer": "Decree",
+    "answer_hindi": "सरकारीहुक्म",
+    "trick": "Mandate: पालन करने का आदेश",
+    "sentence": "The court issued amandate to stop thework."
+  }
+]

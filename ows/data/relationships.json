@@ -1,0 +1,134 @@
+[
+  {
+    "id": 1,
+    "word": "Adolescence",
+    "english_meaning": "The psychological and physiological transitional phase of growing into a mature adult",
+    "hindi_meaning": "किशोरावस्था",
+    "trick": "ADOLES = Grow up (adult se aane wala waqt) — teenager time"
+  },
+  {
+    "id": 2,
+    "word": "Chaperon",
+    "english_meaning": "An older responsible woman who protects or socially supervises a younger unmarried girl",
+    "hindi_meaning": "संरक्षिका",
+    "trick": "CHAP = Fellow + ERON — aik responsible chap (insan) jo dekhbhaal kare"
+  },
+  {
+    "id": 3,
+    "word": "Cuckold",
+    "english_meaning": "A man whose wife is unfaithful to him",
+    "hindi_meaning": "ऐसा पुरुष जिसकी पत्नी उसके प्रति बेवफ़ा हो",
+    "trick": "Derives from 'Cuckoo' bird"
+  },
+  {
+    "id": 4,
+    "word": "Extrovert",
+    "english_meaning": "An energetic, highly animated, and deeply outgoing individual",
+    "hindi_meaning": "बहिर्मुखी",
+    "trick": "EXTRA = Outside — energy bahar ki taraf"
+  },
+  {
+    "id": 5,
+    "word": "Henpecked",
+    "english_meaning": "A man who is excessively controlled by his wife",
+    "hindi_meaning": "अपनी पत्नी के अत्यधिक नियंत्रण में रहने वाला पुरुष",
+    "trick": "Pecked (nagged) by a hen (wife)"
+  },
+  {
+    "id": 6,
+    "word": "Hermit",
+    "english_meaning": "A person who lives alone, away from society",
+    "hindi_meaning": "एकांतवासी",
+    "trick": "HERMIT crab — akele rehne wala"
+  },
+  {
+    "id": 7,
+    "word": "Honorary",
+    "english_meaning": "Holding an official position or title without receiving any payment",
+    "hindi_meaning": "मानद/अवैतनिक",
+    "trick": "HONOR + ARY — sirf honor milta hai, paisa nahi"
+  },
+  {
+    "id": 8,
+    "word": "Kindergarten",
+    "english_meaning": "A specialized school or educational facility designed for infants and young children",
+    "hindi_meaning": "पूर्व-प्राथमिक विद्यालय",
+    "trick": "KINDER = Children + GARTEN = Garden (German) — bachon ka garden"
+  },
+  {
+    "id": 9,
+    "word": "Matinee",
+    "english_meaning": "A cinematic movie screening or artistic show held in the afternoon",
+    "hindi_meaning": "दोपहर का शो",
+    "trick": "MATIN = Morning (French: matin = subah) — dopahar show (used to be morning)"
+  },
+  {
+    "id": 10,
+    "word": "Peer",
+    "english_meaning": "A person who is completely equal in rank, age, merit, or social status",
+    "hindi_meaning": "समकक्षी/साथी",
+    "trick": "PEER pressure — same level wale log dabaate hain"
+  },
+  {
+    "id": 11,
+    "word": "Philanderer",
+    "english_meaning": "A man with many love affairs",
+    "hindi_meaning": "कई प्रेम-संबंध रखने वाला पुरुष",
+    "trick": "Phil (Love) + Andro (Man) — Man of many loves"
+  },
+  {
+    "id": 13,
+    "word": "Uxorious",
+    "english_meaning": "Excessively fond of one’s wife",
+    "hindi_meaning": "पत्नी से बहुत अधिक प्रेम करने वाला",
+    "trick": "Uxor (Wife) + ious — Wife-devoted"
+  },
+  {
+    "id": 14,
+    "word": "Widow",
+    "english_meaning": "A woman who has lost her husband by death and has not married again",
+    "hindi_meaning": "विधवा"
+  },
+  {
+    "id": 15,
+    "word": "Widower",
+    "english_meaning": "A man who has lost his wife by death and has not married again",
+    "hindi_meaning": "विधुर"
+  },
+  {
+    "id": 16,
+    "word": "Bachelor",
+    "english_meaning": "An unmarried man",
+    "hindi_meaning": "अविवाहित पुरुष"
+  },
+  {
+    "id": 17,
+    "word": "Celibacy",
+    "english_meaning": "The state of being unmarried by choice",
+    "hindi_meaning": "ब्रह्मचर्य"
+  },
+  {
+    "id": 18,
+    "word": "Concubinage",
+    "english_meaning": "Living together of a man and woman without being married",
+    "hindi_meaning": "बिना विवाह के साथ रहना"
+  },
+  {
+    "id": 19,
+    "word": "Maiden",
+    "english_meaning": "A young unmarried woman; First or earliest (Adj.)",
+    "hindi_meaning": "कुमारी; प्रथम"
+  },
+  {
+    "id": 20,
+    "word": "Matrimony",
+    "english_meaning": "The state of being married",
+    "hindi_meaning": "विवाह-बंधन"
+  },
+  {
+    "id": 21,
+    "word": "Adultery",
+    "english_meaning": "The criminal act of voluntary sexual infidelity by a married individual",
+    "hindi_meaning": "व्यभिचार"
+  }
+]

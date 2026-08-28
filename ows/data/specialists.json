@@ -1,0 +1,115 @@
+[
+  {
+    "id": 1,
+    "word": "Cardiologist",
+    "english_meaning": "A doctor for heart diseases",
+    "hindi_meaning": "दिल की बीमारियों का डॉक्टर",
+    "trick": "Cardio = Heart"
+  },
+  {
+    "id": 2,
+    "word": "Dentist",
+    "english_meaning": "A medical practitioner qualified to treat teeth and gums",
+    "hindi_meaning": "दंत-चिकित्सक",
+    "trick": "DENT = Tooth (dental, denture) — daant ka doctor"
+  },
+  {
+    "id": 3,
+    "word": "Dermatologist",
+    "english_meaning": "A specialized medical doctor who diagnoses and treats skin diseases",
+    "hindi_meaning": "त्वचा विशेषज्ञ",
+    "trick": "DERMATO = Skin (dermal = twachha) + LOGIST — skin doctor"
+  },
+  {
+    "id": 5,
+    "word": "Gynaecologist",
+    "english_meaning": "A medical doctor specializing in the health and diseases of female reproductive systems",
+    "hindi_meaning": "स्त्री रोग विशेषज्ञ",
+    "trick": "GYNAECO = Woman (gyne = aurat) — striyon ki doctor"
+  },
+  {
+    "id": 6,
+    "word": "Neurologist",
+    "english_meaning": "A doctor for brain and nerve diseases",
+    "hindi_meaning": "दिमाग और नसों का डॉक्टर",
+    "trick": "Neuro = Nerves/Brain"
+  },
+  {
+    "id": 7,
+    "word": "Ophthalmologist",
+    "english_meaning": "A specialized medical doctor who deals with the diagnosis and treatment of eyes",
+    "hindi_meaning": "नेत्र-विशेषज्ञ",
+    "trick": "OPHTHALMO = Eye (optics = light/eye) — aankhon ka specialist"
+  },
+  {
+    "id": 8,
+    "word": "Orthodontist",
+    "english_meaning": "A specialized medical practitioner who diagnoses and corrects teeth misalignments",
+    "hindi_meaning": "दंत-संरेखक",
+    "trick": "ORTHO = Straight + DONT = Tooth — seedhe daant karna"
+  },
+  {
+    "id": 9,
+    "word": "Pathologist",
+    "english_meaning": "One who studies diseases",
+    "hindi_meaning": "बीमारियों का अध्ययन करने वाला",
+    "trick": "Patho (Suffering/Disease) + Logy"
+  },
+  {
+    "id": 10,
+    "word": "Pediatrician",
+    "english_meaning": "A medical doctor who specializes in the treatment and care of children",
+    "hindi_meaning": "बाल-चिकित्सक",
+    "trick": "PEDIA = Child (pedagogy = bachon ko padhana) — bachon ka doctor"
+  },
+  {
+    "id": 12,
+    "word": "Psychologist",
+    "english_meaning": "A person who studies the human mind",
+    "hindi_meaning": "मनोवैज्ञानिक",
+    "trick": ""
+  },
+  {
+    "id": 13,
+    "word": "Veterinarian",
+    "english_meaning": "A doctor who treats animals",
+    "hindi_meaning": "पशु चिकित्सक",
+    "trick": ""
+  },
+  {
+    "id": 14,
+    "word": "Nephrologist",
+    "english_meaning": "A specialist in kidney diseases",
+    "hindi_meaning": "वृक्क विशेषज्ञ"
+  },
+  {
+    "id": 15,
+    "word": "Oculist",
+    "english_meaning": "A doctor who specializes in the diseases of the eye",
+    "hindi_meaning": "नेत्र विशेषज्ञ"
+  },
+  {
+    "id": 16,
+    "word": "Orthopaedist",
+    "english_meaning": "A doctor who treats bone disorders",
+    "hindi_meaning": "अस्थि-रोग विशेषज्ञ"
+  },
+  {
+    "id": 17,
+    "word": "Paediatrician",
+    "english_meaning": "A doctor who treats children's diseases",
+    "hindi_meaning": "शिशु रोग विशेषज्ञ"
+  },
+  {
+    "id": 18,
+    "word": "Radiologist",
+    "english_meaning": "A doctor who diagnoses diseases using X-rays",
+    "hindi_meaning": "विकिरणविद्"
+  },
+  {
+    "id": 19,
+    "word": "Rhinologist",
+    "english_meaning": "A specialist in diseases of the nose",
+    "hindi_meaning": "नासिका विशेषज्ञ"
+  }
+]

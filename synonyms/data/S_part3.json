@@ -1,0 +1,830 @@
+[
+  {
+    "id": "Q1",
+    "word": "Shatter",
+    "hindi": "चकनाचूरकरना",
+    "answer": "Break",
+    "answer_hindi": "तोड़ना",
+    "trick": "SHATTER (tukde-tukdehona)",
+    "sentence": "The window shattered into a thousandpieces."
+  },
+  {
+    "id": "Q2",
+    "word": "Sly",
+    "hindi": "धूर्त",
+    "answer": "Clever",
+    "answer_hindi": "चालाक",
+    "trick": "SLY(chatur lomdi jaisa)",
+    "sentence": "He gave a sly smile as he walkedaway."
+  },
+  {
+    "id": "Q3",
+    "word": "Smash",
+    "hindi": "तोड़ना",
+    "answer": "Break",
+    "answer_hindi": "फोड़ना",
+    "trick": "SMASH(zor se takkar/tod phod)",
+    "sentence": "He smashed the glass against thewall."
+  },
+  {
+    "id": "Q4",
+    "word": "Stern",
+    "hindi": "सख्त",
+    "answer": "Strict",
+    "answer_hindi": "कठोर",
+    "trick": "Sameas Q59 (niyam ka pakka)",
+    "sentence": "The principal gave a stern warning tostudents."
+  },
+  {
+    "id": "Q5",
+    "word": "Stiff",
+    "hindi": "कड़ा",
+    "answer": "Hard",
+    "answer_hindi": "सख्त",
+    "trick": "STIFF(akda hua/tight)",
+    "sentence": "My neck is stiff after sleepingwrongly."
+  },
+  {
+    "id": "Q6",
+    "word": "Stingy",
+    "hindi": "कंजूस",
+    "answer": "Greedy",
+    "answer_hindi": "लालची",
+    "trick": "STINGY(paise na dene wala kanjus)",
+    "sentence": "Don't be so stingy with yourhelp."
+  },
+  {
+    "id": "Q7",
+    "word": "Stout",
+    "hindi": "मोटा",
+    "answer": "Strong",
+    "answer_hindi": "मजबूत",
+    "trick": "STOUT(tagda aur bhari)",
+    "sentence": "A stout old man was carrying a heavybag."
+  },
+  {
+    "id": "Q8",
+    "word": "Subdue",
+    "hindi": "वश मेंकरना",
+    "answer": "Control",
+    "answer_hindi": "काबू",
+    "trick": "SUB (neeche) + DUE(lana)",
+    "sentence": "The troops were able to subdue therebels."
+  },
+  {
+    "id": "Q9",
+    "word": "Suburb",
+    "hindi": "उपनगर",
+    "answer": "Outskirts",
+    "answer_hindi": "सरहद/बाहरीइलाका",
+    "trick": "SUB + URBAN (shehar ke bahar ka area)",
+    "sentence": "They live ina quiet suburb ofDelhi."
+  },
+  {
+    "id": "Q10",
+    "word": "Surly",
+    "hindi": "बदतमीज",
+    "answer": "Rude",
+    "answer_hindi": "असभ्य",
+    "trick": "SIR+ LY (gusse wala sir jaisa behavior)",
+    "sentence": "A surly waiter spoiled ourdinner."
+  },
+  {
+    "id": "Q11",
+    "word": "Surge",
+    "hindi": "बढ़ना",
+    "answer": "Rise",
+    "answer_hindi": "उछाल",
+    "trick": "Sameas Q46 (tezi se upar jana)",
+    "sentence": "A surge in electricity prices shockedeveryone."
+  },
+  {
+    "id": "Q12",
+    "word": "Surpass",
+    "hindi": "आगे निकलजाना",
+    "answer": "Beat",
+    "answer_hindi": "पछाड़ना",
+    "trick": "SUR (uupar) + PASS(nikal jana)",
+    "sentence": "He surpassed his father'sachievements."
+  },
+  {
+    "id": "Q13",
+    "word": "Surplus",
+    "hindi": "अतिरिक्त",
+    "answer": "Extra",
+    "answer_hindi": "फ़ालतू",
+    "trick": "SUR+ PLUS (zarurat se jyada)",
+    "sentence": "India has a surplus of food grains thisyear."
+  },
+  {
+    "id": "Q14",
+    "word": "Suspend",
+    "hindi": "निलंबितकरना",
+    "answer": "Stop",
+    "answer_hindi": "रोकना",
+    "trick": "SUSPEND (beech me latkadena/rokna)",
+    "sentence": "The ferry service has been suspended due torain."
+  },
+  {
+    "id": "Q15",
+    "word": "Synchronize",
+    "hindi": "एक साथकरना",
+    "answer": "Match",
+    "answer_hindi": "मिलाना",
+    "trick": "SYNC (ek sathchalana)",
+    "sentence": "Synchronize your watchesnow."
+  },
+  {
+    "id": "Q16",
+    "word": "Simulate",
+    "hindi": "नकलकरना",
+    "answer": "Copy",
+    "answer_hindi": "प्रतिलिपि",
+    "trick": "SIMULATE (nakli maholbanana)",
+    "sentence": "The training simulates real-life battlesituations."
+  },
+  {
+    "id": "Q17",
+    "word": "Snatch",
+    "hindi": "झपटना",
+    "answer": "Grab",
+    "answer_hindi": "पकड़ना",
+    "trick": "SNATCH(cheen-na/grab)",
+    "sentence": "He snatched the bag and ranaway."
+  },
+  {
+    "id": "Q18",
+    "word": "Spry",
+    "hindi": "फुर्तीला",
+    "answer": "Active",
+    "answer_hindi": "सक्रिय",
+    "trick": "SPRY(spray ki tarah tez failna)",
+    "sentence": "He is 80 but still quite spry andfit."
+  },
+  {
+    "id": "Q19",
+    "word": "Stint",
+    "hindi": "सीमितकरना",
+    "answer": "Limit",
+    "answer_hindi": "सीमा",
+    "trick": "STINT (rok kar thoda sadena)",
+    "sentence": "He is never stinting with his praise forothers."
+  },
+  {
+    "id": "Q20",
+    "word": "Summon",
+    "hindi": "बुलाना",
+    "answer": "Call",
+    "answer_hindi": "पुकार",
+    "trick": "SUMMON(court ka bulawa)",
+    "sentence": "The court summoned the witness fortrial."
+  },
+  {
+    "id": "Q21",
+    "word": "Supplant",
+    "hindi": "हटाकर जगहलेना",
+    "answer": "Replace",
+    "answer_hindi": "बदलना",
+    "trick": "SUB + PLANT (dusrapodha lagakar purana hatana)",
+    "sentence": "Computers have supplanted typewritersentirely."
+  },
+  {
+    "id": "Q22",
+    "word": "Swear",
+    "hindi": "शपथलेना",
+    "answer": "Promise",
+    "answer_hindi": "वादा",
+    "trick": "SWEAR (kasam khakar wadakarna)",
+    "sentence": "I swear I'm telling the wholetruth."
+  },
+  {
+    "id": "Q23",
+    "word": "Swerve",
+    "hindi": "मुड़ना",
+    "answer": "Turn",
+    "answer_hindi": "मोड़",
+    "trick": "SWERVE(achanak rasta badalna)",
+    "sentence": "The car swerved to avoid thedog."
+  },
+  {
+    "id": "Q24",
+    "word": "Symbolize",
+    "hindi": "प्रतीकहोना",
+    "answer": "Represent",
+    "answer_hindi": "दर्शाना",
+    "trick": "SYMBOL (chinn dwarabatana)",
+    "sentence": "The dove symbolizes peaceglobally."
+  },
+  {
+    "id": "Q25",
+    "word": "Synthesis",
+    "hindi": "मिश्रण",
+    "answer": "Combine",
+    "answer_hindi": "जोड़ना",
+    "trick": "SYN(saath) + THESIS (ek sath milana)",
+    "sentence": "A synthesis of different ideasmade itbetter."
+  },
+  {
+    "id": "Q26",
+    "word": "Sacrilege",
+    "hindi": "अपवित्रता",
+    "answer": "Insult",
+    "answer_hindi": "अपमान",
+    "trick": "SACRI(sacred) + LEGE (insult of holy)",
+    "sentence": "It is a sacrilege to damage thetemple."
+  },
+  {
+    "id": "Q27",
+    "word": "Scathing",
+    "hindi": "तीखा",
+    "answer": "Harsh",
+    "answer_hindi": "कठोर",
+    "trick": "SCATHING(marne jaisa teekha bhashan)",
+    "sentence": "A scathing attack on the newpolicy."
+  },
+  {
+    "id": "Q28",
+    "word": "Scuffle",
+    "hindi": "हाथापाई",
+    "answer": "Fight",
+    "answer_hindi": "लड़ाई",
+    "trick": "SCUFFLE(choti moti shamat)",
+    "sentence": "A scuffle broke out between thefans."
+  },
+  {
+    "id": "Q29",
+    "word": "Sentinel",
+    "hindi": "पहरेदार",
+    "answer": "Guard",
+    "answer_hindi": "रक्षक",
+    "trick": "SENTI(sentry/guard)",
+    "sentence": "The sentinel stood at the gate allnight."
+  },
+  {
+    "id": "Q30",
+    "word": "Sane",
+    "hindi": "समझदार",
+    "answer": "Sensible",
+    "answer_hindi": "उचित",
+    "trick": "SANE(dimag thik hona/mad nahi)",
+    "sentence": "No sane person would jump fromhere."
+  },
+  {
+    "id": "Q31",
+    "word": "Shrivel",
+    "hindi": "मुरझाना",
+    "answer": "Dryup",
+    "answer_hindi": "सूखना",
+    "trick": "SHRIVEL (shuru me hi murjhakar chotahona)",
+    "sentence": "The leaves shrivelled in the extremeheat."
+  },
+  {
+    "id": "Q32",
+    "word": "Slump",
+    "hindi": "गिरावट",
+    "answer": "Fall",
+    "answer_hindi": "पतन",
+    "trick": "SLUMP(neeche dhasna/girna)",
+    "sentence": "A slump in sales worried thecompany."
+  },
+  {
+    "id": "Q33",
+    "word": "Sordid",
+    "hindi": "घिनौना",
+    "answer": "Dirty",
+    "answer_hindi": "गंदा",
+    "trick": "SORDID(sorry dadi - ganda kaam kiya)",
+    "sentence": "A sordid story of corruption in theoffice."
+  },
+  {
+    "id": "Q34",
+    "word": "Sovereign",
+    "hindi": "राजा",
+    "answer": "King",
+    "answer_hindi": "शासक",
+    "trick": "SOVEREIGN(supreme power/independent)",
+    "sentence": "India is a sovereignnation."
+  },
+  {
+    "id": "Q35",
+    "word": "Spasmodic",
+    "hindi": "रुक-रुककर",
+    "answer": "Sudden",
+    "answer_hindi": "अचानक",
+    "trick": "SPASM (muscles kajhatka)",
+    "sentence": "Spasmodic growth of the industry isbad."
+  },
+  {
+    "id": "Q36",
+    "word": "Specious",
+    "hindi": "दिखावटी",
+    "answer": "Fake",
+    "answer_hindi": "नकली",
+    "trick": "SPECIOUS(suspicious/galat dikhava)",
+    "sentence": "A specious argument won't helpyou."
+  },
+  {
+    "id": "Q37",
+    "word": "Spendthrift",
+    "hindi": "फिजूलखर्च",
+    "answer": "Wasteful",
+    "answer_hindi": "अपव्ययी",
+    "trick": "SPEND+ THRIFT (paise uadane wala)",
+    "sentence": "He is a spendthrift who wastes all hissalary."
+  },
+  {
+    "id": "Q38",
+    "word": "Staid",
+    "hindi": "शांत",
+    "answer": "Serious",
+    "answer_hindi": "गंभीर",
+    "trick": "STAYED(ruka hua/gambhir vyakti)",
+    "sentence": "A staid and responsiblebusinessman."
+  },
+  {
+    "id": "Q39",
+    "word": "Stark",
+    "hindi": "साफ",
+    "answer": "Clear",
+    "answer_hindi": "स्पष्ट",
+    "trick": "STARK(bilkul nanga/saaf)",
+    "sentence": "A stark difference between the twoplans."
+  },
+  {
+    "id": "Q40",
+    "word": "Static",
+    "hindi": "स्थिर",
+    "answer": "Still",
+    "answer_hindi": "अचल",
+    "trick": "STATIC(ek jagah ruka hua)",
+    "sentence": "Static electricity can bedangerous."
+  },
+  {
+    "id": "Q41",
+    "word": "Stentorian",
+    "hindi": "तेज़",
+    "answer": "Loud",
+    "answer_hindi": "बुलंद",
+    "trick": "STEN(tez sound/voice)",
+    "sentence": "A stentorian voice reached the end ofhall."
+  },
+  {
+    "id": "Q42",
+    "word": "Stupefy",
+    "hindi": "हतप्रभकरना",
+    "answer": "Shock",
+    "answer_hindi": "हैरान करना",
+    "trick": "STUPID + FY (shockme pagal kar dena)",
+    "sentence": "The news of the accident stupefiedhim."
+  },
+  {
+    "id": "Q43",
+    "word": "Subsume",
+    "hindi": "शामिलकरना",
+    "answer": "Include",
+    "answer_hindi": "सम्मिलित",
+    "trick": "SUB + SUME (sum meshamil karna)",
+    "sentence": "These cases will be subsumed under onerule."
+  },
+  {
+    "id": "Q44",
+    "word": "Summit",
+    "hindi": "शिखर",
+    "answer": "Top",
+    "answer_hindi": "चोटी",
+    "trick": "SUMMIT(meeting at the top)",
+    "sentence": "He reached the summit of MountEverest."
+  },
+  {
+    "id": "Q45",
+    "word": "Sunder",
+    "hindi": "अलगकरना",
+    "answer": "Break",
+    "answer_hindi": "तोड़ना",
+    "trick": "SUNDER(asunder/tukde-tukde karna)",
+    "sentence": "The family was sundered by the longwar."
+  },
+  {
+    "id": "Q46",
+    "word": "Sundry",
+    "hindi": "विविध",
+    "answer": "Various",
+    "answer_hindi": "विभिन्न",
+    "trick": "SUNDRY(kai saare alag items)",
+    "sentence": "Sundry items were listed on thebill."
+  },
+  {
+    "id": "Q47",
+    "word": "Surfeit",
+    "hindi": "अधिकता",
+    "answer": "Excess",
+    "answer_hindi": "अति",
+    "trick": "SUR(uupar) + FEIT (bhara hua)",
+    "sentence": "A surfeit of food led to hisillness."
+  },
+  {
+    "id": "Q48",
+    "word": "Surmise",
+    "hindi": "अनुमान",
+    "answer": "Guess",
+    "answer_hindi": "अंदाज़ा",
+    "trick": "Sameas Q142 (mann me sochna)",
+    "sentence": "It was just a surmise, not afact."
+  },
+  {
+    "id": "Q49",
+    "word": "Surrogate",
+    "answer": "Substitute",
+    "hindi": "प्रतिनिधि",
+    "answer_hindi": "विकल्प",
+    "trick": "SURROGACY(replacement mother)",
+    "sentence": "A surrogate mother was hired for thechild."
+  },
+  {
+    "id": "Q50",
+    "word": "Swelter",
+    "hindi": "पसीने सेतर-बतर",
+    "answer": "Sweat",
+    "answer_hindi": "पसीना",
+    "trick": "SWEAT in hotsummer",
+    "sentence": "We were sweltering in the summerheat."
+  },
+  {
+    "id": "Q51",
+    "word": "Sybarite",
+    "hindi": "भोगी",
+    "answer": "Luxurylover",
+    "answer_hindi": "विलासी",
+    "trick": "SYBA (royal/shiba) + RITE(lifestyle)",
+    "sentence": "He lived like a sybarite in hispalace."
+  },
+  {
+    "id": "Q52",
+    "word": "Symmetry",
+    "hindi": "संतुलन",
+    "answer": "Balance",
+    "answer_hindi": "बराबर",
+    "trick": "SYMMETRY(donon taraf ek jaisa)",
+    "sentence": "The building has a beautifulsymmetry."
+  },
+  {
+    "id": "Q53",
+    "word": "Synopsis",
+    "hindi": "सारांश",
+    "answer": "Summary",
+    "answer_hindi": "संक्षेप",
+    "trick": "SYNOPSIS(chota roop/overview)",
+    "sentence": "Write a synopsis of your projectreport."
+  },
+  {
+    "id": "Q54",
+    "word": "Scribble",
+    "hindi": "घसीटकरलिखना",
+    "answer": "Rough",
+    "answer_hindi": "खराब लिखाई",
+    "trick": "SCRIBBLE(rough/ganda likhna)",
+    "sentence": "Don't scribble on the librarybooks."
+  },
+  {
+    "id": "Q55",
+    "word": "Skirmish",
+    "hindi": "झड़प",
+    "answer": "Smallfight",
+    "answer_hindi": "छोटी लड़ाई",
+    "trick": "SKIRMISH (thodi sigarma-garmi)",
+    "sentence": "A minor skirmish took place at theborder."
+  },
+  {
+    "id": "Q56",
+    "word": "Stratagem",
+    "hindi": "चाल",
+    "answer": "Trick",
+    "answer_hindi": "धोखा",
+    "trick": "Sameas Q171 (yojna)",
+    "sentence": "A brilliant stratagem won thematch."
+  },
+  {
+    "id": "Q57",
+    "word": "Sanguine",
+    "hindi": "आशान्वित",
+    "answer": "Optimistic",
+    "answer_hindi": "आशावादी",
+    "trick": "Sameas Q34 (jeet ke liye sang ana)",
+    "sentence": "He is sanguine about his examresults."
+  },
+  {
+    "id": "Q58",
+    "word": "Sycophantic",
+    "hindi": "चापलूसीभरा",
+    "answer": "Flattering",
+    "answer_hindi": "खुशामदी",
+    "trick": "Same as Q104(chaplus log)",
+    "sentence": "He didn't like the sycophanticgrin."
+  },
+  {
+    "id": "Q59",
+    "word": "Solace",
+    "hindi": "सांत्वना",
+    "answer": "Comfort",
+    "answer_hindi": "आराम",
+    "trick": "Sameas Q195 (dil ka sukoon)",
+    "sentence": "Seek solace in yourprayers."
+  },
+  {
+    "id": "Q60",
+    "word": "Special",
+    "hindi": "विशेष",
+    "answer": "Unique",
+    "answer_hindi": "अनोखा",
+    "trick": "SPECIAL(sabse alag/khaas)",
+    "sentence": "This is a very special gift foryou."
+  },
+  {
+    "id": "Q61",
+    "word": "Statutory",
+    "hindi": "वैधानिक",
+    "answer": "Official",
+    "answer_hindi": "सरकारी",
+    "trick": "STATUS(kanun se mila rutba)",
+    "sentence": "A statutory warning is printed onit."
+  },
+  {
+    "id": "Q62",
+    "word": "Silt",
+    "hindi": "कीचड़",
+    "answer": "Sediment",
+    "answer_hindi": "तलछट",
+    "trick": "SILT(nadi ki gandi matti)",
+    "sentence": "The river was clogged withsilt."
+  },
+  {
+    "id": "Q63",
+    "word": "Sabbatical",
+    "hindi": "विश्रामअवकाश",
+    "answer": "Leave",
+    "answer_hindi": "छुट्टी",
+    "trick": "SABBATH (holy restday/chutti)",
+    "sentence": "He is on a sabbatical leave for ayear."
+  },
+  {
+    "id": "Q64",
+    "word": "Salacity",
+    "hindi": "कामुकता",
+    "answer": "Lustfulness",
+    "answer_hindi": "वासना",
+    "trick": "SALA(bad word) + CITY (ganda shehar)",
+    "sentence": "The book was banned for itssalacity."
+  },
+  {
+    "id": "Q65",
+    "word": "Saliant",
+    "hindi": "मुख्य",
+    "answer": "Noticeable",
+    "answer_hindi": "ध्यातव्य",
+    "trick": "Sameas Q42 (sabse alag dikhna)",
+    "sentence": "The salient features of the law aregood."
+  },
+  {
+    "id": "Q66",
+    "word": "Scholar",
+    "hindi": "विद्वान",
+    "answer": "Intellect",
+    "answer_hindi": "बुद्धिजीवी",
+    "trick": "SCHOOL(vidwan banne ki jagah)",
+    "sentence": "He is a great scholar ofhistory."
+  },
+  {
+    "id": "Q67",
+    "word": "Scum",
+    "hindi": "झाग/गंदगी",
+    "answer": "Debris",
+    "answer_hindi": "मलबे",
+    "trick": "SCUM(ganda pani ke uupar ki layer)",
+    "sentence": "There is scum on the pondsurface."
+  },
+  {
+    "id": "Q68",
+    "word": "Scurrilous",
+    "hindi": "अपमानजनक",
+    "answer": "Abusive",
+    "answer_hindi": "गाली-गलौज",
+    "trick": "SCURRI(gaali bhari baat)",
+    "sentence": "A scurrilous attack on his character wasunfair."
+  },
+  {
+    "id": "Q69",
+    "word": "Sinuous",
+    "hindi": "घुमावदार",
+    "answer": "Curved",
+    "answer_hindi": "टेढ़ा",
+    "trick": "SIN(sine wave/snake curve)",
+    "sentence": "The sinuous movements of thedancer."
+  },
+  {
+    "id": "Q70",
+    "word": "Skulk",
+    "hindi": "दुबकना",
+    "answer": "Sneak",
+    "answer_hindi": "चुपकेसे चलना",
+    "trick": "SKULK (darr ke bhagna/chupna)",
+    "sentence": "The thief began toskulk in thedark."
+  },
+  {
+    "id": "Q71",
+    "word": "Slake",
+    "hindi": "बुझाना",
+    "answer": "Quench",
+    "answer_hindi": "शांतकरना",
+    "trick": "SLAKE (pyaas mita-na)",
+    "sentence": "He drank water to slake histhirst."
+  },
+  {
+    "id": "Q72",
+    "word": "Sleazy",
+    "hindi": "घटिया",
+    "answer": "Sordid",
+    "answer_hindi": "गंदा",
+    "trick": "SLEAZY(gandi gali jaisa)",
+    "sentence": "A sleazy hotel in the citycorner."
+  },
+  {
+    "id": "Q73",
+    "word": "Sleight",
+    "hindi": "चतुराई",
+    "answer": "Dexterity",
+    "answer_hindi": "निपुणता",
+    "trick": "SLEIGHT(light hand/jaadu trick)",
+    "sentence": "Sleight of hand by the magician wasgreat."
+  },
+  {
+    "id": "Q74",
+    "word": "Slipshod",
+    "hindi": "लापरवाह",
+    "answer": "Careless",
+    "answer_hindi": "असावधान",
+    "trick": "SLIP+ SHOD (slip hone wala dhila kaam)",
+    "sentence": "He does slipshod work inoffice."
+  },
+  {
+    "id": "Q75",
+    "word": "Soporific",
+    "hindi": "नींद लानेवाला",
+    "answer": "Sleep-inducing",
+    "answer_hindi": "निद्राकारी",
+    "trick": "SOP (so jaowali dawai)",
+    "sentence": "The boring lecture had a soporificeffect."
+  },
+  {
+    "id": "Q76",
+    "word": "Spectacular",
+    "hindi": "भव्य",
+    "answer": "Magnificent",
+    "answer_hindi": "शानदार",
+    "trick": "Sameas Q76 (nazaara)",
+    "sentence": "A spectacular view of themountains."
+  },
+  {
+    "id": "Q77",
+    "word": "Splayed",
+    "hindi": "फैलाहुआ",
+    "answer": "Spread",
+    "answer_hindi": "बिखरा",
+    "trick": "SPLIT (phailana/failadena)",
+    "sentence": "He stood with his legs splayedout."
+  },
+  {
+    "id": "Q78",
+    "word": "Stash",
+    "hindi": "छिपाकररखना",
+    "answer": "Hoard",
+    "answer_hindi": "जमा करना",
+    "trick": "STASH (chupa ke cacheya paisa rakhna)",
+    "sentence": "He had a stash of cash under thebed."
+  },
+  {
+    "id": "Q79",
+    "word": "Steadfast",
+    "hindi": "दृढ़",
+    "answer": "Resolute",
+    "answer_hindi": "अटल",
+    "trick": "Sameas Q178 (paka rahna)",
+    "sentence": "He remained steadfast in hismission."
+  },
+  {
+    "id": "Q80",
+    "word": "Strafe",
+    "hindi": "गोलाबारीकरना",
+    "answer": "Bombard",
+    "answer_hindi": "बौछार",
+    "trick": "STRIKE (tez humlakarna)",
+    "sentence": "The planes strafed the enemytarget."
+  },
+  {
+    "id": "Q81",
+    "word": "Streak",
+    "hindi": "धारी",
+    "answer": "Stripe",
+    "answer_hindi": "रेखा",
+    "trick": "STREAK(lambi line)",
+    "sentence": "A streak of lightning lit up thesky."
+  },
+  {
+    "id": "Q82",
+    "word": "Stumpy",
+    "hindi": "ठिगना",
+    "answer": "Squat",
+    "answer_hindi": "बैठाहुआ/छोटा",
+    "trick": "STUMP (cricket stump - chota aur mota)",
+    "sentence": "A stumpylittle man was walking there."
+  },
+  {
+    "id": "Q83",
+    "word": "Subrosa",
+    "hindi": "गुप्त रूपसे",
+    "answer": "Covert",
+    "answer_hindi": "छिपा हुआ",
+    "trick": "SUB (neeche) + ROSA(gulab ke peeche)",
+    "sentence": "The secret meeting was heldsubrosa."
+  },
+  {
+    "id": "Q84",
+    "word": "Supervene",
+    "hindi": "पीछेआना",
+    "answer": "Follow",
+    "answer_hindi": "अनुसरण करना",
+    "trick": "SUPER (baad me) +VENE (ana)",
+    "sentence": "Complications supervened after thesurgery."
+  },
+  {
+    "id": "Q85",
+    "word": "Supplicant",
+    "hindi": "प्रार्थी",
+    "answer": "Petitioner",
+    "answer_hindi": "याचिकाकर्ता",
+    "trick": "SUPPLY(maangne/yachna karne wala)",
+    "sentence": "Supplicants at the temple waited forhours."
+  },
+  {
+    "id": "Q86",
+    "word": "Surveillance",
+    "hindi": "निगरानी",
+    "answer": "Observation",
+    "answer_hindi": "अवलोकन",
+    "trick": "SURVEILLANCE(cctv camera se dekhna)",
+    "sentence": "The suspect is under policesurveillance."
+  },
+  {
+    "id": "Q87",
+    "word": "Swine",
+    "hindi": "सुअर",
+    "answer": "Boar",
+    "answer_hindi": "जंगलीसुअर",
+    "trick": "SWINE (suar/ganda admi)",
+    "sentence": "He is a greedy swine inbusiness."
+  },
+  {
+    "id": "Q88",
+    "word": "Scuttle",
+    "hindi": "तेजी सेभागना",
+    "answer": "Scurry",
+    "answer_hindi": "जल्दी चलना",
+    "trick": "SCUTTLE(jaldi-jaldi bhagna)",
+    "sentence": "The crabs scuttled across thebeach."
+  },
+  {
+    "id": "Q89",
+    "word": "Solidarity",
+    "hindi": "एकजु़टता",
+    "answer": "Concord",
+    "answer_hindi": "सहमति/मेल",
+    "trick": "SOLID(ek sath hokar mazboot)",
+    "sentence": "A show of solidarity with theworkers."
+  },
+  {
+    "id": "Q90",
+    "word": "Speculation",
+    "hindi": "अनुमान",
+    "answer": "Guess",
+    "answer_hindi": "अंदाज़ा",
+    "trick": "SPECULATE(andaaza lagana)",
+    "sentence": "It was pure speculation by themedia."
+  },
+  {
+    "id": "Q91",
+    "word": "Staple",
+    "hindi": "मुख्य",
+    "answer": "Primary",
+    "answer_hindi": "प्राथमिक",
+    "trick": "STAPLE(rozana zarurat ki cheez)",
+    "sentence": "Rice is the staple foodhere."
+  },
+  {
+    "id": "Q92",
+    "word": "Subsistence",
+    "hindi": "जीविका",
+    "answer": "Livelihood",
+    "answer_hindi": "गुज़ारा",
+    "trick": "SUB+ EXIST (jeene ke liye zaruri)",
+    "sentence": "They live on subsistence farmingonly."
+  }
+]

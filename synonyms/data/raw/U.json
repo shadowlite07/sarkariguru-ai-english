@@ -1,0 +1,245 @@
+[
+  {
+    "id": "Q1",
+    "word": "Unbiased",
+    "hindi": "निष्पक्ष",
+    "answer": "Objective",
+    "answer_hindi": "तथ्योंपर आधारित",
+    "trick": "UN (नहीं) + BIAS (पक्षपात) = जो पक्षपात नकरे।",
+    "sentence": "A judge must give an unbiaseddecision."
+  },
+  {
+    "id": "Q2",
+    "word": "Utilitarian",
+    "hindi": "उपयोगी",
+    "answer": "Useful",
+    "answer_hindi": "कामका",
+    "trick": "UTILITY + IAN = जिसका उपयोग (use) किया जा सके।",
+    "sentence": "Hebought utilitarian furniture for his smalloffice."
+  },
+  {
+    "id": "Q3",
+    "word": "Urge",
+    "hindi": "अनुरोधकरना",
+    "answer": "Appeal",
+    "answer_hindi": "निवेदन",
+    "trick": "URGE sounds like ‘अर्ज’(Arz) करना यानी निवेदन करना।",
+    "sentence": "I urge you to reconsider yourdecision."
+  },
+  {
+    "id": "Q4",
+    "word": "Uncanny",
+    "hindi": "अजीब",
+    "answer": "Mysterious",
+    "answer_hindi": "रहस्यमयी",
+    "trick": "UN+ CANNY (चालाक) = जो समझ न आए ऐसा अजीब।",
+    "sentence": "She has an uncanny abilityto predict thefuture."
+  },
+  {
+    "id": "Q5",
+    "word": "Unique",
+    "hindi": "अनोखा",
+    "answer": "Exclusive",
+    "answer_hindi": "सबसेअलग",
+    "trick": "UNI (एक) = जो अपनी तरह का सिर्फ एक हो।",
+    "sentence": "Every personhas a uniquefingerprint."
+  },
+  {
+    "id": "Q6",
+    "word": "Unfamiliar",
+    "hindi": "अपरिचित",
+    "answer": "Strange",
+    "answer_hindi": "अजीबया नया",
+    "trick": "UN + FAMILIAR = जिसे हम जानते न हों।",
+    "sentence": "He felt lostin the unfamiliar city."
+  },
+  {
+    "id": "Q7",
+    "word": "Upsetting",
+    "hindi": "परेशान करनेवाला",
+    "answer": "Perturbing",
+    "answer_hindi": "विचलित करने वाला",
+    "trick": "UPSETकरने वाली चीज़ ही upsetting है।",
+    "sentence": "The news of the accident was veryupsetting."
+  },
+  {
+    "id": "Q8",
+    "word": "Unlucky",
+    "hindi": "बदकिस्मत",
+    "answer": "Hapless",
+    "answer_hindi": "अभागा",
+    "trick": "HAP(किस्मत) + LESS (बिना) = अभागा।",
+    "sentence": "The hapless farmers lost everythingin theflood."
+  },
+  {
+    "id": "Q9",
+    "word": "Utmost",
+    "hindi": "अत्यधिक",
+    "answer": "Greatest",
+    "answer_hindi": "सबसेबड़ा",
+    "trick": "OUT + MOST = जो सबसे ज्यादा बाहर या ऊपर हो।",
+    "sentence": "Thismatter is of utmostimportance."
+  },
+  {
+    "id": "Q10",
+    "word": "Upbraid",
+    "hindi": "फटकारना",
+    "answer": "Reprimand",
+    "answer_hindi": "डांटना",
+    "trick": "UP+ BRAID = बाल ऊपर करके गुस्से में डांटना।",
+    "sentence": "The manager upbraided himfor his latearrival."
+  },
+  {
+    "id": "Q11",
+    "word": "Ubiquitous",
+    "hindi": "सर्वव्यापी",
+    "answer": "Omnipresent",
+    "answer_hindi": "हरजगह मौजूद",
+    "trick": "UBI (यूनिट) + QUIT = जो हर जगह मिल जाए।",
+    "sentence": "Mobilephones are ubiquitous thesedays."
+  },
+  {
+    "id": "Q12",
+    "word": "Unlimited",
+    "hindi": "असीमित",
+    "answer": "Infinite",
+    "answer_hindi": "अनंत",
+    "trick": "UN+ LIMIT = जिसकी कोई सीमा न हो।",
+    "sentence": "The universe seems to beinfinite."
+  },
+  {
+    "id": "Q13",
+    "word": "Utopian",
+    "hindi": "आदर्शवादी",
+    "answer": "Ideal",
+    "answer_hindi": "काल्पनिकऔर उत्तम",
+    "trick": "UTOPIA = सपनों का संसार जहाँ सब perfect हो।",
+    "sentence": "Hisplans for a poverty-free world areutopian."
+  },
+  {
+    "id": "Q14",
+    "word": "Untenable",
+    "hindi": "असमर्थनीय",
+    "answer": "Indefensible",
+    "answer_hindi": "कमजोरतर्क वाला",
+    "trick": "UN + TENABLE (टिकाऊ) = जो टिक न सके।",
+    "sentence": "Theminister's position became untenable after thescandal."
+  },
+  {
+    "id": "Q15",
+    "word": "Unbridled",
+    "hindi": "निरंकुश",
+    "answer": "Excessive",
+    "answer_hindi": "बहुतअधिक",
+    "trick": "UN + BRIDLE (लगाम) = बिना लगाम का या बेकाबू।",
+    "sentence": "Hisunbridled greed led to hisdownfall."
+  },
+  {
+    "id": "Q16",
+    "word": "Uxorious",
+    "hindi": "जोरू कागुलाम",
+    "answer": "Devoted to wife",
+    "answer_hindi": "पत्नी भक्त",
+    "trick": "UXOR(पत्नी) + IOUS = पत्नी का प्रेमी।",
+    "sentence": "The uxorious husband dideverything for hiswife."
+  },
+  {
+    "id": "Q17",
+    "word": "Umbrage",
+    "hindi": "नाराजगी",
+    "answer": "Offence",
+    "answer_hindi": "अपमानया रोष",
+    "trick": "UMBRELLA के नीचे गुस्से में बैठना।",
+    "sentence": "She tookumbrage at his ruderemarks."
+  },
+  {
+    "id": "Q18",
+    "word": "Ulterior",
+    "hindi": "गुप्त",
+    "answer": "Hidden",
+    "answer_hindi": "छिपाहुआ",
+    "trick": "ULTERIOR sounds like 'Interior' यानी अंदर का छिपाहुआ।",
+    "sentence": "He had an ulterior motive for helpingme."
+  },
+  {
+    "id": "Q19",
+    "word": "Unkempt",
+    "hindi": "गंदा",
+    "answer": "Dirty",
+    "answer_hindi": "अस्त-व्यस्त",
+    "trick": "UN+ KEPT = जिसे ठीक से रखा न गया हो।",
+    "sentence": "He had an unkempt beard andmessyhair."
+  },
+  {
+    "id": "Q20",
+    "word": "Unequivocal",
+    "hindi": "स्पष्ट",
+    "answer": "Clear",
+    "answer_hindi": "साफ",
+    "trick": "UN+ EQUAL + VOCAL = एक ही आवाज में स्पष्ट बात।",
+    "sentence": "He gave an unequivocalanswer in theinterview."
+  },
+  {
+    "id": "Q21",
+    "word": "Unsavoury",
+    "hindi": "अप्रिय",
+    "answer": "Unpleasant",
+    "answer_hindi": "बेस्वादया बुरा",
+    "trick": "UN + SAVOUR (स्वाद) = जिसका अनुभव बुरा हो।",
+    "sentence": "He wasinvolved in some unsavourybusiness."
+  },
+  {
+    "id": "Q22",
+    "word": "Unruly",
+    "hindi": "अनियंत्रित",
+    "answer": "Lawless",
+    "answer_hindi": "नियमतोड़ने वाला",
+    "trick": "UN + RULE = जो नियमों को न माने।",
+    "sentence": "The teacherstruggled with an unrulyclass."
+  },
+  {
+    "id": "Q23",
+    "word": "Urbane",
+    "hindi": "शिष्ट",
+    "answer": "Sophisticated",
+    "answer_hindi": "सभ्य",
+    "trick": "URBAN(शहर) के लोग सभ्य (urbane) होते हैं।",
+    "sentence": "He was an urbane and charminggentleman."
+  },
+  {
+    "id": "Q24",
+    "word": "Underneath",
+    "hindi": "नीचे",
+    "answer": "Beneath",
+    "answer_hindi": "केनीचे",
+    "trick": "UNDER (नीचे) + NEATH = बिल्कुल नीचे।",
+    "sentence": "The cat washiding underneath thetable."
+  },
+  {
+    "id": "Q25",
+    "word": "Unconscionable",
+    "hindi": "अत्यधिकबुरा",
+    "answer": "Egregious",
+    "answer_hindi": "चौंकाने वाला खराब",
+    "trick": "UN +CONSCIENCE = बिना ज़मीर के किया गया बुरा काम।",
+    "sentence": "Taking money from thepoor isunconscionable."
+  },
+  {
+    "id": "Q26",
+    "word": "Usurp",
+    "hindi": "हड़पना",
+    "answer": "Seize",
+    "answer_hindi": "जबरदस्तीलेना",
+    "trick": "U + SURP (सर्प) = सांप की तरह चुपके से जगहहड़पना।",
+    "sentence": "The prince tried to usurp thethrone."
+  },
+  {
+    "id": "Q27",
+    "word": "Unanimously",
+    "hindi": "सर्वसम्मतिसे",
+    "answer": "Collectively",
+    "answer_hindi": "मिलकर",
+    "trick": "UNI (एक) + ANIMA(मन) = सबका एक मन होना।",
+    "sentence": "The bill was passed unanimously by theparliament."
+  }
+]

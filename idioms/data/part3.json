@@ -1,0 +1,578 @@
+[
+  {
+    "id": 193,
+    "idiom": "By the same token",
+    "english_meaning": "For the same reason or in the same way",
+    "hindi_meaning": "उसी कारण से या उसी तरह"
+  },
+  {
+    "id": 194,
+    "idiom": "By the skin of one's teeth",
+    "english_meaning": "with the barest possible margin",
+    "hindi_meaning": "बहुत कम अंतर से"
+  },
+  {
+    "id": 195,
+    "idiom": "By the sweat of his brow",
+    "english_meaning": "Hard work",
+    "hindi_meaning": "कड़ी मेहनत से"
+  },
+  {
+    "id": 196,
+    "idiom": "Cake walk",
+    "english_meaning": "very easy task",
+    "hindi_meaning": "बहुत आसान काम"
+  },
+  {
+    "id": 197,
+    "idiom": "Call a spade a spade",
+    "english_meaning": "To speak truthfully",
+    "hindi_meaning": "साफ़-साफ़ सच बोलना"
+  },
+  {
+    "id": 198,
+    "idiom": "Call around",
+    "english_meaning": "To call many people",
+    "hindi_meaning": "कई लोगों को फोन करना"
+  },
+  {
+    "id": 199,
+    "idiom": "Call it a day",
+    "english_meaning": "stop working",
+    "hindi_meaning": "काम बंद करना (आज के लिए समाप्त करना)"
+  },
+  {
+    "id": 200,
+    "idiom": "Call off",
+    "english_meaning": "To cancel something",
+    "hindi_meaning": "किसी चीज़ को रद्द करना"
+  },
+  {
+    "id": 201,
+    "idiom": "Came of age",
+    "english_meaning": "become an adult",
+    "hindi_meaning": "वयस्क होना (बालिग होना)"
+  },
+  {
+    "id": 202,
+    "idiom": "Came to nothing / To end in smoke",
+    "english_meaning": "To end in smoke / No result",
+    "hindi_meaning": "बेकार हो जाना; कोई परिणाम न निकलना"
+  },
+  {
+    "id": 203,
+    "idiom": "Care a hang",
+    "english_meaning": "Showing no interest",
+    "hindi_meaning": "कोई परवाह न करना"
+  },
+  {
+    "id": 204,
+    "idiom": "Care a hang",
+    "english_meaning": "To show no interest or concern",
+    "hindi_meaning": "कोई परवाह न करना"
+  },
+  {
+    "id": 205,
+    "idiom": "Carried away by",
+    "english_meaning": "To become very excited or emotional",
+    "hindi_meaning": "बहुत उत्साहित या भावुक हो जाना"
+  },
+  {
+    "id": 206,
+    "idiom": "Carrot and stick policy",
+    "english_meaning": "Using reward and punishment to control behaviour",
+    "hindi_meaning": "व्यवहार नियंत्रित करने के लिए इनाम और सज़ा की नीति"
+  },
+  {
+    "id": 207,
+    "idiom": "Carry coals to newcastle",
+    "english_meaning": "do something unnecessary",
+    "hindi_meaning": "अनावश्यक काम करना (जहाँ जरूरत न हो वहाँ देना)"
+  },
+  {
+    "id": 208,
+    "idiom": "Carry off",
+    "english_meaning": "To win or succeed",
+    "hindi_meaning": "जीतना या सफल होना"
+  },
+  {
+    "id": 209,
+    "idiom": "Carry the ball",
+    "english_meaning": "To be in charge or take responsibility",
+    "hindi_meaning": "जिम्मेदारी लेना या प्रभारी होना"
+  },
+  {
+    "id": 210,
+    "idiom": "Cast a slur upon",
+    "english_meaning": "To damage someone's reputation",
+    "hindi_meaning": "बदनामी करना"
+  },
+  {
+    "id": 211,
+    "idiom": "Cast one's bread upon the waters",
+    "english_meaning": "To do good without seeking reward",
+    "hindi_meaning": "बिना स्वार्थ भलाई करना"
+  },
+  {
+    "id": 212,
+    "idiom": "Cast one's bread upon the waters",
+    "english_meaning": "To do good without seeking reward",
+    "hindi_meaning": "बिना स्वार्थ भलाई करना"
+  },
+  {
+    "id": 213,
+    "idiom": "Cast pearls before swine",
+    "english_meaning": "To offer something valuable to someone who does not appreciate it",
+    "hindi_meaning": "अयोग्य व्यक्ति को मूल्यवान चीज देना"
+  },
+  {
+    "id": 214,
+    "idiom": "Cast someone adrift (भटकते हुए)",
+    "english_meaning": "Abandon someone",
+    "hindi_meaning": "छोड़ देना (त्याग देना)"
+  },
+  {
+    "id": 215,
+    "idiom": "Cast the first stone",
+    "english_meaning": "To be the first to criticize",
+    "hindi_meaning": "सबसे पहले आलोचना करना"
+  },
+  {
+    "id": 216,
+    "idiom": "Castle in the air",
+    "english_meaning": "Unrealistic and impossible plan",
+    "hindi_meaning": "अवास्तविक और असंभव योजना"
+  },
+  {
+    "id": 217,
+    "idiom": "Cat's in the cradle",
+    "english_meaning": "To have a complicated relationship",
+    "hindi_meaning": "जटिल या उलझा हुआ संबंध होना"
+  },
+  {
+    "id": 218,
+    "idiom": "Cat's whiskers",
+    "english_meaning": "Extremely impressive; excellent",
+    "hindi_meaning": "बहुत शानदार, बेहतरीन"
+  },
+  {
+    "id": 219,
+    "idiom": "Catch someone's eye",
+    "english_meaning": "attract someone's attention",
+    "hindi_meaning": "किसी का ध्यान आकर्षित करना"
+  },
+  {
+    "id": 220,
+    "idiom": "Caught a Tartar",
+    "english_meaning": "Met someone stronger than expected",
+    "hindi_meaning": "उम्मीद से ज्यादा ताकतवर व्यक्ति से टकराना"
+  },
+  {
+    "id": 221,
+    "idiom": "Caught in a time warp",
+    "english_meaning": "stuck in the past",
+    "hindi_meaning": "अतीत में अटका हुआ"
+  },
+  {
+    "id": 222,
+    "idiom": "Cave in",
+    "english_meaning": "To yield; to give in",
+    "hindi_meaning": "झुक जाना; हार मान लेना"
+  },
+  {
+    "id": 223,
+    "idiom": "Chalk and cheese",
+    "english_meaning": "Very different",
+    "hindi_meaning": "बिल्कुल अलग"
+  },
+  {
+    "id": 224,
+    "idiom": "Change for the better",
+    "english_meaning": "To show improvement in a situation",
+    "hindi_meaning": "स्थिति में सुधार होना"
+  },
+  {
+    "id": 225,
+    "idiom": "Change hands",
+    "english_meaning": "To pass from one owner to another",
+    "hindi_meaning": "एक मालिक से दूसरे मालिक के पास जाना"
+  },
+  {
+    "id": 226,
+    "idiom": "Changed hands",
+    "english_meaning": "change of ownership",
+    "hindi_meaning": "मालिकाना हक बदलना"
+  },
+  {
+    "id": 227,
+    "idiom": "Chapter and verse",
+    "english_meaning": "in full detail",
+    "hindi_meaning": "पूरे विवरण के साथ (सटीक जानकारी)"
+  },
+  {
+    "id": 228,
+    "idiom": "Charley horse",
+    "english_meaning": "Cramp",
+    "hindi_meaning": "मांसपेशियों में ऐंठन"
+  },
+  {
+    "id": 229,
+    "idiom": "Chew someone out",
+    "english_meaning": "To scold or reprimand severely",
+    "hindi_meaning": "किसी को बुरी तरह डाँटना"
+  },
+  {
+    "id": 230,
+    "idiom": "Chew the cud of reflection",
+    "english_meaning": "think deeply",
+    "hindi_meaning": "गहराई से सोचना (चिंतन करना)"
+  },
+  {
+    "id": 231,
+    "idiom": "Chicken out",
+    "english_meaning": "To back out of something due to fear",
+    "hindi_meaning": "डर के कारण पीछे हट जाना"
+  },
+  {
+    "id": 232,
+    "idiom": "Chink in armour",
+    "english_meaning": "A weak point or area of vulnerability",
+    "hindi_meaning": "कमजोरी या कमजोर पक्ष"
+  },
+  {
+    "id": 233,
+    "idiom": "Chip in",
+    "english_meaning": "To contribute",
+    "hindi_meaning": "योगदान देना"
+  },
+  {
+    "id": 234,
+    "idiom": "Chip on the shoulder",
+    "english_meaning": "easily offended",
+    "hindi_meaning": "नाराज़ रहने वाला (मन में शिकायत रखना)"
+  },
+  {
+    "id": 235,
+    "idiom": "Clear as mud",
+    "english_meaning": "very difficult to understand",
+    "hindi_meaning": "समझने में बहुत कठिन"
+  },
+  {
+    "id": 236,
+    "idiom": "Clear out",
+    "english_meaning": "To remove things from a place",
+    "hindi_meaning": "किसी स्थान से चीज़ों को हटा देना"
+  },
+  {
+    "id": 237,
+    "idiom": "Clear the decks",
+    "english_meaning": "Prepare for action",
+    "hindi_meaning": "तैयारी करना (तैयार हो जाना)"
+  },
+  {
+    "id": 238,
+    "idiom": "Clip one's wings",
+    "english_meaning": "To restrict someone's freedom or power",
+    "hindi_meaning": "किसी की स्वतंत्रता या शक्ति सीमित करना"
+  },
+  {
+    "id": 239,
+    "idiom": "Close shave",
+    "english_meaning": "narrow escape",
+    "hindi_meaning": "बाल-बाल बचना (कठिन बचाव)"
+  },
+  {
+    "id": 240,
+    "idiom": "Close the book",
+    "english_meaning": "To stop working on something; to end it",
+    "hindi_meaning": "किसी कार्य को समाप्त कर देना"
+  },
+  {
+    "id": 241,
+    "idiom": "Close to one's heart",
+    "english_meaning": "To be very dear and important to someone",
+    "hindi_meaning": "किसी के लिए बहुत प्रिय और महत्वपूर्ण होना"
+  },
+  {
+    "id": 242,
+    "idiom": "Close-fisted person",
+    "english_meaning": "A miserly person who is unwilling to spend money",
+    "hindi_meaning": "कंजूस व्यक्ति"
+  },
+  {
+    "id": 243,
+    "idiom": "Cloven hoof",
+    "english_meaning": "A hidden evil nature or bad intention",
+    "hindi_meaning": "छिपा हुआ बुरा स्वभाव या दुर्भावना"
+  },
+  {
+    "id": 244,
+    "idiom": "Clutching (पकड़कर) at straws (भूसा)",
+    "english_meaning": "Seeking weak help",
+    "hindi_meaning": "बेकार सहारा ढूँढना (निराश प्रयास)"
+  },
+  {
+    "id": 245,
+    "idiom": "Coals of fire upon his head",
+    "english_meaning": "Repay evil with kindness",
+    "hindi_meaning": "बुराई का जवाब भलाई से देना (नेकी करना)"
+  },
+  {
+    "id": 246,
+    "idiom": "Coals of fire upon his head",
+    "english_meaning": "To shame an enemy through kindness",
+    "hindi_meaning": "दया दिखाकर शत्रु को शर्मिंदा करना"
+  },
+  {
+    "id": 247,
+    "idiom": "Cock of the walk",
+    "english_meaning": "dominating person",
+    "hindi_meaning": "दबदबा रखने वाला व्यक्ति (सरगना)"
+  },
+  {
+    "id": 248,
+    "idiom": "Cold fish",
+    "english_meaning": "An unemotional and unsympathetic person",
+    "hindi_meaning": "भावनाहीन व्यक्ति"
+  },
+  {
+    "id": 249,
+    "idiom": "Come by",
+    "english_meaning": "To obtain or acquire something",
+    "hindi_meaning": "कुछ प्राप्त करना"
+  },
+  {
+    "id": 250,
+    "idiom": "Come down with",
+    "english_meaning": "to get sick",
+    "hindi_meaning": "बीमार पड़ना"
+  },
+  {
+    "id": 251,
+    "idiom": "Come hell or high water",
+    "english_meaning": "No matter what happens",
+    "hindi_meaning": "चाहे कुछ भी हो जाए"
+  },
+  {
+    "id": 252,
+    "idiom": "Come in handy",
+    "english_meaning": "prove useful",
+    "hindi_meaning": "काम आना"
+  },
+  {
+    "id": 253,
+    "idiom": "Come to the point",
+    "english_meaning": "To speak directly about the main issue",
+    "hindi_meaning": "सीधे मुख्य विषय पर आना"
+  },
+  {
+    "id": 254,
+    "idiom": "Cook someone's goose",
+    "english_meaning": "ruin someone's plans or prospects",
+    "hindi_meaning": "किसी की योजना या उम्मीदें बिगाड़ देना"
+  },
+  {
+    "id": 255,
+    "idiom": "Cost an arm and a leg",
+    "english_meaning": "To be very expensive",
+    "hindi_meaning": "बहुत महँगा होना"
+  },
+  {
+    "id": 256,
+    "idiom": "Count on",
+    "english_meaning": "To depend on",
+    "hindi_meaning": "निर्भर रहना"
+  },
+  {
+    "id": 257,
+    "idiom": "Counting your chickens",
+    "english_meaning": "confident of success",
+    "hindi_meaning": "पहले से सफलता मान लेना (अधिक आशावादी होना)"
+  },
+  {
+    "id": 258,
+    "idiom": "Counting your chickens",
+    "english_meaning": "Confident of success",
+    "hindi_meaning": "पहले से सफलता मान लेना"
+  },
+  {
+    "id": 259,
+    "idiom": "Creature of habit",
+    "english_meaning": "One who does same thing in the same way",
+    "hindi_meaning": "आदतन एक ही काम करने वाला"
+  },
+  {
+    "id": 260,
+    "idiom": "Crocodile tears",
+    "english_meaning": "Pretended show of sorrow",
+    "hindi_meaning": "झूठे आँसू; दिखावटी दुख"
+  },
+  {
+    "id": 261,
+    "idiom": "Cross a bridge when one comes to it",
+    "english_meaning": "To deal with a problem only when it arises",
+    "hindi_meaning": "समस्या आने पर ही उसका सामना करना"
+  },
+  {
+    "id": 262,
+    "idiom": "Cross one's palm with silver",
+    "english_meaning": "To pay someone, especially as a bribe",
+    "hindi_meaning": "किसी को पैसे देना, खासकर रिश्वत के रूप में"
+  },
+  {
+    "id": 263,
+    "idiom": "Cross the Rubicon",
+    "english_meaning": "To make an irreversible decision",
+    "hindi_meaning": "ऐसा निर्णय लेना जिसे बदला न जा सके"
+  },
+  {
+    "id": 264,
+    "idiom": "Cry over spilt milk",
+    "english_meaning": "Regret something that cannot be changed",
+    "hindi_meaning": "बीती बात पर पछताना"
+  },
+  {
+    "id": 265,
+    "idiom": "Crying over spilt milk",
+    "english_meaning": "Regretting something that cannot be changed",
+    "hindi_meaning": "बीती बात पर पछताना"
+  },
+  {
+    "id": 266,
+    "idiom": "Cudgel (गदा) one's brain",
+    "english_meaning": "Think hard",
+    "hindi_meaning": "बहुत सोचना (दिमाग लगाना)"
+  },
+  {
+    "id": 267,
+    "idiom": "Cup of tea",
+    "english_meaning": "Something one likes or excels in",
+    "hindi_meaning": "पसंदीदा या दक्षता वाला कार्य"
+  },
+  {
+    "id": 268,
+    "idiom": "Currying favour",
+    "english_meaning": "seeking approval by flattery",
+    "hindi_meaning": "चापलूसी करना (कृपा पाना)"
+  },
+  {
+    "id": 269,
+    "idiom": "Cut a poor figure",
+    "english_meaning": "make a bad impression",
+    "hindi_meaning": "खराब प्रभाव डालना"
+  },
+  {
+    "id": 270,
+    "idiom": "Cut me dead",
+    "english_meaning": "ignored me deliberately",
+    "hindi_meaning": "जानबूझकर नजरअंदाज करना"
+  },
+  {
+    "id": 271,
+    "idiom": "Cut the crap",
+    "english_meaning": "stop talking nonsense",
+    "hindi_meaning": "बकवास बंद करो"
+  },
+  {
+    "id": 272,
+    "idiom": "Cut the Gordian knot",
+    "english_meaning": "solve a complex problem decisively",
+    "hindi_meaning": "कठिन समस्या को निर्णायक ढंग से हल करना"
+  },
+  {
+    "id": 273,
+    "idiom": "Dance to the tunes",
+    "english_meaning": "To do what someone tells you to do",
+    "hindi_meaning": "किसी के कहे अनुसार चलना"
+  },
+  {
+    "id": 274,
+    "idiom": "Date back to",
+    "english_meaning": "Existed since a particular time in the past",
+    "hindi_meaning": "किसी पुराने समय से अस्तित्व में होना"
+  },
+  {
+    "id": 275,
+    "idiom": "Dawn on",
+    "english_meaning": "To understand something",
+    "hindi_meaning": "किसी बात को समझ में आना"
+  },
+  {
+    "id": 276,
+    "idiom": "Dead ringer",
+    "english_meaning": "exact duplicate",
+    "hindi_meaning": "हूबहु समान (प्रतिरूप)"
+  },
+  {
+    "id": 277,
+    "idiom": "Deal out",
+    "english_meaning": "To distribute something",
+    "hindi_meaning": "किसी चीज़ को बाँटना"
+  },
+  {
+    "id": 278,
+    "idiom": "Depend on",
+    "english_meaning": "To rely on someone",
+    "hindi_meaning": "किसी पर निर्भर रहना"
+  },
+  {
+    "id": 279,
+    "idiom": "Derive from",
+    "english_meaning": "To develop from something",
+    "hindi_meaning": "किसी चीज़ से उत्पन्न या विकसित होना"
+  },
+  {
+    "id": 280,
+    "idiom": "Diamond in the rough",
+    "english_meaning": "person with hidden qualities",
+    "hindi_meaning": "छुपी प्रतिभा वाला व्यक्ति"
+  },
+  {
+    "id": 281,
+    "idiom": "Dicing with death",
+    "english_meaning": "Taking deadly risk",
+    "hindi_meaning": "जान जोखिम में डालना (खतरा मोल लेना)"
+  },
+  {
+    "id": 282,
+    "idiom": "Die down",
+    "english_meaning": "To gradually disappear or become less strong",
+    "hindi_meaning": "धीरे-धीरे समाप्त या कम हो जाना"
+  },
+  {
+    "id": 283,
+    "idiom": "Die out",
+    "english_meaning": "To become extinct",
+    "hindi_meaning": "विलुप्त हो जाना"
+  },
+  {
+    "id": 284,
+    "idiom": "Dig up dirt",
+    "english_meaning": "Find bad information",
+    "hindi_meaning": "बुरी बातें खोजना (राज खोलना)"
+  },
+  {
+    "id": 285,
+    "idiom": "Disappear into thin air",
+    "english_meaning": "disappear suddenly",
+    "hindi_meaning": "अचानक गायब हो जाना"
+  },
+  {
+    "id": 286,
+    "idiom": "Dismissed, thrown out in disgrace (अपमान)",
+    "english_meaning": "Removed shamefully/To be out on your ear",
+    "hindi_meaning": "अपमानित होकर निकाला जाना (बेइज्जत करना)"
+  },
+  {
+    "id": 287,
+    "idiom": "Dog eat dog",
+    "english_meaning": "Ruthlessly competitive",
+    "hindi_meaning": "कट्टर प्रतिस्पर्धी"
+  },
+  {
+    "id": 288,
+    "idiom": "Donkey's years",
+    "english_meaning": "Long time",
+    "hindi_meaning": "बहुत लंबा समय"
+  }
+]

@@ -1,0 +1,387 @@
+[
+  {
+    "id": 1,
+    "word": "Ambiguous",
+    "english_meaning": "Having dual or unclear meanings; open to interpretation",
+    "hindi_meaning": "अस्पष्ट/द्व्यर्थी",
+    "trick": "AMBI = Both — dono meanings nikalta hai"
+  },
+  {
+    "id": 2,
+    "word": "Anonymous",
+    "english_meaning": "Individuals whose names or identities are completely unrevealed or unknown",
+    "hindi_meaning": "गुमनाम",
+    "trick": "AN = No + ONYM = Name — no name, nameless"
+  },
+  {
+    "id": 3,
+    "word": "Antediluvian",
+    "english_meaning": "Extremely old-fashioned",
+    "hindi_meaning": "अत्यंत प्राचीन",
+    "trick": ""
+  },
+  {
+    "id": 4,
+    "word": "Arrogance",
+    "english_meaning": "Excessive pride",
+    "hindi_meaning": "अहंकार",
+    "trick": ""
+  },
+  {
+    "id": 5,
+    "word": "Benign",
+    "english_meaning": "A mild, non-cancerous tumor that is not likely to spread",
+    "hindi_meaning": "सौम्य (गैर-घातक)",
+    "trick": "BENIGN = BENI + GN — beni (good in Italian) — bura nahi hai"
+  },
+  {
+    "id": 6,
+    "word": "Brittle",
+    "english_meaning": "Easily broken or damaged; fragile",
+    "hindi_meaning": "भंगुर/आसानी से टूटने वाला",
+    "trick": "BRITTLE = Biscuit brittle — biscuit toot jaata hai aasani se"
+  },
+  {
+    "id": 7,
+    "word": "Circumspect",
+    "english_meaning": "Being highly cautious, wary, and scanning around with a careful examination",
+    "hindi_meaning": "चौकस/एहतियाती",
+    "trick": "CIRCUM = Around + SPECT = Look — charon taraf dekhna, careful rehna"
+  },
+  {
+    "id": 8,
+    "word": "Contentious",
+    "english_meaning": "Fond of arguing",
+    "hindi_meaning": "बहस करने वाला",
+    "trick": "Someone who creates 'Contention' (Dispute)"
+  },
+  {
+    "id": 9,
+    "word": "Diligent",
+    "english_meaning": "Working with constant industrious effort, precision, and careful attention",
+    "hindi_meaning": "मेहनती/परिश्रमी",
+    "trick": "DILIGEN = Careful selection (Latin) — mehnat se select karna/karna"
+  },
+  {
+    "id": 10,
+    "word": "Disgruntled",
+    "english_meaning": "Feeling deeply disappointed, resentful, and annoyed by a situation",
+    "hindi_meaning": "खिन्न/असंतुष्ट",
+    "trick": "DIS + GRUNTLED — grunt (bhadbadhana) karne se bhi zyaada naraaz"
+  },
+  {
+    "id": 11,
+    "word": "Edible",
+    "english_meaning": "Fit or suitable to be eaten",
+    "hindi_meaning": "खाने योग्य",
+    "trick": "EDIBLE = Eat + ible — eat karne layak"
+  },
+  {
+    "id": 12,
+    "word": "Effervescent",
+    "english_meaning": "Highly animated, lively, bubbling with extreme energy and enthusiasm",
+    "hindi_meaning": "उत्साही/उमंगपूर्ण",
+    "trick": "EFFERVESCE = Bubble up — soft drink ke bubbles jaisi energy"
+  },
+  {
+    "id": 13,
+    "word": "Eligible",
+    "english_meaning": "Qualified or suitable",
+    "hindi_meaning": "योग्य",
+    "trick": "Capable of being selected"
+  },
+  {
+    "id": 14,
+    "word": "Facetious",
+    "english_meaning": "Joking about serious matters",
+    "hindi_meaning": "गंभीर बात को मज़ाक में लेने वाला",
+    "trick": "Face (Making faces/joking) in serious times"
+  },
+  {
+    "id": 15,
+    "word": "Fastidious",
+    "english_meaning": "Extreme or excessive focus on cleanliness or orderly habits",
+    "hindi_meaning": "दुराराध्य/नखरेबाज़",
+    "trick": "FAST + IDIOUS — itne fast standards hain ki koi meet nahi kar sakta"
+  },
+  {
+    "id": 16,
+    "word": "Ferocious",
+    "english_meaning": "Very fierce or violent",
+    "hindi_meaning": "बहुत उग्र या हिंसक",
+    "trick": "Fierce like a lion"
+  },
+  {
+    "id": 17,
+    "word": "Garrulous",
+    "english_meaning": "A person who talks excessively",
+    "hindi_meaning": "बहुत बोलने वाला",
+    "trick": ""
+  },
+  {
+    "id": 18,
+    "word": "Hypocrisy",
+    "english_meaning": "Pretending to have virtues one does not practice",
+    "hindi_meaning": "पाखंड",
+    "trick": ""
+  },
+  {
+    "id": 19,
+    "word": "Illegible",
+    "english_meaning": "Handwriting that is impossible or difficult to read",
+    "hindi_meaning": "अपठनीय",
+    "trick": "IL + LEGIBLE = Not + Readable — doctor ki writing classic example"
+  },
+  {
+    "id": 20,
+    "word": "Impeccable",
+    "english_meaning": "Perfect and without any fault or mistake",
+    "hindi_meaning": "पूर्णतः निर्दोष और बिना किसी गलती के",
+    "trick": "Im (Not) + Pecca (Sin/Error) — Sinless/Perfect"
+  },
+  {
+    "id": 21,
+    "word": "Inaudible",
+    "english_meaning": "Impossible to hear",
+    "hindi_meaning": "जिसे सुना न जा सके",
+    "trick": "In (Not) + Audio (Sound)"
+  },
+  {
+    "id": 22,
+    "word": "Incombustible",
+    "english_meaning": "Incapable of catching fire or burning",
+    "hindi_meaning": "जो आग न पकड़ सके या जल न सके",
+    "trick": "In (Not) + Combustion (Burning)"
+  },
+  {
+    "id": 23,
+    "word": "Incredible",
+    "english_meaning": "Hard or impossible to believe",
+    "hindi_meaning": "अविश्वसनीय",
+    "trick": "IN = Not + CREDIBLE = Believable — believe hi nahi hota"
+  },
+  {
+    "id": 24,
+    "word": "Indelible",
+    "english_meaning": "Impossible to erase",
+    "hindi_meaning": "जिसे मिटाया न जा सके",
+    "trick": "In (Not) + Dele (Delete) — Cannot delete"
+  },
+  {
+    "id": 25,
+    "word": "Ineffable",
+    "english_meaning": "Impossible to describe",
+    "hindi_meaning": "जिसे शब्दों में न बताया जा सके",
+    "trick": "Too beautiful for words"
+  },
+  {
+    "id": 26,
+    "word": "Innocuous",
+    "english_meaning": "Highly harmless, entirely benign, and causing absolutely no injury",
+    "hindi_meaning": "अहानिकर",
+    "trick": "IN = Not + NOCUOUS = Harmful — koi nuksaan nahi karta"
+  },
+  {
+    "id": 27,
+    "word": "Insatiable",
+    "english_meaning": "An insatiable individual whose deep desires can never be satisfied",
+    "hindi_meaning": "अतृप्त/जो संतुष्ट न हो सके",
+    "trick": "IN = Not + SATI = Enough — kabhi satisfy nahi hota"
+  },
+  {
+    "id": 28,
+    "word": "Insidious",
+    "english_meaning": "Gradually causing harm in a secret or unnoticed way",
+    "hindi_meaning": "धीरे-धीरे और छिपे रूप से हानि पहुँचाने वाला",
+    "trick": "Inside + Hideous — Harm hidden inside"
+  },
+  {
+    "id": 29,
+    "word": "Integrity",
+    "english_meaning": "Honesty and strong moral principles",
+    "hindi_meaning": "ईमानदारी",
+    "trick": ""
+  },
+  {
+    "id": 30,
+    "word": "Inveterate",
+    "english_meaning": "A habit or disease that is long-standing and firmly established over time",
+    "hindi_meaning": "पुराना/जड़ पकड़ा हुआ",
+    "trick": "IN + VETER = Old (veterinary — purane animals treat karna) — old habit"
+  },
+  {
+    "id": 31,
+    "word": "Invincible",
+    "english_meaning": "Impossible to defeat",
+    "hindi_meaning": "जिसे हराया न जा सके",
+    "trick": "In (Not) + Vincible (Conquerable)"
+  },
+  {
+    "id": 32,
+    "word": "Irascible",
+    "english_meaning": "A person who becomes angry very easily",
+    "hindi_meaning": "बहुत जल्दी क्रोधित होने वाला व्यक्ति",
+    "trick": "Ire (Anger) — Easily triggered"
+  },
+  {
+    "id": 33,
+    "word": "Lanky",
+    "english_meaning": "Uncomfortably tall, thin, and loosely built in physical posture",
+    "hindi_meaning": "दुबला-पतला और लंबा",
+    "trick": "LANKY = Long + Lanky — bamboo jaisa"
+  },
+  {
+    "id": 34,
+    "word": "Licentious",
+    "english_meaning": "Displaying a complete lack of moral discipline or sexual restraints",
+    "hindi_meaning": "अनैतिक/कामुक",
+    "trick": "LICENSE = Permission — khud ko sab kuch karne ki license de rakha hai"
+  },
+  {
+    "id": 35,
+    "word": "Luxuriant",
+    "english_meaning": "Rich or abundant in growth",
+    "hindi_meaning": "प्रचुर / सघन",
+    "trick": ""
+  },
+  {
+    "id": 36,
+    "word": "Malevolent",
+    "english_meaning": "Wishing to cause harm",
+    "hindi_meaning": "नुकसान पहुँचाने की इच्छा रखने वाला",
+    "trick": "Mal (Bad) + Volent (Will) — Bad will"
+  },
+  {
+    "id": 37,
+    "word": "Malignant",
+    "english_meaning": "Very harmful, dangerous, or cancerous in nature",
+    "hindi_meaning": "अत्यंत हानिकारक, घातक या कैंसरयुक्त",
+    "trick": "Mal (Bad) — Dangerous tumor"
+  },
+  {
+    "id": 38,
+    "word": "Mediocre",
+    "english_meaning": "Lacking high talent or distinction; completely average in performance",
+    "hindi_meaning": "औसत दर्जे का",
+    "trick": "MEDI = Middle — middle mein hi rehta hai, na zyaada na kam"
+  },
+  {
+    "id": 39,
+    "word": "Modesty",
+    "english_meaning": "Humility; lack of vanity",
+    "hindi_meaning": "विनम्रता",
+    "trick": ""
+  },
+  {
+    "id": 40,
+    "word": "Monumental",
+    "english_meaning": "Of outstanding, epochal significance; exceptionally great or historic",
+    "hindi_meaning": "अत्यंत महत्त्वपूर्ण",
+    "trick": "MONUMENT = Yaadgaar — monument jaisi importance"
+  },
+  {
+    "id": 41,
+    "word": "Ominous",
+    "english_meaning": "Suggesting that something bad is going to happen",
+    "hindi_meaning": "किसी बुरी घटना का संकेत देने वाला",
+    "trick": "Bad 'Omen'"
+  },
+  {
+    "id": 42,
+    "word": "Opaque",
+    "english_meaning": "A physical substance through which light cannot pass",
+    "hindi_meaning": "अपारदर्शी",
+    "trick": "OPAQUE = O + Paque — light 'pack' ho jaati hai, nahi nikal sakti"
+  },
+  {
+    "id": 43,
+    "word": "Palatable",
+    "english_meaning": "Pleasant or acceptable to the taste",
+    "hindi_meaning": "स्वादिष्ट या स्वाद में अच्छा लगने वाला",
+    "trick": "Good for the 'Palate' (Roof of mouth)"
+  },
+  {
+    "id": 44,
+    "word": "Pensive",
+    "english_meaning": "A deeply thoughtful person",
+    "hindi_meaning": "चिंतनशील",
+    "trick": ""
+  },
+  {
+    "id": 45,
+    "word": "Perfidious",
+    "english_meaning": "A person who is dishonest, disloyal, and untrustworthy",
+    "hindi_meaning": "विश्वासघाती और धोखेबाज़ व्यक्ति",
+    "trick": "Per (Through) + Fid (Faith/Trust) — Breaking faith"
+  },
+  {
+    "id": 46,
+    "word": "Potable",
+    "english_meaning": "Fit or suitable to be drunk (water)",
+    "hindi_meaning": "पीने योग्य",
+    "trick": "POTABLE = Pot (bottle/pot) — pot mein peene ka paani"
+  },
+  {
+    "id": 47,
+    "word": "Pretentious",
+    "english_meaning": "Making an excessive, showy, or exaggerated outward pretence to impress",
+    "hindi_meaning": "दिखावटी",
+    "trick": "PRETEND + IOUS — pretend karna bahut zyaada"
+  },
+  {
+    "id": 48,
+    "word": "Pusillanimous",
+    "english_meaning": "Lacking minimal resolution or courage; highly weak and cowardly",
+    "hindi_meaning": "कायर/डरपोक",
+    "trick": "PUSILL = Small + ANIMUS = Spirit — choti jaan (spirit) wala = coward"
+  },
+  {
+    "id": 49,
+    "word": "Quintessential",
+    "english_meaning": "Representing the most perfect or typical feature of a concept",
+    "hindi_meaning": "सर्वोत्कृष्ट/ठेठ",
+    "trick": "QUINT = Five (fifth element = best) + ESSENTIAL — fifth essence = perfection"
+  },
+  {
+    "id": 50,
+    "word": "Rational",
+    "english_meaning": "Explicitly sound or valid; based on clear reasoning",
+    "hindi_meaning": "तर्कसंगत",
+    "trick": "RATIO = Reason — ratio nikalna = logical thinking"
+  },
+  {
+    "id": 51,
+    "word": "Recalcitrant",
+    "english_meaning": "A person who stubbornly refuses to obey rules or authority",
+    "hindi_meaning": "नियमों या अधिकार का हठपूर्वक विरोध करने वाला व्यक्ति",
+    "trick": "Re (Against) + Calci (Heel) — Digging heels in to resist"
+  },
+  {
+    "id": 52,
+    "word": "Reticent",
+    "english_meaning": "Highly reserved, silent, or tightly restrained in speech",
+    "hindi_meaning": "अल्पभाषी/संकोची",
+    "trick": "RETICENT = Retire + Cent — cent (quiet) mein retire ho gaya hai"
+  },
+  {
+    "id": 53,
+    "word": "Reverent",
+    "english_meaning": "Showing deep respect",
+    "hindi_meaning": "श्रद्धालु / आदरणीय",
+    "trick": ""
+  },
+  {
+    "id": 54,
+    "word": "Veracious",
+    "english_meaning": "Truthful",
+    "hindi_meaning": "सच बोलने वाला",
+    "trick": "Ver (Truth) — Verified as truth"
+  },
+  {
+    "id": 55,
+    "word": "Versatile",
+    "english_meaning": "One who is dynamic and fits multiple fields",
+    "hindi_meaning": "बहुमुखी प्रतिभा वाला",
+    "trick": "VERSE = Turn — kai directions mein easily turn kar sakta hai"
+  }
+]

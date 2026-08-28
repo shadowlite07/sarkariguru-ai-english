@@ -1,0 +1,818 @@
+[
+  {
+    "word": "Languorous",
+    "english_meaning": "Characterized by tiredness or inactivity, especially of a pleasurable kind",
+    "hindi_meaning": "थका हुआ / सुस्त (आलसी ढंग से)",
+    "id": 105
+  },
+  {
+    "word": "Laurel",
+    "english_meaning": "A symbol of honour or victory",
+    "hindi_meaning": "सम्मान या विजय का प्रतीक (लॉरेल)",
+    "id": 23
+  },
+  {
+    "word": "Leisure",
+    "english_meaning": "Use of free time for enjoyment",
+    "hindi_meaning": "अवकाश / फुर्सत",
+    "id": 157
+  },
+  {
+    "word": "Liaison",
+    "english_meaning": "Communication or cooperation which facilitates a close working relationship",
+    "hindi_meaning": "मेलजोल / संपर्क",
+    "id": 158
+  },
+  {
+    "word": "Lineage",
+    "english_meaning": "Ancestry or pedigree",
+    "hindi_meaning": "वंशावली / पूर्वज",
+    "id": 2
+  },
+  {
+    "word": "Lingua franca",
+    "english_meaning": "A common language used between speakers of different languages",
+    "hindi_meaning": "संपर्क भाषा",
+    "id": 223
+  },
+  {
+    "word": "Log book",
+    "english_meaning": "A book used to record events or visits",
+    "hindi_meaning": "पंजी / लॉग बुक",
+    "id": 215
+  },
+  {
+    "word": "Logistics sectors",
+    "english_meaning": "Industries involved in movement and delivery of goods",
+    "hindi_meaning": "परिवहन एवं माल-वितरण क्षेत्र",
+    "id": 45
+  },
+  {
+    "word": "Long-term well-being",
+    "english_meaning": "Health and wellness over a long period",
+    "hindi_meaning": "दीर्घकालिक स्वास्थ्य",
+    "id": 40
+  },
+  {
+    "word": "Luminescence",
+    "english_meaning": "The emission of light by a substance not resulting from heat",
+    "hindi_meaning": "दीप्ति / प्रकाश उत्पन्न होना",
+    "id": 156
+  },
+  {
+    "word": "Machinery",
+    "english_meaning": "Machines collectively or the components of a machine",
+    "hindi_meaning": "मशीनरी / तंत्र",
+    "id": 246
+  },
+  {
+    "word": "Made peace with",
+    "english_meaning": "Accepted something without further resistance",
+    "hindi_meaning": "समझौता कर लिया",
+    "id": 258
+  },
+  {
+    "word": "Magnanimous",
+    "english_meaning": "Generous or forgiving, especially towards a rival",
+    "hindi_meaning": "उदार / महानुभाव",
+    "id": 277
+  },
+  {
+    "word": "Maintaining",
+    "english_meaning": "Keeping something in a particular condition",
+    "hindi_meaning": "बनाए रखना",
+    "id": 71
+  },
+  {
+    "word": "Malfeasance",
+    "english_meaning": "Wrongdoing, especially by a public official",
+    "hindi_meaning": "दुराचार / कुशासन",
+    "id": 276
+  },
+  {
+    "word": "Marine environments",
+    "english_meaning": "Natural environments of seas and oceans",
+    "hindi_meaning": "समुद्री पर्यावरण",
+    "id": 117
+  },
+  {
+    "word": "Mathematician",
+    "english_meaning": "An expert in or student of mathematics",
+    "hindi_meaning": "गणितज्ञ",
+    "id": 86
+  },
+  {
+    "word": "Maze",
+    "english_meaning": "A complicated network of paths",
+    "hindi_meaning": "भूलभुलैया",
+    "id": 91
+  },
+  {
+    "word": "Mechanical action",
+    "english_meaning": "Physical force or movement",
+    "hindi_meaning": "यांत्रिक क्रिया",
+    "id": 137
+  },
+  {
+    "word": "Medical history",
+    "english_meaning": "A record of a patient's past health information",
+    "hindi_meaning": "चिकित्सा इतिहास",
+    "id": 211
+  },
+  {
+    "word": "Medical practitioners",
+    "english_meaning": "Doctors or healthcare professionals",
+    "hindi_meaning": "चिकित्सक",
+    "id": 19
+  },
+  {
+    "word": "Medieval",
+    "english_meaning": "Relating to the Middle Ages",
+    "hindi_meaning": "मध्यकालीन",
+    "id": 120
+  },
+  {
+    "word": "Mendicant",
+    "english_meaning": "Given to begging",
+    "hindi_meaning": "भिक्षुक / भिखारी",
+    "id": 124
+  },
+  {
+    "word": "Mental well-being",
+    "english_meaning": "Healthy psychological state",
+    "hindi_meaning": "मानसिक स्वास्थ्य",
+    "id": 27
+  },
+  {
+    "word": "Mercenary",
+    "english_meaning": "A soldier who fights for money rather than for a cause or country",
+    "hindi_meaning": "किराये का सैनिक / स्वार्थी",
+    "id": 245
+  },
+  {
+    "word": "Meteorological",
+    "english_meaning": "Relating to meteorology or the atmosphere (Weather)",
+    "hindi_meaning": "मौसम संबंधी",
+    "id": 185
+  },
+  {
+    "word": "Microplastics",
+    "english_meaning": "Tiny plastic particles",
+    "hindi_meaning": "माइक्रोप्लास्टिक",
+    "id": 139
+  },
+  {
+    "word": "Microscopic plastic debris",
+    "english_meaning": "Extremely small pieces of plastic waste",
+    "hindi_meaning": "सूक्ष्म प्लास्टिक कचरा",
+    "id": 122
+  },
+  {
+    "word": "Millionaire",
+    "english_meaning": "A person whose assets are worth one million pounds or dollars or more",
+    "hindi_meaning": "करोड़पति / लखपति",
+    "id": 119
+  },
+  {
+    "word": "Mischievous",
+    "english_meaning": "Causing or showing a fondness for causing trouble in a playful way",
+    "hindi_meaning": "शरारती / नटखट",
+    "id": 118
+  },
+  {
+    "word": "Misdemeanour",
+    "english_meaning": "A minor wrongdoing",
+    "hindi_meaning": "दुराचार / छोटा अपराध",
+    "id": 117
+  },
+  {
+    "word": "Missionary",
+    "english_meaning": "A person sent on a religious mission",
+    "hindi_meaning": "धर्म-प्रचारक",
+    "id": 247
+  },
+  {
+    "word": "Mitigate",
+    "english_meaning": "Reduce the severity of something",
+    "hindi_meaning": "प्रभाव कम करना",
+    "id": 50
+  },
+  {
+    "word": "Mitigating",
+    "english_meaning": "Reducing the severity or risk",
+    "hindi_meaning": "कम करना",
+    "id": 16
+  },
+  {
+    "word": "Mitochondrion",
+    "english_meaning": "An organelle in which energy production occurs",
+    "hindi_meaning": "माइटोकॉन्ड्रिया (कोशिका का पावरहाउस)",
+    "id": 130
+  },
+  {
+    "word": "Mortality",
+    "english_meaning": "Death",
+    "hindi_meaning": "मृत्यु",
+    "id": 125
+  },
+  {
+    "word": "Mosquitoes",
+    "english_meaning": "Slender long-legged flies that suck blood",
+    "hindi_meaning": "मच्छर",
+    "id": 251
+  },
+  {
+    "word": "Motionless",
+    "english_meaning": "Not moving; still",
+    "hindi_meaning": "स्थिर",
+    "id": 195
+  },
+  {
+    "word": "Municipal systems",
+    "english_meaning": "Systems operated by local government bodies",
+    "hindi_meaning": "नगर निकाय प्रणालियाँ",
+    "id": 146
+  },
+  {
+    "word": "Narration",
+    "english_meaning": "Spoken commentary accompanying content",
+    "hindi_meaning": "कथन / वर्णन",
+    "id": 207
+  },
+  {
+    "word": "Naturalism",
+    "english_meaning": "A style based on the accurate depiction of detail",
+    "hindi_meaning": "प्रकृतिवाद",
+    "id": 85
+  },
+  {
+    "word": "Nauseous",
+    "english_meaning": "Feeling sick or inclined to vomit",
+    "hindi_meaning": "मितली जैसा / जी मिचलाना",
+    "id": 3
+  },
+  {
+    "word": "Neither confirmed nor denied",
+    "english_meaning": "Gave no clear yes or no answer",
+    "hindi_meaning": "न पुष्टि की न खंडन",
+    "id": 263
+  },
+  {
+    "word": "Nibble",
+    "english_meaning": "Take small bites out of",
+    "hindi_meaning": "कुतरना",
+    "id": 114
+  },
+  {
+    "word": "Night-shift employees",
+    "english_meaning": "People who work during nighttime hours",
+    "hindi_meaning": "रात की पाली में काम करने वाले कर्मचारी",
+    "id": 36
+  },
+  {
+    "word": "Nightingale",
+    "english_meaning": "A small bird known for its powerful and beautiful song",
+    "hindi_meaning": "बुलबुल",
+    "id": 115
+  },
+  {
+    "word": "Nineteenth",
+    "english_meaning": "Coming after the eighteenth",
+    "hindi_meaning": "उन्नीसवाँ",
+    "id": 116
+  },
+  {
+    "word": "Norman Conquest",
+    "english_meaning": "The 1066 invasion of England by William of Normandy",
+    "hindi_meaning": "नॉर्मन विजय",
+    "id": 228
+  },
+  {
+    "word": "Norse",
+    "english_meaning": "Relating to the language of the Vikings/Scandinavians",
+    "hindi_meaning": "नॉर्स (वाइकिंग भाषा)",
+    "id": 226
+  },
+  {
+    "word": "Obesity",
+    "english_meaning": "Excessive accumulation of body fat",
+    "hindi_meaning": "मोटापा",
+    "id": 43
+  },
+  {
+    "word": "Obstreperous",
+    "english_meaning": "Noisy and difficult to control",
+    "hindi_meaning": "कोलाहलकारी / बेकाबू",
+    "id": 215
+  },
+  {
+    "word": "Oceanic life",
+    "english_meaning": "Living organisms in the ocean",
+    "hindi_meaning": "समुद्री जीवन",
+    "id": 133
+  },
+  {
+    "word": "Onomatopoeia",
+    "english_meaning": "The formation of a word from a sound associated with what is named",
+    "hindi_meaning": "ध्वनि-अनुकरण",
+    "id": 249
+  },
+  {
+    "word": "Opinion",
+    "english_meaning": "A view or judgement formed about something",
+    "hindi_meaning": "राय / विचार",
+    "id": 197
+  },
+  {
+    "word": "Optimism",
+    "english_meaning": "Hopefulness and confidence about the future",
+    "hindi_meaning": "आशावाद",
+    "id": 236
+  },
+  {
+    "word": "Outdoor area",
+    "english_meaning": "A space located outside a building",
+    "hindi_meaning": "बाहरी क्षेत्र",
+    "id": 256
+  },
+  {
+    "word": "Outrageous",
+    "english_meaning": "Shockingly bad or excessive",
+    "hindi_meaning": "अपमानजनक / चौंकाने वाला",
+    "id": 104
+  },
+  {
+    "word": "Palimpsest",
+    "english_meaning": "A manuscript on which later writing has been superimposed on effaced earlier writing",
+    "hindi_meaning": "पुनर्लिखित चर्मपत्र / पन्ना",
+    "id": 66
+  },
+  {
+    "word": "Pamphlets",
+    "english_meaning": "Small printed booklets or leaflets",
+    "hindi_meaning": "पर्चे / पुस्तिकाएँ",
+    "id": 170
+  },
+  {
+    "word": "Pandemic",
+    "english_meaning": "A disease prevalent over a whole country or the world",
+    "hindi_meaning": "महामारी",
+    "id": 38
+  },
+  {
+    "word": "Paraconsistent",
+    "english_meaning": "A logical system that attempts to deal with contradictions in a discriminating way",
+    "hindi_meaning": "परिसंगत तर्क",
+    "id": 140
+  },
+  {
+    "word": "Parallel",
+    "english_meaning": "Side by side and having the same distance continuously between them",
+    "hindi_meaning": "समानांतर",
+    "id": 196
+  },
+  {
+    "word": "Paraphernalia",
+    "english_meaning": "Miscellaneous articles and equipment",
+    "hindi_meaning": "साज-सामान",
+    "id": 95
+  },
+  {
+    "word": "Parsimonious",
+    "english_meaning": "Very unwilling to spend money or use resources",
+    "hindi_meaning": "किफ़ायती / बहुत कंजूस",
+    "id": 100
+  },
+  {
+    "word": "Patriarchal structures",
+    "english_meaning": "Social systems dominated by male authority",
+    "hindi_meaning": "पितृसत्तात्मक ढाँचे",
+    "id": 103
+  },
+  {
+    "word": "Pedagogy",
+    "english_meaning": "The method and practice of teaching",
+    "hindi_meaning": "शिक्षाशास्त्र / शिक्षण पद्धति",
+    "id": 178
+  },
+  {
+    "word": "Penitent",
+    "english_meaning": "Feeling or showing sorrow and regret for having done wrong",
+    "hindi_meaning": "पश्चाताप करने वाला",
+    "id": 208
+  },
+  {
+    "word": "Pension",
+    "english_meaning": "A regular payment made during retirement",
+    "hindi_meaning": "निवृत्ति वेतन / पेंशन",
+    "id": 153
+  },
+  {
+    "word": "Permanently",
+    "english_meaning": "Forever or for an indefinite period",
+    "hindi_meaning": "स्थायी रूप से",
+    "id": 155
+  },
+  {
+    "word": "Permeate",
+    "english_meaning": "Spread throughout (something)",
+    "hindi_meaning": "व्याप्त होना / रिसना",
+    "id": 152
+  },
+  {
+    "word": "Permission",
+    "english_meaning": "The action of officially allowing someone to do something",
+    "hindi_meaning": "अनुमति / इजाजत",
+    "id": 155
+  },
+  {
+    "word": "Perpetrator",
+    "english_meaning": "A person who carries out a harmful or illegal act",
+    "hindi_meaning": "अपराधी / दोषी",
+    "id": 31
+  },
+  {
+    "word": "Perseverance",
+    "english_meaning": "Persistence in doing something despite difficulty or delay in achieving success",
+    "hindi_meaning": "दृढ़ता / लगन",
+    "id": 279
+  },
+  {
+    "word": "Perspicacious",
+    "english_meaning": "Having a ready insight into and understanding of things",
+    "hindi_meaning": "तीक्ष्णबुद्धि / समझदार",
+    "id": 112
+  },
+  {
+    "word": "Persuasion",
+    "english_meaning": "The action of persuading someone to do or believe something",
+    "hindi_meaning": "अनुनय / समझाने-बुझाने की कला",
+    "id": 154
+  },
+  {
+    "word": "Pervasive",
+    "english_meaning": "Spreading widely throughout an area or group",
+    "hindi_meaning": "व्यापक / सर्वव्यापी",
+    "id": 34
+  },
+  {
+    "word": "Pessimism",
+    "english_meaning": "A tendency to see the worst aspect of things",
+    "hindi_meaning": "निराशावाद",
+    "id": 237
+  },
+  {
+    "word": "Photosynthesis",
+    "english_meaning": "The process by which plants convert light into chemical energy",
+    "hindi_meaning": "प्रकाश-संश्लेषण",
+    "id": 28
+  },
+  {
+    "word": "Physical exertion",
+    "english_meaning": "Physical effort or activity",
+    "hindi_meaning": "शारीरिक परिश्रम",
+    "id": 12
+  },
+  {
+    "word": "Physician",
+    "english_meaning": "A person qualified to practise medicine",
+    "hindi_meaning": "चिकित्सक",
+    "id": 89
+  },
+  {
+    "word": "Physicist",
+    "english_meaning": "A scientist who studies physics",
+    "hindi_meaning": "भौतिक विज्ञानी",
+    "id": 163
+  },
+  {
+    "word": "Physiological impairment",
+    "english_meaning": "Damage to normal bodily functions",
+    "hindi_meaning": "शारीरिक कार्यों में हानि",
+    "id": 124
+  },
+  {
+    "word": "Pianos",
+    "english_meaning": "Large keyboard musical instruments",
+    "hindi_meaning": "पियानो",
+    "id": 252
+  },
+  {
+    "word": "Pivotal role",
+    "english_meaning": "A very important role",
+    "hindi_meaning": "महत्वपूर्ण भूमिका",
+    "id": 13
+  },
+  {
+    "word": "Plateau",
+    "english_meaning": "A flat elevated area of land",
+    "hindi_meaning": "पठार",
+    "id": 192
+  },
+  {
+    "word": "Pleiotropy",
+    "english_meaning": "Production by a single gene of two or more apparently unrelated effects",
+    "hindi_meaning": "बहुप्रभाविता",
+    "id": 111
+  },
+  {
+    "word": "Plenipotentiary",
+    "english_meaning": "A person invested with full power of independent action",
+    "hindi_meaning": "पूर्ण-अधिकार प्राप्त प्रतिनिधि",
+    "id": 83
+  },
+  {
+    "word": "Pollution",
+    "english_meaning": "Contamination of the environment",
+    "hindi_meaning": "प्रदूषण",
+    "id": 58
+  },
+  {
+    "word": "Polysemy",
+    "english_meaning": "The coexistence of many possible meanings for a word or phrase",
+    "hindi_meaning": "अनेकार्थकता",
+    "id": 181
+  },
+  {
+    "word": "Postmodernism",
+    "english_meaning": "Late 20th-century style/concept after modernism",
+    "hindi_meaning": "उत्तर-आधुनिकतावाद",
+    "id": 184
+  },
+  {
+    "word": "Power outage",
+    "english_meaning": "A temporary loss of electrical power",
+    "hindi_meaning": "बिजली गुल होना",
+    "id": 237
+  },
+  {
+    "word": "Precisely square",
+    "english_meaning": "Exactly at a right angle",
+    "hindi_meaning": "बिल्कुल चौकोर/सटीक",
+    "id": 251
+  },
+  {
+    "word": "Precision",
+    "english_meaning": "The quality of being exact and accurate",
+    "hindi_meaning": "सटीकता / शुद्धता",
+    "id": 52
+  },
+  {
+    "word": "Predicaments",
+    "english_meaning": "Difficult or troublesome situations",
+    "hindi_meaning": "गंभीर समस्याएँ",
+    "id": 128
+  },
+  {
+    "word": "Preferring",
+    "english_meaning": "Liking one thing better than another",
+    "hindi_meaning": "पसंद करना / प्राथमिकता देना",
+    "id": 128
+  },
+  {
+    "word": "Premature",
+    "english_meaning": "Occurring or done before the usual or proper time",
+    "hindi_meaning": "असामयिक / समय से पहले",
+    "id": 266
+  },
+  {
+    "word": "Preserving",
+    "english_meaning": "Keeping something safe from harm or loss",
+    "hindi_meaning": "सुरक्षित रखना",
+    "id": 239
+  },
+  {
+    "word": "Prevaricate",
+    "english_meaning": "Speak or act in an evasive way",
+    "hindi_meaning": "छल-कपट करना / टालमटोल करना",
+    "id": 271
+  },
+  {
+    "word": "Printing press",
+    "english_meaning": "A machine for printing text and images",
+    "hindi_meaning": "छापाखाना",
+    "id": 231
+  },
+  {
+    "word": "Privilege",
+    "english_meaning": "A special right, advantage, or immunity",
+    "hindi_meaning": "विशेषाधिकार",
+    "id": 67
+  },
+  {
+    "word": "Programming",
+    "english_meaning": "Writing instructions for a computer or machine",
+    "hindi_meaning": "प्रोग्रामिंग",
+    "id": 86
+  },
+  {
+    "word": "Progressive thinkers",
+    "english_meaning": "People who support new ideas and reform",
+    "hindi_meaning": "प्रगतिशील विचारक",
+    "id": 101
+  },
+  {
+    "word": "Proliferation",
+    "english_meaning": "Rapid increase or spread",
+    "hindi_meaning": "तेजी से प्रसार",
+    "id": 112
+  },
+  {
+    "word": "Promotes relaxation",
+    "english_meaning": "Encourages a state of calmness",
+    "hindi_meaning": "आराम को बढ़ावा देना",
+    "id": 219
+  },
+  {
+    "word": "Propel",
+    "english_meaning": "Push or drive forward",
+    "hindi_meaning": "आगे बढ़ाना / धकेलना",
+    "id": 21
+  },
+  {
+    "word": "Prosecutor",
+    "english_meaning": "A legal representative who accuses someone in court",
+    "hindi_meaning": "अभियोजक (सरकारी वकील)",
+    "id": 29
+  },
+  {
+    "word": "Protracted persistence",
+    "english_meaning": "Remaining for a very long time",
+    "hindi_meaning": "लंबे समय तक बने रहना",
+    "id": 118
+  },
+  {
+    "word": "Providence",
+    "english_meaning": "Divine care or nature's protection",
+    "hindi_meaning": "ईश्वरीय विधान / भाग्य",
+    "id": 24
+  },
+  {
+    "word": "Psephology",
+    "english_meaning": "The statistical study of elections and trends in voting",
+    "hindi_meaning": "चुनाव-विश्लेषण",
+    "id": 179
+  },
+  {
+    "word": "Pungent",
+    "english_meaning": "Having a sharply strong taste or smell",
+    "hindi_meaning": "तीखा / कड़वा (गंध या स्वाद)",
+    "id": 187
+  },
+  {
+    "word": "Questionable",
+    "english_meaning": "Doubtful or uncertain",
+    "hindi_meaning": "संदिग्ध",
+    "id": 241
+  },
+  {
+    "word": "Questionnaire",
+    "english_meaning": "A set of printed questions with a choice of answers",
+    "hindi_meaning": "प्रश्नावली",
+    "id": 53
+  },
+  {
+    "word": "Quiet dignity",
+    "english_meaning": "A calm sense of self-respect",
+    "hindi_meaning": "शांत गरिमा",
+    "id": 264
+  },
+  {
+    "word": "Quintessence",
+    "english_meaning": "The most perfect or typical example of a quality or class",
+    "hindi_meaning": "सर्वोत्कृष्ट उदाहरण / सार",
+    "id": 213
+  },
+  {
+    "word": "Radioactivity",
+    "english_meaning": "The emission of energy from unstable atomic nuclei",
+    "hindi_meaning": "रेडियोधर्मिता",
+    "id": 166
+  },
+  {
+    "word": "Ransoms",
+    "english_meaning": "Money demanded for release or recovery",
+    "hindi_meaning": "फिरौती",
+    "id": 154
+  },
+  {
+    "word": "Ransomware attacks",
+    "english_meaning": "Cyberattacks that lock data and demand money",
+    "hindi_meaning": "फिरौती माँगने वाले साइबर हमले",
+    "id": 143
+  },
+  {
+    "word": "Rapid spread",
+    "english_meaning": "Fast dissemination",
+    "hindi_meaning": "तीव्र प्रसार",
+    "id": 174
+  },
+  {
+    "word": "Raw audio recordings",
+    "english_meaning": "Unedited original sound recordings",
+    "hindi_meaning": "कच्ची ऑडियो रिकॉर्डिंग",
+    "id": 201
+  },
+  {
+    "word": "Receptionist",
+    "english_meaning": "A person who greets and assists visitors at a front desk",
+    "hindi_meaning": "रिसेप्शनिस्ट",
+    "id": 210
+  },
+  {
+    "word": "Recklessly",
+    "english_meaning": "Without regard to the danger or the consequences of one's actions",
+    "hindi_meaning": "लापरवाही से",
+    "id": 234
+  },
+  {
+    "word": "Reconnaissance",
+    "english_meaning": "Military observation of a region to locate an enemy or ascertain strategic features",
+    "hindi_meaning": "टोह लेना / सैन्य सर्वेक्षण",
+    "id": 219
+  },
+  {
+    "word": "Recovery protocols",
+    "english_meaning": "Procedures for restoring lost or damaged data",
+    "hindi_meaning": "डेटा पुनर्प्राप्ति प्रक्रियाएँ",
+    "id": 159
+  },
+  {
+    "word": "Referred",
+    "english_meaning": "Mentioned or directed to",
+    "hindi_meaning": "संदर्भित / भेजा गया",
+    "id": 108
+  },
+  {
+    "word": "Regulatory measures",
+    "english_meaning": "Rules or actions used to control something",
+    "hindi_meaning": "नियामक उपाय",
+    "id": 110
+  },
+  {
+    "word": "Release",
+    "english_meaning": "Make available or free",
+    "hindi_meaning": "मुक्त करना",
+    "id": 151
+  },
+  {
+    "word": "Relevant",
+    "english_meaning": "Closely connected or appropriate to what is being done",
+    "hindi_meaning": "प्रासंगिक / मिलता-जुलता",
+    "id": 82
+  },
+  {
+    "word": "Remarkable",
+    "english_meaning": "Worthy of attention; extraordinary",
+    "hindi_meaning": "उल्लेखनीय",
+    "id": 168
+  },
+  {
+    "word": "Renaissance",
+    "english_meaning": "The period of revival of art and learning in Europe",
+    "hindi_meaning": "पुनर्जागरण",
+    "id": 230
+  },
+  {
+    "word": "Rendezvous",
+    "english_meaning": "A meeting at an agreed time and place",
+    "hindi_meaning": "मिलन-स्थल / मुलाकात",
+    "id": 210
+  },
+  {
+    "word": "Renewable options",
+    "english_meaning": "Energy sources that naturally replenish",
+    "hindi_meaning": "नवीकरणीय विकल्प",
+    "id": 3
+  },
+  {
+    "word": "Renewable sources",
+    "english_meaning": "Energy sources that are naturally replenished",
+    "hindi_meaning": "नवीकरणीय ऊर्जा स्रोत",
+    "id": 60
+  },
+  {
+    "word": "Reproductive rights",
+    "english_meaning": "Rights related to reproduction and family planning",
+    "hindi_meaning": "प्रजनन अधिकार",
+    "id": 100
+  },
+  {
+    "word": "Restaurant",
+    "english_meaning": "A place where people pay to sit and eat meals",
+    "hindi_meaning": "भोजनालय / रेस्तरां",
+    "id": 189
+  },
+  {
+    "word": "Retribution",
+    "english_meaning": "Punishment inflicted as vengeance for a wrong act",
+    "hindi_meaning": "प्रतिफल / सज़ा / बदला",
+    "id": 41
+  },
+  {
+    "word": "Revelation",
+    "english_meaning": "A surprising and previously unknown fact",
+    "hindi_meaning": "रहस्योद्घाटन / दिव्य प्रकटीकरण",
+    "id": 19
+  }
+]

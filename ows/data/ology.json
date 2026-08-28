@@ -1,0 +1,371 @@
+[
+  {
+    "id": 1,
+    "word": "Acoustics",
+    "english_meaning": "The science or study of sound properties",
+    "hindi_meaning": "ध्वनि-विज्ञान",
+    "trick": "ACOUSTIC guitar — sunne ka science"
+  },
+  {
+    "id": 2,
+    "word": "Anthropology",
+    "english_meaning": "The holistic scientific study of the origin and evolution of Man",
+    "hindi_meaning": "मानवविज्ञान",
+    "trick": "ANTHROPO = Human (anthropoid = manushya jaisa) — insaan ka study"
+  },
+  {
+    "id": 3,
+    "word": "Archaeology",
+    "english_meaning": "Study of ancient societies via material excavations",
+    "hindi_meaning": "पुरातत्त्व विज्ञान",
+    "trick": "ARCHAEO = Ancient (archive jaisa purana) — khudaai se pata lagana"
+  },
+  {
+    "id": 4,
+    "word": "Astronomy",
+    "english_meaning": "The scientific study of celestial bodies such as stars and planets",
+    "hindi_meaning": "खगोल-विज्ञान",
+    "trick": "ASTRO = Star (astronaut = taaron ki taraf jaane wala) — taaron ka ilm"
+  },
+  {
+    "id": 5,
+    "word": "Cartography",
+    "english_meaning": "The science or study of map-making",
+    "hindi_meaning": "मानचित्रकला",
+    "trick": "CARTA = Map/Card (carte blanche) — naksha banana"
+  },
+  {
+    "id": 6,
+    "word": "Cosmology",
+    "english_meaning": "The scientific study of the origin, structure, and development of the universe",
+    "hindi_meaning": "ब्रह्मांड की उत्पत्ति, संरचना और विकास का वैज्ञानिक अध्ययन",
+    "trick": "Cosmos (Universe) + Logy"
+  },
+  {
+    "id": 7,
+    "word": "Demography",
+    "english_meaning": "The statistical study of human population and its trends",
+    "hindi_meaning": "जनसांख्यिकी",
+    "trick": "DEMO = People (democracy = logon ka raj) — logon ki ginati"
+  },
+  {
+    "id": 8,
+    "word": "Ecology",
+    "english_meaning": "The scientific study of organisms and their interactions with the environment",
+    "hindi_meaning": "पर्यावरण-विज्ञान",
+    "trick": "ECO = Home/Environment (eco-friendly) — paaryavaran ka study"
+  },
+  {
+    "id": 9,
+    "word": "Entomology",
+    "english_meaning": "The scientific study of insects",
+    "hindi_meaning": "कीट-विज्ञान",
+    "trick": "ENTOMO = Insect — into (andar ghusne wale) insects ka study"
+  },
+  {
+    "id": 10,
+    "word": "Etymology",
+    "english_meaning": "The deep historical study of the origin and history of words",
+    "hindi_meaning": "शब्द-व्युत्पत्ति शास्त्र",
+    "trick": "ETYMO = True meaning — ETYMOLOGY ka khud etymo study karo!"
+  },
+  {
+    "id": 11,
+    "word": "Geology",
+    "english_meaning": "The scientific study of the earth, its rock structures, and its history",
+    "hindi_meaning": "भूविज्ञान",
+    "trick": "GEO = Earth (geography, geometry — zamin se juda) — dharti ka study"
+  },
+  {
+    "id": 12,
+    "word": "Gerontology",
+    "english_meaning": "Study of ageing",
+    "hindi_meaning": "वृद्धावस्था का अध्ययन",
+    "trick": "Geron (Old age) + Logy"
+  },
+  {
+    "id": 13,
+    "word": "Horticulture",
+    "english_meaning": "The specialized study or art of growing garden plants",
+    "hindi_meaning": "उद्यान-कृषि",
+    "trick": "HORTI = Garden (hortus in Latin) — garden mein kaam karna"
+  },
+  {
+    "id": 14,
+    "word": "Numismatics",
+    "english_meaning": "The study of coins and medals",
+    "hindi_meaning": "मुद्राशास्त्र",
+    "trick": ""
+  },
+  {
+    "id": 15,
+    "word": "Ornithology",
+    "english_meaning": "The scientific study of birds",
+    "hindi_meaning": "पक्षी-विज्ञान",
+    "trick": "ORNITHO = Bird (ornithopter = pakshi jaisi machine) — chidiya ka ilm"
+  },
+  {
+    "id": 16,
+    "word": "Orography",
+    "english_meaning": "The specialized branch of physical geography that studies mountains",
+    "hindi_meaning": "पर्वत-विज्ञान",
+    "trick": "ORO = Mountain (orogeny = pahad banana) — pahaadon ka study"
+  },
+  {
+    "id": 17,
+    "word": "Pathology",
+    "english_meaning": "Scientific study of bodily diseases and their causes",
+    "hindi_meaning": "रोग-विज्ञान",
+    "trick": "PATHO = Disease/Suffering (sympathy = dukh feel karna) — bimariyon ka study"
+  },
+  {
+    "id": 18,
+    "word": "Petrology",
+    "english_meaning": "Study of rocks",
+    "hindi_meaning": "चट्टानों का अध्ययन",
+    "trick": "Petro (Stone/Rock) + Logy"
+  },
+  {
+    "id": 19,
+    "word": "Photography",
+    "english_meaning": "The art of taking photographs",
+    "hindi_meaning": "छायांकन",
+    "trick": ""
+  },
+  {
+    "id": 20,
+    "word": "Psychology",
+    "english_meaning": "Study of the human mind and behavior",
+    "hindi_meaning": "मनोविज्ञान",
+    "trick": ""
+  },
+  {
+    "id": 21,
+    "word": "Seismology",
+    "english_meaning": "The scientific study of earthquakes and seismic waves",
+    "hindi_meaning": "भूकंपों और भूकंपीय तरंगों का वैज्ञानिक अध्ययन",
+    "trick": "Seismo (Shaking/Earthquake) + Logy"
+  },
+  {
+    "id": 22,
+    "word": "Aesthetics",
+    "english_meaning": "The study of beauty and art",
+    "hindi_meaning": "सौदर्यशास्त्र"
+  },
+  {
+    "id": 23,
+    "word": "Anatomy",
+    "english_meaning": "The science of the bodily structure of living organisms",
+    "hindi_meaning": "शरीर रचना विज्ञान"
+  },
+  {
+    "id": 24,
+    "word": "Astrology",
+    "english_meaning": "The study of celestial positions to predict future events",
+    "hindi_meaning": "ज्योतिष शास्त्र"
+  },
+  {
+    "id": 25,
+    "word": "Biology",
+    "english_meaning": "The study of living organisms",
+    "hindi_meaning": "जीव विज्ञान"
+  },
+  {
+    "id": 26,
+    "word": "Botany",
+    "english_meaning": "The scientific study of plants",
+    "hindi_meaning": "वनस्पति विज्ञान"
+  },
+  {
+    "id": 27,
+    "word": "Cardiology",
+    "english_meaning": "The study of the heart and its diseases",
+    "hindi_meaning": "हृदय विज्ञान"
+  },
+  {
+    "id": 28,
+    "word": "Cosmography",
+    "english_meaning": "The science of the general features of the universe",
+    "hindi_meaning": "ब्रह्मांड वर्णन"
+  },
+  {
+    "id": 29,
+    "word": "Cytology",
+    "english_meaning": "The branch of biology dealing with the study of cells",
+    "hindi_meaning": "कोशिका विज्ञान"
+  },
+  {
+    "id": 30,
+    "word": "Dermatology",
+    "english_meaning": "The scientific study of the skin and its diseases",
+    "hindi_meaning": "त्वचा विज्ञान"
+  },
+  {
+    "id": 31,
+    "word": "Ethics",
+    "english_meaning": "The philosophical study of moral values and rules",
+    "hindi_meaning": "नीतिशास्त्र"
+  },
+  {
+    "id": 32,
+    "word": "Ethnology",
+    "english_meaning": "The study of the characteristics of different peoples",
+    "hindi_meaning": "नृजाति विज्ञान"
+  },
+  {
+    "id": 33,
+    "word": "Eugenics",
+    "english_meaning": "The study of methods to improve genetic quality of a population",
+    "hindi_meaning": "सुजनन विज्ञान"
+  },
+  {
+    "id": 34,
+    "word": "Genetics",
+    "english_meaning": "The science of heredity",
+    "hindi_meaning": "आनुवंशिकी"
+  },
+  {
+    "id": 35,
+    "word": "Geriatrics",
+    "english_meaning": "Branch of medicine dealing with the old",
+    "hindi_meaning": "वृद्धावस्था चिकित्सा"
+  },
+  {
+    "id": 36,
+    "word": "Graphology",
+    "english_meaning": "The study of handwriting",
+    "hindi_meaning": "हस्तलेख विज्ञान"
+  },
+  {
+    "id": 37,
+    "word": "Haematology",
+    "english_meaning": "The study of blood",
+    "hindi_meaning": "रक्त विज्ञान"
+  },
+  {
+    "id": 38,
+    "word": "Horology",
+    "english_meaning": "The study of time and watches",
+    "hindi_meaning": "समय मापन विज्ञान"
+  },
+  {
+    "id": 39,
+    "word": "Hydrography",
+    "english_meaning": "The science of surveying and charting bodies of water",
+    "hindi_meaning": "जलवृत्तांत"
+  },
+  {
+    "id": 40,
+    "word": "Metallurgy",
+    "english_meaning": "The scientific study of metals and their uses",
+    "hindi_meaning": "धातु कर्म"
+  },
+  {
+    "id": 41,
+    "word": "Morphology",
+    "english_meaning": "The scientific study of the structure of animals and plants",
+    "hindi_meaning": "आकृति विज्ञान"
+  },
+  {
+    "id": 42,
+    "word": "Neurology",
+    "english_meaning": "The study of the nervous system and its disorders",
+    "hindi_meaning": "तंत्रिका विज्ञान"
+  },
+  {
+    "id": 43,
+    "word": "Neuroscience",
+    "english_meaning": "The scientific study of the nervous system and brain",
+    "hindi_meaning": "तंत्रिका-विज्ञान"
+  },
+  {
+    "id": 44,
+    "word": "Ophiology",
+    "english_meaning": "The study of snakes",
+    "hindi_meaning": "सर्प विज्ञान"
+  },
+  {
+    "id": 45,
+    "word": "Orology",
+    "english_meaning": "The study of mountains",
+    "hindi_meaning": "पर्वत विज्ञान"
+  },
+  {
+    "id": 46,
+    "word": "Orthopaedics",
+    "english_meaning": "The branch of medicine dealing with bone disorders",
+    "hindi_meaning": "अस्थि-चिकित्सा"
+  },
+  {
+    "id": 47,
+    "word": "Palaeography",
+    "english_meaning": "The study of ancient writings and scriptures",
+    "hindi_meaning": "प्राचीन लिपि-विज्ञान"
+  },
+  {
+    "id": 48,
+    "word": "Pediatrics",
+    "english_meaning": "The branch of medicine concerned with children and their illnesses",
+    "hindi_meaning": "बाल चिकित्सा"
+  },
+  {
+    "id": 49,
+    "word": "Philately",
+    "english_meaning": "The collection and study of postage stamps",
+    "hindi_meaning": "टिकटों का संग्रह"
+  },
+  {
+    "id": 50,
+    "word": "Philology",
+    "english_meaning": "The study of languages",
+    "hindi_meaning": "भाषाशास्त्र"
+  },
+  {
+    "id": 51,
+    "word": "Physiology",
+    "english_meaning": "The study of the functions of the human body",
+    "hindi_meaning": "शरीर क्रिया विज्ञान"
+  },
+  {
+    "id": 52,
+    "word": "Psephology",
+    "english_meaning": "The study of elections and voting patterns",
+    "hindi_meaning": "चुनाव विश्लेषण"
+  },
+  {
+    "id": 53,
+    "word": "Sociology",
+    "english_meaning": "The study of the development, structure, and functioning of human society",
+    "hindi_meaning": "समाजशास्त्र"
+  },
+  {
+    "id": 54,
+    "word": "Speleology",
+    "english_meaning": "The scientific study or exploration of caves",
+    "hindi_meaning": "गुफा विज्ञान"
+  },
+  {
+    "id": 55,
+    "word": "Taxonomy",
+    "english_meaning": "The branch of science concerned with classification, especially of organisms",
+    "hindi_meaning": "वर्गीकरण विज्ञान"
+  },
+  {
+    "id": 56,
+    "word": "Theological",
+    "english_meaning": "Relating to the study of the nature of God and religious belief",
+    "hindi_meaning": "धर्मशास्त्रीय"
+  },
+  {
+    "id": 57,
+    "word": "Theology",
+    "english_meaning": "The study of the nature of God and religious belief",
+    "hindi_meaning": "धर्मशास्त्र"
+  },
+  {
+    "id": 58,
+    "word": "Zoology",
+    "english_meaning": "The scientific study of the behaviour, structure, physiology, classification, and distribution of animals",
+    "hindi_meaning": "प्राणी विज्ञान"
+  }
+]

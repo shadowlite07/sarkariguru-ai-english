@@ -1,0 +1,578 @@
+[
+  {
+    "id": 289,
+    "idiom": "Double-talk",
+    "english_meaning": "speaking to confuse people and avoid truth",
+    "hindi_meaning": "सच छिपाने के लिए उलझाकर बोलना"
+  },
+  {
+    "id": 290,
+    "idiom": "Down the road",
+    "english_meaning": "in future",
+    "hindi_meaning": "भविष्य में"
+  },
+  {
+    "id": 291,
+    "idiom": "Down to earth",
+    "english_meaning": "realistic and practical",
+    "hindi_meaning": "व्यावहारिक"
+  },
+  {
+    "id": 292,
+    "idiom": "Draconian law",
+    "english_meaning": "Very strict law",
+    "hindi_meaning": "बहुत कठोर कानून"
+  },
+  {
+    "id": 293,
+    "idiom": "Drastic times call for drastic measures",
+    "english_meaning": "Extreme situations need extreme actions",
+    "hindi_meaning": "कठिन समय में कठोर कदम जरूरी होते हैं"
+  },
+  {
+    "id": 294,
+    "idiom": "Drive up",
+    "english_meaning": "To irritate someone greatly",
+    "hindi_meaning": "किसी को बहुत चिढ़ाना"
+  },
+  {
+    "id": 295,
+    "idiom": "Drop a line",
+    "english_meaning": "send a brief letter",
+    "hindi_meaning": "छोटा पत्र या संदेश भेजना"
+  },
+  {
+    "id": 296,
+    "idiom": "Early bird",
+    "english_meaning": "first arrival",
+    "hindi_meaning": "सबसे पहले आने वाला"
+  },
+  {
+    "id": 297,
+    "idiom": "Ease off",
+    "english_meaning": "To become less severe gradually",
+    "hindi_meaning": "धीरे-धीरे कम गंभीर होना"
+  },
+  {
+    "id": 298,
+    "idiom": "Easier said than done",
+    "english_meaning": "difficult in practice",
+    "hindi_meaning": "कहना आसान, करना कठिन (मुश्किल काम)"
+  },
+  {
+    "id": 299,
+    "idiom": "Easy does it",
+    "english_meaning": "To do something slowly and carefully",
+    "hindi_meaning": "कोई काम धीरे-धीरे और सावधानी से करना"
+  },
+  {
+    "id": 300,
+    "idiom": "Easy money",
+    "english_meaning": "money earned easily",
+    "hindi_meaning": "आसानी से कमाया पैसा"
+  },
+  {
+    "id": 301,
+    "idiom": "Eat crow",
+    "english_meaning": "admit one's error and endure humiliation",
+    "hindi_meaning": "गलती मानकर अपमान सहना"
+  },
+  {
+    "id": 302,
+    "idiom": "Eat humble pie",
+    "english_meaning": "accept defeat",
+    "hindi_meaning": "हार मान लेना (अपमान सहना)"
+  },
+  {
+    "id": 303,
+    "idiom": "Eat like a horse",
+    "english_meaning": "Eat a lot of food",
+    "hindi_meaning": "बहुत अधिक खाना"
+  },
+  {
+    "id": 304,
+    "idiom": "Eke out",
+    "english_meaning": "Earn with difficulty",
+    "hindi_meaning": "कठिनाई से कमाना या गुजारा करना"
+  },
+  {
+    "id": 305,
+    "idiom": "Elephant in the room",
+    "english_meaning": "Obvious (स्पष्ट) problem",
+    "hindi_meaning": "सबको दिखने वाली समस्या (बड़ा मुद्दा)"
+  },
+  {
+    "id": 306,
+    "idiom": "End of her rope",
+    "english_meaning": "the limit of her patience",
+    "hindi_meaning": "धैर्य की सीमा"
+  },
+  {
+    "id": 307,
+    "idiom": "Everyone and his brother",
+    "english_meaning": "A large number of people",
+    "hindi_meaning": "बहुत सारे लोग"
+  },
+  {
+    "id": 308,
+    "idiom": "Everything but the kitchen sink",
+    "english_meaning": "Including almost everything possible",
+    "hindi_meaning": "लगभग हर चीज़ शामिल होना"
+  },
+  {
+    "id": 309,
+    "idiom": "Explored every avenue",
+    "english_meaning": "tried every possible way",
+    "hindi_meaning": "हर संभव तरीका आजमाया"
+  },
+  {
+    "id": 310,
+    "idiom": "Face the music",
+    "english_meaning": "To accept unpleasant consequences",
+    "hindi_meaning": "बुरे परिणामों का सामना करना"
+  },
+  {
+    "id": 311,
+    "idiom": "Fair and square deal",
+    "english_meaning": "honest and fair treatment",
+    "hindi_meaning": "निष्पक्ष व्यवहार"
+  },
+  {
+    "id": 312,
+    "idiom": "Fair-weather friends",
+    "english_meaning": "Selfish friends",
+    "hindi_meaning": "स्वार्थी मित्र"
+  },
+  {
+    "id": 313,
+    "idiom": "Fallen off the radar",
+    "english_meaning": "Forgotten",
+    "hindi_meaning": "भुला दिया जाना (नजर से दूर)"
+  },
+  {
+    "id": 314,
+    "idiom": "Falling foul of everybody",
+    "english_meaning": "Quarrelling with",
+    "hindi_meaning": "सबसे झगड़ा करना"
+  },
+  {
+    "id": 315,
+    "idiom": "Fathom out",
+    "english_meaning": "To understand something",
+    "hindi_meaning": "किसी बात को समझना"
+  },
+  {
+    "id": 316,
+    "idiom": "Feet of clay",
+    "english_meaning": "Hidden weakness",
+    "hindi_meaning": "छिपी कमजोरी (दोष)"
+  },
+  {
+    "id": 317,
+    "idiom": "Fiddle while Rome burns",
+    "english_meaning": "Ignore problems",
+    "hindi_meaning": "समस्या को नजरअंदाज करना (लापरवाही)"
+  },
+  {
+    "id": 318,
+    "idiom": "Fiddle while Rome burns",
+    "english_meaning": "To waste time in trivial things during a crisis",
+    "hindi_meaning": "संकट के समय तुच्छ कामों में समय बर्बाद करना"
+  },
+  {
+    "id": 319,
+    "idiom": "Fight fire with fire",
+    "english_meaning": "Use the same force or strategy of one's opponent to counter them",
+    "hindi_meaning": "उसी तरीके से जवाब देना"
+  },
+  {
+    "id": 320,
+    "idiom": "Fill out",
+    "english_meaning": "To complete a form",
+    "hindi_meaning": "फॉर्म पूरा भरना"
+  },
+  {
+    "id": 321,
+    "idiom": "Fill out",
+    "english_meaning": "To complete a form",
+    "hindi_meaning": "फॉर्म भरना"
+  },
+  {
+    "id": 322,
+    "idiom": "Finger in the pie",
+    "english_meaning": "Involved in something",
+    "hindi_meaning": "किसी काम में शामिल होना (हिस्सा होना)"
+  },
+  {
+    "id": 323,
+    "idiom": "Fire in the belly",
+    "english_meaning": "strong ambition",
+    "hindi_meaning": "प्रबल महत्वाकांक्षा (जुनून)"
+  },
+  {
+    "id": 324,
+    "idiom": "Fit as a fiddle",
+    "english_meaning": "very healthy",
+    "hindi_meaning": "पूरी तरह स्वस्थ (तंदुरुस्त)"
+  },
+  {
+    "id": 325,
+    "idiom": "Fizzle out",
+    "english_meaning": "To end gradually",
+    "hindi_meaning": "धीरे-धीरे समाप्त हो जाना"
+  },
+  {
+    "id": 326,
+    "idiom": "Flash in the pan",
+    "english_meaning": "short-lived success",
+    "hindi_meaning": "क्षणिक सफलता (थोड़े समय की कामयाबी)"
+  },
+  {
+    "id": 327,
+    "idiom": "Flea market",
+    "english_meaning": "A place where antiques and second-hand goods are sold",
+    "hindi_meaning": "पुरानी और सेकंड-हैंड वस्तुओं का बाजार"
+  },
+  {
+    "id": 328,
+    "idiom": "Fly into a passion",
+    "english_meaning": "Become very angry",
+    "hindi_meaning": "बहुत गुस्सा होना (क्रोधित होना)"
+  },
+  {
+    "id": 329,
+    "idiom": "Fly into a passion",
+    "english_meaning": "To become angry suddenly",
+    "hindi_meaning": "अचानक गुस्सा हो जाना"
+  },
+  {
+    "id": 330,
+    "idiom": "Fly off the handle",
+    "english_meaning": "Get angry",
+    "hindi_meaning": "गुस्सा हो जाना (भड़कना)"
+  },
+  {
+    "id": 331,
+    "idiom": "Flying off the handle",
+    "english_meaning": "Suddenly becoming enraged",
+    "hindi_meaning": "अचानक बहुत गुस्सा हो जाना"
+  },
+  {
+    "id": 332,
+    "idiom": "Fob off",
+    "english_meaning": "To deceive someone with an excuse",
+    "hindi_meaning": "बहाना बनाकर किसी को टालना या धोखा देना"
+  },
+  {
+    "id": 333,
+    "idiom": "Follow suit",
+    "english_meaning": "do the same",
+    "hindi_meaning": "नकल करना (वैसा ही करना)"
+  },
+  {
+    "id": 334,
+    "idiom": "Food for thought",
+    "english_meaning": "Something that makes you think seriously",
+    "hindi_meaning": "गंभीरता से सोचने वाली बात"
+  },
+  {
+    "id": 335,
+    "idiom": "For old time's sake",
+    "english_meaning": "for past memories",
+    "hindi_meaning": "पुरानी यादों के लिए (यादगार में)"
+  },
+  {
+    "id": 336,
+    "idiom": "For old time's sake",
+    "english_meaning": "To do something because of sentimental memories of the past",
+    "hindi_meaning": "पुरानी यादों के कारण कुछ करना"
+  },
+  {
+    "id": 337,
+    "idiom": "Forty winks",
+    "english_meaning": "short sleep",
+    "hindi_meaning": "झपकी लेना (थोड़ी नींद)"
+  },
+  {
+    "id": 338,
+    "idiom": "From cradle to grave",
+    "english_meaning": "whole life",
+    "hindi_meaning": "जन्म से मृत्यु तक (पूरे जीवनभर)"
+  },
+  {
+    "id": 339,
+    "idiom": "From pillar to post",
+    "english_meaning": "moving from one place to another",
+    "hindi_meaning": "इधर-उधर भटकना"
+  },
+  {
+    "id": 340,
+    "idiom": "Gall (पित्त) and wormwood (कठोर आत्मदमन)",
+    "english_meaning": "Great bitterness/Deep resentment (क्रोध)",
+    "hindi_meaning": "गहरी कटुता (कड़वाहट)"
+  },
+  {
+    "id": 341,
+    "idiom": "Get at",
+    "english_meaning": "To reach the real fact about something",
+    "hindi_meaning": "किसी बात की असली सच्चाई तक पहुँचना"
+  },
+  {
+    "id": 342,
+    "idiom": "Get down to",
+    "english_meaning": "To start doing something seriously",
+    "hindi_meaning": "किसी काम को गंभीरता से शुरू करना"
+  },
+  {
+    "id": 343,
+    "idiom": "Get down to brass tacks",
+    "english_meaning": "Start serious work",
+    "hindi_meaning": "असली काम शुरू करना (मुद्दे पर आना)"
+  },
+  {
+    "id": 344,
+    "idiom": "Get in someone's hair",
+    "english_meaning": "To annoy someone",
+    "hindi_meaning": "किसी को परेशान करना"
+  },
+  {
+    "id": 345,
+    "idiom": "Get into hot water",
+    "english_meaning": "get into trouble",
+    "hindi_meaning": "मुसीबत में पड़ना"
+  },
+  {
+    "id": 346,
+    "idiom": "Get off on the wrong foot",
+    "english_meaning": "To start a relationship or activity badly",
+    "hindi_meaning": "खराब शुरुआत करना"
+  },
+  {
+    "id": 347,
+    "idiom": "Get over",
+    "english_meaning": "Recover from something",
+    "hindi_meaning": "उबर जाना"
+  },
+  {
+    "id": 348,
+    "idiom": "Get through",
+    "english_meaning": "Pass an exam",
+    "hindi_meaning": "परीक्षा पास करना"
+  },
+  {
+    "id": 349,
+    "idiom": "Get under someone's skin",
+    "english_meaning": "To annoy or irritate someone intensely",
+    "hindi_meaning": "किसी को बहुत अधिक परेशान या चिढ़ाना"
+  },
+  {
+    "id": 350,
+    "idiom": "Get up on the wrong side of the bed",
+    "english_meaning": "Someone who is having a horrible day",
+    "hindi_meaning": "दिन खराब होना या चिड़चिड़े मूड में होना"
+  },
+  {
+    "id": 351,
+    "idiom": "Get your act together",
+    "english_meaning": "become organized",
+    "hindi_meaning": "खुद को व्यवस्थित करना"
+  },
+  {
+    "id": 352,
+    "idiom": "Gift of the gab",
+    "english_meaning": "A talent for speaking",
+    "hindi_meaning": "बोलने की कला"
+  },
+  {
+    "id": 353,
+    "idiom": "Give away",
+    "english_meaning": "Distribute something",
+    "hindi_meaning": "बाँटना; वितरित करना"
+  },
+  {
+    "id": 354,
+    "idiom": "Give in",
+    "english_meaning": "Surrender or yield",
+    "hindi_meaning": "हार मान लेना; झुक जाना"
+  },
+  {
+    "id": 355,
+    "idiom": "Give loose rein to",
+    "english_meaning": "Give complete freedom",
+    "hindi_meaning": "पूरी स्वतंत्रता देना"
+  },
+  {
+    "id": 356,
+    "idiom": "Give off",
+    "english_meaning": "To emit or release heat, light, smell, smoke, etc.",
+    "hindi_meaning": "गर्मी, रोशनी, गंध, धुआँ आदि छोड़ना"
+  },
+  {
+    "id": 357,
+    "idiom": "Give somebody a leg up",
+    "english_meaning": "help someone succeed",
+    "hindi_meaning": "सफल होने में मदद करना (सहायता करना)"
+  },
+  {
+    "id": 358,
+    "idiom": "Give the benefit of doubt",
+    "english_meaning": "To regard someone as innocent until proven otherwise",
+    "hindi_meaning": "प्रमाण मिलने तक किसी को निर्दोष मानना"
+  },
+  {
+    "id": 359,
+    "idiom": "Give the devil his due",
+    "english_meaning": "To acknowledge a person's good qualities who is disliked",
+    "hindi_meaning": "नापसंद व्यक्ति की अच्छाई भी स्वीकार करना"
+  },
+  {
+    "id": 360,
+    "idiom": "Give up",
+    "english_meaning": "Stop doing something",
+    "hindi_meaning": "किसी काम को छोड़ देना"
+  },
+  {
+    "id": 361,
+    "idiom": "Gnashed his teeth at",
+    "english_meaning": "express rage",
+    "hindi_meaning": "गुस्सा दिखाना (क्रोध करना)"
+  },
+  {
+    "id": 362,
+    "idiom": "Go about",
+    "english_meaning": "Continue doing something",
+    "hindi_meaning": "कोई काम जारी रखना"
+  },
+  {
+    "id": 363,
+    "idiom": "Go by",
+    "english_meaning": "To follow a rule or standard",
+    "hindi_meaning": "किसी नियम या मानक का पालन करना"
+  },
+  {
+    "id": 364,
+    "idiom": "Go by the book",
+    "english_meaning": "to follow rules exactly",
+    "hindi_meaning": "नियमों का बिल्कुल पालन करना"
+  },
+  {
+    "id": 365,
+    "idiom": "Go down in flames",
+    "english_meaning": "fail badly",
+    "hindi_meaning": "बुरी तरह असफल होना"
+  },
+  {
+    "id": 366,
+    "idiom": "Go down like a lead balloon",
+    "english_meaning": "To be received badly by an audience",
+    "hindi_meaning": "लोगों द्वारा बुरी तरह अस्वीकार किया जाना"
+  },
+  {
+    "id": 367,
+    "idiom": "Good grief",
+    "english_meaning": "expression of surprise",
+    "hindi_meaning": "अरे बाप रे!"
+  },
+  {
+    "id": 368,
+    "idiom": "Good-natured",
+    "english_meaning": "kind and pleasant",
+    "hindi_meaning": "अच्छे स्वभाव वाला (दयालु)"
+  },
+  {
+    "id": 369,
+    "idiom": "Grasping at straws",
+    "english_meaning": "Futile attempts to win",
+    "hindi_meaning": "सफल होने के लिए व्यर्थ प्रयास करना"
+  },
+  {
+    "id": 370,
+    "idiom": "Grass widow",
+    "english_meaning": "A wife living alone",
+    "hindi_meaning": "अकेली रहने वाली पत्नी"
+  },
+  {
+    "id": 371,
+    "idiom": "Grease someone's palm",
+    "english_meaning": "to bribe someone",
+    "hindi_meaning": "रिश्वत देना"
+  },
+  {
+    "id": 372,
+    "idiom": "Green thumb",
+    "english_meaning": "skill in gardening",
+    "hindi_meaning": "बागवानी में निपुण"
+  },
+  {
+    "id": 373,
+    "idiom": "Grist for the mill",
+    "english_meaning": "Useful material or information",
+    "hindi_meaning": "उपयोगी सामग्री या जानकारी"
+  },
+  {
+    "id": 374,
+    "idiom": "Grist to the mill",
+    "english_meaning": "Provides useful advantage",
+    "hindi_meaning": "लाभदायक चीज"
+  },
+  {
+    "id": 375,
+    "idiom": "Had our back",
+    "english_meaning": "Supported us",
+    "hindi_meaning": "साथ देना (समर्थन करना)"
+  },
+  {
+    "id": 376,
+    "idiom": "Hand and glove",
+    "english_meaning": "closely associated",
+    "hindi_meaning": "घनिष्ठ संबंध होना (मिलीभगत होना)"
+  },
+  {
+    "id": 377,
+    "idiom": "Hand-to-mouth",
+    "english_meaning": "Have just enough money to spend on basic needs",
+    "hindi_meaning": "जैसे-तैसे गुज़ारा करना"
+  },
+  {
+    "id": 378,
+    "idiom": "Hang fire",
+    "english_meaning": "delay taking action or making a decision",
+    "hindi_meaning": "कार्य या निर्णय में देरी करना"
+  },
+  {
+    "id": 379,
+    "idiom": "Hang your tune",
+    "english_meaning": "change your opinion",
+    "hindi_meaning": "राय बदलना"
+  },
+  {
+    "id": 380,
+    "idiom": "Hard with one and all",
+    "english_meaning": "to be difficult",
+    "hindi_meaning": "कठिन होना"
+  },
+  {
+    "id": 381,
+    "idiom": "Harp on the same string",
+    "english_meaning": "repeat a single idea endlessly",
+    "hindi_meaning": "एक ही बात बार-बार दोहराना"
+  },
+  {
+    "id": 382,
+    "idiom": "Harp upon",
+    "english_meaning": "To repeat constantly",
+    "hindi_meaning": "बार-बार दोहराना"
+  },
+  {
+    "id": 383,
+    "idiom": "Has two strings to his bow",
+    "english_meaning": "has an additional skill or option",
+    "hindi_meaning": "एक से अधिक विकल्प होना (अतिरिक्त कौशल)"
+  },
+  {
+    "id": 384,
+    "idiom": "Haste makes waste",
+    "english_meaning": "Doing things quickly result in a poor ending",
+    "hindi_meaning": "जल्दबाज़ी नुकसान कराती है"
+  }
+]

@@ -1,0 +1,132 @@
+[
+  {
+    "id": 11,
+    "question": "The detective's ___ observations at the crime scene, combined with his ___ attention to detail, led to a breakthrough.",
+    "options": {
+      "A": "Meticulous, Acute",
+      "B": "Careless, Vague",
+      "C": "Superficial, Lazy",
+      "D": "Random, Indifferent"
+    },
+    "answer": "A",
+    "explanation": "'Meticulous' means showing great attention to detail; 'Acute' means sharp and perceptive — a detective needs both precision and insight.",
+    "topic": "Vocabulary / Detective"
+  },
+  {
+    "id": 12,
+    "question": "The author's prose style was ___, with sentences that unfolded like ___ tapestries — rich in colour, detail, and allusion.",
+    "options": {
+      "A": "Lush, Elaborate",
+      "B": "Sparse, Plain",
+      "C": "Mechanical, Repetitive",
+      "D": "Colloquial, Informal"
+    },
+    "answer": "A",
+    "explanation": "'Lush' means richly decorative; 'Elaborate' means complex and detailed — both describe prose that is dense, ornamental, and layered.",
+    "topic": "Vocabulary / Literature"
+  },
+  {
+    "id": 13,
+    "question": "The negotiations had reached an ___ when both sides refused to concede a single point.",
+    "options": {
+      "A": "Impasse, Stalemate",
+      "B": "Agreement, Consensus",
+      "C": "Momentum, Progress",
+      "D": "Breakthrough, Resolution"
+    },
+    "answer": "A",
+    "explanation": "'Impasse' means a situation where no progress is possible; 'Stalemate' means a deadlock — both describe the complete halt in negotiations.",
+    "topic": "Vocabulary / Negotiation"
+  },
+  {
+    "id": 14,
+    "question": "The villain in the novel is ___ — he commits terrible acts while maintaining a ___ exterior of charm and civility.",
+    "options": {
+      "A": "Duplicitous, Urbane",
+      "B": "Transparent, Rough",
+      "C": "Naive, Innocent",
+      "D": "Simple, Artless"
+    },
+    "answer": "A",
+    "explanation": "'Duplicitous' means deceitful and two-faced; 'Urbane' means suave and sophisticated — the classic mask of a charming villain.",
+    "topic": "Vocabulary / Character"
+  },
+  {
+    "id": 15,
+    "question": "The economy showed ___ signs of recovery, but analysts warned that the growth was ___ and could reverse at any time.",
+    "options": {
+      "A": "Tenuous, Fragile",
+      "B": "Robust, Permanent",
+      "C": "Stagnant, Hopeless",
+      "D": "Vibrant, Sustainable"
+    },
+    "answer": "A",
+    "explanation": "'Tenuous' means slight or weak; 'Fragile' means easily broken — both convey that the recovery is real but dangerously precarious.",
+    "topic": "Vocabulary / Economics"
+  },
+  {
+    "id": 16,
+    "question": "The scientist's ___ approach to the problem — testing every variable systematically — was the opposite of her colleague's ___ method.",
+    "options": {
+      "A": "Rigorous, Haphazard",
+      "B": "Sloppy, Careful",
+      "C": "Creative, Logical",
+      "D": "Intuitive, Mechanical"
+    },
+    "answer": "A",
+    "explanation": "'Rigorous' means extremely thorough and careful; 'Haphazard' means random and unplanned — a study in contrasting scientific temperaments.",
+    "topic": "Vocabulary / Science"
+  },
+  {
+    "id": 17,
+    "question": "The monarch ruled with an ___, crushing dissent before it could gain any ___.",
+    "options": {
+      "A": "Iron fist, Traction",
+      "B": "Open hand, Support",
+      "C": "Gentle touch, Popularity",
+      "D": "Absent mind, Momentum"
+    },
+    "answer": "A",
+    "explanation": "'Iron fist' means tyrannical control; 'Traction' means grip or momentum — the ruler used force to prevent opposition from gaining ground.",
+    "topic": "Vocabulary / Governance"
+  },
+  {
+    "id": 18,
+    "question": "The film was visually ___, with every frame composed like a painting, but its plot was so ___ that critics panned it.",
+    "options": {
+      "A": "Stunning, Incoherent",
+      "B": "Dull, Compelling",
+      "C": "Blurry, Clear",
+      "D": "Flat, Gripping"
+    },
+    "answer": "A",
+    "explanation": "'Stunning' means breathtakingly beautiful; 'Incoherent' means illogical and confused — a gorgeous shell with no substance inside.",
+    "topic": "Vocabulary / Film"
+  },
+  {
+    "id": 19,
+    "question": "The lawyer's ___ questioning of the witness exposed several ___ in the prosecution's case.",
+    "options": {
+      "A": "Incisive, Flaws",
+      "B": "Gentle, Strengths",
+      "C": "Rambling, Virtues",
+      "D": "Sympathetic, Merits"
+    },
+    "answer": "A",
+    "explanation": "'Incisive' means sharp and penetrating; 'Flaws' are weaknesses — the lawyer's precise questions revealed gaps in the case.",
+    "topic": "Vocabulary / Law"
+  },
+  {
+    "id": 20,
+    "question": "The diplomat's ___ wit and ___ manners made her the most sought-after hostess at international summits.",
+    "options": {
+      "A": "Wry, Impeccable",
+      "B": "Blunt, Coarse",
+      "C": "Dull, Awkward",
+      "D": "Caustic, Sloppy"
+    },
+    "answer": "A",
+    "explanation": "'Wry' means dryly humorous; 'Impeccable' means flawless — a combination of sharp humor and perfect social grace.",
+    "topic": "Vocabulary / Social"
+  }
+]

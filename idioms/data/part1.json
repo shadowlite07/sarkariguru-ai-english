@@ -1,0 +1,578 @@
+[
+  {
+    "id": 1,
+    "idiom": "A bag of bones",
+    "english_meaning": "extremely thin person",
+    "hindi_meaning": "बहुत दुबला-पतला व्यक्ति (हड्डियों का ढांचा)"
+  },
+  {
+    "id": 2,
+    "idiom": "A beast of burden",
+    "english_meaning": "person/animal doing hard work",
+    "hindi_meaning": "बोझ ढोने वाला मेहनती व्यक्ति"
+  },
+  {
+    "id": 3,
+    "idiom": "A beast of burden",
+    "english_meaning": "To be an animal used for carrying heavy loads",
+    "hindi_meaning": "बोझ ढोने वाला पशु"
+  },
+  {
+    "id": 4,
+    "idiom": "A bigger bang for one's buck",
+    "english_meaning": "Better value for money",
+    "hindi_meaning": "पैसे का अधिक फायदा (ज्यादा लाभ)"
+  },
+  {
+    "id": 5,
+    "idiom": "A bigger bang for one's buck",
+    "english_meaning": "Greater value for the money spent",
+    "hindi_meaning": "खर्च किए गए पैसे का अधिक मूल्य मिलना"
+  },
+  {
+    "id": 6,
+    "idiom": "A bite at the cherry",
+    "english_meaning": "a chance to try",
+    "hindi_meaning": "अवसर"
+  },
+  {
+    "id": 7,
+    "idiom": "A blessing in disguise",
+    "english_meaning": "Good luck came from bad circumstances",
+    "hindi_meaning": "छिपा हुआ वरदान"
+  },
+  {
+    "id": 8,
+    "idiom": "A blue-eyed boy",
+    "english_meaning": "one who is favourite",
+    "hindi_meaning": "प्रिय व्यक्ति"
+  },
+  {
+    "id": 9,
+    "idiom": "A bolt from the blue",
+    "english_meaning": "A sudden and unexpected event",
+    "hindi_meaning": "अचानक और अप्रत्याशित घटना"
+  },
+  {
+    "id": 10,
+    "idiom": "A bone of contention",
+    "english_meaning": "Subject of dispute",
+    "hindi_meaning": "विवाद का विषय"
+  },
+  {
+    "id": 11,
+    "idiom": "A bull market",
+    "english_meaning": "rising market",
+    "hindi_meaning": "बढ़ता हुआ बाजार (तेजी का बाजार)"
+  },
+  {
+    "id": 12,
+    "idiom": "A bun in the oven",
+    "english_meaning": "Pregnant",
+    "hindi_meaning": "गर्भवती (पेट से)"
+  },
+  {
+    "id": 13,
+    "idiom": "A chip off the old block",
+    "english_meaning": "similar to parent",
+    "hindi_meaning": "अपने माता-पिता जैसा"
+  },
+  {
+    "id": 14,
+    "idiom": "A chip off the old block",
+    "english_meaning": "Someone who is very like one of his parents in personality",
+    "hindi_meaning": "अपने माता-पिता जैसा व्यक्ति"
+  },
+  {
+    "id": 15,
+    "idiom": "A clarion call",
+    "english_meaning": "urgent call",
+    "hindi_meaning": "जोरदार आह्वान (तत्काल बुलावा)"
+  },
+  {
+    "id": 16,
+    "idiom": "A cog in the machine",
+    "english_meaning": "A very small part of a big organisation",
+    "hindi_meaning": "संगठन का छोटा सा हिस्सा"
+  },
+  {
+    "id": 17,
+    "idiom": "A cuckoo in the nest",
+    "english_meaning": "To be an unwelcome or different person in a group",
+    "hindi_meaning": "किसी समूह में अवांछित या अलग व्यक्ति होना"
+  },
+  {
+    "id": 18,
+    "idiom": "A culture vulture",
+    "english_meaning": "person keenly interested in arts and culture",
+    "hindi_meaning": "कला-प्रेमी व्यक्ति"
+  },
+  {
+    "id": 19,
+    "idiom": "A dead letter",
+    "english_meaning": "No longer in use",
+    "hindi_meaning": "अप्रचलित हो जाना"
+  },
+  {
+    "id": 20,
+    "idiom": "A death blow",
+    "english_meaning": "fatal setback",
+    "hindi_meaning": "घातक आघात"
+  },
+  {
+    "id": 21,
+    "idiom": "A dime a dozen",
+    "english_meaning": "Something common and not special",
+    "hindi_meaning": "बहुत सामान्य और खास न होना"
+  },
+  {
+    "id": 22,
+    "idiom": "A drop in the bucket",
+    "english_meaning": "A very small amount",
+    "hindi_meaning": "बहुत कम मात्रा"
+  },
+  {
+    "id": 23,
+    "idiom": "A fair crack of the whip",
+    "english_meaning": "The same chance as other people to do something",
+    "hindi_meaning": "समान अवसर मिलना"
+  },
+  {
+    "id": 24,
+    "idiom": "A fate worse than death",
+    "english_meaning": "Extremely terrible situation",
+    "hindi_meaning": "बहुत बुरी स्थिति (दुखद हाल)"
+  },
+  {
+    "id": 25,
+    "idiom": "A fate worse than death",
+    "english_meaning": "A very unpleasant situation or experience",
+    "hindi_meaning": "बहुत अप्रिय स्थिति या अनुभव"
+  },
+  {
+    "id": 26,
+    "idiom": "A fighting chance",
+    "english_meaning": "Fair chance of success",
+    "hindi_meaning": "सफलता की अच्छी संभावना (उम्मीद)"
+  },
+  {
+    "id": 27,
+    "idiom": "A fighting chance",
+    "english_meaning": "A chance to win but only with struggle",
+    "hindi_meaning": "संघर्ष करके जीतने का मौका"
+  },
+  {
+    "id": 28,
+    "idiom": "A fish out of water",
+    "english_meaning": "out of place",
+    "hindi_meaning": "असहज व्यक्ति (अनजानी जगह पर)"
+  },
+  {
+    "id": 29,
+    "idiom": "A fly on the wall",
+    "english_meaning": "An unperceived observer",
+    "hindi_meaning": "छिपा हुआ पर्यवेक्षक"
+  },
+  {
+    "id": 30,
+    "idiom": "A green horn",
+    "english_meaning": "inexperienced person",
+    "hindi_meaning": "अनुभवहीन व्यक्ति"
+  },
+  {
+    "id": 31,
+    "idiom": "A hard nut to crack",
+    "english_meaning": "To be someone difficult to deal with or understand",
+    "hindi_meaning": "ऐसा व्यक्ति जिससे निपटना या समझना कठिन हो"
+  },
+  {
+    "id": 32,
+    "idiom": "A hunky-dory situation",
+    "english_meaning": "everything is fine",
+    "hindi_meaning": "सब कुछ ठीक होना (चिंतामुक्त स्थिति)"
+  },
+  {
+    "id": 33,
+    "idiom": "A jack of all trades",
+    "english_meaning": "person with many skills",
+    "hindi_meaning": "कई कौशल वाला व्यक्ति"
+  },
+  {
+    "id": 34,
+    "idiom": "A kettle of fish",
+    "english_meaning": "a completely different matter",
+    "hindi_meaning": "बिल्कुल अलग मामला"
+  },
+  {
+    "id": 35,
+    "idiom": "A leopard can't change his spots",
+    "english_meaning": "You cannot change who you are",
+    "hindi_meaning": "व्यक्ति अपना मूल स्वभाव नहीं बदल सकता"
+  },
+  {
+    "id": 36,
+    "idiom": "A man of letters",
+    "english_meaning": "literary scholar",
+    "hindi_meaning": "साहित्यकार (विद्वान लेखक)"
+  },
+  {
+    "id": 37,
+    "idiom": "A man of weight",
+    "english_meaning": "A man of importance",
+    "hindi_meaning": "महत्त्वपूर्ण व्यक्ति"
+  },
+  {
+    "id": 38,
+    "idiom": "A mare's nest",
+    "english_meaning": "A false invention",
+    "hindi_meaning": "झूठी या काल्पनिक खोज"
+  },
+  {
+    "id": 39,
+    "idiom": "A match made in heaven",
+    "english_meaning": "perfect relationship",
+    "hindi_meaning": "आदर्श जोड़ी (सफल विवाह)"
+  },
+  {
+    "id": 40,
+    "idiom": "A miss is as good as a mile",
+    "english_meaning": "Failure is failure",
+    "hindi_meaning": "असफलता, असफलता ही होती है चाहे थोड़े से अंतर से हो"
+  },
+  {
+    "id": 41,
+    "idiom": "A pearl of wisdom",
+    "english_meaning": "valuable advice",
+    "hindi_meaning": "अनमोल सलाह (ज्ञान की बात)"
+  },
+  {
+    "id": 42,
+    "idiom": "A pipe dream",
+    "english_meaning": "An unreal hope",
+    "hindi_meaning": "अवास्तविक आशा"
+  },
+  {
+    "id": 43,
+    "idiom": "A purple patch",
+    "english_meaning": "A great run of luck or success or form",
+    "hindi_meaning": "सफलता का सुनहरा दौर"
+  },
+  {
+    "id": 44,
+    "idiom": "A queer fish",
+    "english_meaning": "a strange person",
+    "hindi_meaning": "अजीब व्यक्ति"
+  },
+  {
+    "id": 45,
+    "idiom": "A sea change",
+    "english_meaning": "a complete change",
+    "hindi_meaning": "पूर्ण बदलाव"
+  },
+  {
+    "id": 46,
+    "idiom": "A shot in the dark",
+    "english_meaning": "a guess without evidence",
+    "hindi_meaning": "अंदाज़ा"
+  },
+  {
+    "id": 47,
+    "idiom": "A show-stopper",
+    "english_meaning": "To be an extremely impressive performance",
+    "hindi_meaning": "अत्यंत प्रभावशाली प्रदर्शन होना"
+  },
+  {
+    "id": 48,
+    "idiom": "A snake in the grass",
+    "english_meaning": "A secret or hidden enemy",
+    "hindi_meaning": "छिपा हुआ शत्रु"
+  },
+  {
+    "id": 49,
+    "idiom": "A square peg in a round hole",
+    "english_meaning": "a person who does not fit the job",
+    "hindi_meaning": "अनुपुयुक्त व्यक्ति"
+  },
+  {
+    "id": 50,
+    "idiom": "A sting in the tail",
+    "english_meaning": "An unpleasant surprise at the end",
+    "hindi_meaning": "अंत में अप्रिय आश्चर्य"
+  },
+  {
+    "id": 51,
+    "idiom": "A tempest in a teapot",
+    "english_meaning": "A disproportionate reaction over a minor matter",
+    "hindi_meaning": "छोटी बात पर बहुत ज़्यादा गुस्सा या चिंता दिखाना"
+  },
+  {
+    "id": 52,
+    "idiom": "A trail behind",
+    "english_meaning": "lag behind",
+    "hindi_meaning": "पीछे रह जाना"
+  },
+  {
+    "id": 53,
+    "idiom": "A turn of the screw",
+    "english_meaning": "An action which makes a bad situation worse",
+    "hindi_meaning": "बुरी स्थिति को और खराब कर देना"
+  },
+  {
+    "id": 54,
+    "idiom": "A watched pot never boils",
+    "english_meaning": "desperate anticipation makes time drag on",
+    "hindi_meaning": "बेसब्री से इंतजार करने पर समय धीमा लगता है"
+  },
+  {
+    "id": 55,
+    "idiom": "Account for",
+    "english_meaning": "To explain the reason for something",
+    "hindi_meaning": "किसी चीज़ का कारण बताना"
+  },
+  {
+    "id": 56,
+    "idiom": "Ace in the hole",
+    "english_meaning": "Hidden advantage",
+    "hindi_meaning": "छुपा हुआ फायदा (गुप्त ताकत)"
+  },
+  {
+    "id": 57,
+    "idiom": "Ace in the hole",
+    "english_meaning": "A hidden advantage",
+    "hindi_meaning": "छिपा हुआ लाभ"
+  },
+  {
+    "id": 58,
+    "idiom": "Add fuel to the fire",
+    "english_meaning": "To make a bad situation worse",
+    "hindi_meaning": "खराब स्थिति को और बिगाड़ देना"
+  },
+  {
+    "id": 59,
+    "idiom": "After one's own heart",
+    "english_meaning": "To have the same likes or nature as someone",
+    "hindi_meaning": "किसी के समान पसंद या स्वभाव वाला होना"
+  },
+  {
+    "id": 60,
+    "idiom": "All agog",
+    "english_meaning": "Very excited or eager",
+    "hindi_meaning": "बहुत उत्साहित"
+  },
+  {
+    "id": 61,
+    "idiom": "All along",
+    "english_meaning": "All the time; from the beginning",
+    "hindi_meaning": "शुरू से ही; पूरे समय"
+  },
+  {
+    "id": 62,
+    "idiom": "All and sundry",
+    "english_meaning": "Everyone without distinction",
+    "hindi_meaning": "सभी लोग, बिना किसी भेदभाव के"
+  },
+  {
+    "id": 63,
+    "idiom": "All bark and no bite",
+    "english_meaning": "threaten but not act",
+    "hindi_meaning": "केवल धमकी देना"
+  },
+  {
+    "id": 64,
+    "idiom": "All ears",
+    "english_meaning": "keen to listen",
+    "hindi_meaning": "ध्यान से सुनने को तैयार (उत्सुक)"
+  },
+  {
+    "id": 65,
+    "idiom": "All eyes and ears",
+    "english_meaning": "very attentive",
+    "hindi_meaning": "पूरी तरह ध्यान देना"
+  },
+  {
+    "id": 66,
+    "idiom": "All Greek to me",
+    "english_meaning": "To be completely difficult to understand",
+    "hindi_meaning": "बिल्कुल समझ में न आना"
+  },
+  {
+    "id": 67,
+    "idiom": "All hands on deck",
+    "english_meaning": "Everyone must work together in a difficult situation",
+    "hindi_meaning": "कठिन परिस्थिति में सबका मिलकर काम करना"
+  },
+  {
+    "id": 68,
+    "idiom": "All in your head",
+    "english_meaning": "To exist only in one's imagination",
+    "hindi_meaning": "केवल कल्पना में होना"
+  },
+  {
+    "id": 69,
+    "idiom": "Always a bridesmaid, never a bride",
+    "english_meaning": "Always second and never the main person",
+    "hindi_meaning": "हमेशा दूसरे स्थान पर रहना, मुख्य व्यक्ति न बन पाना"
+  },
+  {
+    "id": 70,
+    "idiom": "An Achilles heel",
+    "english_meaning": "A weak point or fault in someone's character",
+    "hindi_meaning": "कमजोरी"
+  },
+  {
+    "id": 71,
+    "idiom": "An eye for an eye",
+    "english_meaning": "Retaliation",
+    "hindi_meaning": "बदला लेना"
+  },
+  {
+    "id": 72,
+    "idiom": "An old head on young shoulders",
+    "english_meaning": "To be a young person who acts or thinks wisely beyond their age",
+    "hindi_meaning": "कम उम्र में भी समझदार और परिपक्व होना"
+  },
+  {
+    "id": 73,
+    "idiom": "An open book",
+    "english_meaning": "easy to understand",
+    "hindi_meaning": "आसानी से समझ आने वाला (स्पष्ट)"
+  },
+  {
+    "id": 74,
+    "idiom": "Appeal to Caesar",
+    "english_meaning": "Seek higher authority",
+    "hindi_meaning": "ऊँचे अधिकारी से अपील करना (गुहार लगाना)"
+  },
+  {
+    "id": 75,
+    "idiom": "Apple of discord",
+    "english_meaning": "Matter of dispute",
+    "hindi_meaning": "विवाद का कारण"
+  },
+  {
+    "id": 76,
+    "idiom": "Apple of one's eye",
+    "english_meaning": "very precious",
+    "hindi_meaning": "बहुत प्रिय (आंखों का तारा)"
+  },
+  {
+    "id": 77,
+    "idiom": "Apple-pie order",
+    "english_meaning": "To be very neatly arranged",
+    "hindi_meaning": "बहुत सुव्यवस्थित और साफ-सुथरा होना"
+  },
+  {
+    "id": 78,
+    "idiom": "Apples and oranges",
+    "english_meaning": "different and incomparable",
+    "hindi_meaning": "अलग और तुलना योग्य नहीं"
+  },
+  {
+    "id": 79,
+    "idiom": "Armed to the teeth",
+    "english_meaning": "heavily armed",
+    "hindi_meaning": "पूरी तरह हथियारों से लैस"
+  },
+  {
+    "id": 80,
+    "idiom": "As dead as a doornail",
+    "english_meaning": "Completely obsolete",
+    "hindi_meaning": "पूरी तरह बेकार या अप्रचलित"
+  },
+  {
+    "id": 81,
+    "idiom": "As good as mine",
+    "english_meaning": "I don't know either",
+    "hindi_meaning": "मुझे भी नहीं पता"
+  },
+  {
+    "id": 82,
+    "idiom": "As hard as nails",
+    "english_meaning": "very tough",
+    "hindi_meaning": "बहुत कठोर"
+  },
+  {
+    "id": 83,
+    "idiom": "As thin as a stick",
+    "english_meaning": "Extremely skinny",
+    "hindi_meaning": "बहुत दुबला-पतला"
+  },
+  {
+    "id": 84,
+    "idiom": "Ask around",
+    "english_meaning": "To ask people for information or help",
+    "hindi_meaning": "लोगों से जानकारी या मदद माँगना"
+  },
+  {
+    "id": 85,
+    "idiom": "At an arm's length",
+    "english_meaning": "at a distance",
+    "hindi_meaning": "दूरी बनाकर"
+  },
+  {
+    "id": 86,
+    "idiom": "At her wits' (बुद्धि) end",
+    "english_meaning": "Completely confused",
+    "hindi_meaning": "बेहद परेशान (लाचार)"
+  },
+  {
+    "id": 87,
+    "idiom": "At low ebb",
+    "english_meaning": "To be in a depressed or weak state",
+    "hindi_meaning": "कमजोर या निराश अवस्था में होना"
+  },
+  {
+    "id": 88,
+    "idiom": "At one's finger tip",
+    "english_meaning": "Easily available",
+    "hindi_meaning": "आसानी से उपलब्ध"
+  },
+  {
+    "id": 89,
+    "idiom": "At one's wit's end",
+    "english_meaning": "To be totally confused",
+    "hindi_meaning": "पूरी तरह परेशान या असमंजस में होना"
+  },
+  {
+    "id": 90,
+    "idiom": "At one’s elbow",
+    "english_meaning": "Very close by and ready to help",
+    "hindi_meaning": "बहुत पास और मदद के लिए तैयार"
+  },
+  {
+    "id": 91,
+    "idiom": "At one’s fingers' end",
+    "english_meaning": "Having complete knowledge ready to use",
+    "hindi_meaning": "पूरी जानकारी तुरंत याद होना"
+  },
+  {
+    "id": 92,
+    "idiom": "At one’s fingertips",
+    "english_meaning": "To have complete knowledge",
+    "hindi_meaning": "पूरी जानकारी होना"
+  },
+  {
+    "id": 93,
+    "idiom": "At random",
+    "english_meaning": "Without method or aimlessly",
+    "hindi_meaning": "बिना किसी क्रम या उद्देश्य के"
+  },
+  {
+    "id": 94,
+    "idiom": "At sea",
+    "english_meaning": "feeling confused or perplexed",
+    "hindi_meaning": "उलझन में होना"
+  },
+  {
+    "id": 95,
+    "idiom": "At sixes and sevens",
+    "english_meaning": "In disorder or confusion",
+    "hindi_meaning": "अव्यवस्थित या अस्त-व्यस्त स्थिति में होना"
+  },
+  {
+    "id": 96,
+    "idiom": "At the crossroads",
+    "english_meaning": "At an important stage of decision",
+    "hindi_meaning": "निर्णय के महत्वपूर्ण मोड़ पर होना"
+  }
+]

@@ -1,0 +1,71 @@
+[
+  {
+    "id": 1,
+    "word": "Avalanche",
+    "english_meaning": "Snow falling down a mountain",
+    "hindi_meaning": "पहाड़ से गिरती बर्फ",
+    "trick": "A-va-lanche (Slide down)"
+  },
+  {
+    "id": 2,
+    "word": "Blizzard",
+    "english_meaning": "A severe snowstorm",
+    "hindi_meaning": "बर्फीला तूफान",
+    "trick": "B + lizzard (Cold storm)"
+  },
+  {
+    "id": 3,
+    "word": "Catastrophe",
+    "english_meaning": "A great disaster",
+    "hindi_meaning": "बड़ी आपदा",
+    "trick": "Cata (Down) + Strophe (Turn) — A sudden downward turn/disaster"
+  },
+  {
+    "id": 4,
+    "word": "Drought",
+    "english_meaning": "A long period with little or no rainfall",
+    "hindi_meaning": "लंबे समय तक वर्षा न होने की स्थिति",
+    "trick": "Dry + Out = Drought"
+  },
+  {
+    "id": 5,
+    "word": "Famine",
+    "english_meaning": "Severe food shortage",
+    "hindi_meaning": "भोजन की भारी कमी",
+    "trick": "Related to starvation"
+  },
+  {
+    "id": 6,
+    "word": "Maelstrom",
+    "english_meaning": "A state of great confusion",
+    "hindi_meaning": "बहुत अधिक अव्यवस्था",
+    "trick": "A massive whirlpool of confusion"
+  },
+  {
+    "id": 7,
+    "word": "Pandemonium",
+    "english_meaning": "A situation of wild noise, confusion, and disorder",
+    "hindi_meaning": "अत्यधिक शोर, अफरा-तफरी और अव्यवस्था की स्थिति",
+    "trick": "Pan (All) + Demon — Place where all demons are shouting"
+  },
+  {
+    "id": 8,
+    "word": "Tempest",
+    "english_meaning": "A violent storm with strong winds",
+    "hindi_meaning": "तेज़ हवाओं वाला भयंकर तूफान",
+    "trick": "Tempestuous weather"
+  },
+  {
+    "id": 9,
+    "word": "Typhoon",
+    "english_meaning": "A powerful storm",
+    "hindi_meaning": "तेज़ समुद्री तूफान",
+    "trick": "Tropical storm"
+  },
+  {
+    "id": 10,
+    "word": "Tsunami",
+    "english_meaning": "An extremely large wave in the sea caused by an earthquake",
+    "hindi_meaning": "सुनामी"
+  }
+]

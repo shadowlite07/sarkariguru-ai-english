@@ -1,0 +1,92 @@
+[
+  {
+    "id": "Q1",
+    "word": "Tie",
+    "hindi": "बांधना",
+    "answer": "Teether",
+    "answer_hindi": "बांधने वाला",
+    "trick": "TIE = गांठ बांधना।",
+    "sentence": "Please tie your shoelaces."
+  },
+  {
+    "id": "Q2",
+    "word": "Taper",
+    "hindi": "क्रमशः कम होना",
+    "answer": "Diminish",
+    "answer_hindi": "घटाना",
+    "trick": "TAPER sounds like PAPER = जो धीरे-धीरे पतला हो।",
+    "sentence": "Thenoise began to taper off."
+  },
+  {
+    "id": "Q3",
+    "word": "Tarry",
+    "hindi": "देरकरना",
+    "answer": "Linger",
+    "answer_hindi": "ठहरना",
+    "trick": "WAIT + TARRY =कहीं रुक कर समय बिताना।",
+    "sentence": "Do not tarry on your way home."
+  },
+  {
+    "id": "Q4",
+    "word": "Telltale",
+    "hindi": "संकेत देने वाला",
+    "answer": "Revealing",
+    "answer_hindi": "उजागर करने वाला",
+    "trick": "TELL + TALE (कहानी) =जो राज खोल दे।",
+    "sentence": "The telltale signs of aging were visible."
+  },
+  {
+    "id": "Q5",
+    "word": "Tepid",
+    "hindi": "गुनगुना",
+    "answer": "Lukewarm",
+    "answer_hindi": "हल्का गरम",
+    "trick": "TEA PEED (चाय पी दी) क्योंकि वो बसगुनगुनी थी।",
+    "sentence": "I washed my face with tepid water."
+  },
+  {
+    "id": "Q6",
+    "word": "Tirade",
+    "hindi": "कड़ी निंदा",
+    "answer": "Outburst",
+    "answer_hindi": "गुस्से वाला भाषण",
+    "trick": "TIRED + ATTACK = थक कर गुस्से मेंचिल्लाना।",
+    "sentence": "The coach went on a tirade against the referee."
+  },
+  {
+    "id": "Q7",
+    "word": "Transcend",
+    "hindi": "श्रेष्ठ होना",
+    "answer": "Surpass",
+    "answer_hindi": "आगे निकलना",
+    "trick": "TRANS (पार) + DESCEND (उतरना) का उल्टा =ऊँचा उठना।",
+    "sentence": "Great art can transcend cultural barriers."
+  },
+  {
+    "id": "Q8",
+    "word": "Transition",
+    "hindi": "परिवर्तन",
+    "answer": "Conversion",
+    "answer_hindi": "बदलाव",
+    "trick": "TRANSITION = एक अवस्था से दूसरी में जाना।",
+    "sentence": "The transition to the new system was smooth."
+  },
+  {
+    "id": "Q9",
+    "word": "Truncation",
+    "hindi": "छँटाई",
+    "answer": "Shortening",
+    "answer_hindi": "छोटा करना",
+    "trick": "TRUNK (तने) को काटकर छोटा करना।",
+    "sentence": "Thetruncation of the report made it easier to read."
+  },
+  {
+    "id": "Q10",
+    "word": "Tremendous",
+    "hindi": "अद्भुत या विशाल",
+    "answer": "Enormous",
+    "answer_hindi": "बहुत बड़ा",
+    "trick": "TREMENDOUS = बहुत शानदार या बहुत बड़ा।",
+    "sentence": "Hehas a tremendous amount of energy."
+  }
+]

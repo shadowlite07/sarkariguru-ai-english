@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "question": "Select the most appropriate option to substitute the underlined segment in the given sentence. If no substitution is required, select \u2018No substitution\u2019.\n\n\"Do you have little time with me?\"",
+    "options": [
+      "(A) No substitution",
+      "(B) little time of me",
+      "(C) the little time from",
+      "(D) a little time for"
+    ],
+    "answer": "(D) a little time for",
+    "solution": "1. Quantifiers (Little vs. A Little):\n- Little: Means \"hardly any\" (negative sense).\n- A Little: Means \"some\" (positive sense).\n- In a question, you are usually asking if someone has some time, so \"a little\" is more appropriate.\n\n2. Preposition (With vs. For):\n- While \"time with me\" can be used, the idiomatic expression when asking for someone's attention or a favor is \"time for someone.\"\n- Example: \"Do you have a moment for me?\""
+  },
+  {
+    "id": 2,
+    "question": "Select the most appropriate option to substitute the underlined segment in the given sentence. If no substitution is required, select \u2018No substitution\u2019.\n\n\"The points who were discussed at the class were very important.\"",
+    "options": [
+      "(A) which were discussed in",
+      "(B) whom were discuss at",
+      "(C) No substitution",
+      "(D) that was discussed in"
+    ],
+    "answer": "(A) which were discussed in",
+    "solution": "1. Relative Pronouns (Who vs. Which):\n- Who/Whom: Used only for humans.\n- Which/That: Used for things, objects, or ideas.\n- Since the subject is \"points\" (non-living), \"who\" must be replaced by \"which.\"\n\n2. Subject-Verb Agreement:\n- \"Points\" is plural, so it requires the plural verb \"were.\" (This eliminates option D).\n\n3. Preposition (At vs. In):\n- While \"at\" refers to a location, \"in the class\" is the standard phrase used when referring to activities happening during a lesson or within a group of students."
+  }
+]

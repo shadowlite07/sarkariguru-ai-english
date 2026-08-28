@@ -1,0 +1,394 @@
+[
+  {
+    "id": 1,
+    "word": "Abdication",
+    "english_meaning": "The formal act of giving up the throne or power",
+    "hindi_meaning": "सिंहासन-त्याग",
+    "trick": "AB = Away + DICATE = Declare — power se door ho jaana"
+  },
+  {
+    "id": 2,
+    "word": "Abeyance",
+    "english_meaning": "Temporary suspension",
+    "hindi_meaning": "ठहराव / स्थगन",
+    "trick": ""
+  },
+  {
+    "id": 3,
+    "word": "Ambiguous",
+    "english_meaning": "Having dual or unclear meanings; open to interpretation",
+    "hindi_meaning": "अस्पष्ट/द्व्यर्थी",
+    "trick": "AMBI = Both + AGERE = Drive — dono taraf driven, clear nahi"
+  },
+  {
+    "id": 4,
+    "word": "Amphibian",
+    "english_meaning": "Living or growing both on land and in water",
+    "hindi_meaning": "उभयचर",
+    "trick": "AMPHI = Both + BIOS = Life — zamin aur paani dono pe"
+  },
+  {
+    "id": 5,
+    "word": "Annihilation",
+    "english_meaning": "Total destruction of a species, group, or object",
+    "hindi_meaning": "विनाश/संहार",
+    "trick": "ANNI = Year + NIHIL = Nothing — saalon ka kaam ek pal mein nothing"
+  },
+  {
+    "id": 6,
+    "word": "Anthropomorphism",
+    "english_meaning": "Attributing human qualities to animals/objects",
+    "hindi_meaning": "मानवीकरण",
+    "trick": ""
+  },
+  {
+    "id": 7,
+    "word": "Antipathy",
+    "english_meaning": "Deep-seated strong natural feelings of dislike between two people",
+    "hindi_meaning": "घृणा/द्वेष",
+    "trick": "ANTI = Against + PATHY = Feeling — against feeling = nafrat"
+  },
+  {
+    "id": 8,
+    "word": "Asceticism",
+    "english_meaning": "Practice of severe self-discipline and abstention from pleasures",
+    "hindi_meaning": "संन्यास/वैराग्य",
+    "trick": "ASCETIC = Monk — sanyasi jaisi life"
+  },
+  {
+    "id": 9,
+    "word": "Cataclysm",
+    "english_meaning": "Sudden and violent change or disruption",
+    "hindi_meaning": "प्रलय/उथल-पुथल",
+    "trick": "CATA = Down + CLYSM = Flood (cataract = baadh) — andar se toota"
+  },
+  {
+    "id": 10,
+    "word": "Cenotaph",
+    "english_meaning": "A commemorative monument or empty tomb built for people buried elsewhere",
+    "hindi_meaning": "स्मारक-समाधि (बिना शव की)",
+    "trick": "CENO = Empty + TAPH = Tomb — khali kabar. India Gate is a cenotaph"
+  },
+  {
+    "id": 11,
+    "word": "Chicanery",
+    "english_meaning": "Use of trickery or deception",
+    "hindi_meaning": "छल / कपट",
+    "trick": ""
+  },
+  {
+    "id": 12,
+    "word": "Coalition",
+    "english_meaning": "A temporary alliance or political union formed to achieve a specific goal",
+    "hindi_meaning": "गठबंधन",
+    "trick": "COAL + ITION — jaise coal pieces jodna — alag parties ek saath"
+  },
+  {
+    "id": 13,
+    "word": "Condolence",
+    "english_meaning": "Expression of sympathy after death",
+    "hindi_meaning": "शोक संवेदना",
+    "trick": ""
+  },
+  {
+    "id": 14,
+    "word": "Daze",
+    "english_meaning": "A state of stunned confusion",
+    "hindi_meaning": "भ्रमित अवस्था",
+    "trick": ""
+  },
+  {
+    "id": 15,
+    "word": "Desuetude",
+    "english_meaning": "A state of disuse",
+    "hindi_meaning": "अप्रचलन",
+    "trick": ""
+  },
+  {
+    "id": 16,
+    "word": "Déjà vu",
+    "english_meaning": "The eerie psychological feeling that you have already lived through a current experience",
+    "hindi_meaning": "पहले देखी/अनुभव की हुई अनुभूति",
+    "trick": "DEJA = Already + VU = Seen (French) — already seen feeling"
+  },
+  {
+    "id": 17,
+    "word": "Elation",
+    "english_meaning": "Great happiness",
+    "hindi_meaning": "बहुत अधिक खुशी",
+    "trick": "Feeling elated/selected"
+  },
+  {
+    "id": 18,
+    "word": "Empathy",
+    "english_meaning": "The cognitive and emotional capability to understand and share another person's feelings",
+    "hindi_meaning": "समअनुभूति/सहानुभूति",
+    "trick": "EM = In + PATHY = Feeling — doosre ki feeling mein ghus jaana"
+  },
+  {
+    "id": 19,
+    "word": "Enigma",
+    "english_meaning": "Something mysterious or difficult to understand",
+    "hindi_meaning": "पहेली / रहस्य",
+    "trick": ""
+  },
+  {
+    "id": 20,
+    "word": "Ennui",
+    "english_meaning": "A state of mental weariness or boredom",
+    "hindi_meaning": "ऊब / विरक्ति",
+    "trick": ""
+  },
+  {
+    "id": 21,
+    "word": "Ephemeral",
+    "english_meaning": "Lasting for a very short or transient time",
+    "hindi_meaning": "क्षणभंगुर/अल्पकालिक",
+    "trick": "EPHEMERA = One day (Greek) — ek din bhi nahi rehta. Mayfly is ephemeral"
+  },
+  {
+    "id": 22,
+    "word": "Euphemism",
+    "english_meaning": "A mild or indirect word substituted for a harsh one",
+    "hindi_meaning": "कोमल शब्द-प्रतिस्थापन",
+    "trick": "EU = Good + PHEME = Speech — buri baat ko acche words mein kehna"
+  },
+  {
+    "id": 23,
+    "word": "Evolution",
+    "english_meaning": "The slow progressive biological process of simple organisms developing into advanced states",
+    "hindi_meaning": "क्रमिक विकास",
+    "trick": "E + VOLVE = Roll out — slowly roll out होना, Darwin theory"
+  },
+  {
+    "id": 24,
+    "word": "Exaggeration",
+    "english_meaning": "Overstatement of facts",
+    "hindi_meaning": "अतिशयोक्ति",
+    "trick": ""
+  },
+  {
+    "id": 25,
+    "word": "Extempore",
+    "english_meaning": "A speech or presentation delivered without any prior preparation",
+    "hindi_meaning": "बिना तैयारी का भाषण",
+    "trick": "EX TEMPORE = Out of time — bina time ke bolna"
+  },
+  {
+    "id": 26,
+    "word": "Feud",
+    "english_meaning": "Long bitter family quarrel or feud",
+    "hindi_meaning": "दीर्घकालिक वैमनस्य/खूनी बैर",
+    "trick": "FEUD = Fight — family feuds go on for FEUDAL ages"
+  },
+  {
+    "id": 27,
+    "word": "Fury",
+    "english_meaning": "Extreme anger",
+    "hindi_meaning": "बहुत तेज़ गुस्सा",
+    "trick": "Like 'Fast and Furious'"
+  },
+  {
+    "id": 28,
+    "word": "Geocentrism",
+    "english_meaning": "Belief that Earth is the center of the universe",
+    "hindi_meaning": "पृथ्वी केंद्रित सिद्धांत",
+    "trick": ""
+  },
+  {
+    "id": 29,
+    "word": "Hibernation",
+    "english_meaning": "A deep long state of sleep or inactivity",
+    "hindi_meaning": "शीतनिद्रा",
+    "trick": "HIBERN = Winter (Latin) — sardi mein ghus ke so jaana"
+  },
+  {
+    "id": 30,
+    "word": "Imperialism",
+    "english_meaning": "A state policy or practice of extending power and dominance by acquiring territories",
+    "hindi_meaning": "साम्राज्यवाद",
+    "trick": "IMPERIAL = Empire — British Empire wali soch"
+  },
+  {
+    "id": 31,
+    "word": "Inevitable",
+    "english_meaning": "That which cannot be avoided or escaped",
+    "hindi_meaning": "अपरिहार्य/अनिवार्य",
+    "trick": "IN = Not + EVITABLE = Avoid (evade) — avoid nahi kar sakte"
+  },
+  {
+    "id": 32,
+    "word": "Introspect",
+    "english_meaning": "Examine one’s own thoughts",
+    "hindi_meaning": "अपने विचारों की जाँच करना",
+    "trick": "Intro (Inside) + Spect (Look)"
+  },
+  {
+    "id": 33,
+    "word": "Invulnerable",
+    "english_meaning": "Incapable of being wounded or hurt",
+    "hindi_meaning": "सुरक्षित/अभेद्य",
+    "trick": "IN = Not + VULNER = Wound — wound nahi ho sakta. Superman!"
+  },
+  {
+    "id": 34,
+    "word": "Irrevocable",
+    "english_meaning": "A decision or command on which one cannot go back",
+    "hindi_meaning": "अटल/अपरिवर्तनीय",
+    "trick": "IR = Not + REVOKE = Cancel — cancel nahi ho sakta"
+  },
+  {
+    "id": 35,
+    "word": "Machination",
+    "english_meaning": "A secret evil plan",
+    "hindi_meaning": "गुप्त बुरी योजना",
+    "trick": "Machining/Engineering a plot"
+  },
+  {
+    "id": 36,
+    "word": "Modus Operandi",
+    "english_meaning": "A characteristic way or method of doing something",
+    "hindi_meaning": "कार्य-पद्धति",
+    "trick": "MO = style — every criminal has an MO (crime shows mein suna hai!)"
+  },
+  {
+    "id": 37,
+    "word": "Myriad",
+    "english_meaning": "A very large number",
+    "hindi_meaning": "असंख्य",
+    "trick": ""
+  },
+  {
+    "id": 38,
+    "word": "Nostalgia",
+    "english_meaning": "A longing for the past",
+    "hindi_meaning": "अतीत की याद",
+    "trick": ""
+  },
+  {
+    "id": 39,
+    "word": "Oblivion",
+    "english_meaning": "The state of being completely forgotten or unknown",
+    "hindi_meaning": "विस्मृति/गुमनामी",
+    "trick": "OBLIV = Forget — into oblivion = bilkul bhool jaana"
+  },
+  {
+    "id": 40,
+    "word": "Obsolete",
+    "english_meaning": "A word or law no longer in use",
+    "hindi_meaning": "अप्रचलित",
+    "trick": "OB + SOLETE = Old — so old it solete (settled into dust)"
+  },
+  {
+    "id": 41,
+    "word": "Oscillate",
+    "english_meaning": "To shift or move back and forth irregularly",
+    "hindi_meaning": "डोलना/दोलन करना",
+    "trick": "OSCILL = Swing — pendulum OSCILL karta hai, to and fro"
+  },
+  {
+    "id": 42,
+    "word": "Perfidy",
+    "english_meaning": "Deliberate betrayal of trust",
+    "hindi_meaning": "विश्वासघात",
+    "trick": ""
+  },
+  {
+    "id": 43,
+    "word": "Philanthropy",
+    "english_meaning": "Love of mankind; charity",
+    "hindi_meaning": "परोपकार",
+    "trick": ""
+  },
+  {
+    "id": 44,
+    "word": "Posthumous",
+    "english_meaning": "Occurring after death (e.g., child born, book published)",
+    "hindi_meaning": "मरणोपरांत",
+    "trick": "POST = After + HUMUS = Earth/Ground — mitti mein milne ke baad"
+  },
+  {
+    "id": 45,
+    "word": "Procrastination",
+    "english_meaning": "Habit of delaying work",
+    "hindi_meaning": "टालमटोल",
+    "trick": ""
+  },
+  {
+    "id": 46,
+    "word": "Quarantine",
+    "english_meaning": "Enforced isolation or confinement to one place to prevent infection spread",
+    "hindi_meaning": "संगरोध/क्वारंटीन",
+    "trick": "QUARANT = Forty (Italian: quaranta) — 40 days isolation for plague ships"
+  },
+  {
+    "id": 47,
+    "word": "Rational",
+    "english_meaning": "Explicitly sound or valid; based on clear reasoning",
+    "hindi_meaning": "तर्कसंगत",
+    "trick": "RATIO = Reason — ratio nikalna = logical thinking"
+  },
+  {
+    "id": 48,
+    "word": "Retrospect",
+    "english_meaning": "Look back at the past",
+    "hindi_meaning": "बीती बातों पर विचार करना",
+    "trick": "Retro (Past) + Spect (Look)"
+  },
+  {
+    "id": 49,
+    "word": "Sacrilege",
+    "english_meaning": "The criminal act of violating the sanctity of a sacred item",
+    "hindi_meaning": "अपवित्रीकरण",
+    "trick": "SACRI = Sacred + LEGE = Law — sacred law todna"
+  },
+  {
+    "id": 50,
+    "word": "Serenity",
+    "english_meaning": "Calmness",
+    "hindi_meaning": "शांति",
+    "trick": "Serene like a sunset"
+  },
+  {
+    "id": 51,
+    "word": "Suspect",
+    "english_meaning": "To doubt",
+    "hindi_meaning": "शक करना",
+    "trick": "Doubt someone's honesty"
+  },
+  {
+    "id": 52,
+    "word": "Synthetic",
+    "english_meaning": "Made of artificial substance or material",
+    "hindi_meaning": "कृत्रिम/सिंथेटिक",
+    "trick": "SYNTH = Artificial — synthesizer artificial sound banata hai"
+  },
+  {
+    "id": 53,
+    "word": "Temptation",
+    "english_meaning": "A desire to do something wrong",
+    "hindi_meaning": "प्रलोभन",
+    "trick": ""
+  },
+  {
+    "id": 54,
+    "word": "Transmigration",
+    "english_meaning": "The belief that souls pass into another physical body at death",
+    "hindi_meaning": "पुनर्जन्म/आत्मा का आवागमन",
+    "trick": "TRANS = Across + MIGRATE = Move — atma ek body se doosri mein move karti hai"
+  },
+  {
+    "id": 55,
+    "word": "Trepidation",
+    "english_meaning": "Fear or anxiety",
+    "hindi_meaning": "डर या घबराहट",
+    "trick": "Trembling with fear"
+  },
+  {
+    "id": 56,
+    "word": "Vicissitude",
+    "english_meaning": "A change in circumstances",
+    "hindi_meaning": "परिस्थितियों में बदलाव",
+    "trick": "Life’s ups and downs"
+  }
+]

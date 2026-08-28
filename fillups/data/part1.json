@@ -1,0 +1,362 @@
+[
+  {
+    "id": 1,
+    "question": "The new policy ___ a significant impact on the local economy since it was implemented.",
+    "options": {"A": "Had", "B": "Will have", "C": "Has had", "D": "Was having"},
+    "answer": "C"
+  },
+  {
+    "id": 2,
+    "question": "Kamal is not willing to purchase a house on the 12th floor of a sea-side apartment, as she is fearful of heights. She is suffering from ___.",
+    "options": {"A": "Pyrophobia", "B": "Acrophobia", "C": "Philophobia", "D": "Heliophobia"},
+    "answer": "B"
+  },
+  {
+    "id": 3,
+    "question": "The roses from India are more beautiful ___ comparison to the Italian ones.",
+    "options": {"A": "Of", "B": "Than", "C": "In", "D": "For"},
+    "answer": "C"
+  },
+  {
+    "id": 4,
+    "question": "The committee insisted ___ a thorough investigation before proceeding ___ any decision.",
+    "options": {"A": "In, by", "B": "On, with", "C": "Of, to", "D": "To, under"},
+    "answer": "B"
+  },
+  {
+    "id": 5,
+    "question": "By the time they arrive, the team ___ the project and will be ready for the final presentation.",
+    "options": {"A": "Will complete", "B": "Completes", "C": "Had complete", "D": "Will have completed"},
+    "answer": "D"
+  },
+  {
+    "id": 6,
+    "question": "During the financial crisis, the family had to live ___ their limited savings.",
+    "options": {"A": "Through", "B": "Off", "C": "Up to", "D": "Over"},
+    "answer": "B"
+  },
+  {
+    "id": 7,
+    "question": "A lamb was grazing with ___ sheep one day.",
+    "options": {"A": "A flock of", "B": "A group of", "C": "A mob of", "D": "A number of"},
+    "answer": "A"
+  },
+  {
+    "id": 8,
+    "question": "Of all the analysts on the panel, Priya was considered the ___ in macroeconomic interpretation.",
+    "options": {"A": "Best", "B": "Better", "C": "Most better", "D": "More best"},
+    "answer": "A"
+  },
+  {
+    "id": 9,
+    "question": "A. I use a ___ to weigh my ingredients while cooking. B. The mountaineer is going to ___ the rocky hills.",
+    "options": {"A": "Horn", "B": "Crawl", "C": "Scale", "D": "Climb"},
+    "answer": "C"
+  },
+  {
+    "id": 10,
+    "question": "Meena Muthiah was ___ a distinguished educationist and philanthropist ___ she left a lasting impact on society and women's education.",
+    "options": {"A": "So, that", "B": "Such, that", "C": "Very, that", "D": "Too, to"},
+    "answer": "B"
+  },
+  {
+    "id": 11,
+    "question": "He finished the work ___ to avoid missing the deadline.",
+    "options": {"A": "Hurried", "B": "Hurrying", "C": "Hurry", "D": "Hurriedly"},
+    "answer": "D"
+  },
+  {
+    "id": 12,
+    "question": "Rare though the phenomenon is, it can occur ___ prolonged drought conditions.",
+    "options": {"A": "Towards", "B": "Amid", "C": "Among", "D": "Under"},
+    "answer": "D"
+  },
+  {
+    "id": 13,
+    "question": "The advisory committee issued a set of guidelines so meticulously worded that any deviation would be tantamount ___ defiance.",
+    "options": {"A": "With", "B": "To", "C": "For", "D": "At"},
+    "answer": "B"
+  },
+  {
+    "id": 14,
+    "question": "Researchers say that about 33% of people with diabetes may ___ a skin disorder in their lifetime.",
+    "options": {"A": "Have been", "B": "Has been", "C": "Have", "D": "Has"},
+    "answer": "C"
+  },
+  {
+    "id": 15,
+    "question": "The research team ran ___ unexpected obstacles while conducting the experiment.",
+    "options": {"A": "By", "B": "Into", "C": "Over", "D": "Out"},
+    "answer": "B"
+  },
+  {
+    "id": 16,
+    "question": "The politician distanced himself ___ the scandal and shifted blame ___ his aides.",
+    "options": {"A": "Off, to", "B": "From, onto", "C": "With, over", "D": "By, upon"},
+    "answer": "B"
+  },
+  {
+    "id": 17,
+    "question": "She jumped ___ the lake ___ rescue the dog ___ any hesitation.",
+    "options": {"A": "On, for, with", "B": "Into, to, without", "C": "Over, to, for", "D": "Onto, for, from"},
+    "answer": "B"
+  },
+  {
+    "id": 18,
+    "question": "The committee, along with its chairperson, ___ scheduled to meet on Monday.",
+    "options": {"A": "Are", "B": "Is", "C": "Were", "D": "Have been"},
+    "answer": "B"
+  },
+  {
+    "id": 19,
+    "question": "Advancement in science and technology in many areas ___ the lives of people more advanced than the ancient times.",
+    "options": {"A": "Have made", "B": "Is made", "C": "Was made", "D": "Has made"},
+    "answer": "D"
+  },
+  {
+    "id": 20,
+    "question": "The witness hesitated and ___ under cross-examination, revealing inconsistencies in the testimony.",
+    "options": {"A": "Collapsed", "B": "Admitted", "C": "Faltered", "D": "Insisted"},
+    "answer": "C"
+  },
+  {
+    "id": 21,
+    "question": "The report touched ___ the environmental impact of the project but did not analyse it in depth.",
+    "options": {"A": "Off", "B": "Upon", "C": "About", "D": "Down"},
+    "answer": "B"
+  },
+  {
+    "id": 22,
+    "question": "She meticulously followed the intricate instructions; ___ the delicate balance of the experiment would have been irreversibly disrupted.",
+    "options": {"A": "So that", "B": "Moreover", "C": "In case", "D": "Otherwise"},
+    "answer": "D"
+  },
+  {
+    "id": 23,
+    "question": "The bikers robbed the old woman ___ her gold chain.",
+    "options": {"A": "Of", "B": "From", "C": "By", "D": "Out"},
+    "answer": "A"
+  },
+  {
+    "id": 24,
+    "question": "Survival of mankind ___ is in danger due to pollution.",
+    "options": {"A": "Himself", "B": "Yourself", "C": "Herself", "D": "Itself"},
+    "answer": "D"
+  },
+  {
+    "id": 25,
+    "question": "The athlete excelled ___ sprinting but faltered ___ long-distance events.",
+    "options": {"A": "In, at", "B": "On, in", "C": "In, by", "D": "With, at"},
+    "answer": "A"
+  },
+  {
+    "id": 26,
+    "question": "The manuscript was replete with obscure references, many of ___ baffled reviewers.",
+    "options": {"A": "Whom", "B": "Which", "C": "Them", "D": "Those"},
+    "answer": "B"
+  },
+  {
+    "id": 27,
+    "question": "The professor's remarks were so ___ that even seasoned scholars found them difficult to decipher.",
+    "options": {"A": "Translucent", "B": "Enigmatic", "C": "Arbitrary", "D": "Verbose"},
+    "answer": "B"
+  },
+  {
+    "id": 28,
+    "question": "This change is responsible for a recent ___ the number of cases of cancer in this age group.",
+    "options": {"A": "Rise at", "B": "Rise in", "C": "Rise of", "D": "Rise to"},
+    "answer": "B"
+  },
+  {
+    "id": 29,
+    "question": "The tiny deer stood looking at them with ___ eyes.",
+    "options": {"A": "Stationary", "B": "Arid", "C": "Luminous", "D": "Transparent"},
+    "answer": "C"
+  },
+  {
+    "id": 30,
+    "question": "Although one's body language is a very powerful medium of expression, we express our thoughts, verbally or through language, which is ___ our main way of communication.",
+    "options": {"A": "Anemically", "B": "Textually", "C": "Banefully", "D": "Hyperbolically"},
+    "answer": "B"
+  },
+  {
+    "id": 31,
+    "question": "Their conviction and determination helped Kimirica overcome ___ odds and become India's largest manufacturer of luxury hotel toiletries and guest room amenities.",
+    "options": {"A": "Insurmountable", "B": "Unstoppable", "C": "Inviolable", "D": "Undefeated"},
+    "answer": "A"
+  },
+  {
+    "id": 32,
+    "question": "When her daughter didn't come home on the last bus with the other girls, Mrs Mehta was ___; she was terrified that something dreadful had happened to her.",
+    "options": {"A": "At her wits' end", "B": "At the last straw", "C": "At sixes and sevens", "D": "At the drop of a hat"},
+    "answer": "A"
+  },
+  {
+    "id": 33,
+    "question": "He was so absorbed ___ the book that he didn't notice the bell.",
+    "options": {"A": "With", "B": "In", "C": "At", "D": "For"},
+    "answer": "B"
+  },
+  {
+    "id": 34,
+    "question": "This is ___ biryani I have had in a year. It is almost ___ the one from Nizam's House in Hyderabad.",
+    "options": {"A": "A, gooder than", "B": "The better, as good as", "C": "A, better", "D": "The best, as good as"},
+    "answer": "D"
+  },
+  {
+    "id": 35,
+    "question": "The central bank is attempting to rein ___ inflation through new policies.",
+    "options": {"A": "Through", "B": "Up", "C": "In", "D": "Over"},
+    "answer": "C"
+  },
+  {
+    "id": 36,
+    "question": "The book was published ___ the president of the literary committee.",
+    "options": {"A": "At variance with", "B": "By dint of", "C": "At the instance of", "D": "In accordance with"},
+    "answer": "C"
+  },
+  {
+    "id": 37,
+    "question": "She always confides ___ her best friend whenever she has a problem.",
+    "options": {"A": "In", "B": "Down", "C": "After", "D": "Into"},
+    "answer": "A"
+  },
+  {
+    "id": 38,
+    "question": "The company seemed bent ___ dominating the market at any cost.",
+    "options": {"A": "About", "B": "Of", "C": "On", "D": "In"},
+    "answer": "C"
+  },
+  {
+    "id": 39,
+    "question": "The professor, ___ the students admitted had inspired them greatly, retired after serving the institution for forty years.",
+    "options": {"A": "Who", "B": "Whom", "C": "Whose", "D": "Which"},
+    "answer": "B"
+  },
+  {
+    "id": 40,
+    "question": "The minister tried to brush ___ the allegations made by the opposition.",
+    "options": {"A": "Out", "B": "Aside", "C": "Down", "D": "Up"},
+    "answer": "B"
+  },
+  {
+    "id": 41,
+    "question": "In 2030, advancements in technology ___ the way we live, work and interact with each other.",
+    "options": {"A": "Shall have been reshaped", "B": "Have reshaped", "C": "Will be reshaping", "D": "Could be reshaped"},
+    "answer": "A"
+  },
+  {
+    "id": 42,
+    "question": "Namrata takes ___ her mother, even with the same height.",
+    "options": {"A": "By", "B": "After", "C": "For", "D": "With"},
+    "answer": "B"
+  },
+  {
+    "id": 43,
+    "question": "She insisted that he ___ present during the signing of the agreement.",
+    "options": {"A": "Be", "B": "Was", "C": "Would be", "D": "Is"},
+    "answer": "A"
+  },
+  {
+    "id": 44,
+    "question": "The researcher was criticized not for what she published but for ___ she chose to omit.",
+    "options": {"A": "What", "B": "Which", "C": "That", "D": "For what"},
+    "answer": "A"
+  },
+  {
+    "id": 45,
+    "question": "You cannot apply for this post ___ you are a graduate.",
+    "options": {"A": "Unless", "B": "Until", "C": "If", "D": "Since"},
+    "answer": "A"
+  },
+  {
+    "id": 46,
+    "question": "Evelyn became very angry; it seemed to her that she ___ never fulfil her dream of being a great musician.",
+    "options": {"A": "Will", "B": "Would", "C": "Should", "D": "Can"},
+    "answer": "B"
+  },
+  {
+    "id": 47,
+    "question": "To reduce maintenance expenses and save energy in the long run, the company is trying to ___ old machines and replace them with newer, energy-efficient ones.",
+    "options": {"A": "Phase out", "B": "Hand out", "C": "Take out", "D": "Wipe out"},
+    "answer": "A"
+  },
+  {
+    "id": 48,
+    "question": "While the proposal appeared pragmatic on paper, its implementation proved ___ complicated than expected.",
+    "options": {"A": "Less", "B": "More", "C": "Much", "D": "Rather than"},
+    "answer": "B"
+  },
+  {
+    "id": 49,
+    "question": "That was the mistake which caused serious problems during the execution of the project assigned by the manager, ___?",
+    "options": {"A": "Wasn't that", "B": "Wasn't it", "C": "Didn't it", "D": "Isn't it"},
+    "answer": "B"
+  },
+  {
+    "id": 50,
+    "question": "Despite being warned repeatedly about the risks, Rohan decided to ___ the plan exactly as he had imagined it, even if it meant losing everyone's support.",
+    "options": {"A": "Carry on", "B": "Carry out", "C": "Carry off", "D": "Carry over"},
+    "answer": "B"
+  },
+  {
+    "id": 51,
+    "question": "___ He was determined to win, the odds were clearly stacked against him.",
+    "options": {"A": "Although", "B": "Because", "C": "Whether", "D": "Since"},
+    "answer": "A"
+  },
+  {
+    "id": 52,
+    "question": "In the present situation, teachers not only face criticism, but are also ___ for their innovative teaching methodologies.",
+    "options": {"A": "Commended", "B": "Applauded", "C": "Lambasted", "D": "Derided"},
+    "answer": "A"
+  },
+  {
+    "id": 53,
+    "question": "Mechanics ___ an essential foundation for subjects like engineering and physics.",
+    "options": {"A": "Provide", "B": "Have providing", "C": "Provides", "D": "Were providing"},
+    "answer": "C"
+  },
+  {
+    "id": 54,
+    "question": "Hardly had the meeting begun ___ the auditors requested additional documentation.",
+    "options": {"A": "When", "B": "Before", "C": "Than", "D": "Then"},
+    "answer": "A"
+  },
+  {
+    "id": 55,
+    "question": "The teacher asked the students to remain ___ but the noise continued to ___. She finally had to raise her voice to gain control.",
+    "options": {"A": "Calm; escalate", "B": "Still; elevate", "C": "Quiet; rise", "D": "Silent; ascend"},
+    "answer": "A"
+  },
+  {
+    "id": 56,
+    "question": "The professor's lecture on quantum computing was ___ in tone, but the equations were so ___ that half the class lost the thread.",
+    "options": {"A": "Florid, Pedestrian", "B": "Measured, Recondite", "C": "Genial, Decent", "D": "Casual, Transparent"},
+    "answer": "B"
+  },
+  {
+    "id": 57,
+    "question": "The judge decided to let the young offender ___ with only a warning considering his age.",
+    "options": {"A": "Down", "B": "Out", "C": "Off", "D": "In"},
+    "answer": "C"
+  },
+  {
+    "id": 58,
+    "question": "After several rounds of discussion, the committee finally came ___ the new proposal.",
+    "options": {"A": "Off", "B": "Over", "C": "Through", "D": "Around"},
+    "answer": "D"
+  },
+  {
+    "id": 59,
+    "question": "The anthropologist's findings were considered so controversial that they were initially ___.",
+    "options": {"A": "Disregarded", "B": "Celebrated", "C": "Acclaimed", "D": "Adopted"},
+    "answer": "A"
+  },
+  {
+    "id": 60,
+    "question": "The police looked ___ the matter.",
+    "options": {"A": "Into", "B": "For", "C": "By", "D": "At"},
+    "answer": "A"
+  }
+]

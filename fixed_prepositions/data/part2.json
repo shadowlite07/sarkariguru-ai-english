@@ -1,0 +1,702 @@
+[
+  {
+    "id": 101,
+    "word": "But for someone/something",
+    "hindi_meaning": "के बिना, अगर यह नहीं होता तो",
+    "explanation": "Without someone or something, except for.",
+    "usage_sentence": "But for your advice, I would have failed."
+  },
+  {
+    "id": 102,
+    "word": "Call for",
+    "hindi_meaning": "माँग करना।",
+    "explanation": "To demand or require.",
+    "usage_sentence": "This calls for a celebration!"
+  },
+  {
+    "id": 103,
+    "word": "Call for",
+    "hindi_meaning": "मांग करना / जरूरत होना।",
+    "explanation": "To require or demand.",
+    "usage_sentence": "This calls for celebration!"
+  },
+  {
+    "id": 104,
+    "word": "Call off",
+    "hindi_meaning": "रद्द करना",
+    "explanation": "To cancel a scheduled event.",
+    "usage_sentence": "The match was called off due to rain."
+  },
+  {
+    "id": 105,
+    "word": "Call on",
+    "hindi_meaning": "किसी से मिलने जाना या बुलाना",
+    "explanation": "To visit someone or formally invite attention.",
+    "usage_sentence": "The principal called on the students to be honest."
+  },
+  {
+    "id": 106,
+    "word": "Capable of",
+    "hindi_meaning": "योग्य होना",
+    "explanation": "Having the ability to do something.",
+    "usage_sentence": "She is capable of leading the team."
+  },
+  {
+    "id": 107,
+    "word": "Capacity for",
+    "hindi_meaning": "क्षमता या योग्यता होना।",
+    "explanation": "Ability to do something.",
+    "usage_sentence": "She has the capacity for leadership."
+  },
+  {
+    "id": 108,
+    "word": "Care about",
+    "hindi_meaning": "किसी चीज या व्यक्ति की परवाह करना",
+    "explanation": "To feel that something or someone is important.",
+    "usage_sentence": "She really cares about the environment."
+  },
+  {
+    "id": 109,
+    "word": "Carry on with",
+    "hindi_meaning": "जारी रखना।",
+    "explanation": "To continue something.",
+    "usage_sentence": "Please carry on with your work."
+  },
+  {
+    "id": 110,
+    "word": "Carry out",
+    "hindi_meaning": "अंजाम देना।",
+    "explanation": "To execute or perform.",
+    "usage_sentence": "They carried out the plan successfully."
+  },
+  {
+    "id": 111,
+    "word": "Catch on",
+    "hindi_meaning": "लोकप्रिय होना / समझना।",
+    "explanation": "To become popular or understand.",
+    "usage_sentence": "The song quickly caught on."
+  },
+  {
+    "id": 112,
+    "word": "Catch up on",
+    "hindi_meaning": "छूटे काम पूरे करना।",
+    "explanation": "To do overdue work.",
+    "usage_sentence": "I need to catch up on emails."
+  },
+  {
+    "id": 113,
+    "word": "Catch up with",
+    "hindi_meaning": "बराबरी करना।",
+    "explanation": "To reach the same level.",
+    "usage_sentence": "He caught up with his classmates quickly."
+  },
+  {
+    "id": 114,
+    "word": "Cater for",
+    "hindi_meaning": "जरूरतें पूरी करना",
+    "explanation": "To provide what is needed or wanted.",
+    "usage_sentence": "The hotel caters for business travelers."
+  },
+  {
+    "id": 115,
+    "word": "Cause for / of",
+    "hindi_meaning": "का कारण।",
+    "explanation": "Reason for something.",
+    "usage_sentence": "There was no cause for alarm."
+  },
+  {
+    "id": 116,
+    "word": "Certain of",
+    "hindi_meaning": "निश्चित होना।",
+    "explanation": "Sure about something.",
+    "usage_sentence": "I am certain of his success."
+  },
+  {
+    "id": 117,
+    "word": "Challenge to + game/argument",
+    "hindi_meaning": "किसी खेल या बहस में चुनौती देना",
+    "explanation": "To invite someone to participate in a competition.",
+    "usage_sentence": "He challenged her to a game of chess."
+  },
+  {
+    "id": 118,
+    "word": "Charge against",
+    "hindi_meaning": "आरोप लगाना।",
+    "explanation": "To accuse someone.",
+    "usage_sentence": "There is a charge against him."
+  },
+  {
+    "id": 119,
+    "word": "Charge with",
+    "hindi_meaning": "किसी पर आरोप लगाना",
+    "explanation": "To formally accuse someone of a crime.",
+    "usage_sentence": "He was charged with theft."
+  },
+  {
+    "id": 120,
+    "word": "Charge with",
+    "hindi_meaning": "किसी अपराध का आरोप लगाना।",
+    "explanation": "To formally accuse.",
+    "usage_sentence": "He was charged with theft."
+  },
+  {
+    "id": 121,
+    "word": "Check in",
+    "hindi_meaning": "पहुँच कर रजिस्ट्रेशन करना।",
+    "explanation": "To register upon arrival.",
+    "usage_sentence": "They checked in at the hotel."
+  },
+  {
+    "id": 122,
+    "word": "Check out",
+    "hindi_meaning": "जाँचना / होटल से बाहर होना।",
+    "explanation": "To examine or leave a hotel.",
+    "usage_sentence": "Check out this new app!"
+  },
+  {
+    "id": 123,
+    "word": "Check out of",
+    "hindi_meaning": "छोड़ना (होटल आदि)।",
+    "explanation": "To leave a hotel.",
+    "usage_sentence": "They checked out of the hotel at noon."
+  },
+  {
+    "id": 124,
+    "word": "Close to",
+    "hindi_meaning": "निकट / पास में",
+    "explanation": "Near or emotionally connected.",
+    "usage_sentence": "She is very close to her sister."
+  },
+  {
+    "id": 125,
+    "word": "Come about",
+    "hindi_meaning": "घटना या होना",
+    "explanation": "To happen or occur.",
+    "usage_sentence": "How did this situation come about?"
+  },
+  {
+    "id": 126,
+    "word": "Come across",
+    "hindi_meaning": "अचानक मिलना।",
+    "explanation": "To find by chance.",
+    "usage_sentence": "I came across an old letter."
+  },
+  {
+    "id": 127,
+    "word": "Come down on",
+    "hindi_meaning": "डाँटना / आलोचना करना।",
+    "explanation": "To criticize harshly.",
+    "usage_sentence": "The teacher came down on him."
+  },
+  {
+    "id": 128,
+    "word": "Come down with",
+    "hindi_meaning": "बीमार होना।",
+    "explanation": "To become ill.",
+    "usage_sentence": "He came down with the flu."
+  },
+  {
+    "id": 129,
+    "word": "Come down with",
+    "hindi_meaning": "बीमार पड़ना।",
+    "explanation": "To become sick with.",
+    "usage_sentence": "He came down with the flu."
+  },
+  {
+    "id": 130,
+    "word": "Come off",
+    "hindi_meaning": "सफल होना / गिर जाना।",
+    "explanation": "To succeed or detach.",
+    "usage_sentence": "The party came off well."
+  },
+  {
+    "id": 131,
+    "word": "Come to terms with",
+    "hindi_meaning": "समझौता करना।",
+    "explanation": "To accept reality.",
+    "usage_sentence": "She came to terms with the loss."
+  },
+  {
+    "id": 132,
+    "word": "Come up against",
+    "hindi_meaning": "सामना करना।",
+    "explanation": "To face difficulties or opposition.",
+    "usage_sentence": "We came up against a serious problem."
+  },
+  {
+    "id": 133,
+    "word": "Come up with",
+    "hindi_meaning": "सुझाव देना।",
+    "explanation": "To produce or suggest.",
+    "usage_sentence": "She came up with a brilliant idea."
+  },
+  {
+    "id": 134,
+    "word": "Come up with",
+    "hindi_meaning": "सुझाव / विचार देना।",
+    "explanation": "To produce or suggest an idea or solution.",
+    "usage_sentence": "He came up with a brilliant idea."
+  },
+  {
+    "id": 135,
+    "word": "Compare to",
+    "hindi_meaning": "तुलना करना",
+    "explanation": "To liken one thing to another.",
+    "usage_sentence": "She compared the moon to a silver plate."
+  },
+  {
+    "id": 136,
+    "word": "Compatible with",
+    "hindi_meaning": "अनुकूल या संगत होना",
+    "explanation": "Able to exist or work together harmoniously.",
+    "usage_sentence": "This software is compatible with Windows 11."
+  },
+  {
+    "id": 137,
+    "word": "Compete against/with",
+    "hindi_meaning": "किसी के साथ या उसके विरुद्ध प्रतियोगिता करना",
+    "explanation": "To try to win against someone in a contest.",
+    "usage_sentence": "She competed against the best runners."
+  },
+  {
+    "id": 138,
+    "word": "Complain against",
+    "hindi_meaning": "शिकायत करना।",
+    "explanation": "To express discontent.",
+    "usage_sentence": "They complained against the officer."
+  },
+  {
+    "id": 139,
+    "word": "Compliment on",
+    "hindi_meaning": "किसी चीज के लिए प्रशंसा करना",
+    "explanation": "To praise someone for something specific.",
+    "usage_sentence": "He complimented her on her performance."
+  },
+  {
+    "id": 140,
+    "word": "Compliment on / Congratulate on / Complement to",
+    "hindi_meaning": "बधाई देना, सराहना करना।",
+    "explanation": "To express praise or admiration.",
+    "usage_sentence": "They congratulated her on her success."
+  },
+  {
+    "id": 141,
+    "word": "Comply with",
+    "hindi_meaning": "पालन करना या नियम मानना",
+    "explanation": "To act in accordance with rules or instructions.",
+    "usage_sentence": "They complied with all the safety guidelines."
+  },
+  {
+    "id": 142,
+    "word": "Condemn to",
+    "hindi_meaning": "दंडित करना।",
+    "explanation": "To sentence someone.",
+    "usage_sentence": "He was condemned to death."
+  },
+  {
+    "id": 143,
+    "word": "Conducive to",
+    "hindi_meaning": "अनुकूल या सहायक होना",
+    "explanation": "Making something more likely or possible.",
+    "usage_sentence": "A quiet room is conducive to studying."
+  },
+  {
+    "id": 144,
+    "word": "Confide in + person",
+    "hindi_meaning": "किसी पर भरोसा करके बात करना।",
+    "explanation": "To share secrets or trust someone.",
+    "usage_sentence": "She confided in her best friend."
+  },
+  {
+    "id": 145,
+    "word": "Confidence in",
+    "hindi_meaning": "विश्वास होना।",
+    "explanation": "Trust in someone or something.",
+    "usage_sentence": "I have confidence in your abilities."
+  },
+  {
+    "id": 146,
+    "word": "Conscious of something",
+    "hindi_meaning": "किसी बात के प्रति सजग या जागरूक होना",
+    "explanation": "Being aware or mindful of something.",
+    "usage_sentence": "She is conscious of her responsibilities."
+  },
+  {
+    "id": 147,
+    "word": "Consist of",
+    "hindi_meaning": "किसी चीज से मिलकर बना होना",
+    "explanation": "To be made up of or composed of.",
+    "usage_sentence": "The committee consists of ten members."
+  },
+  {
+    "id": 148,
+    "word": "Content with",
+    "hindi_meaning": "किसी चीज से संतुष्ट होना",
+    "explanation": "Satisfied with what one has.",
+    "usage_sentence": "He is content with his current job."
+  },
+  {
+    "id": 149,
+    "word": "Contented with",
+    "hindi_meaning": "संतुष्ट होना।",
+    "explanation": "Satisfied.",
+    "usage_sentence": "She is contented with her life."
+  },
+  {
+    "id": 150,
+    "word": "Contrary to",
+    "hindi_meaning": "के विपरीत।",
+    "explanation": "Opposite or in contrast.",
+    "usage_sentence": "His actions are contrary to his words."
+  },
+  {
+    "id": 151,
+    "word": "Control over",
+    "hindi_meaning": "नियंत्रण रखना।",
+    "explanation": "Power to influence.",
+    "usage_sentence": "She has control over the team."
+  },
+  {
+    "id": 152,
+    "word": "Convicted of",
+    "hindi_meaning": "दोषी ठहराया गया",
+    "explanation": "Found guilty of a crime.",
+    "usage_sentence": "He was convicted of theft."
+  },
+  {
+    "id": 153,
+    "word": "Cope with",
+    "hindi_meaning": "किसी कठिनाई को संभालना",
+    "explanation": "To manage or handle stress or a problem.",
+    "usage_sentence": "He is coping with pressure well."
+  },
+  {
+    "id": 154,
+    "word": "Count on",
+    "hindi_meaning": "भरोसा करना।",
+    "explanation": "To rely on or trust.",
+    "usage_sentence": "You can count on me."
+  },
+  {
+    "id": 155,
+    "word": "Courteous to",
+    "hindi_meaning": "शिष्ट होना।",
+    "explanation": "Polite or respectful.",
+    "usage_sentence": "He was courteous to everyone."
+  },
+  {
+    "id": 156,
+    "word": "Cut down on",
+    "hindi_meaning": "कमी करना।",
+    "explanation": "To reduce consumption.",
+    "usage_sentence": "You should cut down on sugar."
+  },
+  {
+    "id": 157,
+    "word": "Cut down on",
+    "hindi_meaning": "कमी करना।",
+    "explanation": "To reduce.",
+    "usage_sentence": "I'm trying to cut down on sugar."
+  },
+  {
+    "id": 158,
+    "word": "Cut in",
+    "hindi_meaning": "बीच में टोकना।",
+    "explanation": "To interrupt.",
+    "usage_sentence": "Don't cut in when someone is speaking."
+  },
+  {
+    "id": 159,
+    "word": "Deaf to",
+    "hindi_meaning": "अनसुना करना।",
+    "explanation": "Not willing to listen.",
+    "usage_sentence": "He was deaf to her pleas."
+  },
+  {
+    "id": 160,
+    "word": "Deal in",
+    "hindi_meaning": "व्यवसाय करना",
+    "explanation": "To trade in something.",
+    "usage_sentence": "He deals in electronics."
+  },
+  {
+    "id": 161,
+    "word": "Deal out",
+    "hindi_meaning": "बाँटना या वितरित करना",
+    "explanation": "To distribute something.",
+    "usage_sentence": "The teacher dealt out the papers."
+  },
+  {
+    "id": 162,
+    "word": "Deal with",
+    "hindi_meaning": "सामना करना या संभालना",
+    "explanation": "To handle or address a situation.",
+    "usage_sentence": "She deals with customer complaints."
+  },
+  {
+    "id": 163,
+    "word": "Dear to someone",
+    "hindi_meaning": "किसी के लिए प्रिय होना",
+    "explanation": "To be emotionally important or loved by someone.",
+    "usage_sentence": "This book is very dear to me."
+  },
+  {
+    "id": 164,
+    "word": "Defend from/against",
+    "hindi_meaning": "बचाव करना।",
+    "explanation": "To protect.",
+    "usage_sentence": "They defended their land against the invaders."
+  },
+  {
+    "id": 165,
+    "word": "Deficient in",
+    "hindi_meaning": "कमी होना",
+    "explanation": "Lacking something essential.",
+    "usage_sentence": "This diet is deficient in iron."
+  },
+  {
+    "id": 166,
+    "word": "Depend on",
+    "hindi_meaning": "निर्भर रहना",
+    "explanation": "To rely on someone or something.",
+    "usage_sentence": "Children depend on their parents for support."
+  },
+  {
+    "id": 167,
+    "word": "Depend on",
+    "hindi_meaning": "निर्भर होना",
+    "explanation": "To rely on someone or something.",
+    "usage_sentence": "Children depend on their parents."
+  },
+  {
+    "id": 168,
+    "word": "Deprive of",
+    "hindi_meaning": "वंचित करना",
+    "explanation": "To take something away.",
+    "usage_sentence": "They were deprived of their rights."
+  },
+  {
+    "id": 169,
+    "word": "Deprive of",
+    "hindi_meaning": "वंचित करना।",
+    "explanation": "To take away something.",
+    "usage_sentence": "He was deprived of his rights."
+  },
+  {
+    "id": 170,
+    "word": "Desire for",
+    "hindi_meaning": "इच्छा होना",
+    "explanation": "A strong wish or longing for something.",
+    "usage_sentence": "He has a desire for success."
+  },
+  {
+    "id": 171,
+    "word": "Desire for",
+    "hindi_meaning": "इच्छा / लालसा",
+    "explanation": "A strong feeling of wanting.",
+    "usage_sentence": "She has a strong desire for success."
+  },
+  {
+    "id": 172,
+    "word": "Desist from",
+    "hindi_meaning": "बंद करना या रोकना।",
+    "explanation": "To stop doing something.",
+    "usage_sentence": "He was asked to desist from smoking."
+  },
+  {
+    "id": 173,
+    "word": "Devoid of",
+    "hindi_meaning": "पूरी तरह से रहित",
+    "explanation": "Entirely lacking or free from.",
+    "usage_sentence": "His voice was devoid of emotion."
+  },
+  {
+    "id": 174,
+    "word": "Devoted to someone/God",
+    "hindi_meaning": "पूरी तरह समर्पित होना",
+    "explanation": "Being loyal or dedicated to someone.",
+    "usage_sentence": "She is devoted to her family."
+  },
+  {
+    "id": 175,
+    "word": "Die down",
+    "hindi_meaning": "धीरे-धीरे शांत हो जाना",
+    "explanation": "To become less intense or strong.",
+    "usage_sentence": "The storm died down after a few hours."
+  },
+  {
+    "id": 176,
+    "word": "Die from",
+    "hindi_meaning": "बाहरी कारण या प्रभाव से मरना",
+    "explanation": "To die due to an external factor, injuries or accidents.",
+    "usage_sentence": "She died from the injuries in the crash."
+  },
+  {
+    "id": 177,
+    "word": "Die in an accident",
+    "hindi_meaning": "किसी दुर्घटना में मर जाना",
+    "explanation": "To lose life as a result of an accident.",
+    "usage_sentence": "Several people died in the accident."
+  },
+  {
+    "id": 178,
+    "word": "Die of",
+    "hindi_meaning": "किसी बीमारी से मरना",
+    "explanation": "To die because of a specific disease or illness.",
+    "usage_sentence": "He died of cancer."
+  },
+  {
+    "id": 179,
+    "word": "Die off",
+    "hindi_meaning": "एक-एक करके मर जाना (समूह में)",
+    "explanation": "To die one after another, typically in a group.",
+    "usage_sentence": "Many of the old trees died off during the drought."
+  },
+  {
+    "id": 180,
+    "word": "Differ from",
+    "hindi_meaning": "अलग होना",
+    "explanation": "To be unlike or dissimilar from the previous one.",
+    "usage_sentence": "This design differs from the previous one."
+  },
+  {
+    "id": 181,
+    "word": "Differ with someone",
+    "hindi_meaning": "किसी व्यक्ति से असहमत होना",
+    "explanation": "To disagree with someone.",
+    "usage_sentence": "I differ with him on this matter."
+  },
+  {
+    "id": 182,
+    "word": "Difference between",
+    "hindi_meaning": "दो चीजों के बीच का अंतर",
+    "explanation": "A distinction separating two or more things.",
+    "usage_sentence": "There is a big difference between love and obsession."
+  },
+  {
+    "id": 183,
+    "word": "Difficulty in",
+    "hindi_meaning": "किसी काम को करने में कठिनाई होना",
+    "explanation": "Facing trouble or being challenged in doing something.",
+    "usage_sentence": "He has difficulty in understanding spoken English."
+  },
+  {
+    "id": 184,
+    "word": "Disgrace to",
+    "hindi_meaning": "कलंक होना।",
+    "explanation": "A source of shame.",
+    "usage_sentence": "His behavior is a disgrace to the school."
+  },
+  {
+    "id": 185,
+    "word": "Dispense with something/someone",
+    "hindi_meaning": "के बिना काम चलाना",
+    "explanation": "To do without something or someone.",
+    "usage_sentence": "We had to dispense with his services."
+  },
+  {
+    "id": 186,
+    "word": "Dispose of",
+    "hindi_meaning": "किसी चीज से छुटकारा पाना या फेंक देना",
+    "explanation": "To throw away or get rid of something.",
+    "usage_sentence": "He disposed of the old files."
+  },
+  {
+    "id": 187,
+    "word": "Distinguish between",
+    "hindi_meaning": "फर्क करना",
+    "explanation": "To recognize or show the difference between.",
+    "usage_sentence": "Can you distinguish between right and wrong?"
+  },
+  {
+    "id": 188,
+    "word": "Do away with",
+    "hindi_meaning": "खत्म करना / समाप्त करना।",
+    "explanation": "To abolish or remove.",
+    "usage_sentence": "They did away with the old system."
+  },
+  {
+    "id": 189,
+    "word": "Dream of",
+    "hindi_meaning": "सपना देखना / कल्पना करना",
+    "explanation": "To imagine or hope for something.",
+    "usage_sentence": "She dreams of becoming a pilot."
+  },
+  {
+    "id": 190,
+    "word": "Drop back",
+    "hindi_meaning": "पीछे रह जाना।",
+    "explanation": "To fall behind.",
+    "usage_sentence": "He dropped back in the race."
+  },
+  {
+    "id": 191,
+    "word": "Drop by",
+    "hindi_meaning": "अचानक आ जाना।",
+    "explanation": "To visit informally.",
+    "usage_sentence": "Drop by anytime for a chat."
+  },
+  {
+    "id": 192,
+    "word": "Drop in on",
+    "hindi_meaning": "अचानक मिलना।",
+    "explanation": "To visit without notice.",
+    "usage_sentence": "She dropped in on her aunt."
+  },
+  {
+    "id": 193,
+    "word": "Drop off",
+    "hindi_meaning": "उतारना / धीरे-धीरे सो जाना।",
+    "explanation": "To deliver or fall asleep.",
+    "usage_sentence": "I dropped off at the wheel."
+  },
+  {
+    "id": 194,
+    "word": "Drop out of",
+    "hindi_meaning": "छोड़ देना (स्कूल आदि)।",
+    "explanation": "To leave before finishing.",
+    "usage_sentence": "He dropped out of college."
+  },
+  {
+    "id": 195,
+    "word": "Drop out of",
+    "hindi_meaning": "छोड़ देना (स्कूल, कॉलेज आदि)।",
+    "explanation": "To quit.",
+    "usage_sentence": "He dropped out of college."
+  },
+  {
+    "id": 196,
+    "word": "Due to",
+    "hindi_meaning": "के कारण",
+    "explanation": "Because of.",
+    "usage_sentence": "The flight was delayed due to bad weather."
+  },
+  {
+    "id": 197,
+    "word": "Dwell on",
+    "hindi_meaning": "बार-बार किसी बात को सोचते रहना",
+    "explanation": "To think or talk too much about something.",
+    "usage_sentence": "Don't dwell on past mistakes."
+  },
+  {
+    "id": 198,
+    "word": "Eligible for",
+    "hindi_meaning": "योग्य होना।",
+    "explanation": "Qualified or suitable.",
+    "usage_sentence": "She is eligible for the scholarship."
+  },
+  {
+    "id": 199,
+    "word": "Engaged in",
+    "hindi_meaning": "किसी गतिविधि में शामिल होना",
+    "explanation": "Involved in doing something.",
+    "usage_sentence": "She is engaged in social work."
+  },
+  {
+    "id": 200,
+    "word": "Engaged to",
+    "hindi_meaning": "किसी से सगाई होना",
+    "explanation": "Formally promised to marry someone.",
+    "usage_sentence": "She is engaged to a software engineer."
+  }
+]

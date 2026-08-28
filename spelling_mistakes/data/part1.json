@@ -1,0 +1,1235 @@
+[
+    {
+      "q_no": 1,
+      "question_type": "Choose correctly spelt word",
+      "options": ["Confictionary", "Confectionry", "Confectionnary", "Confectionery"],
+      "correct_option": "D",
+      "target_word": "Confectionery",
+      "meaning_english": "Sweets",
+      "meaning_hindi": "मिठाइयाँ",
+      "exam_reference": "SSC CGL 2025"
+    },
+    {
+      "q_no": 2,
+      "question_type": "Choose correctly spelt word",
+      "options": ["Liniaege", "Linege", "Leniage", "Lineage"],
+      "correct_option": "D",
+      "target_word": "Lineage",
+      "meaning_english": "Ancestry",
+      "meaning_hindi": "वंशावली",
+      "exam_reference": "SSC CHSL 2025"
+    },
+    {
+      "q_no": 3,
+      "question_type": "Choose correctly spelt word",
+      "options": ["Nausious", "Nauseous", "Naoseous", "Neuseous"],
+      "correct_option": "B",
+      "target_word": "Nauseous",
+      "meaning_english": "Feeling sick",
+      "meaning_hindi": "मितली जैसा",
+      "exam_reference": "SSC CHSL 2025"
+    },
+    {
+      "q_no": 4,
+      "question_type": "Sentence correction (iriscible)",
+      "options": ["Irassible", "Iresceble", "Irascible", "No Replacement Required"],
+      "correct_option": "C",
+      "target_word": "Irascible",
+      "meaning_english": "Easily angered (Cranky, Choleric, Bad-tempered, Irritable)",
+      "meaning_hindi": "चिड़चिड़ा / गुस्सैल",
+      "exam_reference": "SSC MTS 2025"
+    },
+    {
+      "q_no": 5,
+      "question_type": "Identify correct spelling of misspelled word",
+      "options": ["Assets", "Assests", "Assetts", "Asests"],
+      "correct_option": "A",
+      "target_word": "Assets",
+      "meaning_english": "Valuable things owned by a person or organisation",
+      "meaning_hindi": "किसी व्यक्ति या संस्था की मूल्यवान संपत्ति",
+      "exam_reference": "SSC MTS 2025"
+    },
+    {
+      "q_no": 6,
+      "question_type": "Correct spelling of radical equality concept",
+      "options": ["Egaliterianism", "Egalitarianism", "Egalatarianism", "Egalitarianism"],
+      "correct_option": "B",
+      "target_word": "Egalitarianism",
+      "meaning_english": "Belief in equality for all people",
+      "meaning_hindi": "सभी लोगों की समानता में विश्वास",
+      "exam_reference": "SSC CPO 2025"
+    },
+    {
+      "q_no": 7,
+      "question_type": "Ethical theory prioritizing duty",
+      "options": ["Deontological", "Deantological", "Deontollogycal", "Deontologicel"],
+      "correct_option": "A",
+      "target_word": "Deontological",
+      "meaning_english": "Related to an ethical theory based on duty",
+      "meaning_hindi": "कर्तव्य पर आधारित नैतिक सिद्धांत से संबंधित",
+      "exam_reference": "SSC CGL 2025"
+    },
+    {
+      "q_no": 8,
+      "question_type": "Expression of mild disapproval",
+      "options": ["Expostulation", "Expossulation", "Expostelation", "Expostullation"],
+      "correct_option": "A",
+      "target_word": "Expostulation",
+      "meaning_english": "An expression of disagreement or disapproval (Discord)",
+      "meaning_hindi": "विरोध या असहमति की अभिव्यक्ति",
+      "exam_reference": "SSC CHSL 2025"
+    },
+    {
+      "q_no": 9,
+      "question_type": "Theory centered on utility and outcomes",
+      "options": ["Utilitarienism", "Utilitarianism", "Utilitarianism", "Utilitarianism"],
+      "correct_option": "C",
+      "target_word": "Utilitarianism",
+      "meaning_english": "The idea of doing the greatest good for the greatest number",
+      "meaning_hindi": "अधिकतम लोगों की अधिकतम भलाई का सिद्धांत",
+      "exam_reference": "SSC CGL 2025"
+    },
+    {
+      "q_no": 10,
+      "question_type": "Refers to complex and obscure knowledge",
+      "options": ["Esoterica", "Esotertica", "Esottirica", "Esotorica"],
+      "correct_option": "A",
+      "target_word": "Esoterica",
+      "meaning_english": "Knowledge understood by only a few people (Mysterious/Complex)",
+      "meaning_hindi": "ऐसा गूढ़ ज्ञान जिसे बहुत कम लोग समझते हैं",
+      "exam_reference": "SSC MTS 2025"
+    },
+    {
+      "q_no": 11,
+      "question_type": "Word meaning 'cell division'",
+      "options": ["Cytokenesis", "Cytokynesis", "Cytokinesis", "Cytokineses"],
+      "correct_option": "C",
+      "target_word": "Cytokinesis",
+      "meaning_english": "Division of a cell's cytoplasm",
+      "meaning_hindi": "कोशिका के साइटोप्लाज्म का विभाजन",
+      "exam_reference": "SSC CPO 2025"
+    },
+    {
+      "q_no": 12,
+      "question_type": "Choose misspelt word",
+      "options": ["Silouette", "Etiquette", "Corvette", "Cassette"],
+      "correct_option": "A",
+      "target_word": "Silhouette",
+      "correct_spelling_of_error": "Silhouette",
+      "definitions": {
+        "Silhouette": "Dark outline (छाया-आकृति)",
+        "Etiquette": "Rules of good behaviour (अच्छे व्यवहार के नियम)",
+        "Corvette": "A small fast warship (एक छोटा तेज़ युद्धपोत)",
+        "Cassette": "A small case containing tape (टेप रखने वाला छोटा डिब्बा)"
+      },
+      "exam_reference": "SSC CHSL 2025"
+    },
+    {
+      "q_no": 13,
+      "question_type": "Choose misspelt word",
+      "options": ["Innovation", "Invention", "Suspention", "Revelation"],
+      "correct_option": "C",
+      "target_word": "Suspension",
+      "correct_spelling_of_error": "Suspension",
+      "definitions": {
+        "Innovation": "A new idea or method (नई सोच या तरीका)",
+        "Invention": "Something newly created (नई बनाई गई चीज़)",
+        "Suspension": "Temporary stoppage (निलंबन)",
+        "Revelation": "A surprising discovery (रहस्योद्घाटन / नई जानकारी)"
+      },
+      "exam_reference": "SSC CHSL 2025"
+    },
+    {
+      "q_no": 14,
+      "question_type": "Choose misspelt word",
+      "options": ["Carousel", "Proppel", "Apparel", "Laurel"],
+      "correct_option": "B",
+      "target_word": "Propel",
+      "correct_spelling_of_error": "Propel",
+      "definitions": {
+        "Carousel": "A rotating amusement ride (घूमने वाला झूला)",
+        "Propel": "Push forward (आगे बढ़ाना)",
+        "Apparel": "Clothes (वस्त्र / कपड़े)",
+        "Laurel": "A symbol of honour or victory (सम्मान या विजय का प्रतीक)"
+      }
+    },
+    {
+      "q_no": 15,
+      "question_type": "Choose misspelt word",
+      "options": ["Providence", "Endurence", "Convergence", "Competence"],
+      "correct_option": "B",
+      "target_word": "Endurance",
+      "correct_spelling_of_error": "Endurance",
+      "definitions": {
+        "Providence": "Divine care or protection (ईश्वरीय संरक्षण)",
+        "Endurance": "Tolerance (सहनशीलता)",
+        "Convergence": "Coming together (एक साथ मिलना)",
+        "Competence": "Ability to do something well (किसी काम को अच्छी तरह करने की क्षमता)"
+      }
+    },
+    {
+      "q_no": 16,
+      "question_type": "Choose misspelt word",
+      "options": ["Terminator", "Prosecuter", "Interloper", "Perpetrator"],
+      "correct_option": "B",
+      "target_word": "Prosecutor",
+      "correct_spelling_of_error": "Prosecutor",
+      "definitions": {
+        "Terminator": "One who ends something (समाप्त करने वाला)",
+        "Prosecutor": "Legal accuser (अभियोजक)",
+        "Interloper": "An unwanted intruder (बिन बुलाया दखल देने वाला व्यक्ति)",
+        "Perpetrator": "A person who commits a crime (अपराध करने वाला व्यक्ति)"
+      }
+    },
+    {
+      "q_no": 17,
+      "question_type": "Choose misspelt word",
+      "options": ["Acknowlege", "Dilemma", "Pervasive", "Efficient"],
+      "correct_option": "A",
+      "target_word": "Acknowledge",
+      "correct_spelling_of_error": "Acknowledge",
+      "definitions": {
+        "Acknowledge": "Admit (स्वीकार करना)",
+        "Dilemma": "A difficult choice (दुविधा)",
+        "Pervasive": "Spreading widely (व्यापक रूप से फैला हुआ)",
+        "Efficient": "Working well without waste (कुशल)"
+      }
+    },
+    {
+      "q_no": 18,
+      "question_type": "Identify misspelt word in sentence (zoonotick)",
+      "options": ["Experts", "Zoonotic", "Pandemic", "Transmitted"],
+      "correct_option": "B",
+      "target_word": "Zoonotic",
+      "correct_spelling_of_error": "Zoonotic",
+      "definitions": {
+        "Experts": "People with special knowledge (विशेषज्ञ)",
+        "Zoonotic": "Animal-borne (पशुजनित)",
+        "Pandemic": "A disease spread across many countries (महामारी)",
+        "Transmitted": "Passed from one person or thing to another (एक से दूसरे में फैलाया गया)"
+      }
+    },
+    {
+      "q_no": 19,
+      "question_type": "Choose misspelt word",
+      "options": ["Independence", "Retribution", "Connotation", "Ignoreamus"],
+      "correct_option": "D",
+      "target_word": "Ignoramus",
+      "correct_spelling_of_error": "Ignoramus",
+      "definitions": {
+        "Independence": "Freedom from control (स्वतंत्रता)",
+        "Retribution": "Punishment for wrongdoing (सज़ा)",
+        "Connotation": "An associated meaning (अतिरिक्त या निहित अर्थ)",
+        "Ignoramus": "Ignorant person (अज्ञानी व्यक्ति)"
+      }
+    },
+    {
+      "q_no": 20,
+      "question_type": "Spelling for 'clumsy or awkward'",
+      "options": ["Gash", "Goush", "Gauch", "Gauche"],
+      "correct_option": "D",
+      "target_word": "Gauche",
+      "meaning_english": "Clumsy or socially awkward",
+      "meaning_hindi": "अनाड़ी / असहज व्यवहार वाला"
+    },
+    {
+      "q_no": 21,
+      "question_type": "Choose misspelt word",
+      "options": ["Treachearous", "Transcendent", "Triumphant", "Transgression"],
+      "correct_option": "A",
+      "target_word": "Treacherous",
+      "correct_spelling_of_error": "Treacherous",
+      "definitions": {
+        "Treacherous": "Dangerous or untrustworthy (खतरनाक / विश्वासघाती)",
+        "Transcendent": "Beyond ordinary limits; superior (सर्वोत्कृष्ट / सामान्य सीमा से परे)",
+        "Triumphant": "Victorious or successful (विजयी / सफल)",
+        "Transgression": "An act of breaking a rule or law (उल्लंघन / अपराध)"
+      },
+      "exam_reference": "SSC GD 2026"
+    },
+    {
+      "q_no": 22,
+      "question_type": "Choose misspelt word",
+      "options": ["Confession", "Dimension", "Precision", "Aberrasion"],
+      "correct_option": "D",
+      "target_word": "Aberration",
+      "correct_spelling_of_error": "Aberration",
+      "definitions": {
+        "Aberration": "Something unusual (कुछ असामान्य)",
+        "Confession": "Accepting a mistake (गलती मानना)",
+        "Dimension": "Size or measurement (आकार या माप)",
+        "Precision": "Being exact (सटीकता)"
+      },
+      "exam_reference": "SSC MTS 2025"
+    },
+    {
+      "q_no": 23,
+      "question_type": "Choose correctly spelt word",
+      "options": ["Questionnair", "Questionnare", "Questionaire", "Questionnaire"],
+      "correct_option": "D",
+      "target_word": "Questionnaire",
+      "meaning_english": "A list of questions",
+      "meaning_hindi": "प्रश्नों की सूची",
+      "exam_reference": "SSC STENO 2025"
+    },
+    {
+      "q_no": 24,
+      "question_type": "Select correctly spelt word",
+      "options": ["Homoepathy", "Harange", "Hygeine", "Haemorrhage"],
+      "correct_option": "D",
+      "target_word": "Haemorrhage",
+      "definitions": {
+        "Homoeopathy": "A type of treatment (इलाज की एक पद्धति)",
+        "Harangue": "A long angry speech (लंबा गुस्से वाला भाषण)",
+        "Hygiene": "Cleanliness (साफ-सफाई)",
+        "Haemorrhage": "Heavy bleeding (बहुत अधिक खून बहना)"
+      }
+    },
+    {
+      "q_no": 25,
+      "question_type": "Choose correctly spelt word",
+      "options": ["Submision", "Calender", "Exaggeration", "Antedote"],
+      "correct_option": "C",
+      "target_word": "Exaggeration",
+      "definitions": {
+        "Submission": "Giving something officially (आधिकारिक रूप से कुछ देना)",
+        "Calendar": "A chart of dates (तारीखों की सूची)",
+        "Exaggeration": "Making something seem bigger (बढ़ा-चढ़ाकर कहना)",
+        "Antidote": "A cure for poison (ज़हर की दवा)"
+      }
+    },
+    {
+      "q_no": 26,
+      "question_type": "Choose misspelt word",
+      "options": ["Excruciating", "Hygeinic", "Foreigner", "Fascinating"],
+      "correct_option": "B",
+      "target_word": "Hygienic",
+      "correct_spelling_of_error": "Hygienic",
+      "definitions": {
+        "Excruciating": "Very painful (बहुत दर्दनाक)",
+        "Hygienic": "Clean and healthy (साफ और स्वास्थ्यकर)",
+        "Foreigner": "A person from another country (दूसरे देश का व्यक्ति)",
+        "Fascinating": "Very interesting (बहुत रोचक)"
+      },
+      "exam_reference": "SSC MTS 2025"
+    },
+    {
+      "q_no": 27,
+      "question_type": "Rare literary term for reused page",
+      "options": ["Palimsest", "Palimpsast", "Palimpsest", "Palimpsist"],
+      "correct_option": "C",
+      "target_word": "Palimpsest",
+      "meaning_english": "An old page reused for writing (faded old writing still visible underneath)",
+      "meaning_hindi": "पुराना पन्ना जिस पर दोबारा लिखा गया हो",
+      "exam_reference": "SSC CGL 2025"
+    },
+    {
+      "q_no": 28,
+      "question_type": "Choose correctly spelt word",
+      "options": ["Priviledge", "Definitely", "Deliceous", "Decieve"],
+      "correct_option": "B",
+      "target_word": "Definitely",
+      "definitions": {
+        "Privilege": "A special right (विशेष अधिकार)",
+        "Definitely": "Surely (निश्चित रूप से)",
+        "Delicious": "Very tasty (बहुत स्वादिष्ट)",
+        "Deceive": "To cheat someone (किसी को धोखा देना)"
+      }
+    },
+    {
+      "q_no": 29,
+      "question_type": "Identify sentence with misspelt word (circumstancial)",
+      "options": ["(A) His imperturbable...", "(B) The manuscript...", "(C) The witness provided a detailed but circumstancial account...", "(D) Her philanthropic..."],
+      "correct_option": "C",
+      "target_word": "Circumstantial",
+      "meaning_english": "Based on surrounding facts",
+      "meaning_hindi": "परिस्थितियों पर आधारित",
+      "exam_reference": "SSC GD 2026"
+    },
+    {
+      "q_no": 30,
+      "question_type": "Select INCORRECTLY spelt word",
+      "options": ["Dimention", "Jostle", "Ideology", "Illiterate"],
+      "correct_option": "A",
+      "target_word": "Dimension",
+      "correct_spelling_of_error": "Dimension",
+      "definitions": {
+        "Dimension": "Size or measurement (आकार या माप)",
+        "Jostle": "Push roughly (धक्का देना)",
+        "Ideology": "A set of ideas (विचारों का समूह)",
+        "Illiterate": "Unable to read or write (अनपढ़)"
+      }
+    },
+    {
+      "q_no": 31,
+      "question_type": "Choose misspelt word",
+      "options": ["Zeastful", "Zealously", "Zoologist", "Zodiac"],
+      "correct_option": "A",
+      "target_word": "Zestful",
+      "correct_spelling_of_error": "Zestful",
+      "definitions": {
+        "Zestful": "Full of energy (जोश से भरा)",
+        "Zealously": "With great interest (बहुत उत्साह से)",
+        "Zoologist": "A person who studies animals (जानवरों का अध्ययन करने वाला)",
+        "Zodiac": "The twelve star signs (बारह राशियाँ)"
+      },
+      "exam_reference": "SSC MTS 2025"
+    },
+    {
+      "q_no": 32,
+      "question_type": "Select incorrectly spelt word",
+      "options": ["Adamant", "Acheivement", "Eligibility", "Relevant"],
+      "correct_option": "B",
+      "target_word": "Achievement",
+      "correct_spelling_of_error": "Achievement",
+      "definitions": {
+        "Adamant": "Firm and unwilling to change (अडिग)",
+        "Achievement": "Something successfully done (उपलब्धि)",
+        "Eligibility": "Being qualified (योग्यता)",
+        "Relevant": "Related to the topic (विषय से जुड़ा)"
+      }
+    },
+    {
+      "q_no": 33,
+      "question_type": "Identify misspelt word",
+      "options": ["Plenipotentiary", "Utilitarianism", "Syzgy", "Naturalism"],
+      "correct_option": "C",
+      "target_word": "Syzygy",
+      "correct_spelling_of_error": "Syzygy",
+      "definitions": {
+        "Plenipotentiary": "A person with full power (पूरे अधिकार वाला व्यक्ति)",
+        "Utilitarianism": "Idea of doing most good (सबसे अधिक भलाई का विचार)",
+        "Syzygy": "Three space objects in one line (तीन खगोलीय पिंडों का एक सीध में होना)",
+        "Naturalism": "Showing life as it is (जीवन को जैसा है वैसा दिखाना)"
+      },
+      "exam_reference": "SSC PHASE XIII 2025"
+    },
+    {
+      "q_no": 34,
+      "question_type": "Select incorrectly spelt word",
+      "options": ["Mathametician", "Statistician", "Dietician", "Physician"],
+      "correct_option": "A",
+      "target_word": "Mathematician",
+      "correct_spelling_of_error": "Mathematician",
+      "definitions": {
+        "Mathematician": "A maths expert (गणित का विशेषज्ञ)",
+        "Statistician": "A data expert (आंकड़ों का विशेषज्ञ)",
+        "Dietician": "A food expert (खान-पान का विशेषज्ञ)",
+        "Physician": "A doctor (चिकित्सक / डॉक्टर)"
+      }
+    },
+    {
+      "q_no": 35,
+      "question_type": "Select incorrectly spelt word",
+      "options": ["Eminent", "Immanent", "Eloquant", "Exuberant"],
+      "correct_option": "C",
+      "target_word": "Eloquent",
+      "correct_spelling_of_error": "Eloquent",
+      "definitions": {
+        "Eminent": "Famous and respected (प्रसिद्ध और सम्मानित)",
+        "Immanent": "Existing within (अंदर मौजूद)",
+        "Eloquent": "Speaking clearly and well (प्रभावशाली बोलने वाला)",
+        "Exuberant": "Full of energy (जोश से भरा)"
+      }
+    },
+    {
+      "q_no": 36,
+      "question_type": "Select incorrectly spelt word",
+      "options": ["Equipment", "Paraphernallia", "Apparatus", "Implement"],
+      "correct_option": "B",
+      "target_word": "Paraphernalia",
+      "correct_spelling_of_error": "Paraphernalia",
+      "definitions": {
+        "Equipment": "Tools for work (काम के उपकरण)",
+        "Paraphernalia": "Things used for an activity (किसी काम में प्रयोग होने वाली चीजें)",
+        "Apparatus": "A set of tools (उपकरणों का समूह)",
+        "Implement": "A tool (औज़ार)"
+      }
+    },
+    {
+      "q_no": 37,
+      "question_type": "Select correctly spelt word",
+      "options": ["Sanguine", "Deletrious", "Parsimonius", "Addept"],
+      "correct_option": "A",
+      "target_word": "Sanguine",
+      "definitions": {
+        "Sanguine": "Hopeful (आशावादी)",
+        "Deleterious": "Harmful (हानिकारक)",
+        "Parsimonious": "Very stingy (बहुत कंजूस)",
+        "Adept": "Very skilled (बहुत कुशल)"
+      }
+    },
+    {
+      "q_no": 38,
+      "question_type": "Select correctly spelt word",
+      "options": ["Hypercholesterolaemiia", "Hypercholestrolemia", "Hypercholesterolixmia", "Hypercholesterolemia"],
+      "correct_option": "D",
+      "target_word": "Hypercholesterolemia",
+      "meaning_english": "High cholesterol in blood",
+      "meaning_hindi": "खून में ज्यादा कोलेस्ट्रॉल"
+    },
+    {
+      "q_no": 39,
+      "question_type": "Select incorrectly spelt word",
+      "options": ["Courageous", "Outrageous", "Languoreous", "Spacious"],
+      "correct_option": "C",
+      "target_word": "Languorous",
+      "correct_spelling_of_error": "Languorous",
+      "definitions": {
+        "Courageous": "Brave (बहादुर)",
+        "Outrageous": "Very shocking (बहुत चौंकाने वाला)",
+        "Languorous": "Tired and slow (थका और सुस्त)",
+        "Spacious": "Having a lot of space (काफी जगह वाला)"
+      }
+    },
+    {
+      "q_no": 40,
+      "question_type": "Select incorrectly spelt word",
+      "options": ["Transferred", "Referred", "Sufferred", "Deferred"],
+      "correct_option": "C",
+      "target_word": "Suffered",
+      "correct_spelling_of_error": "Suffered",
+      "definitions": {
+        "Transferred": "Moved to another place (भेजा गया)",
+        "Referred": "Mentioned or sent (उल्लेख किया या भेजा)",
+        "Suffered": "Felt pain or trouble (दर्द या परेशानी सही)",
+        "Deferred": "Delayed until later (बाद के लिए टाल दिया)"
+      }
+    },
+    {
+      "q_no": 41,
+      "question_type": "Select correctly spelt word",
+      "options": ["Pleiotropy", "Pleiothrophy", "Pleiotropie", "Pleiotrapy"],
+      "correct_option": "A",
+      "target_word": "Pleiotropy",
+      "meaning_english": "One gene affects many traits",
+      "meaning_hindi": "एक जीन का कई गुणों पर असर"
+    },
+    {
+      "q_no": 42,
+      "question_type": "Identify sentence with misspelt word (perspecacious)",
+      "options": ["(A) The diplomat's...", "(B) Her perspecacious analysis...", "(C) The curator...", "(D) His conscientious..."],
+      "correct_option": "B",
+      "target_word": "Perspicacious",
+      "correct_spelling_of_error": "Perspicacious",
+      "meaning_english": "Quick to understand things",
+      "meaning_hindi": "बातों को जल्दी समझने वाला"
+    },
+    {
+      "q_no": 43,
+      "question_type": "Select wrongly spelt word",
+      "options": ["Twelth", "Nibble", "Nightingale", "Nineteenth"],
+      "correct_option": "A",
+      "target_word": "Twelfth",
+      "correct_spelling_of_error": "Twelfth",
+      "definitions": {
+        "Twelfth": "Number 12 in order (बारहवाँ)",
+        "Nibble": "Eat in small bites (थोड़ा-थोड़ा खाना)",
+        "Nightingale": "A singing bird (गाने वाला पक्षी)",
+        "Nineteenth": "Number 19 in order (उन्नीसवाँ)"
+      }
+    },
+    {
+      "q_no": 44,
+      "question_type": "Select correctly spelt word",
+      "options": ["Misdemeanour", "Mischievious", "Milionaire", "Medievel"],
+      "correct_option": "A",
+      "target_word": "Misdemeanour",
+      "definitions": {
+        "Misdemeanour": "A minor crime (छोटा अपराध)",
+        "Mischievous": "Playfully naughty (शरारती)",
+        "Millionaire": "A very rich person (बहुत अमीर व्यक्ति)",
+        "Medieval": "Related to the Middle Ages (मध्यकाल से जुड़ा)"
+      }
+    },
+    {
+      "q_no": 45,
+      "question_type": "Select correctly spelt word",
+      "options": ["ElectroencephaIlogram", "Electroencephalagram", "Electroencephalogram", "ElectroencephIogram"],
+      "correct_option": "C",
+      "target_word": "Electroencephalogram",
+      "meaning_english": "A record of brain activity",
+      "meaning_hindi": "दिमाग की गतिविधि का रिकॉर्ड"
+    },
+    {
+      "q_no": 46,
+      "question_type": "Choose word with INCORRECT spelling",
+      "options": ["Tution", "Entrepreneur", "Mendicant", "Satiate"],
+      "correct_option": "A",
+      "target_word": "Tuition",
+      "correct_spelling_of_error": "Tuition",
+      "definitions": {
+        "Tuition": "Teaching or study fee (पढ़ाई की फीस)",
+        "Entrepreneur": "A person who starts a business (व्यवसाय शुरू करने वाला)",
+        "Mendicant": "A beggar (भिखारी)",
+        "Satiate": "Satisfy fully (पूरी तरह संतुष्ट करना)"
+      }
+    },
+    {
+      "q_no": 47,
+      "question_type": "Select incorrectly spelt word",
+      "options": ["Admitting", "Budgetting", "Preferring", "Travelling"],
+      "correct_option": "B",
+      "target_word": "Budgeting",
+      "correct_spelling_of_error": "Budgeting",
+      "definitions": {
+        "Admitting": "Accepting something (स्वीकार करना)",
+        "Budgeting": "Planning how to spend money (योजना बनाना)",
+        "Preferring": "Liking something more (ज्यादा पसंद करना)",
+        "Travelling": "Going from one place to another (यात्रा)"
+      }
+    },
+    {
+      "q_no": 48,
+      "question_type": "Select correctly spelt word",
+      "options": ["Mitochondrian", "Mitochondrion", "Mitochondreon", "Mitochondrium"],
+      "correct_option": "B",
+      "target_word": "Mitochondrion",
+      "meaning_english": "A cell part that makes energy",
+      "meaning_hindi": "कोशिका का ऊर्जा बनाने वाला भाग"
+    },
+    {
+      "q_no": 49,
+      "question_type": "Identify incorrectly spelled word",
+      "options": ["Disambiguate", "Inadvertently", "Unequavocal", "Equilibrium"],
+      "correct_option": "C",
+      "target_word": "Unequivocal",
+      "correct_spelling_of_error": "Unequivocal",
+      "definitions": {
+        "Disambiguate": "Make meaning clear (अर्थ साफ करना)",
+        "Inadvertently": "By mistake (गलती से)",
+        "Unequivocal": "Very clear (बिल्कुल स्पष्ट)",
+        "Equilibrium": "A state of balance (संतुलन की स्थिति)"
+      },
+      "exam_reference": "SSC PHASE XIII 2025"
+    },
+    {
+      "q_no": 50,
+      "question_type": "Which word is correctly spelt?",
+      "options": ["Taciturn", "Trencate", "Temirity", "Tireade"],
+      "correct_option": "A",
+      "target_word": "Taciturn",
+      "definitions": {
+        "Taciturn": "A person who speaks little (कम बोलने वाला)",
+        "Truncate": "Make shorter (छोटा करना)",
+        "Temerity": "Boldness (दुस्साहस)",
+        "Tirade": "A long angry speech (लंबा गुस्से वाला भाषण)"
+      },
+      "exam_reference": "SSC GD 2026"
+    },
+    {
+      "q_no": 51,
+      "question_type": "Fill blank (ability to adjust)",
+      "options": ["Adaptibility", "Adaptability", "Adaptibiltitye", "Adaptabillitty"],
+      "correct_option": "B",
+      "target_word": "Adaptability",
+      "meaning_english": "Ability to adjust",
+      "meaning_hindi": "बदलाव के अनुसार ढलने की क्षमता",
+      "exam_reference": "SSC CGL 2025"
+    },
+    {
+      "q_no": 52,
+      "question_type": "Select incorrectly spelt word",
+      "options": ["Paraconsistent", "Expunge", "Rhythm", "Serene"],
+      "correct_option": "B (Screen shows spelling is already correct as 'Expunge', error likely intended in source slide typo as 'Expung')",
+      "target_word": "Expunge",
+      "definitions": {
+        "Paraconsistent": "Allowing opposite ideas in logic (विरोधी बातों को मानने वाला)",
+        "Expunge": "Remove completely (पूरी तरह मिटाना)",
+        "Rhythm": "Regular beat (नियमित ताल)",
+        "Serene": "Calm and peaceful (शांत और सुकून भरा)"
+      }
+    },
+    {
+      "q_no": 53,
+      "question_type": "Select correctly spelt word",
+      "options": ["Aneuploidi", "Aneuploidie", "Aneuploidy", "Aneuploydy"],
+      "correct_option": "C",
+      "target_word": "Aneuploidy",
+      "meaning_english": "Abnormal chromosome number",
+      "meaning_hindi": "गुणसूत्रों की असामान्य संख्या"
+    },
+    {
+      "q_no": 54,
+      "question_type": "Select correctly spelt word",
+      "options": ["Triboluminiscence", "Triboluminescense", "Triboluminescence", "Triboluminecense"],
+      "correct_option": "C",
+      "target_word": "Triboluminescence",
+      "meaning_english": "Light produced by rubbing or breaking sugar crystals/glass",
+      "meaning_hindi": "रगड़ने या तोड़ने से निकलने वाली रोशनी"
+    },
+    {
+      "q_no": 55,
+      "question_type": "Select incorrectly spelt word",
+      "options": ["Trenquility", "Schedule", "Acceleration", "Vacuum"],
+      "correct_option": "A",
+      "target_word": "Tranquillity",
+      "correct_spelling_of_error": "Tranquillity",
+      "definitions": {
+        "Tranquillity": "Peace and calm (शांति और सुकून)",
+        "Schedule": "A time plan (समय-सारणी)",
+        "Acceleration": "Increase in speed (गति बढ़ना)",
+        "Vacuum": "Empty space (खाली स्थान)"
+      }
+    },
+    {
+      "q_no": 56,
+      "question_type": "Correct spelling for blank (power to rule itself)",
+      "options": ["Sovereinity", "Suvereignty", "Sovereignty", "Soverenty"],
+      "correct_option": "C",
+      "target_word": "Sovereignty",
+      "meaning_english": "Power to rule itself",
+      "meaning_hindi": "स्वयं शासन करने का अधिकार",
+      "exam_reference": "SSC CGL PRE 2024"
+    },
+    {
+      "q_no": 57,
+      "question_type": "Spot correct spelling of mental term",
+      "options": ["Schizotipal", "Schizotypal", "Schizotypical", "Schitzotypal"],
+      "correct_option": "B",
+      "target_word": "Schizotypal",
+      "meaning_english": "Related to unusual thoughts and behaviour",
+      "meaning_hindi": "असामान्य सोच और व्यवहार से जुड़ा",
+      "exam_reference": "SSC CGL 2025"
+    },
+    {
+      "q_no": 58,
+      "question_type": "Select correctly spelt word",
+      "options": ["Permeate", "Pention", "Persuacion", "Permision"],
+      "correct_option": "A",
+      "target_word": "Permeate",
+      "definitions": {
+        "Permeate": "Spread through something (किसी चीज़ में फैलना)",
+        "Pension": "Money after retirement (सेवानिवृत्ति के बाद पैसा)",
+        "Persuasion": "Act of convincing (मनाने की क्रिया)",
+        "Permission": "Approval to do something (अनुमति)"
+      }
+    },
+    {
+      "q_no": 59,
+      "question_type": "Choose correctly spelt word",
+      "options": ["Luminescence", "Leissure", "Liasion", "Suceptible"],
+      "correct_option": "A",
+      "target_word": "Luminescence",
+      "definitions": {
+        "Luminescence": "Giving off light (रोशनी निकलना)",
+        "Leisure": "Free time (खाली समय)",
+        "Liaison": "A link or contact (संपर्क या जुड़ाव)",
+        "Susceptible": "Easily affected (जल्दी प्रभावित होने वाला)"
+      }
+    },
+    {
+      "q_no": 60,
+      "question_type": "Choose correctly spelt word",
+      "options": ["Farenheit", "Fourtieth", "Forcast", "Fiduciary"],
+      "correct_option": "D",
+      "target_word": "Fiduciary",
+      "definitions": {
+        "Fahrenheit": "A temperature scale (तापमान मापने का पैमाना)",
+        "Fortieth": "Number 40 in order (चालीसवाँ)",
+        "Forecast": "A future prediction (भविष्य का अनुमान)",
+        "Fiduciary": "A person trusted to manage money (भरोसेमंद व्यक्ति)"
+      }
+    },
+    {
+      "q_no": 61,
+      "question_type": "Select INCORRECTLY spelt word",
+      "options": ["Forfeit", "Emergency", "Fidget", "Embarassment"],
+      "correct_option": "D",
+      "target_word": "Embarrassment",
+      "correct_spelling_of_error": "Embarrassment",
+      "definitions": {
+        "Forfeit": "Lose something as punishment (सज़ा में कुछ खो देना)",
+        "Emergency": "A sudden serious situation (अचानक गंभीर स्थिति)",
+        "Fidget": "Move because of restlessness (बेचैनी में हिलना)",
+        "Embarrassment": "A feeling of shame (शर्मिंदगी)"
+      }
+    },
+    {
+      "q_no": 62,
+      "question_type": "Select correctly spelt word (medical test)",
+      "options": ["Immunohistochemestry", "Immunohistochemstry", "Immunohistocemistry", "Immunohistochemistry"],
+      "correct_option": "D",
+      "target_word": "Immunohistochemistry",
+      "meaning_english": "A test used to find proteins in body tissue",
+      "meaning_hindi": "शरीर के ऊतक में प्रोटीन खोजने की जाँच"
+    },
+    {
+      "q_no": 63,
+      "question_type": "Choose word with correct spelling",
+      "options": ["Exilarate", "Enviroment", "Eerie", "Acquarium"],
+      "correct_option": "C",
+      "target_word": "Eerie",
+      "definitions": {
+        "Exhilarate": "Make very excited (बहुत उत्साहित करना)",
+        "Environment": "Our surroundings (वातावरण)",
+        "Eerie": "Strange and scary (अजीब और डरावना)",
+        "Aquarium": "A glass tank for fish (मछलियों का टैंक)"
+      }
+    },
+    {
+      "q_no": 64,
+      "question_type": "Fill blank (excessively talkative)",
+      "options": ["Garulous", "Garralous", "Garrulous", "Garrolous"],
+      "correct_option": "C",
+      "target_word": "Garrulous",
+      "meaning_english": "Talking too much",
+      "meaning_hindi": "बहुत ज़्यादा बोलने वाला",
+      "exam_reference": "SSC CHSL 2025"
+    },
+    {
+      "q_no": 65,
+      "question_type": "Select INCORRECTLY spelt word",
+      "options": ["Irregular", "Irritable", "Irresponsible", "Irrelevent"],
+      "correct_option": "D",
+      "target_word": "Irrelevant",
+      "correct_spelling_of_error": "Irrelevant",
+      "definitions": {
+        "Irregular": "Not regular (नियमित नहीं)",
+        "Irritable": "Easily annoyed (जल्दी चिढ़ने वाला)",
+        "Irresponsible": "Not responsible (गैर-जिम्मेदार)",
+        "Irrelevant": "Not related (संबंधित नहीं)"
+      }
+    },
+    {
+      "q_no": 66,
+      "question_type": "Identify misspelt word (election study)",
+      "options": ["Pedagogy", "Psephology", "Hagiography", "Psephallogy"],
+      "correct_option": "D",
+      "target_word": "Psephology",
+      "correct_spelling_of_error": "Psephology",
+      "definitions": {
+        "Pedagogy": "Method of teaching (पढ़ाने का तरीका)",
+        "Psephology": "Study of elections (चुनावों का अध्ययन)",
+        "Hagiography": "Life story of a saint (संत की जीवन-कथा)"
+      },
+      "exam_reference": "SSC PHASE XIII 2025"
+    },
+    {
+      "q_no": 67,
+      "question_type": "Identify misspelt word (similarity)",
+      "options": ["Polysemy", "Intertextuality", "Simillitude", "Postmodernism"],
+      "correct_option": "C",
+      "target_word": "Similitude",
+      "correct_spelling_of_error": "Similitude",
+      "definitions": {
+        "Polysemy": "One word with many meanings (एक शब्द के कई अर्थ)",
+        "Intertextuality": "Link between different texts (अलग लेखों के बीच संबंध)",
+        "Similitude": "Similarity (समानता)",
+        "Postmodernism": "An idea after modernism (आधुनिकता के बाद की विचारधारा)"
+      },
+      "exam_reference": "SSC PHASE XIII 2025"
+    },
+    {
+      "q_no": 68,
+      "question_type": "Sentence with incorrect weather spelling",
+      "options": ["(A) The weather forecast mentioned a meterological pattern...", "(B) Anthropology...", "(C) Ecosystems...", "(D) Zoology..."],
+      "correct_option": "A",
+      "target_word": "Meteorological",
+      "correct_spelling_of_error": "Meteorological",
+      "meaning_english": "Related to weather",
+      "meaning_hindi": "मौसम से जुड़ा",
+      "exam_reference": "SSC STENO 2025"
+    },
+    {
+      "q_no": 69,
+      "question_type": "Choose misspelt word",
+      "options": ["Disastrous", "Pungent", "Benign", "Restuarant"],
+      "correct_option": "D",
+      "target_word": "Restaurant",
+      "correct_spelling_of_error": "Restaurant",
+      "definitions": {
+        "Disastrous": "Causing great harm (बहुत नुकसान करने वाला)",
+        "Pungent": "Having a strong smell (तेज़ गंध वाला)",
+        "Benign": "Not harmful / Opposite of Malignant (हानिकारक नहीं)",
+        "Restaurant": "A place to eat (खाना खाने की जगह)"
+      },
+      "exam_reference": "SSC GD 2026"
+    },
+    {
+      "q_no": 70,
+      "question_type": "Choose misspelt word",
+      "options": ["Transmutation", "Temperamental", "Telecomunication", "Transcontinental"],
+      "correct_option": "C",
+      "target_word": "Telecommunication",
+      "correct_spelling_of_error": "Telecommunication",
+      "definitions": {
+        "Transmutation": "Change into another form (दूसरे रूप में बदलाव)",
+        "Temperamental": "Mood changes quickly (मिजाज जल्दी बदलता हो)",
+        "Telecommunication": "Communication from a distance (दूर से संपर्क करना)",
+        "Transcontinental": "Across a continent (महाद्वीप के आर-पार)"
+      },
+      "exam_reference": "SSC GD 2026"
+    },
+    {
+      "q_no": 71,
+      "question_type": "Select incorrectly spelt word",
+      "options": ["Actually", "Sieze", "Parallel", "Opinion"],
+      "correct_option": "B",
+      "target_word": "Seize",
+      "correct_spelling_of_error": "Seize",
+      "definitions": {
+        "Actually": "Really (वास्तव में)",
+        "Seize": "Take hold of / Confiscate (पकड़ लेना)",
+        "Parallel": "Side by side (समानांतर)",
+        "Opinion": "A personal view (व्यक्तिगत राय)"
+      }
+    },
+    {
+      "q_no": 72,
+      "question_type": "Select incorrectly spelt word",
+      "options": ["Vendetta", "Verisimilitude", "Vicarious", "Vociferrate"],
+      "correct_option": "D",
+      "target_word": "Vociferate",
+      "correct_spelling_of_error": "Vociferate",
+      "definitions": {
+        "Vendetta": "A long fight for revenge (बदले की पुरानी दुश्मनी)",
+        "Verisimilitude": "Looking true or real (सच जैसा लगना)",
+        "Vicarious": "Felt/Experienced through another person (दूसरे के अनुभव से महसूस किया हुआ)",
+        "Vociferate": "Shout loudly (जोर से चिल्लाना)"
+      }
+    },
+    {
+      "q_no": 73,
+      "question_type": "Select INCORRECTLY spelt word",
+      "options": ["Illumination", "Discrimnation", "Hallucination", "Intimation"],
+      "correct_option": "B",
+      "target_word": "Discrimination",
+      "correct_spelling_of_error": "Discrimination",
+      "definitions": {
+        "Illumination": "Light (रोशनी)",
+        "Discrimination": "Unfair treatment (भेदभाव)",
+        "Hallucination": "Seeing something unreal (ऐसी चीज देखना जो असल में न हो)",
+        "Intimation": "A hint (संकेत)"
+      }
+    },
+    {
+      "q_no": 74,
+      "question_type": "Identify misspelt word",
+      "options": ["Avaricious", "Temerarious", "Penitent", "Inadvertant"],
+      "correct_option": "D",
+      "target_word": "Inadvertent",
+      "correct_spelling_of_error": "Inadvertent",
+      "definitions": {
+        "Avaricious": "Very greedy (लालची)",
+        "Temerarious": "Taking risks without thinking (बिना सोचे खतरा लेने वाला)",
+        "Penitent": "Sorry for a mistake / Repent (गलती पर पछताने वाला)",
+        "Inadvertent": "Done by mistake / Unintentional (अनजाने में किया गया)"
+      }
+    },
+    {
+      "q_no": 75,
+      "question_type": "Select INCORRECTLY spelt word",
+      "options": ["Rendezvous", "Assassinate", "Supersede", "Quintessance"],
+      "correct_option": "D",
+      "target_word": "Quintessence",
+      "correct_spelling_of_error": "Quintessence",
+      "definitions": {
+        "Rendezvous": "A planned meeting (तय मुलाकात)",
+        "Assassinate": "Kill an important person (किसी बड़े व्यक्ति की हत्या)",
+        "Supersede": "Take the place of (जगह लेना)",
+        "Quintessence": "The best example (सबसे अच्छा उदाहरण)"
+      }
+    },
+    {
+      "q_no": 76,
+      "question_type": "Choose misspelt word",
+      "options": ["Sisquepedalian", "Obstreperous", "Connoisseur", "Surreptitious"],
+      "correct_option": "A",
+      "target_word": "Sesquipedalian",
+      "correct_spelling_of_error": "Sesquipedalian",
+      "definitions": {
+        "Sesquipedalian": "Using very long words (बहुत लंबे शब्दों का प्रयोग)",
+        "Obstreperous": "Noisy and hard to control (शोर करने वाला और संभालना कठिन)",
+        "Connoisseur": "An expert in something / Judge (विशेषज्ञ)",
+        "Surreptitious": "Done secretly / Sneaky (छिपकर किया गया)"
+      },
+      "exam_reference": "SSC CGL 2025"
+    },
+    {
+      "q_no": 77,
+      "question_type": "Select correctly spelt word (bacteria)",
+      "options": ["Staphyllo-coccus", "Staphylococous", "Staphylococcus", "Staphylococccous"],
+      "correct_option": "C",
+      "target_word": "Staphylococcus",
+      "meaning_english": "A type of bacteria",
+      "meaning_hindi": "एक प्रकार का बैक्टीरिया"
+    },
+    {
+      "q_no": 78,
+      "question_type": "Identify misspelt word (gathering info)",
+      "options": ["(A) Archaeologist", "(B) Reconnaisance", "(C) Entrepreneurial", "(D) Ambiguous"],
+      "correct_option": "B",
+      "target_word": "Reconnaissance",
+      "correct_spelling_of_error": "Reconnaissance",
+      "meaning_english": "Gathering information secretly",
+      "meaning_hindi": "गुप्त रूप से जानकारी जुटाना"
+    },
+    {
+      "q_no": 79,
+      "question_type": "Which word is correctly spelt?",
+      "options": ["Jetison", "Juvenile", "Jondice", "Joccular"],
+      "correct_option": "B",
+      "target_word": "Juvenile",
+      "definitions": {
+        "Jettison": "Throw something away (फेंक देना)",
+        "Juvenile": "A young person (कम उम्र का व्यक्ति)",
+        "Jaundice": "A disease that makes skin yellow (पीलिया)",
+        "Jocular": "Funny and cheerful (मज़ाकिया)"
+      },
+      "exam_reference": "SSC GD 2026"
+    },
+    {
+      "q_no": 80,
+      "question_type": "Which word is correctly spelt?",
+      "options": ["Vitiate", "Veraicity", "Vermelion", "Vermine"],
+      "correct_option": "A",
+      "target_word": "Vitiate",
+      "definitions": {
+        "Vitiate": "To spoil something (खराब करना)",
+        "Veracity": "Truthfulness (सच्चाई)",
+        "Vermilion": "Bright red colour (चमकीला लाल रंग)",
+        "Vermin": "Harmful small animals (हानिकारक छोटे जीव)"
+      },
+      "exam_reference": "SSC GD 2026"
+    },
+    {
+      "q_no": 81,
+      "question_type": "Select correctly spelt word (heat/energy)",
+      "options": ["Thermodynamicaly", "Thermodinamically", "Thermodynamically", "Thermodynamikally"],
+      "correct_option": "C",
+      "target_word": "Thermodynamically",
+      "meaning_english": "In terms of heat and energy",
+      "meaning_hindi": "ऊष्मा और ऊर्जा के अनुसार"
+    },
+    {
+      "q_no": 82,
+      "question_type": "Select correctly spelt word (unfinished)",
+      "options": ["Inchoatness", "Inchoatnesss", "Inchoatenesss", "Inchoateness"],
+      "correct_option": "D",
+      "target_word": "Inchoateness",
+      "meaning_english": "An unfinished state",
+      "meaning_hindi": "अधूरी अवस्था"
+    },
+    {
+      "q_no": 83,
+      "question_type": "Correct spelling for blank (cooking)",
+      "options": ["Kolinary", "Kulinary", "Culinary", "Colinary"],
+      "correct_option": "C",
+      "target_word": "Culinary",
+      "meaning_english": "Related to cooking",
+      "meaning_hindi": "खाना बनाने से जुड़ा",
+      "exam_reference": "SSC CGL PRE 2024"
+    },
+    {
+      "q_no": 84,
+      "question_type": "Select INCORRECTLY spelt word",
+      "options": ["Suspeciously", "Wearily", "Stealthily", "Recklessly"],
+      "correct_option": "A",
+      "target_word": "Suspiciously",
+      "correct_spelling_of_error": "Suspiciously",
+      "definitions": {
+        "Suspiciously": "With doubt (शक के साथ)",
+        "Wearily": "In a tired way (थके हुए ढंग से)",
+        "Stealthily": "Secretly and quietly (चुपके से)",
+        "Recklessly": "Without care (बिना सावधानी के)"
+      },
+      "exam_reference": "SSC GD 2025"
+    },
+    {
+      "q_no": 85,
+      "question_type": "Choose misspelt word",
+      "options": ["Critisism", "Optimism", "Pessimism", "Egotism"],
+      "correct_option": "A",
+      "target_word": "Criticism",
+      "correct_spelling_of_error": "Criticism",
+      "definitions": {
+        "Criticism": "Pointing out faults (कमियाँ बताना)",
+        "Optimism": "Hope for good things (अच्छे की उम्मीद)",
+        "Pessimism": "Expecting bad things (बुरे की आशंका)",
+        "Egotism": "Talking too much about oneself (अपनी प्रशंसा करना)"
+      }
+    },
+    {
+      "q_no": 86,
+      "question_type": "Select correctly spelt word",
+      "options": ["Battalion", "Batalion", "Bataliion", "Battallion"],
+      "correct_option": "A",
+      "target_word": "Battalion",
+      "meaning_english": "A large group of soldiers",
+      "meaning_hindi": "सैनिकों की बड़ी टुकड़ी"
+    },
+    {
+      "q_no": 87,
+      "question_type": "Select correctly spelt word (unreal images)",
+      "options": ["Hallucinagenic", "Hallucinognic", "Hallucinogenic", "Halluscinogenic"],
+      "correct_option": "C",
+      "target_word": "Hallucinogenic",
+      "meaning_english": "Causing unreal sights or feelings",
+      "meaning_hindi": "भ्रम पैदा करने वाला"
+    },
+    {
+      "q_no": 88,
+      "question_type": "Choose word with INCORRECT spelling",
+      "options": ["Ecstacy", "Dependent", "Echelon", "Evanescent"],
+      "correct_option": "A",
+      "target_word": "Ecstasy",
+      "correct_spelling_of_error": "Ecstasy",
+      "definitions": {
+        "Ecstasy": "Great happiness (बहुत अधिक खुशी)",
+        "Dependent": "Needing someone's help (दूसरे पर निर्भर)",
+        "Echelon": "A rank or level (पद या स्तर)",
+        "Evanescent": "Disappearing quickly / Temporary (जल्दी गायब होने वाला)"
+      }
+    },
+    {
+      "q_no": 89,
+      "question_type": "Select incorrectly spelt word",
+      "options": ["Mercenary", "Machinery", "Missionery", "Visionary"],
+      "correct_option": "C",
+      "target_word": "Missionary",
+      "correct_spelling_of_error": "Missionary",
+      "definitions": {
+        "Mercenary": "A soldier who fights for money (सैनिक)",
+        "Machinery": "A group of machines (मशीनों का समूह)",
+        "Missionary": "A person who spreads religion (धर्म प्रचारक)",
+        "Visionary": "A person with new ideas (नई सोच वाला व्यक्ति)"
+      }
+    },
+    {
+      "q_no": 90,
+      "question_type": "Select correctly spelt word (sound word)",
+      "options": ["Onomotopoeia", "Onomatopeia", "Onomatopoiea", "Onomatopoeia"],
+      "correct_option": "D",
+      "target_word": "Onomatopoeia",
+      "meaning_english": "A word that copies a sound",
+      "meaning_hindi": "आवाज़ की नकल करने वाला शब्द"
+    },
+    {
+      "q_no": 91,
+      "question_type": "Select incorrectly spelt word",
+      "options": ["Torpedoes", "Mosquitoes", "Pianoes", "Tomatoes"],
+      "correct_option": "C",
+      "target_word": "Pianos",
+      "correct_spelling_of_error": "Pianos",
+      "definitions": {
+        "Torpedoes": "Underwater weapons (पनडुब्बी हथियार)",
+        "Mosquitoes": "Small biting insects (मच्छर)",
+        "Pianos": "Musical instruments (वाद्य यंत्र)",
+        "Tomatoes": "Red vegetables (टमाटर)"
+      }
+    },
+    {
+      "q_no": 92,
+      "question_type": "Select INCORRECTLY spelt word",
+      "options": ["Gaiety", "Ellergy", "Guarantee", "Accommodate"],
+      "correct_option": "B",
+      "target_word": "Allergy",
+      "correct_spelling_of_error": "Allergy",
+      "definitions": {
+        "Gaiety": "Happiness and fun (खुशी और मस्ती)",
+        "Allergy": "A harmful body reaction (गलत प्रतिक्रिया)",
+        "Guarantee": "A sure promise (पक्का वादा)",
+        "Accommodate": "Adjust according to someone (ढालना)"
+      }
+    },
+    {
+      "q_no": 93,
+      "question_type": "Choose correctly spelt word",
+      "options": ["Debonair", "Debenair", "Debaner", "Deboniar"],
+      "correct_option": "A",
+      "target_word": "Debonair",
+      "meaning_english": "Confident and stylish",
+      "meaning_hindi": "आत्मविश्वासी और आकर्षक"
+    },
+    {
+      "q_no": 94,
+      "question_type": "Select wrongly spelt word",
+      "options": ["Comprozise", "Sympathize", "Scrutinize", "Colonize"],
+      "correct_option": "A",
+      "target_word": "Compromise",
+      "correct_spelling_of_error": "Compromise",
+      "definitions": {
+        "Compromise": "An agreement (समझौता)",
+        "Sympathize": "Feel sorry for someone (सहानुभूति)",
+        "Scrutinize": "Check carefully (जाँचना)",
+        "Colonize": "Take control of a place (शासन करना)"
+      }
+    },
+    {
+      "q_no": 95,
+      "question_type": "Select wrongly spelt word",
+      "options": ["Indispensible", "Transformative", "Strategic", "Premature"],
+      "correct_option": "A",
+      "target_word": "Indispensable",
+      "correct_spelling_of_error": "Indispensable",
+      "definitions": {
+        "Indispensable": "Very necessary (बहुत जरूरी)",
+        "Transformative": "Causing a big change (बड़ा बदलाव)",
+        "Strategic": "Carefully planned (योजना वाला)",
+        "Premature": "Happening too early (समय से पहले)"
+      }
+    },
+    {
+      "q_no": 96,
+      "question_type": "Select correctly spelt word (nerve enzyme)",
+      "options": ["Acetylcholinesterase", "Acetylcholinestrase", "Acetylcholinesterese", "Acetylcholinestarase"],
+      "correct_option": "A",
+      "target_word": "Acetylcholinesterase",
+      "meaning_english": "An enzyme that breaks a nerve chemical",
+      "meaning_hindi": "नसों के रसायन को तोड़ने वाला एंजाइम"
+    },
+    {
+      "q_no": 97,
+      "question_type": "Select incorrectly spelt word",
+      "options": ["Treaty", "Rudimentary", "Feasible", "Privaricate"],
+      "correct_option": "D",
+      "target_word": "Prevaricate",
+      "correct_spelling_of_error": "Prevaricate",
+      "definitions": {
+        "Treaty": "A formal agreement (समझौता)",
+        "Rudimentary": "Basic (बुनियादी)",
+        "Feasible": "Possible to do (संभव)",
+        "Prevaricate": "Avoid telling the truth (सच बताने से बचना)"
+      }
+    },
+    {
+      "q_no": 98,
+      "question_type": "Select correctly spelt word",
+      "options": ["Ephemerel", "Ephemaral", "Ephemeral", "Ephemoral"],
+      "correct_option": "C",
+      "target_word": "Ephemeral",
+      "meaning_english": "Lasting for a short time",
+      "meaning_hindi": "थोड़े समय तक रहने वाला",
+      "exam_reference": "SSC CGL 2025"
+    },
+    {
+      "q_no": 99,
+      "question_type": "Select incorrectly spelt word",
+      "options": ["Utiletarianism", "Amnesty", "Ephemeral", "Sluggard"],
+      "correct_option": "A",
+      "target_word": "Utilitarianism",
+      "correct_spelling_of_error": "Utilitarianism",
+      "definitions": {
+        "Utilitarianism": "Greatest good for greatest number (भलाई का विचार)",
+        "Amnesty": "Official pardon (सरकारी माफी)",
+        "Ephemeral": "Lasting for a short time (अल्पकालिक)",
+        "Sluggard": "A lazy person (आलसी व्यक्ति)"
+      }
+    },
+    {
+      "q_no": 100,
+      "question_type": "Identify incorrect spelling",
+      "options": ["Malfeasance", "Magnanimous", "Insatiable", "Perserverance"],
+      "correct_option": "D",
+      "target_word": "Perseverance",
+      "correct_spelling_of_error": "Perseverance",
+      "definitions": {
+        "Malfeasance": "A wrong or illegal act (गैर-कानूनी काम)",
+        "Magnanimous": "Kind and forgiving (उदार और माफ करने वाला)",
+        "Insatiable": "Never satisfied (कभी संतुष्ट न होने वाला)",
+        "Perseverance": "Continuous effort (लगातार प्रयास)"
+      },
+      "exam_reference": "SSC STENO 2025"
+    }
+  ]

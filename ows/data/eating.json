@@ -1,0 +1,193 @@
+[
+  {
+    "id": 1,
+    "word": "Appetizer",
+    "english_meaning": "Food eaten before a meal",
+    "hindi_meaning": "भोजन से पहले खाया जाने वाला हल्का खाना",
+    "trick": "To open the 'Appetite' (Hunger)"
+  },
+  {
+    "id": 2,
+    "word": "Bacchanalian",
+    "english_meaning": "A person who indulges in drunken feasting and revelry",
+    "hindi_meaning": "शराब पीकर मौज-मस्ती और जश्न मनाने वाला व्यक्ति",
+    "trick": "Bacchus (God of wine) — Party like a drunkard"
+  },
+  {
+    "id": 3,
+    "word": "Cannibal",
+    "english_meaning": "A person or animal that eats human flesh",
+    "hindi_meaning": "मानव-भक्षी",
+    "trick": "CANNI (from Caribbean tribe Carib) — insaan khane wale"
+  },
+  {
+    "id": 4,
+    "word": "Carnivorous",
+    "english_meaning": "Animals that eat meat or flesh",
+    "hindi_meaning": "मांसाहारी",
+    "trick": "CARNI = Flesh (carnal = shareerik) + VORE = Eat — maas khaane wale"
+  },
+  {
+    "id": 5,
+    "word": "Herbivorous",
+    "english_meaning": "Animals or humans that eat plants and vegetables",
+    "hindi_meaning": "शाकाहारी",
+    "trick": "HERB = Plant (herbal tea) + VORE — paudhe khaane wale"
+  },
+  {
+    "id": 6,
+    "word": "Omnivore",
+    "english_meaning": "An animal that eats both plants and animals",
+    "hindi_meaning": "सर्वाहारी",
+    "trick": ""
+  },
+  {
+    "id": 7,
+    "word": "Omnivorous",
+    "english_meaning": "Animals or humans that eat all types of food",
+    "hindi_meaning": "सर्वाहारी",
+    "trick": "OMNI = All (omnibus = sabke liye) + VORE — sab kuch khaate hain"
+  },
+  {
+    "id": 8,
+    "word": "Tippler",
+    "english_meaning": "A person who regularly drinks alcohol",
+    "hindi_meaning": "नियमित रूप से शराब पीने वाला व्यक्ति",
+    "trick": "Someone who takes a 'tip' (sip) regularly"
+  },
+  {
+    "id": 9,
+    "word": "Toper",
+    "english_meaning": "A person who drinks alcohol excessively",
+    "hindi_meaning": "अत्यधिक शराब पीने वाला व्यक्ति",
+    "trick": "Always at the 'Top' of the bottle"
+  },
+  {
+    "id": 10,
+    "word": "Vegan",
+    "english_meaning": "One who avoids all animal products",
+    "hindi_meaning": "पूर्ण शाकाहारी",
+    "trick": ""
+  },
+  {
+    "id": 11,
+    "word": "Vegetarian",
+    "english_meaning": "One who avoids meat",
+    "hindi_meaning": "शाकाहारी",
+    "trick": ""
+  },
+  {
+    "id": 12,
+    "word": "Abattoir",
+    "english_meaning": "A place where animals are slaughtered for consumption as food",
+    "hindi_meaning": "कसाईखाना"
+  },
+  {
+    "id": 13,
+    "word": "Anorexia",
+    "english_meaning": "An eating disorder marked by an obsessive desire to lose weight by refusing to eat",
+    "hindi_meaning": "भूख न लगना (वजन घटाने का रोग)"
+  },
+  {
+    "id": 14,
+    "word": "Brunch",
+    "english_meaning": "A late morning meal combining breakfast and lunch",
+    "hindi_meaning": "देर का नाश्ता"
+  },
+  {
+    "id": 15,
+    "word": "Carnitarian",
+    "english_meaning": "A person who eats meat but not seafood or fish",
+    "hindi_meaning": "मांसाहारी (मछली न खाने वाला)"
+  },
+  {
+    "id": 16,
+    "word": "Gastronomy",
+    "english_meaning": "The art of cooking and eating good food",
+    "hindi_meaning": "पाक कला"
+  },
+  {
+    "id": 17,
+    "word": "Gourmand",
+    "english_meaning": "A person who eats too much",
+    "hindi_meaning": "खाऊ"
+  },
+  {
+    "id": 18,
+    "word": "Gourmet",
+    "english_meaning": "A connoisseur of good food",
+    "hindi_meaning": "भोजन-पारखी"
+  },
+  {
+    "id": 19,
+    "word": "Gulp",
+    "english_meaning": "To eat or drink quickly",
+    "hindi_meaning": "गटकना"
+  },
+  {
+    "id": 20,
+    "word": "Inedible",
+    "english_meaning": "Not fit to eat",
+    "hindi_meaning": "अखाद्य"
+  },
+  {
+    "id": 21,
+    "word": "Larder",
+    "english_meaning": "A room or large cupboard for storing food",
+    "hindi_meaning": "खाद्य भंडार"
+  },
+  {
+    "id": 22,
+    "word": "Limivorous",
+    "english_meaning": "Eating mud",
+    "hindi_meaning": "कीचड़ खाने वाला"
+  },
+  {
+    "id": 23,
+    "word": "Pantry",
+    "english_meaning": "A small room for storing food and kitchen utensils",
+    "hindi_meaning": "रसोई भंडार"
+  },
+  {
+    "id": 24,
+    "word": "Parboil",
+    "english_meaning": "To boil food briefly or partially",
+    "hindi_meaning": "अधपका उबालना"
+  },
+  {
+    "id": 25,
+    "word": "Predator",
+    "english_meaning": "An animal that lives by killing and eating others",
+    "hindi_meaning": "परभक्षी"
+  },
+  {
+    "id": 26,
+    "word": "Provender",
+    "english_meaning": "A dry food for livestock",
+    "hindi_meaning": "पशु-चारा"
+  },
+  {
+    "id": 27,
+    "word": "Savour",
+    "english_meaning": "To taste good food or drink and enjoy it",
+    "hindi_meaning": "स्वाद लेना"
+  },
+  {
+    "id": 28,
+    "word": "Stale",
+    "english_meaning": "No longer fresh and pleasant to eat; hard, musty, or dry",
+    "hindi_meaning": "बासी"
+  },
+  {
+    "id": 29,
+    "word": "Teetotaller",
+    "english_meaning": "A person who never drinks alcohol",
+    "hindi_meaning": "मद्यत्यागी"
+  },
+  {
+    "id": 30,
+    "word": "Voracious",
+    "english_meaning": "Wanting or devouring great quantities of food",
+    "hindi_meaning": "पेटू, लालची"
+  }
+]

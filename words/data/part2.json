@@ -1,0 +1,818 @@
+[
+  {
+    "word": "Disruptions",
+    "english_meaning": "Disturbances or interruptions",
+    "hindi_meaning": "व्यवधान",
+    "id": 37
+  },
+  {
+    "word": "Early Modern English",
+    "english_meaning": "The form of English used roughly 1500-1700 CE",
+    "hindi_meaning": "प्रारंभिक आधुनिक अंग्रेजी",
+    "id": 233
+  },
+  {
+    "word": "Echelon",
+    "english_meaning": "A level or rank in an organization, a profession, or society",
+    "hindi_meaning": "स्तर / पद",
+    "id": 243
+  },
+  {
+    "word": "Ecological crises",
+    "english_meaning": "Serious problems affecting the environment",
+    "hindi_meaning": "पारिस्थितिक संकट",
+    "id": 131
+  },
+  {
+    "word": "Economic growth",
+    "english_meaning": "Increase in a country's production and wealth",
+    "hindi_meaning": "आर्थिक विकास",
+    "id": 55
+  },
+  {
+    "word": "Ecstasy",
+    "english_meaning": "An overwhelming feeling of great happiness or joyful excitement",
+    "hindi_meaning": "परमानंद / अत्यधिक खुशी",
+    "id": 241
+  },
+  {
+    "word": "Editing software",
+    "english_meaning": "A program used to edit audio or video",
+    "hindi_meaning": "संपादन सॉफ्टवेयर",
+    "id": 203
+  },
+  {
+    "word": "Eerie",
+    "english_meaning": "Strange and frightening",
+    "hindi_meaning": "अजीब और डरावना",
+    "id": 171
+  },
+  {
+    "word": "Efficient",
+    "english_meaning": "Achieving maximum productivity with minimum wasted effort",
+    "hindi_meaning": "कुशल / कार्यक्षम",
+    "id": 35
+  },
+  {
+    "word": "Egalitarianism",
+    "english_meaning": "Belief in equality for all people",
+    "hindi_meaning": "सभी लोगों की समानता में विश्वास",
+    "id": 6
+  },
+  {
+    "word": "Egotism",
+    "english_meaning": "The practice of talking and thinking about oneself excessively",
+    "hindi_meaning": "अहंकार / स्वार्थवाद",
+    "id": 238
+  },
+  {
+    "word": "Electroencephalogram",
+    "english_meaning": "A test or record of brain activity",
+    "hindi_meaning": "इलेक्ट्रोएन्सेफलोग्राम (EEG)",
+    "id": 121
+  },
+  {
+    "word": "Eligibility",
+    "english_meaning": "The state of having the right to do or obtain something",
+    "hindi_meaning": "पात्रता / योग्यता",
+    "id": 81
+  },
+  {
+    "word": "Eloquent",
+    "english_meaning": "Fluent or persuasive in speaking or writing",
+    "hindi_meaning": "सुवक्ता / प्रभावशाली",
+    "id": 92
+  },
+  {
+    "word": "Embarrassment",
+    "english_meaning": "A feeling of self-consciousness, shame, or awkwardness",
+    "hindi_meaning": "शर्मिंदगी / घबराहट",
+    "id": 167
+  },
+  {
+    "word": "Emergency",
+    "english_meaning": "A serious, unexpected, and often dangerous situation requiring immediate action",
+    "hindi_meaning": "आपातकाल",
+    "id": 165
+  },
+  {
+    "word": "Eminent",
+    "english_meaning": "Famous and respected within a particular sphere",
+    "hindi_meaning": "प्रख्यात / प्रतिष्ठित",
+    "id": 90
+  },
+  {
+    "word": "Emotional well-being",
+    "english_meaning": "A state of good mental and emotional health",
+    "hindi_meaning": "भावनात्मक कल्याण",
+    "id": 217
+  },
+  {
+    "word": "Empirical studies",
+    "english_meaning": "Studies based on evidence and observation",
+    "hindi_meaning": "प्रमाण आधारित अध्ययन",
+    "id": 24
+  },
+  {
+    "word": "Enable",
+    "english_meaning": "Make something possible",
+    "hindi_meaning": "सक्षम बनाना",
+    "id": 89
+  },
+  {
+    "word": "Enacted",
+    "english_meaning": "Officially made into law",
+    "hindi_meaning": "कानून के रूप में लागू किया",
+    "id": 108
+  },
+  {
+    "word": "Encrypt",
+    "english_meaning": "Convert data into a coded form",
+    "hindi_meaning": "डेटा को कूटबद्ध करना",
+    "id": 148
+  },
+  {
+    "word": "Endurance",
+    "english_meaning": "The capacity to withstand pain or hardship",
+    "hindi_meaning": "सहनशीलता / धीरज",
+    "id": 25
+  },
+  {
+    "word": "Energy efficiency",
+    "english_meaning": "Using less energy to achieve the same result",
+    "hindi_meaning": "ऊर्जा दक्षता",
+    "id": 10
+  },
+  {
+    "word": "Energy-storage mechanisms",
+    "english_meaning": "Systems used to store energy",
+    "hindi_meaning": "ऊर्जा-संग्रह प्रणालियाँ",
+    "id": 69
+  },
+  {
+    "word": "Engineering abilities",
+    "english_meaning": "Skills related to designing and building systems",
+    "hindi_meaning": "इंजीनियरिंग कौशल",
+    "id": 85
+  },
+  {
+    "word": "Enhances",
+    "english_meaning": "Improves or increases in quality",
+    "hindi_meaning": "बढ़ाता है",
+    "id": 216
+  },
+  {
+    "word": "Ensnared",
+    "english_meaning": "Trapped or caught",
+    "hindi_meaning": "फँसा हुआ",
+    "id": 123
+  },
+  {
+    "word": "Entrepreneur",
+    "english_meaning": "A person who sets up a business",
+    "hindi_meaning": "उद्यमी / व्यवसायी",
+    "id": 123
+  },
+  {
+    "word": "Entrepreneurs",
+    "english_meaning": "People who start and run businesses",
+    "hindi_meaning": "उद्यमी",
+    "id": 186
+  },
+  {
+    "word": "Environment",
+    "english_meaning": "The surroundings or conditions in which a person, animal, or plant lives",
+    "hindi_meaning": "पर्यावरण / वातावरण",
+    "id": 170
+  },
+  {
+    "word": "Ephemeral",
+    "english_meaning": "Lasting for a very short time",
+    "hindi_meaning": "अल्पकालिक / क्षणभंगुर",
+    "id": 272
+  },
+  {
+    "word": "Equilibrium",
+    "english_meaning": "A state in which opposing forces are balanced",
+    "hindi_meaning": "संतुलन / साम्यावस्था",
+    "id": 134
+  },
+  {
+    "word": "Equipment",
+    "english_meaning": "Necessary items for a particular purpose",
+    "hindi_meaning": "उपकरण / सामग्री",
+    "id": 94
+  },
+  {
+    "word": "Esoterica",
+    "english_meaning": "Knowledge understood by only a few people (Mysterious/Complex)",
+    "hindi_meaning": "गूढ़ ज्ञान (जो केवल विशेषज्ञों को समझ आए)",
+    "id": 10
+  },
+  {
+    "word": "Essential tool",
+    "english_meaning": "A necessary or indispensable instrument",
+    "hindi_meaning": "अनिवार्य उपकरण",
+    "id": 167
+  },
+  {
+    "word": "Etiquette",
+    "english_meaning": "Rules of polite behaviour",
+    "hindi_meaning": "शिष्टाचार / अच्छे व्यवहार के नियम",
+    "id": 13
+  },
+  {
+    "word": "Evanescent",
+    "english_meaning": "Soon passing out of sight, memory, or existence",
+    "hindi_meaning": "क्षणभंगुर / अस्थाई",
+    "id": 244
+  },
+  {
+    "word": "Evolving",
+    "english_meaning": "Developing gradually over time",
+    "hindi_meaning": "विकसित होना",
+    "id": 224
+  },
+  {
+    "word": "Exaggeration",
+    "english_meaning": "A statement that represents something as better or worse than it really is",
+    "hindi_meaning": "अतिशयोक्ति / बढ़ा-चढ़ाकर कहना",
+    "id": 60
+  },
+  {
+    "word": "Examining",
+    "english_meaning": "Inspecting or investigating closely",
+    "hindi_meaning": "जाँच करना",
+    "id": 234
+  },
+  {
+    "word": "Excavating",
+    "english_meaning": "Digging out earth to create a hole or cavity",
+    "hindi_meaning": "खुदाई करना",
+    "id": 253
+  },
+  {
+    "word": "Exception rather than the rule",
+    "english_meaning": "Rare rather than common",
+    "hindi_meaning": "नियम की जगह अपवाद",
+    "id": 182
+  },
+  {
+    "word": "Exchange of information",
+    "english_meaning": "The sharing of knowledge or data",
+    "hindi_meaning": "सूचनाओं का आदान-प्रदान",
+    "id": 173
+  },
+  {
+    "word": "Excruciating",
+    "english_meaning": "Intensely painful",
+    "hindi_meaning": "अत्यधिक दर्दनाक / कष्टदायी",
+    "id": 62
+  },
+  {
+    "word": "Exhilarate",
+    "english_meaning": "Make (someone) feel very happy, animated, or elated",
+    "hindi_meaning": "आनंदित करना / रोमांचित करना",
+    "id": 169
+  },
+  {
+    "word": "Experts",
+    "english_meaning": "People with comprehensive knowledge in a field",
+    "hindi_meaning": "विशेषज्ञ",
+    "id": 36
+  },
+  {
+    "word": "Exported",
+    "english_meaning": "Saved or output in a final format",
+    "hindi_meaning": "निर्यात किया गया",
+    "id": 208
+  },
+  {
+    "word": "Expostulation",
+    "english_meaning": "An expression of strong disapproval or protest",
+    "hindi_meaning": "विरोध या समझाने-बुझाने की क्रिया",
+    "id": 8
+  },
+  {
+    "word": "Expunge",
+    "english_meaning": "Obliterate or remove completely",
+    "hindi_meaning": "मिटा देना / निकाल देना",
+    "id": 141
+  },
+  {
+    "word": "Extended nocturnal employment",
+    "english_meaning": "Working at night for prolonged periods",
+    "hindi_meaning": "लंबे समय तक रात्रि में काम करना",
+    "id": 42
+  },
+  {
+    "word": "Exuberant",
+    "english_meaning": "Full of energy, excitement, and cheerfulness",
+    "hindi_meaning": "उल्लासपूर्ण / प्रफुल्लित",
+    "id": 93
+  },
+  {
+    "word": "Fahrenheit",
+    "english_meaning": "A scale of temperature",
+    "hindi_meaning": "फारेनहाइट",
+    "id": 160
+  },
+  {
+    "word": "Fascinating",
+    "english_meaning": "Extremely interesting",
+    "hindi_meaning": "आकर्षक / बहुत रोचक",
+    "id": 65
+  },
+  {
+    "word": "Fastening",
+    "english_meaning": "Securing or attaching firmly",
+    "hindi_meaning": "कसना / बाँधना",
+    "id": 250
+  },
+  {
+    "word": "Faultless performance",
+    "english_meaning": "Performance without any mistake",
+    "hindi_meaning": "त्रुटिरहित प्रदर्शन",
+    "id": 92
+  },
+  {
+    "word": "Feasible",
+    "english_meaning": "Possible to do easily or conveniently",
+    "hindi_meaning": "संभव / व्यवहार्य",
+    "id": 270
+  },
+  {
+    "word": "Feminism",
+    "english_meaning": "The advocacy of women's rights and gender equality",
+    "hindi_meaning": "नारीवाद",
+    "id": 96
+  },
+  {
+    "word": "Fidget",
+    "english_meaning": "Make small movements through nervousness or impatience",
+    "hindi_meaning": "बेचैनी से हिलना-डुलना",
+    "id": 166
+  },
+  {
+    "word": "Fiduciary",
+    "english_meaning": "Involving trust, especially with regard to the relationship between a trustee and a beneficiary",
+    "hindi_meaning": "न्यासी / विश्वास-आधारित",
+    "id": 163
+  },
+  {
+    "word": "Final assignment",
+    "english_meaning": "The last academic task or project",
+    "hindi_meaning": "अंतिम प्रोजेक्ट / कार्य",
+    "id": 84
+  },
+  {
+    "word": "Food chain",
+    "english_meaning": "The sequence of organisms feeding on one another",
+    "hindi_meaning": "खाद्य श्रृंखला",
+    "id": 142
+  },
+  {
+    "word": "Food chains",
+    "english_meaning": "A series of organisms each dependent on the next for food",
+    "hindi_meaning": "खाद्य श्रृंखला",
+    "id": 31
+  },
+  {
+    "word": "Forecast",
+    "english_meaning": "Predict or estimate (a future event or trend)",
+    "hindi_meaning": "पूर्वानुमान",
+    "id": 162
+  },
+  {
+    "word": "Foreigner",
+    "english_meaning": "A person born in or coming from a country other than one's own",
+    "hindi_meaning": "विदेशी",
+    "id": 64
+  },
+  {
+    "word": "Forfeit",
+    "english_meaning": "Lose or be deprived of property or a right as a penalty",
+    "hindi_meaning": "जुर्माने में खोना / ज़ब्त",
+    "id": 164
+  },
+  {
+    "word": "Formal financial services",
+    "english_meaning": "Official, regulated banking and financial services",
+    "hindi_meaning": "औपचारिक वित्तीय सेवाएँ",
+    "id": 189
+  },
+  {
+    "word": "Formidable threat",
+    "english_meaning": "A serious and powerful danger",
+    "hindi_meaning": "गंभीर खतरा",
+    "id": 119
+  },
+  {
+    "word": "Fortieth",
+    "english_meaning": "Coming after the thirty-ninth",
+    "hindi_meaning": "चालीसवाँ",
+    "id": 161
+  },
+  {
+    "word": "Fossil fuels",
+    "english_meaning": "Fuels formed from decayed plants/animals (coal, oil, gas)",
+    "hindi_meaning": "जीवाश्म ईंधन",
+    "id": 2
+  },
+  {
+    "word": "Fragment",
+    "english_meaning": "To break into smaller pieces",
+    "hindi_meaning": "टुकड़ों में टूटना",
+    "id": 138
+  },
+  {
+    "word": "Front desk",
+    "english_meaning": "The reception area of an establishment",
+    "hindi_meaning": "अगुवानी डेस्क (फ्रंट डेस्क)",
+    "id": 214
+  },
+  {
+    "word": "Gaiety",
+    "english_meaning": "The state or quality of being light-hearted or cheerful",
+    "hindi_meaning": "आमोद-प्रमोद / प्रसन्नता",
+    "id": 254
+  },
+  {
+    "word": "Garrulous",
+    "english_meaning": "Excessively talkative, especially on trivial matters",
+    "hindi_meaning": "बातूनी / मुखर",
+    "id": 173
+  },
+  {
+    "word": "Gauche",
+    "english_meaning": "Lacking social grace; unsophisticated",
+    "hindi_meaning": "अनाड़ी / फूहड़",
+    "id": 44
+  },
+  {
+    "word": "Geothermal power",
+    "english_meaning": "Energy obtained from heat inside the earth",
+    "hindi_meaning": "भू-तापीय ऊर्जा",
+    "id": 4
+  },
+  {
+    "word": "Germanic languages",
+    "english_meaning": "A branch of languages including English, German, Dutch",
+    "hindi_meaning": "जर्मेनिक भाषाएँ",
+    "id": 225
+  },
+  {
+    "word": "Germs",
+    "english_meaning": "Microorganisms that can cause disease",
+    "hindi_meaning": "कीटाणु",
+    "id": 76
+  },
+  {
+    "word": "Glucose",
+    "english_meaning": "A simple sugar that is an important energy source",
+    "hindi_meaning": "ग्लूकोज़",
+    "id": 32
+  },
+  {
+    "word": "Government schemes",
+    "english_meaning": "Official welfare programmes run by the state",
+    "hindi_meaning": "सरकारी योजनाएँ",
+    "id": 185
+  },
+  {
+    "word": "Greenhouse gas emissions",
+    "english_meaning": "Release of gases that trap heat in the atmosphere",
+    "hindi_meaning": "ग्रीनहाउस गैस उत्सर्जन",
+    "id": 8
+  },
+  {
+    "word": "Groundbreaking discoveries",
+    "english_meaning": "Highly original and important findings",
+    "hindi_meaning": "अभूतपूर्व खोजें",
+    "id": 160
+  },
+  {
+    "word": "Guarantee",
+    "english_meaning": "A formal assurance (typically in writing) that certain conditions will be fulfilled",
+    "hindi_meaning": "गारंटी / आश्वासन",
+    "id": 256
+  },
+  {
+    "word": "Guest list",
+    "english_meaning": "A list of people invited to an event",
+    "hindi_meaning": "अतिथि सूची",
+    "id": 243
+  },
+  {
+    "word": "Guided",
+    "english_meaning": "Led or directed to a place",
+    "hindi_meaning": "मार्गदर्शन किया गया",
+    "id": 212
+  },
+  {
+    "word": "Haemorrhage",
+    "english_meaning": "An escape of blood from a ruptured blood vessel",
+    "hindi_meaning": "रक्तस्राव",
+    "id": 57
+  },
+  {
+    "word": "Hagiography",
+    "english_meaning": "The writing of the lives of saints; an idealized biography",
+    "hindi_meaning": "संत-चरित / संतों की जीवनी",
+    "id": 180
+  },
+  {
+    "word": "Hallucination",
+    "english_meaning": "An experience involving the apparent perception of something not present",
+    "hindi_meaning": "भ्रम / मतिभ्रम",
+    "id": 204
+  },
+  {
+    "word": "Hallucinogenic",
+    "english_meaning": "Causing hallucinations",
+    "hindi_meaning": "भ्रम पैदा करने वाली (दवा)",
+    "id": 240
+  },
+  {
+    "word": "Handheld devices",
+    "english_meaning": "Small portable electronic devices",
+    "hindi_meaning": "हस्तचालित उपकरण",
+    "id": 188
+  },
+  {
+    "word": "Harangue",
+    "english_meaning": "A lengthy and aggressive speech",
+    "hindi_meaning": "लंबा और उग्र भाषण",
+    "id": 55
+  },
+  {
+    "word": "Homoeopathy",
+    "english_meaning": "A system of complementary medicine",
+    "hindi_meaning": "होम्योपैथी",
+    "id": 54
+  },
+  {
+    "word": "Humming",
+    "english_meaning": "Singing softly with closed lips",
+    "hindi_meaning": "गुनगुनाना",
+    "id": 265
+  },
+  {
+    "word": "Hygiene",
+    "english_meaning": "Conditions or practices conducive to maintaining health",
+    "hindi_meaning": "स्वच्छता",
+    "id": 56
+  },
+  {
+    "word": "Hygienic",
+    "english_meaning": "Conducive to maintaining health and preventing disease",
+    "hindi_meaning": "स्वास्थ्यकर / स्वच्छ",
+    "id": 63
+  },
+  {
+    "word": "Hypercholesterolemia",
+    "english_meaning": "An excess of cholesterol in the bloodstream",
+    "hindi_meaning": "हाइपरकोलेस्ट्रोलेमिया (रक्त में उच्च कोलेस्ट्रॉल)",
+    "id": 102
+  },
+  {
+    "word": "Ideology",
+    "english_meaning": "A system of ideas and ideals",
+    "hindi_meaning": "विचारधारा",
+    "id": 73
+  },
+  {
+    "word": "Ignoramus",
+    "english_meaning": "An ignorant or stupid person",
+    "hindi_meaning": "अज्ञानी / मूर्ख व्यक्ति",
+    "id": 43
+  },
+  {
+    "word": "Illiterate",
+    "english_meaning": "Unable to read or write",
+    "hindi_meaning": "अनपढ़ / निरक्षर",
+    "id": 74
+  },
+  {
+    "word": "Illumination",
+    "english_meaning": "Lighting or light",
+    "hindi_meaning": "प्रकाश / रोशनी",
+    "id": 202
+  },
+  {
+    "word": "Immanent",
+    "english_meaning": "Existing or operating within; innate",
+    "hindi_meaning": "अंतर्निहित / सर्वव्यापी",
+    "id": 91
+  },
+  {
+    "word": "Immunohistochemistry",
+    "english_meaning": "Testing for antigens/proteins in body tissue cells",
+    "hindi_meaning": "प्रतिरक्षी ऊतक रसायन विज्ञान",
+    "id": 168
+  },
+  {
+    "word": "Implement",
+    "english_meaning": "A tool or utensil / To put into effect",
+    "hindi_meaning": "औज़ार / लागू करना",
+    "id": 97
+  },
+  {
+    "word": "Imported",
+    "english_meaning": "Brought data into a software program",
+    "hindi_meaning": "आयात किया गया",
+    "id": 202
+  },
+  {
+    "word": "Inadvertent",
+    "english_meaning": "Not resulting from or achieved through deliberate planning",
+    "hindi_meaning": "अनपेक्षित / अनजाने में किया गया",
+    "id": 209
+  },
+  {
+    "word": "Inadvertently",
+    "english_meaning": "Without intention; accidentally",
+    "hindi_meaning": "अनजाने में / गलती से",
+    "id": 132
+  },
+  {
+    "word": "Inchoateness",
+    "english_meaning": "The state of being only just begun and so not fully formed or developed",
+    "hindi_meaning": "अपरिपक्वता / अधूरी अवस्था",
+    "id": 229
+  },
+  {
+    "word": "Incorporated",
+    "english_meaning": "Included as part of something",
+    "hindi_meaning": "शामिल किया गया",
+    "id": 229
+  },
+  {
+    "word": "Independence",
+    "english_meaning": "Freedom from outside control",
+    "hindi_meaning": "स्वतंत्रता / आज़ादी",
+    "id": 40
+  },
+  {
+    "word": "Indispensable",
+    "english_meaning": "Absolutely necessary",
+    "hindi_meaning": "अत्यंत आवश्यक",
+    "id": 61
+  },
+  {
+    "word": "Indispensable",
+    "english_meaning": "Absolutely necessary",
+    "hindi_meaning": "अपरिहार्य / बहुत आवश्यक",
+    "id": 263
+  },
+  {
+    "word": "Infiltrate",
+    "english_meaning": "Enter or penetrate gradually",
+    "hindi_meaning": "प्रवेश करना",
+    "id": 116
+  },
+  {
+    "word": "Infiltrating",
+    "english_meaning": "Entering gradually and without being noticed",
+    "hindi_meaning": "घुसपैठ करना",
+    "id": 141
+  },
+  {
+    "word": "Infrastructure",
+    "english_meaning": "Basic systems and facilities required for operation",
+    "hindi_meaning": "आधारभूत संरचना",
+    "id": 68
+  },
+  {
+    "word": "Ingest",
+    "english_meaning": "Take into the body by swallowing",
+    "hindi_meaning": "निगलना",
+    "id": 121
+  },
+  {
+    "word": "Innkeeper",
+    "english_meaning": "A person who runs an inn or small lodge",
+    "hindi_meaning": "सराय-मालिक",
+    "id": 196
+  },
+  {
+    "word": "Innovation",
+    "english_meaning": "A new idea, device, or method",
+    "hindi_meaning": "नवाचार / नई सोच",
+    "id": 16
+  },
+  {
+    "word": "Insatiable",
+    "english_meaning": "Impossible to satisfy",
+    "hindi_meaning": "अतृप्त / जो संतुष्ट न हो",
+    "id": 278
+  },
+  {
+    "word": "Interloper",
+    "english_meaning": "A person who becomes involved in a place where they are not wanted",
+    "hindi_meaning": "बिन बुलाया मेहमान / दखल देने वाला",
+    "id": 30
+  },
+  {
+    "word": "Interruption",
+    "english_meaning": "A disturbance that stops a process temporarily",
+    "hindi_meaning": "रुकावट",
+    "id": 238
+  },
+  {
+    "word": "Intertextuality",
+    "english_meaning": "The relationship between literary texts",
+    "hindi_meaning": "अंतःपाठ्यता",
+    "id": 182
+  },
+  {
+    "word": "Intimation",
+    "english_meaning": "An indication or hint",
+    "hindi_meaning": "सूचना / संकेत",
+    "id": 205
+  },
+  {
+    "word": "Intractable",
+    "english_meaning": "Very difficult to solve or control",
+    "hindi_meaning": "अत्यंत कठिन / जटिल",
+    "id": 127
+  },
+  {
+    "word": "Invention",
+    "english_meaning": "Something newly created or designed",
+    "hindi_meaning": "आविष्कार",
+    "id": 17
+  },
+  {
+    "word": "Investigating",
+    "english_meaning": "Examining or exploring",
+    "hindi_meaning": "जाँच / खोज करना",
+    "id": 47
+  },
+  {
+    "word": "Investing heavily",
+    "english_meaning": "Spending a large amount of money or resources",
+    "hindi_meaning": "भारी निवेश करना",
+    "id": 156
+  },
+  {
+    "word": "Irascible",
+    "english_meaning": "Easily angered (Cranky, Choleric, Bad-tempered, Irritable)",
+    "hindi_meaning": "चिड़चिड़ा / गुस्सैल",
+    "id": 4
+  },
+  {
+    "word": "Irregular",
+    "english_meaning": "Not even or balanced in shape or arrangement",
+    "hindi_meaning": "अनियमित",
+    "id": 174
+  },
+  {
+    "word": "Irrelevant",
+    "english_meaning": "Not connected with or relevant to something",
+    "hindi_meaning": "अप्रासंगिक / बेमतलब",
+    "id": 177
+  },
+  {
+    "word": "Irresponsible",
+    "english_meaning": "Not showing a proper sense of responsibility",
+    "hindi_meaning": "गैर-ज़िम्मेदार",
+    "id": 176
+  },
+  {
+    "word": "Irritable",
+    "english_meaning": "Having or showing a tendency to be easily annoyed",
+    "hindi_meaning": "चिड़चिड़ा",
+    "id": 175
+  },
+  {
+    "word": "Jaundice",
+    "english_meaning": "A medical condition with yellowing of the skin or whites of the eyes",
+    "hindi_meaning": "पीलिया",
+    "id": 222
+  },
+  {
+    "word": "Jettison",
+    "english_meaning": "Throw or drop (something) from an aircraft or ship / Discard",
+    "hindi_meaning": "बोझ गिराना / त्यागना",
+    "id": 220
+  },
+  {
+    "word": "Jocular",
+    "english_meaning": "Fond of or characterized by joking; humorous or playful",
+    "hindi_meaning": "मज़ाकिया / हास्यपूर्ण",
+    "id": 223
+  },
+  {
+    "word": "Jostle",
+    "english_meaning": "Push, elbow, or bump against roughly",
+    "hindi_meaning": "धक्का-मुक्की करना",
+    "id": 72
+  },
+  {
+    "word": "Juvenile",
+    "english_meaning": "For or relating to young people",
+    "hindi_meaning": "किशोर / कम उम्र का",
+    "id": 221
+  }
+]

@@ -1,0 +1,902 @@
+[
+  {
+    "id": "Q1",
+    "word": "Ambiguous",
+    "hindi": "अस्पष्ट / द्व्यर्थी",
+    "answer": "Confusing",
+    "answer_hindi": "भ्रामक / उलझा हुआ",
+    "trick": "AMBI = दोनों — दोनों तरफ meanings निकलते हैं, इसलिए confusing",
+    "sentence": "The politician gave an ambiguous answer that confused everyone."
+  },
+  {
+    "id": "Q2",
+    "word": "Abated",
+    "hindi": "कम हुआ",
+    "answer": "Reduced",
+    "answer_hindi": "घटाया गया",
+    "trick": "AB + ATE = कुछ खा गया (consume कर लिया) — मतलब कम हो गया",
+    "sentence": "The storm's intensity abated after midnight."
+  },
+  {
+    "id": "Q3",
+    "word": "Arduous",
+    "hindi": "कठिन / श्रमसाध्य",
+    "answer": "Difficult",
+    "answer_hindi": "मुश्किल",
+    "trick": "ARD = Hard का उल्टा सोचो — AR-DU-OUS = बहुत ड्यूटी लगती है, बड़ा मुश्किल काम",
+    "sentence": "Climbing Mount Everest is an arduous task."
+  },
+  {
+    "id": "Q4",
+    "word": "Adorn",
+    "hindi": "सजाना",
+    "answer": "Decorate",
+    "answer_hindi": "सजावट करना",
+    "trick": "A + DORN = Door को सजाओ — decorate करना",
+    "sentence": "She used flowers to adorn the wedding hall."
+  },
+  {
+    "id": "Q5",
+    "word": "Apex",
+    "hindi": "शिखर / सर्वोच्च बिंदु",
+    "answer": "Pinnacle",
+    "answer_hindi": "चोटी / शिखर",
+    "trick": "A-PEX = Peak का X (extreme) version — सबसे ऊँची चोटी",
+    "sentence": "Reaching the apex of his career took years of hard work."
+  },
+  {
+    "id": "Q6",
+    "word": "Adjust",
+    "hindi": "अनुकूल बनाना",
+    "answer": "Adapt",
+    "answer_hindi": "अनुकूलन करना",
+    "trick": "AD + JUST = Just (सही) बनाना — adapt करके सही बनाना",
+    "sentence": "It took time to adjust to the new school environment."
+  },
+  {
+    "id": "Q7",
+    "word": "Arid",
+    "hindi": "शुष्क / बंजर",
+    "answer": "Dry",
+    "answer_hindi": "सूखा",
+    "trick": "ARID = A + RID — पानी से RID (छुटकारा) — dry/सूखा",
+    "sentence": "The Sahara Desert has an arid climate with very little rain."
+  },
+  {
+    "id": "Q8",
+    "word": "Affluent",
+    "hindi": "समृद्ध / धनी",
+    "answer": "Prosperous",
+    "answer_hindi": "सम्पन्न",
+    "trick": "AFFLUENT = Flowing (Latin: affluere) — पैसा बहता है — prosperous",
+    "sentence": "The affluent businessman donated millions to charity."
+  },
+  {
+    "id": "Q9",
+    "word": "Answer",
+    "hindi": "उत्तर देना",
+    "answer": "Reply",
+    "answer_hindi": "जवाब देना",
+    "trick": "AN + SWER = Answer = Re-ply (फिर से बोलना) — reply करना",
+    "sentence": "She did not answer the examiner's question correctly."
+  },
+  {
+    "id": "Q10",
+    "word": "Abort",
+    "hindi": "समाप्त करना / रद्द करना",
+    "answer": "End",
+    "answer_hindi": "अंत करना",
+    "trick": "ABORT mission = End करना — rocket launch abort = बंद करना",
+    "sentence": "The pilot had to abort the landing due to bad weather."
+  },
+  {
+    "id": "Q11",
+    "word": "Amend",
+    "hindi": "सुधारना",
+    "answer": "Rectify",
+    "answer_hindi": "सुधारना / ठीक करना",
+    "trick": "A + MEND = मरम्मत (mend = ठीक करना) — rectify करना",
+    "sentence": "The government decided to amend the old law."
+  },
+  {
+    "id": "Q12",
+    "word": "Abolish",
+    "hindi": "समाप्त करना / उन्मूलन",
+    "answer": "Eliminate",
+    "answer_hindi": "हटाना / समाप्त करना",
+    "trick": "ABOLISH = A + BOLISH — बिल्कुल बोल (बंद) — eliminate करना",
+    "sentence": "The new law will abolish child labour in the country."
+  },
+  {
+    "id": "Q13",
+    "word": "Abstain",
+    "hindi": "परहेज करना",
+    "answer": "Refrain",
+    "answer_hindi": "रुकना / परहेज करना",
+    "trick": "AB + STAIN = दाग (stain) से दूर रहो — refrain करो",
+    "sentence": "He decided to abstain from junk food during exams."
+  },
+  {
+    "id": "Q14",
+    "word": "Apathy",
+    "hindi": "उदासीनता",
+    "answer": "Indifference",
+    "answer_hindi": "बेपरवाही / उदासीनता",
+    "trick": "A + PATHY = No feeling — indifference (कोई फर्क नहीं पड़ता)",
+    "sentence": "The students showed apathy towards the school's cleanliness drive."
+  },
+  {
+    "id": "Q15",
+    "word": "Advise",
+    "hindi": "सलाह देना",
+    "answer": "Prescribe",
+    "answer_hindi": "निर्देश देना",
+    "trick": "AD + VISE = वाइज (wise) बनाओ — prescribe करके सही राह दिखाओ",
+    "sentence": "The doctor will advise you on the best treatment."
+  },
+  {
+    "id": "Q16",
+    "word": "Adulterate",
+    "hindi": "मिलावट करना",
+    "answer": "Contaminated",
+    "answer_hindi": "दूषित / मिलावटी",
+    "trick": "ADULT + ERATE = बड़ों ने मिला दिया — contaminated milk याद करो",
+    "sentence": "The shopkeeper tried to adulterate the milk with water."
+  },
+  {
+    "id": "Q17",
+    "word": "Abrogate",
+    "hindi": "रद्द करना / निरस्त करना",
+    "answer": "Repeal",
+    "answer_hindi": "कानून रद्द करना",
+    "trick": "AB + ROGATE = ROG (बीमारी) हटाना — repeal/रद्द करना",
+    "sentence": "The court decided to abrogate the outdated rule."
+  },
+  {
+    "id": "Q18",
+    "word": "Aptitude",
+    "hindi": "योग्यता / प्रतिभा",
+    "answer": "Talent",
+    "answer_hindi": "प्रतिभा",
+    "trick": "APT = सही/उचित — जो APT हो वही talent है",
+    "sentence": "She showed great aptitude for mathematics from a young age."
+  },
+  {
+    "id": "Q19",
+    "word": "Advocate",
+    "hindi": "समर्थन करना / वकील",
+    "answer": "Support",
+    "answer_hindi": "समर्थन करना",
+    "trick": "ADVOCATE = AD + VOICE — किसी की voice को आगे बढ़ाना = support",
+    "sentence": "The lawyer will advocate for the rights of the poor."
+  },
+  {
+    "id": "Q20",
+    "word": "Accolade",
+    "hindi": "पुरस्कार / प्रशंसा",
+    "answer": "Praise",
+    "answer_hindi": "तारीफ",
+    "trick": "ACCOLADE = A + COLA + DE — Cola पीने के बाद वाली तारीफ — praise",
+    "sentence": "The scientist received an accolade for her groundbreaking research."
+  },
+  {
+    "id": "Q21",
+    "word": "Absolute",
+    "hindi": "पूर्ण / संपूर्ण",
+    "answer": "Complete",
+    "answer_hindi": "पूरा / संपूर्ण",
+    "trick": "ABSOLUTE = ABS + OLUTE — बिल्कुल पूरा, कोई कमी नहीं — complete",
+    "sentence": "The king had absolute power over his kingdom."
+  },
+  {
+    "id": "Q22",
+    "word": "Amazed",
+    "hindi": "चकित / हैरान",
+    "answer": "Astonished",
+    "answer_hindi": "अचंभित",
+    "trick": "A + MAZED = भूलभुलैया में खो गए — astonished/हैरान हो गए",
+    "sentence": "Everyone was amazed by the magician's incredible tricks."
+  },
+  {
+    "id": "Q23",
+    "word": "Advantage",
+    "hindi": "लाभ / फायदा",
+    "answer": "Boon",
+    "answer_hindi": "वरदान / लाभ",
+    "trick": "ADVANTAGE = AD + VAN + TAGE — van में आगे जाना = boon/फायदा",
+    "sentence": "Height is an advantage in basketball."
+  },
+  {
+    "id": "Q24",
+    "word": "Autonomous",
+    "hindi": "स्वायत्त / स्वतंत्र",
+    "answer": "Independent",
+    "answer_hindi": "स्वतंत्र",
+    "trick": "AUTO = खुद (automobile = खुद चलती) — autonomous = independent",
+    "sentence": "The region became autonomous after years of struggle."
+  },
+  {
+    "id": "Q25",
+    "word": "Assail",
+    "hindi": "हमला करना",
+    "answer": "Attack",
+    "answer_hindi": "आक्रमण करना",
+    "trick": "AS + SAIL = sail करके दुश्मन पर चढ़ाई — attack करना",
+    "sentence": "The robbers tried to assail the security guard."
+  },
+  {
+    "id": "Q26",
+    "word": "Ability",
+    "hindi": "क्षमता / योग्यता",
+    "answer": "Power",
+    "answer_hindi": "शक्ति / सामर्थ्य",
+    "trick": "ABLE + ITY = able होने की quality — power/सामर्थ्य",
+    "sentence": "Her ability to solve complex problems impressed the interviewer."
+  },
+  {
+    "id": "Q27",
+    "word": "Allege",
+    "hindi": "आरोप लगाना",
+    "answer": "Charge",
+    "answer_hindi": "आरोप / दोष लगाना",
+    "trick": "ALLEGE = AL + LEGE = कानून (legal) में आरोप — charge लगाना",
+    "sentence": "The journalist alleged that the minister had taken a bribe."
+  },
+  {
+    "id": "Q28",
+    "word": "Appalling",
+    "hindi": "भयावह / घिनौना",
+    "answer": "Shocking",
+    "answer_hindi": "चौंकाने वाला",
+    "trick": "APPALLING = A + PALLING — पल भर में shock — shocking/भयावह",
+    "sentence": "The condition of the flood victims was appalling."
+  },
+  {
+    "id": "Q29",
+    "word": "Announce",
+    "hindi": "घोषणा करना",
+    "answer": "Advertise",
+    "answer_hindi": "प्रचार करना / घोषणा करना",
+    "trick": "AN + NOUNCE = noun (नाम) बताना — advertise/घोषित करना",
+    "sentence": "The school will announce the results tomorrow."
+  },
+  {
+    "id": "Q30",
+    "word": "Amass",
+    "hindi": "इकट्ठा करना",
+    "answer": "Gather",
+    "answer_hindi": "एकत्र करना",
+    "trick": "A + MASS = mass (ढेर) बनाना — gather करना",
+    "sentence": "He tried to amass as much knowledge as possible before the exam."
+  },
+  {
+    "id": "Q31",
+    "word": "Avert",
+    "hindi": "टालना / रोकना",
+    "answer": "Prevent",
+    "answer_hindi": "रोकना",
+    "trick": "A + VERT = Divert — रास्ता मोड़ना = prevent करना",
+    "sentence": "Quick thinking helped him avert a serious accident."
+  },
+  {
+    "id": "Q32",
+    "word": "Audacious",
+    "hindi": "साहसी / निडर",
+    "answer": "Brave",
+    "answer_hindi": "बहादुर",
+    "trick": "AUDA = Audio — जोर से बोलने वाला = brave/साहसी",
+    "sentence": "The audacious soldier crossed enemy lines alone."
+  },
+  {
+    "id": "Q33",
+    "word": "Abridge",
+    "hindi": "संक्षिप्त करना",
+    "answer": "Shorten",
+    "answer_hindi": "छोटा करना",
+    "trick": "A + BRIDGE = bridge छोटा करो — shorten/संक्षिप्त करना",
+    "sentence": "The editor asked the writer to abridge the long article."
+  },
+  {
+    "id": "Q34",
+    "word": "Amalgam",
+    "hindi": "मिश्रण",
+    "answer": "Mixture",
+    "answer_hindi": "मिश्रण",
+    "trick": "AMAL + GAM = Amal + Gam (दोनों मिल गए) — mixture/मिश्रण",
+    "sentence": "The new language is an amalgam of Hindi and English."
+  },
+  {
+    "id": "Q35",
+    "word": "Arrogant",
+    "hindi": "घमंडी",
+    "answer": "Haughty",
+    "answer_hindi": "अहंकारी / घमंडी",
+    "trick": "ARROGANT = ARROW + GANT — arrow की तरह नाक ऊँची — haughty",
+    "sentence": "The arrogant student refused to listen to anyone."
+  },
+  {
+    "id": "Q36",
+    "word": "Aloof",
+    "hindi": "अलग / दूर",
+    "answer": "Detached",
+    "answer_hindi": "अलग / उदासीन",
+    "trick": "A + LOOF = लूफ (loop से बाहर) — detached/अलग-थलग",
+    "sentence": "He remained aloof from the office gossip."
+  },
+  {
+    "id": "Q37",
+    "word": "Addicted",
+    "hindi": "आदी / लत लगा",
+    "answer": "Inclined",
+    "answer_hindi": "झुका हुआ / आदी",
+    "trick": "ADDICT = AD + DICT = जो कहे वो करे — inclined/झुका हुआ",
+    "sentence": "She was addicted to social media and could not study."
+  },
+  {
+    "id": "Q38",
+    "word": "Aggregate",
+    "hindi": "कुल / समग्र",
+    "answer": "Total",
+    "answer_hindi": "कुल योग",
+    "trick": "AGGRE + GATE = gate से सब आते हैं, total मिलाओ — aggregate = total",
+    "sentence": "The aggregate marks of the class improved this year."
+  },
+  {
+    "id": "Q39",
+    "word": "Adroit",
+    "hindi": "कुशल / चतुर",
+    "answer": "Skilful",
+    "answer_hindi": "कुशल",
+    "trick": "ADROIT = A + DROIT (French: right/सही) — सही हाथ से काम = skilful",
+    "sentence": "The surgeon's adroit hands performed the difficult operation."
+  },
+  {
+    "id": "Q40",
+    "word": "Adversary",
+    "hindi": "शत्रु / विरोधी",
+    "answer": "Opponent",
+    "answer_hindi": "प्रतिद्वंद्वी",
+    "trick": "ADVERSE + ARY = जो हमेशा adverse/विपरीत हो — opponent/शत्रु",
+    "sentence": "He defeated his adversary in the chess tournament."
+  },
+  {
+    "id": "Q41",
+    "word": "Alter",
+    "hindi": "बदलना",
+    "answer": "Transform",
+    "answer_hindi": "रूपांतरित करना",
+    "trick": "ALTER = ALTE + R — alternative रास्ता = transform/बदल देना",
+    "sentence": "The new manager wants to alter the company's working style."
+  },
+  {
+    "id": "Q42",
+    "word": "Apprehension",
+    "hindi": "भय / आशंका",
+    "answer": "Fear",
+    "answer_hindi": "डर",
+    "trick": "APPREHEND = पकड़ना — पुलिस पकड़ेगी इस fear से — apprehension",
+    "sentence": "There was apprehension among students before the board exam."
+  },
+  {
+    "id": "Q43",
+    "word": "Amusing",
+    "hindi": "मनोरंजक",
+    "answer": "Laughable",
+    "answer_hindi": "हँसाने वाला",
+    "trick": "A + MUSE = मन को muse करे — laughable/मनोरंजक",
+    "sentence": "The comedian's performance was amusing and kept everyone laughing."
+  },
+  {
+    "id": "Q44",
+    "word": "Aim",
+    "hindi": "लक्ष्य / उद्देश्य",
+    "answer": "Purpose",
+    "answer_hindi": "उद्देश्य",
+    "trick": "AIM = A + I + M — अपना I (मैं) किसी M (mission) पर — purpose",
+    "sentence": "His aim in life is to become an IAS officer."
+  },
+  {
+    "id": "Q45",
+    "word": "Allow",
+    "hindi": "अनुमति देना",
+    "answer": "Permit",
+    "answer_hindi": "इजाज़त देना",
+    "trick": "AL + LOW = low gate उठाओ — permit/अनुमति दो",
+    "sentence": "The school will allow students to bring water bottles."
+  },
+  {
+    "id": "Q46",
+    "word": "Annoy",
+    "hindi": "परेशान करना",
+    "answer": "Vex",
+    "answer_hindi": "खीझाना / चिढ़ाना",
+    "trick": "ANNOY = AN + NOY = noise करके परेशान — vex/चिढ़ाना",
+    "sentence": "Loud music in the library tends to annoy other students."
+  },
+  {
+    "id": "Q47",
+    "word": "Active",
+    "hindi": "सक्रिय",
+    "answer": "Busy",
+    "answer_hindi": "व्यस्त",
+    "trick": "ACTIVE = ACT + IVE — हमेशा act में — busy/व्यस्त",
+    "sentence": "The active student participated in every school event."
+  },
+  {
+    "id": "Q48",
+    "word": "Auspicious",
+    "hindi": "शुभ",
+    "answer": "Fortunate",
+    "answer_hindi": "भाग्यशाली / शुभ",
+    "trick": "AUSPI + CIOUS = auspicious = aus-picious — Australia में पिक करो fortune — fortunate",
+    "sentence": "They chose an auspicious date for the wedding."
+  },
+  {
+    "id": "Q49",
+    "word": "Achieve",
+    "hindi": "प्राप्त करना",
+    "answer": "Succeed",
+    "answer_hindi": "सफल होना",
+    "trick": "A + CHIEVE = chief बनना = succeed/सफल होना",
+    "sentence": "Hard work and dedication helped him achieve his goal."
+  },
+  {
+    "id": "Q50",
+    "word": "Alight",
+    "hindi": "उतरना",
+    "answer": "Descend",
+    "answer_hindi": "नीचे आना / उतरना",
+    "trick": "A + LIGHT = हल्के से नीचे आना — descend/उतरना",
+    "sentence": "The passengers had to alight at the next station."
+  },
+  {
+    "id": "Q51",
+    "word": "Attain",
+    "hindi": "प्राप्त करना",
+    "answer": "Achieve",
+    "answer_hindi": "हासिल करना",
+    "trick": "AT + TAIN = target को tain (तान) के achieve करना",
+    "sentence": "She worked hard to attain the top rank in her class."
+  },
+  {
+    "id": "Q52",
+    "word": "Accept",
+    "hindi": "स्वीकार करना",
+    "answer": "Agree",
+    "answer_hindi": "सहमत होना",
+    "trick": "AC + CEPT = cap (टोपी) पहनना = agree करना (टोपी पहनना = हाँ कहना)",
+    "sentence": "He finally decided to accept the job offer."
+  },
+  {
+    "id": "Q53",
+    "word": "Assume",
+    "hindi": "मान लेना / धारणा बनाना",
+    "answer": "Think",
+    "answer_hindi": "सोचना / मानना",
+    "trick": "AS + SUME = assume करना = बिना proof के think करना",
+    "sentence": "Scientists assume that life may exist on other planets."
+  },
+  {
+    "id": "Q54",
+    "word": "Alert",
+    "hindi": "सतर्क",
+    "answer": "Vigilant",
+    "answer_hindi": "चौकस / सजग",
+    "trick": "ALERT = AL + ERT = एकदम erect (सीधे) खड़े — vigilant/सतर्क",
+    "sentence": "The guard was alert and noticed the thief immediately."
+  },
+  {
+    "id": "Q55",
+    "word": "Attire",
+    "hindi": "पोशाक / वस्त्र",
+    "answer": "Dress",
+    "answer_hindi": "कपड़े / वस्त्र",
+    "trick": "AT + TIRE = tire (थके) होने पर भी dress पहनो — attire = dress",
+    "sentence": "She bought a new attire for the annual function."
+  },
+  {
+    "id": "Q56",
+    "word": "Abscond",
+    "hindi": "भाग जाना / फरार होना",
+    "answer": "Flee",
+    "answer_hindi": "भाग जाना",
+    "trick": "AB + SCOND = second में भाग जाना — flee/फरार होना",
+    "sentence": "The criminal tried to abscond before the police arrived."
+  },
+  {
+    "id": "Q57",
+    "word": "Ascend",
+    "hindi": "चढ़ना / ऊपर जाना",
+    "answer": "Climb",
+    "answer_hindi": "चढ़ना",
+    "trick": "A + SCEND = scene ऊँचा होना — climb/चढ़ना",
+    "sentence": "The mountaineer began to ascend the steep cliff carefully."
+  },
+  {
+    "id": "Q58",
+    "word": "Abnegate",
+    "hindi": "त्यागना / इनकार करना",
+    "answer": "Renounce",
+    "answer_hindi": "त्यागना",
+    "trick": "AB + NEGATE = नकार देना — renounce/त्यागना",
+    "sentence": "He chose to abnegate all material possessions and become a monk."
+  },
+  {
+    "id": "Q59",
+    "word": "Avoid",
+    "hindi": "बचना / टालना",
+    "answer": "Evade",
+    "answer_hindi": "चकमा देना / बचना",
+    "trick": "A + VOID = void (खाली) जगह छोड़ो — evade/बचना",
+    "sentence": "She tried to avoid meeting her ex-colleague at the event."
+  },
+  {
+    "id": "Q60",
+    "word": "Affirmative",
+    "hindi": "सकारात्मक / हाँ",
+    "answer": "Positive",
+    "answer_hindi": "सकारात्मक",
+    "trick": "AFFIRM = पक्का करना — affirmative = positive/सकारात्मक",
+    "sentence": "The committee gave an affirmative response to the proposal."
+  },
+  {
+    "id": "Q61",
+    "word": "Affiliated",
+    "hindi": "संबद्ध / जुड़ा हुआ",
+    "answer": "Allied",
+    "answer_hindi": "संयुक्त / सहयोगी",
+    "trick": "AFFILI + ATED = family से जुड़ा — allied/संबद्ध",
+    "sentence": "The college is affiliated with a well-known university."
+  },
+  {
+    "id": "Q62",
+    "word": "Accustomed",
+    "hindi": "आदी / अभ्यस्त",
+    "answer": "Habituated",
+    "answer_hindi": "अभ्यस्त",
+    "trick": "AC + CUSTOM + ED = custom (आदत) बन गई — habituated",
+    "sentence": "He was accustomed to waking up early every morning."
+  },
+  {
+    "id": "Q63",
+    "word": "Affirm",
+    "hindi": "पुष्टि करना",
+    "answer": "Confirm",
+    "answer_hindi": "पक्का करना",
+    "trick": "AFFIRM = AF + FIRM = firm (मजबूत) करना — confirm/पुष्टि",
+    "sentence": "She affirmed that she had submitted the assignment on time."
+  },
+  {
+    "id": "Q64",
+    "word": "Acne",
+    "hindi": "मुँहासे",
+    "answer": "Pimples",
+    "answer_hindi": "फुंसी / मुँहासे",
+    "trick": "ACNE = AC + NE = AC (गर्मी) में निकलते हैं — pimples/मुँहासे",
+    "sentence": "Eating oily food often causes acne on the face."
+  },
+  {
+    "id": "Q65",
+    "word": "Alluded",
+    "hindi": "परोक्ष रूप से संकेत किया",
+    "answer": "Mentioned indirectly",
+    "answer_hindi": "अप्रत्यक्ष रूप से बताया",
+    "trick": "ALLUDE = AL + LUDE = लुका-छिपी में बात करना — mentioned indirectly",
+    "sentence": "He alluded to the problem without directly naming anyone."
+  },
+  {
+    "id": "Q66",
+    "word": "Aghast",
+    "hindi": "भयभीत / स्तब्ध",
+    "answer": "Horrified",
+    "answer_hindi": "भयाक्रांत",
+    "trick": "A + GHAST = ghost देखा — horrified/भयभीत",
+    "sentence": "The witness was aghast when she heard the shocking verdict."
+  },
+  {
+    "id": "Q67",
+    "word": "Akin",
+    "hindi": "समान / संबंधित",
+    "answer": "Similar",
+    "answer_hindi": "समान",
+    "trick": "AKIN = A + KIN = अपने kin (परिवार) जैसा — similar/समान",
+    "sentence": "The twins are akin in both appearance and behaviour."
+  },
+  {
+    "id": "Q68",
+    "word": "Almighty",
+    "hindi": "सर्वशक्तिमान",
+    "answer": "Omnipotent",
+    "answer_hindi": "सर्वशक्तिमान",
+    "trick": "ALL + MIGHTY = सब शक्ति — omnipotent (OMNI = सब + POTENT = शक्तिशाली)",
+    "sentence": "People believe that God is almighty and sees everything."
+  },
+  {
+    "id": "Q69",
+    "word": "Applaud",
+    "hindi": "सराहना करना / तालियाँ बजाना",
+    "answer": "Praise",
+    "answer_hindi": "तारीफ करना",
+    "trick": "APPLAUD = AP + PLAUD = ताली बजाना = praise/सराहना",
+    "sentence": "The audience applauded loudly after the final performance."
+  },
+  {
+    "id": "Q70",
+    "word": "Apogee",
+    "hindi": "उच्चतम बिंदु / शिखर",
+    "answer": "Peak",
+    "answer_hindi": "चरम बिंदु / शीर्ष",
+    "trick": "APO + GEE = Apex + G (gravity) — gravity से सबसे दूर = peak",
+    "sentence": "Winning the national championship was the apogee of her career."
+  },
+  {
+    "id": "Q71",
+    "word": "Assiduous",
+    "hindi": "परिश्रमी / लगनशील",
+    "answer": "Diligent",
+    "answer_hindi": "मेहनती",
+    "trick": "ASSIDU + OUS = असिड्यू — acid की तरह लगातार काम करना = diligent",
+    "sentence": "The assiduous student never missed a single day of study."
+  },
+  {
+    "id": "Q72",
+    "word": "Aggressive",
+    "hindi": "आक्रामक",
+    "answer": "Hostile",
+    "answer_hindi": "शत्रुतापूर्ण",
+    "trick": "AGGRESS = आगे बढ़कर हमला — hostile/आक्रामक",
+    "sentence": "The aggressive dog scared the children in the park."
+  },
+  {
+    "id": "Q73",
+    "word": "Amity",
+    "hindi": "मित्रता / सौहार्द",
+    "answer": "Friendship",
+    "answer_hindi": "दोस्ती",
+    "trick": "AMITY = AMI (French: दोस्त) + TY — दोस्ती/friendship",
+    "sentence": "The two countries share a long history of amity."
+  },
+  {
+    "id": "Q74",
+    "word": "Age",
+    "hindi": "युग / काल",
+    "answer": "Era",
+    "answer_hindi": "युग / कालखंड",
+    "trick": "AGE = एक era होती है — stone age, ice age = era/युग",
+    "sentence": "The age of technology has changed how we communicate."
+  },
+  {
+    "id": "Q75",
+    "word": "Access",
+    "hindi": "पहुँच",
+    "answer": "Reach",
+    "answer_hindi": "पहुँचना",
+    "trick": "AC + CESS =cess (रास्ता) तक पहुँचना — reach/पहुँच",
+    "sentence": "The new bridge gives easy access to the remote village."
+  },
+  {
+    "id": "Q76",
+    "word": "Abyss",
+    "hindi": "अथाह गहराई / गहरी खाई",
+    "answer": "Deep pit",
+    "answer_hindi": "गहरी खाई",
+    "trick": "ABYSS = A + BYSS = बिना तल — deep pit/अथाह गहराई",
+    "sentence": "The explorer fell into a dark abyss while hiking."
+  },
+  {
+    "id": "Q77",
+    "word": "Annual",
+    "hindi": "वार्षिक",
+    "answer": "Yearly",
+    "answer_hindi": "साल में एक बार",
+    "trick": "ANNUAL = ANN (year, Latin: annus) + UAL — yearly/वार्षिक",
+    "sentence": "The company holds its annual meeting every December."
+  },
+  {
+    "id": "Q78",
+    "word": "Ameliorate",
+    "hindi": "सुधारना / बेहतर बनाना",
+    "answer": "To improve",
+    "answer_hindi": "सुधारना",
+    "trick": "AMELIO + RATE = अमेलिया की rate सुधारो — to improve/बेहतर बनाना",
+    "sentence": "The new medicine helped ameliorate the patient's condition."
+  },
+  {
+    "id": "Q79",
+    "word": "Acquit",
+    "hindi": "बरी करना / निर्दोष छोड़ना",
+    "answer": "Free",
+    "answer_hindi": "मुक्त करना",
+    "trick": "AC + QUIT = quit करना (छोड़ देना) — free/बरी करना",
+    "sentence": "The court decided to acquit the accused due to lack of evidence."
+  },
+  {
+    "id": "Q80",
+    "word": "Alien",
+    "hindi": "विदेशी / अजनबी",
+    "answer": "Foreigner",
+    "answer_hindi": "परदेसी / विदेशी",
+    "trick": "ALIEN = अलग (alien = alag) — foreigner/विदेशी",
+    "sentence": "The alien in the movie could not speak any Earth language."
+  },
+  {
+    "id": "Q81",
+    "word": "Abnormal",
+    "hindi": "असामान्य",
+    "answer": "Strange",
+    "answer_hindi": "अजीब / असामान्य",
+    "trick": "AB + NORMAL = normal से अलग — strange/असामान्य",
+    "sentence": "His abnormal behaviour worried his parents and teachers."
+  },
+  {
+    "id": "Q82",
+    "word": "Assemble",
+    "hindi": "इकट्ठा करना",
+    "answer": "Amass",
+    "answer_hindi": "एकत्र करना",
+    "trick": "ASSEMBLE = AS + SEMBLE = सब एक जगह सेट — amass/इकट्ठा करना",
+    "sentence": "The ants worked together to assemble food for winter."
+  },
+  {
+    "id": "Q83",
+    "word": "Abrupt",
+    "hindi": "अचानक / अकस्मात",
+    "answer": "Sudden",
+    "answer_hindi": "अचानक",
+    "trick": "AB + RUPT = rupt (टूटना) अचानक — sudden/अकस्मात",
+    "sentence": "The car came to an abrupt stop at the red light."
+  },
+  {
+    "id": "Q84",
+    "word": "Acclaim",
+    "hindi": "प्रशंसा करना / सराहना",
+    "answer": "Praise",
+    "answer_hindi": "तारीफ",
+    "trick": "AC + CLAIM = claim करना कि बहुत अच्छा है — praise/प्रशंसा",
+    "sentence": "The crowd began to acclaim the winning team loudly."
+  },
+  {
+    "id": "Q85",
+    "word": "Amicable",
+    "hindi": "मैत्रीपूर्ण",
+    "answer": "Friendly",
+    "answer_hindi": "दोस्ताना",
+    "trick": "AMICABLE = AMICO (Italian: दोस्त) — friendly/मैत्रीपूर्ण",
+    "sentence": "The two neighbours maintained an amicable relationship for years."
+  },
+  {
+    "id": "Q86",
+    "word": "Antique",
+    "hindi": "पुरातन / प्राचीन",
+    "answer": "Ancient",
+    "answer_hindi": "प्राचीन",
+    "trick": "ANTIQUE = ANTI + QUE = पुराने ज़माने का — ancient/प्राचीन",
+    "sentence": "The antique vase in the museum is over 500 years old."
+  },
+  {
+    "id": "Q87",
+    "word": "Abandon",
+    "hindi": "छोड़ना / त्यागना",
+    "answer": "Quit",
+    "answer_hindi": "छोड़ देना",
+    "trick": "ABANDON = A + BAND + ON = band (बंधन) तोड़ो — quit/छोड़ना",
+    "sentence": "He decided to abandon his plan after repeated failures."
+  },
+  {
+    "id": "Q88",
+    "word": "Adversity",
+    "hindi": "विपत्ति / कठिनाई",
+    "answer": "Misfortune",
+    "answer_hindi": "दुर्भाग्य / विपत्ति",
+    "trick": "ADVERSE + ITY = adverse (बुरा) समय — misfortune/विपत्ति",
+    "sentence": "She faced great adversity but never gave up her dreams."
+  },
+  {
+    "id": "Q89",
+    "word": "Adept",
+    "hindi": "निपुण / कुशल",
+    "answer": "Expert",
+    "answer_hindi": "विशेषज्ञ",
+    "trick": "ADEPT = ADEPT — adapt होकर expert बनना",
+    "sentence": "The adept carpenter made a beautiful wooden chair in one hour."
+  },
+  {
+    "id": "Q90",
+    "word": "Absurd",
+    "hindi": "बेतुका / हास्यास्पद",
+    "answer": "Ridiculous",
+    "answer_hindi": "हास्यास्पद",
+    "trick": "AB + SURD = surd (बेसिर-पैर) — ridiculous/बेतुका",
+    "sentence": "His absurd idea of flying to school on a balloon made everyone laugh."
+  },
+  {
+    "id": "Q91",
+    "word": "Anxious",
+    "hindi": "चिंतित / व्याकुल",
+    "answer": "Worried",
+    "answer_hindi": "परेशान / चिंतित",
+    "trick": "ANXI + OUS = anxiety वाला — worried/चिंतित",
+    "sentence": "She was anxious about the results of her medical test."
+  },
+  {
+    "id": "Q92",
+    "word": "Ardent",
+    "hindi": "उत्साही / जोशीला",
+    "answer": "Passionate",
+    "answer_hindi": "जुनूनी / उत्साही",
+    "trick": "ARDENT = ARD + ENT = ardor (जोश) वाला — passionate/जोशीला",
+    "sentence": "He is an ardent supporter of environmental conservation."
+  },
+  {
+    "id": "Q93",
+    "word": "Ample",
+    "hindi": "पर्याप्त / प्रचुर",
+    "answer": "Sufficient",
+    "answer_hindi": "काफी / पर्याप्त",
+    "trick": "AMPLE = AM + PLE = भरपूर मात्रा — sufficient/पर्याप्त",
+    "sentence": "There is ample space in the new classroom for all students."
+  },
+  {
+    "id": "Q94",
+    "word": "Alleviate",
+    "hindi": "कम करना / राहत देना",
+    "answer": "Mitigate",
+    "answer_hindi": "शमन करना / कम करना",
+    "trick": "ALLEVI + ATE = light (हल्का) करना — mitigate/कम करना",
+    "sentence": "The medicine helped alleviate the patient's severe headache."
+  },
+  {
+    "id": "Q95",
+    "word": "Adequate",
+    "hindi": "पर्याप्त",
+    "answer": "Sufficient",
+    "answer_hindi": "पर्याप्त",
+    "trick": "ADEQUATE = AD + EQUATE = equal करना (बराबर) — sufficient/काफी",
+    "sentence": "The food provided to the soldiers was adequate for their needs."
+  },
+  {
+    "id": "Q96",
+    "word": "Awkward",
+    "hindi": "अटपटा / अनाड़ी",
+    "answer": "Unskilful",
+    "answer_hindi": "अकुशल",
+    "trick": "AWK + WARD = ward (बचना) मुश्किल — unskilful/अनाड़ी",
+    "sentence": "The awkward fall during the race embarrassed the athlete."
+  },
+  {
+    "id": "Q97",
+    "word": "Assist",
+    "hindi": "सहायता करना",
+    "answer": "Help",
+    "answer_hindi": "मदद करना",
+    "trick": "ASSIST = AS + SIST = sister की तरह साथ देना — help करना",
+    "sentence": "She always tries to assist her younger siblings with homework."
+  },
+  {
+    "id": "Q98",
+    "word": "Abuse",
+    "hindi": "दुरुपयोग / नुकसान",
+    "answer": "Harm",
+    "answer_hindi": "नुकसान पहुँचाना",
+    "trick": "ABUSE = AB + USE = गलत use = harm/नुकसान",
+    "sentence": "He was warned not to abuse his position of power."
+  },
+  {
+    "id": "Q99",
+    "word": "Adamant",
+    "hindi": "अड़ियल / अटल",
+    "answer": "Stubborn",
+    "answer_hindi": "जिद्दी",
+    "trick": "ADAM + ANT = Adam (पहला इंसान) ant (चींटी) जैसा अड़ियल — stubborn",
+    "sentence": "The adamant child refused to eat vegetables no matter what."
+  },
+  {
+    "id": "Q100",
+    "word": "Adjourn",
+    "hindi": "स्थगित करना",
+    "answer": "Postpone",
+    "answer_hindi": "टालना / स्थगित करना",
+    "trick": "AD + JOURN = journey रोकना — postpone/स्थगित करना",
+    "sentence": "The meeting was adjourned due to the absence of key members."
+  }
+]

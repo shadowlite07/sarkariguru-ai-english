@@ -1,0 +1,704 @@
+[
+  {
+    "id": "Q1",
+    "word": "Vain",
+    "hindi": "बेकार",
+    "answer": "Useless",
+    "answer_hindi": "व्यर्थ",
+    "trick": "VAINsounds like 'वेन' (नसों) में खून व्यर्थ बहना।",
+    "sentence": "All his efforts tosave the business were invain."
+  },
+  {
+    "id": "Q2",
+    "word": "Vigilant",
+    "hindi": "सतर्क",
+    "answer": "Cautious",
+    "answer_hindi": "सावधान",
+    "trick": "VIGIL(जागना) = जो जागकर निगरानी करे।",
+    "sentence": "The security guards were vigilantthroughout thenight."
+  },
+  {
+    "id": "Q3",
+    "word": "Verbose",
+    "hindi": "वाचाल",
+    "answer": "Talkative",
+    "answer_hindi": "बातोंका धनी",
+    "trick": "VERB (शब्द) + OSE (ज्यादा) = बहुत शब्दों वाला।",
+    "sentence": "Hisverbose writing style makes the essay toolong."
+  },
+  {
+    "id": "Q4",
+    "word": "Vendetta",
+    "hindi": "पुश्तैनीदुश्मनी",
+    "answer": "Disagreement",
+    "answer_hindi": "झगड़ा या विवाद",
+    "trick": "VAN(गाड़ी) के DATA के लिए पुरानी दुश्मनी।",
+    "sentence": "The two families were lockedin a longvendetta."
+  },
+  {
+    "id": "Q5",
+    "word": "Vulnerable",
+    "hindi": "असुरक्षित",
+    "answer": "Atrisk",
+    "answer_hindi": "खतरे में",
+    "trick": "VULNERABLE sounds like 'बल' (शक्ति) कीकमी।",
+    "sentence": "Small children are most vulnerable todiseases."
+  },
+  {
+    "id": "Q6",
+    "word": "Vast",
+    "hindi": "विशाल",
+    "answer": "Extensive",
+    "answer_hindi": "बहुतबड़ा",
+    "trick": "VAST sounds like 'बस्त' (बड़ा इलाका)।",
+    "sentence": "Russia is acountry with vastterritory."
+  },
+  {
+    "id": "Q7",
+    "word": "Void",
+    "hindi": "शून्य",
+    "answer": "Gap",
+    "answer_hindi": "खालीजगह",
+    "trick": "VOID = खाली या अमान्य।",
+    "sentence": "The contract became null andvoid."
+  },
+  {
+    "id": "Q8",
+    "word": "Vivacious",
+    "hindi": "जिंदादिल",
+    "answer": "Energetic",
+    "answer_hindi": "उत्साही",
+    "trick": "VIVA(जिंदा) + IOUS = जो जीवन से भरा हो।",
+    "sentence": "She is a vivacious girl wholoves todance."
+  },
+  {
+    "id": "Q9",
+    "word": "Vertical",
+    "hindi": "खड़ा",
+    "answer": "Upright",
+    "answer_hindi": "सीधाखड़ा",
+    "trick": "VERTICAL खंभा सीधा (upright) खड़ा होता है।",
+    "sentence": "Thevertical height of the wall is tenfeet."
+  },
+  {
+    "id": "Q10",
+    "word": "Vogue",
+    "hindi": "प्रचलन",
+    "answer": "Fashion",
+    "answer_hindi": "फैशन",
+    "trick": "VOGUEमैगजीन सिर्फ फैशन (fashion) दिखाती है।",
+    "sentence": "Jeans are always invogue."
+  },
+  {
+    "id": "Q11",
+    "word": "Vigorous",
+    "hindi": "जोशीला",
+    "answer": "Strenuous",
+    "answer_hindi": "मेहनतभरा",
+    "trick": "VIGOR (ताकत) + OUS = जिसमें बहुत ऊर्जा हो।",
+    "sentence": "He leads avigorous life with dailyexercise."
+  },
+  {
+    "id": "Q12",
+    "word": "Vacillate",
+    "hindi": "हिचकिचाना",
+    "answer": "Hesitate",
+    "answer_hindi": "मनडोलना",
+    "trick": "OSCILLATE (झूलना) की तरह मन का डोलना।",
+    "sentence": "He vacillatedbetween the two joboffers."
+  },
+  {
+    "id": "Q13",
+    "word": "Vault",
+    "hindi": "कूदना",
+    "answer": "Leap",
+    "answer_hindi": "लंबीछलांग",
+    "trick": "POLE VAULT में खिलाड़ी छलांग (leap) मारता है।",
+    "sentence": "Hevaulted over the fenceeasily."
+  },
+  {
+    "id": "Q14",
+    "word": "Vanity",
+    "hindi": "घमंड",
+    "answer": "Conceit",
+    "answer_hindi": "अहंकार",
+    "trick": "VANITYbag रखने वाली लड़की को घमंड है।",
+    "sentence": "His vanity made him unpopular withhisfriends."
+  },
+  {
+    "id": "Q15",
+    "word": "Valiance",
+    "hindi": "वीरता",
+    "answer": "Courage",
+    "answer_hindi": "साहस",
+    "trick": "VALOUR(वीरता) का बड़ा भाई Valiance है।",
+    "sentence": "The soldiers were awarded fortheir valiance."
+  },
+  {
+    "id": "Q16",
+    "word": "Voluminous",
+    "hindi": "बहुतबड़ा",
+    "answer": "Commodious",
+    "answer_hindi": "विशाल",
+    "trick": "VOLUME (मात्रा) +OUS = जिसकी मात्रा बहुत ज्यादा हो।",
+    "sentence": "She took voluminous notes duringthelecture."
+  },
+  {
+    "id": "Q17",
+    "word": "Victorious",
+    "hindi": "विजयी",
+    "answer": "Champion",
+    "answer_hindi": "विजेता",
+    "trick": "VICTORY(जीत) = Victorious.",
+    "sentence": "The victorious army returnedhome."
+  },
+  {
+    "id": "Q18",
+    "word": "Virtuoso",
+    "hindi": "कलाप्रवीण",
+    "answer": "Maestro",
+    "answer_hindi": "महारथी",
+    "trick": "VIRTUE (गुण) रखनेवाला प्रो (pro) खिलाड़ी।",
+    "sentence": "He is a virtuoso on theviolin."
+  },
+  {
+    "id": "Q19",
+    "word": "Versions",
+    "hindi": "संस्करण",
+    "answer": "Variations",
+    "answer_hindi": "प्रकार",
+    "trick": "VERSION= एक ही चीज़ के अलग-अलग रूप।",
+    "sentence": "The police heard different versions oftheaccident."
+  },
+  {
+    "id": "Q20",
+    "word": "Villainous",
+    "hindi": "दुष्ट",
+    "answer": "Nefarious",
+    "answer_hindi": "घृणितया बुरा",
+    "trick": "VILLAIN (खलनायक) जैसा व्यवहार।",
+    "sentence": "He was jailed forhis villainousactivities."
+  },
+  {
+    "id": "Q21",
+    "word": "Venial",
+    "hindi": "क्षम्य",
+    "answer": "Pardonable",
+    "answer_hindi": "माफकरने योग्य",
+    "trick": "BANIYA (दुकानदार) ने छोटी गलती माफ (pardon) करदी।",
+    "sentence": "Missing one class is a venialsin."
+  },
+  {
+    "id": "Q22",
+    "word": "Voracious",
+    "hindi": "पेटू",
+    "answer": "Greedy",
+    "answer_hindi": "लालची",
+    "trick": "VORAsounds like 'बोरा' भर के खाने वाला।",
+    "sentence": "He is a voracious reader whoreads two books aday."
+  },
+  {
+    "id": "Q23",
+    "word": "Vanquish",
+    "hindi": "जीतना",
+    "answer": "Defeat",
+    "answer_hindi": "हराना",
+    "trick": "VANमें डालकर दुश्मन को QUIT (बाहर) करना।",
+    "sentence": "The hero vanquished the evildragon."
+  },
+  {
+    "id": "Q24",
+    "word": "Vacant",
+    "hindi": "खाली",
+    "answer": "Bare",
+    "answer_hindi": "खालीया नग्न",
+    "trick": "VACANCY = खाली जगह।",
+    "sentence": "The house has been vacant formonths."
+  },
+  {
+    "id": "Q25",
+    "word": "Vital",
+    "hindi": "महत्वपूर्ण",
+    "answer": "Crucial",
+    "answer_hindi": "अतिआवश्यक",
+    "trick": "VITAMIN शरीर के लिए vital (जरूरी) होते हैं।",
+    "sentence": "Wateris vital for human life."
+  },
+  {
+    "id": "Q26",
+    "word": "Venture",
+    "hindi": "साहसकरना",
+    "answer": "Attempt",
+    "answer_hindi": "प्रयास",
+    "trick": "ADVENTURE (जोखिम) केलिए कदम उठाना।",
+    "sentence": "They decided to venture into the darkforest."
+  },
+  {
+    "id": "Q27",
+    "word": "Viable",
+    "hindi": "व्यावहारिक",
+    "answer": "Feasible",
+    "answer_hindi": "संभव",
+    "trick": "VIA(रास्ता) + ABLE = जिस रास्ते पर चलना संभव हो।",
+    "sentence": "Is this business planeconomicallyviable?"
+  },
+  {
+    "id": "Q28",
+    "word": "Vagrancy",
+    "hindi": "आवारागर्दी",
+    "answer": "Vagabond",
+    "answer_hindi": "घुमक्कड़",
+    "trick": "VAGRANT= जिसका कोई घर न हो।",
+    "sentence": "He was arrested forvagrancy."
+  },
+  {
+    "id": "Q29",
+    "word": "Venerable",
+    "hindi": "आदरणीय",
+    "answer": "Esteemed",
+    "answer_hindi": "सम्मानित",
+    "trick": "VENE(सम्मान) के एबल (योग्य)।",
+    "sentence": "The venerable priest was respected byall."
+  },
+  {
+    "id": "Q30",
+    "word": "Vitiate",
+    "hindi": "दूषितकरना",
+    "answer": "Corrupt",
+    "answer_hindi": "बिगाड़ना",
+    "trick": "WISH को EAT (खा)जाना और बिगाड़ देना।",
+    "sentence": "Fraud can vitiate the entire electionprocess."
+  },
+  {
+    "id": "Q31",
+    "word": "Valuable",
+    "hindi": "कीमती",
+    "answer": "Precious",
+    "answer_hindi": "अनमोल",
+    "trick": "VALUE(कीमत) जिसकी ज्यादा हो।",
+    "sentence": "He lost some valuable documents in thefire."
+  },
+  {
+    "id": "Q32",
+    "word": "Vexed",
+    "hindi": "परेशान",
+    "answer": "Annoyed",
+    "answer_hindi": "क्रोधित",
+    "trick": "VEXsounds like WAX = वैक्सिंग के दर्द से परेशान होना।",
+    "sentence": "The residentsare vexed by the loudnoise."
+  },
+  {
+    "id": "Q33",
+    "word": "Venom",
+    "hindi": "जहर",
+    "answer": "Poison",
+    "answer_hindi": "विष",
+    "trick": "VENOM= सांप का जहर।",
+    "sentence": "Snake venom can be fatal if nottreated."
+  },
+  {
+    "id": "Q34",
+    "word": "Visitors",
+    "hindi": "आगंतुक",
+    "answer": "Tourists",
+    "answer_hindi": "पर्यटक",
+    "trick": "VISITकरने वाले लोग।",
+    "sentence": "Many visitors come to see the TajMahal."
+  },
+  {
+    "id": "Q35",
+    "word": "Vindictive",
+    "hindi": "प्रतिशोधी",
+    "answer": "Revengeful",
+    "answer_hindi": "बदलालेने वाला",
+    "trick": "WIN + DICTIVE = जीतकर बदला लेने की चाहत।",
+    "sentence": "Shebecame vindictive after beinginsulted."
+  },
+  {
+    "id": "Q36",
+    "word": "Vague",
+    "hindi": "अस्पष्ट",
+    "answer": "Hazy",
+    "answer_hindi": "धुंधला",
+    "trick": "VAGUEsounds like 'बेग' (Fog) जैसा धुंधला।",
+    "sentence": "He gave a vague description ofthethief."
+  },
+  {
+    "id": "Q37",
+    "word": "Vivid",
+    "hindi": "सुस्पष्ट",
+    "answer": "Bright",
+    "answer_hindi": "चमकीलाया साफ",
+    "trick": "VIVID colors = साफ और गहरे रंग।",
+    "sentence": "He gave a vividaccount of histrip."
+  },
+  {
+    "id": "Q38",
+    "word": "Vicissitudes",
+    "hindi": "उतार-चढ़ाव",
+    "answer": "Changes",
+    "answer_hindi": "परिवर्तन",
+    "trick": "VICI+ SITUATIONS = जीवन की बदलती स्थितियां।",
+    "sentence": "The vicissitudes of lifecan be very hard."
+  },
+  {
+    "id": "Q39",
+    "word": "Vicariously",
+    "hindi": "परोक्ष रूपसे",
+    "answer": "Indirectly",
+    "answer_hindi": "अप्रत्यक्ष रूप से",
+    "trick": "VICARIOUS= दूसरों के अनुभव से महसूस करना।",
+    "sentence": "She lived vicariously through herdaughter's success."
+  },
+  {
+    "id": "Q40",
+    "word": "Vandalize",
+    "hindi": "तोड़फोड़करना",
+    "answer": "Damage",
+    "answer_hindi": "नुकसान पहुँचाना",
+    "trick": "VANDAL(वनवासी) ने शहर में तोड़फोड़ की।",
+    "sentence": "Someone tried to vandalize themonument."
+  },
+  {
+    "id": "Q41",
+    "word": "Vitriolic",
+    "hindi": "कटु",
+    "answer": "Abusive",
+    "answer_hindi": "अपमानजनक",
+    "trick": "VITRIOL(तेजाब) जैसी कड़वी जुबान।",
+    "sentence": "The critic's vitriolic review hurt theactor."
+  },
+  {
+    "id": "Q42",
+    "word": "Vocation",
+    "hindi": "पेशा",
+    "answer": "Occupation",
+    "answer_hindi": "व्यवसाय",
+    "trick": "VACATION(छुट्टी) नहीं, VOCATION (काम) है।",
+    "sentence": "Nursing is more of a vocationthan ajob."
+  },
+  {
+    "id": "Q43",
+    "word": "Vulgar",
+    "hindi": "अशिष्ट",
+    "answer": "Crude",
+    "answer_hindi": "भद्दा",
+    "trick": "VULGAR= जो समाज में सभ्य न लगे।",
+    "sentence": "He used vulgar language in theoffice."
+  },
+  {
+    "id": "Q44",
+    "word": "Vouch",
+    "hindi": "गारंटीदेना",
+    "answer": "Assure",
+    "answer_hindi": "आश्वस्त करना",
+    "trick": "VOUCHER (कूपन) सेकंपनी क्वालिटी की गारंटी देती है।",
+    "sentence": "I can vouch for hishonesty."
+  },
+  {
+    "id": "Q45",
+    "word": "Volatile",
+    "hindi": "परिवर्तनशील",
+    "answer": "Unpredictable",
+    "answer_hindi": "अस्थिर",
+    "trick": "VOLA(उड़ना) = जो कपूर की तरह जल्दी उड़/बदल जाए।",
+    "sentence": "The stock market isvery volatile thesedays."
+  },
+  {
+    "id": "Q46",
+    "word": "Vicious",
+    "hindi": "क्रूर",
+    "answer": "Brutal",
+    "answer_hindi": "निर्दयी",
+    "trick": "VICES(बुराइयां) रखने वाला इंसान क्रूर होता है।",
+    "sentence": "The dog made a viciousattack on theboy."
+  },
+  {
+    "id": "Q47",
+    "word": "Vibrate",
+    "hindi": "कांपना",
+    "answer": "Quiver",
+    "answer_hindi": "थथराना",
+    "trick": "PhoneVIBRATION = कांपना।",
+    "sentence": "The earth began to vibrate during thetremor."
+  },
+  {
+    "id": "Q48",
+    "word": "Valour",
+    "hindi": "वीरता",
+    "answer": "Courage",
+    "answer_hindi": "साहस",
+    "trick": "VALOUR= बहादुर (Brave)।",
+    "sentence": "He was awarded for his valour in thewar."
+  },
+  {
+    "id": "Q49",
+    "word": "Valid",
+    "hindi": "मान्य",
+    "answer": "Legitimate",
+    "answer_hindi": "वैध",
+    "trick": "VALID= जो कानूनन सही हो।",
+    "sentence": "You need a valid passport to travelabroad."
+  },
+  {
+    "id": "Q50",
+    "word": "Valiant",
+    "hindi": "बहादुर",
+    "answer": "Gallant",
+    "answer_hindi": "वीर",
+    "trick": "VALIANTsounds like 'बली' (बलवान)।",
+    "sentence": "The valiant soldier fought till theend."
+  },
+  {
+    "id": "Q51",
+    "word": "Vagrant",
+    "hindi": "आवारा",
+    "answer": "Tramp",
+    "answer_hindi": "खानाबदोश",
+    "trick": "VAGRANT= जो बिना काम के इधर-उधर घूमे।",
+    "sentence": "The vagrant was sleeping on thebench."
+  },
+  {
+    "id": "Q52",
+    "word": "Vituperative",
+    "hindi": "गाली-गलौजभरा",
+    "answer": "Abusive",
+    "answer_hindi": "अपमानजनक",
+    "trick": "VITU + PERATIVE =बहुत ज्यादा निंदा करना।",
+    "sentence": "He sent a vituperative email to hisboss."
+  },
+  {
+    "id": "Q53",
+    "word": "Vindicate",
+    "hindi": "सही साबितकरना",
+    "answer": "Justify",
+    "answer_hindi": "न्यायसंगत ठहराना",
+    "trick": "WIN +INDICATE = जीतकर खुद को सही साबित करना।",
+    "sentence": "New evidence will vindicatetheprisoner."
+  },
+  {
+    "id": "Q54",
+    "word": "Versatile",
+    "hindi": "बहुमुखी",
+    "answer": "Multi-Skilled",
+    "answer_hindi": "प्रतिभाशाली",
+    "trick": "VERSATILE= जो हर क्षेत्र में काम कर सके।",
+    "sentence": "He is a versatile actor who canplay anyrole."
+  },
+  {
+    "id": "Q55",
+    "word": "Verity",
+    "hindi": "सच्चाई",
+    "answer": "Truth",
+    "answer_hindi": "सत्य",
+    "trick": "VER(Root for Truth) = सच्चाई।",
+    "sentence": "No one doubted the verity of hisstatement."
+  },
+  {
+    "id": "Q56",
+    "word": "Vociferous",
+    "hindi": "मुखर",
+    "answer": "Noisy",
+    "answer_hindi": "कोलाहलपूर्ण",
+    "trick": "VOICE(आवाज) + FEROUS (ज्यादा) = बहुत चिल्लाने वाला।",
+    "sentence": "The protesters werevery vociferous."
+  },
+  {
+    "id": "Q57",
+    "word": "Vie",
+    "hindi": "होड़करना",
+    "answer": "Compete",
+    "answer_hindi": "मुकाबला करना",
+    "trick": "VIE sounds like'WHY' = क्यों न मैं जीतूँ? मुकाबला करना।",
+    "sentence": "The teams are vying forthe championship."
+  },
+  {
+    "id": "Q58",
+    "word": "Vent",
+    "hindi": "बाहरनिकालना",
+    "answer": "Express",
+    "answer_hindi": "व्यक्त करना",
+    "trick": "VENTILATION(हवादान) से हवा बाहर निकलती है।",
+    "sentence": "He needed to vent hisfrustration."
+  },
+  {
+    "id": "Q59",
+    "word": "Veer",
+    "hindi": "मुड़ना",
+    "answer": "TurnAside",
+    "answer_hindi": "रास्ता बदलना",
+    "trick": "STEER (गाड़ी मोड़ना) से याद रखेंVEER (मोड़ना)।",
+    "sentence": "The car veered off the road to avoid thedog."
+  },
+  {
+    "id": "Q60",
+    "word": "Vehement",
+    "hindi": "पुरजोर",
+    "answer": "Forceful",
+    "answer_hindi": "शक्तिशाली",
+    "trick": "HEMEN(He-Man) जैसा ताकतवर और पुरजोर।",
+    "sentence": "The proposal met with vehementopposition."
+  },
+  {
+    "id": "Q61",
+    "word": "Vagary",
+    "hindi": "मौज-लहर",
+    "answer": "Whim",
+    "answer_hindi": "सनक",
+    "trick": "VAGARYsounds like 'बेगारी' (बिना सोचे-समझे किया काम)।",
+    "sentence": "The vagaries of theweather spoiled ourpicnic."
+  },
+  {
+    "id": "Q62",
+    "word": "Venal",
+    "hindi": "भ्रष्ट",
+    "answer": "Corrupt",
+    "answer_hindi": "रिश्वतखोर",
+    "trick": "VENALsounds like 'नल' (पैसे का नल जो रिश्वत से खुले)।",
+    "sentence": "The venal officialwas caught taking a bribe."
+  },
+  {
+    "id": "Q63",
+    "word": "Vilify",
+    "hindi": "बदनामकरना",
+    "answer": "Defame",
+    "answer_hindi": "कलंकित करना",
+    "trick": "VILLAIN (खलनायक)बनाकर किसी को बदनाम करना।",
+    "sentence": "Do not vilify your opponents in adebate."
+  },
+  {
+    "id": "Q64",
+    "word": "Vintage",
+    "hindi": "पुराना औरबढ़िया",
+    "answer": "Classic",
+    "answer_hindi": "क्लासिक",
+    "trick": "VINTAGE cars =पुरानी और कीमती कारें।",
+    "sentence": "This shop sells vintagewine."
+  },
+  {
+    "id": "Q65",
+    "word": "Vandalism",
+    "hindi": "तबाही",
+    "answer": "Destruction",
+    "answer_hindi": "विनाश",
+    "trick": "VANDAL(गुंडा) जो सब तोड़-फोड़ दे।",
+    "sentence": "Vandalism is a seriouscrime."
+  },
+  {
+    "id": "Q66",
+    "word": "Venerate",
+    "hindi": "सम्मानकरना",
+    "answer": "Respect",
+    "answer_hindi": "आदर करना",
+    "trick": "VENERATE = किसी कोभगवान की तरह पूजना।",
+    "sentence": "Many people veneratesaints."
+  },
+  {
+    "id": "Q67",
+    "word": "Valor",
+    "hindi": "बहादुरी",
+    "answer": "Bravery",
+    "answer_hindi": "साहस",
+    "trick": "VALOR= वीर (Hero) की शक्ति।",
+    "sentence": "The knight showed great valor inbattle."
+  },
+  {
+    "id": "Q68",
+    "word": "Valedictory",
+    "hindi": "विदाईसंबंधी",
+    "answer": "Farewell",
+    "answer_hindi": "विदाई",
+    "trick": "VALE (बाय-बाय) +DICTORY (भाषण)।",
+    "sentence": "He gave a moving valedictoryspeech."
+  },
+  {
+    "id": "Q69",
+    "word": "Variegated",
+    "hindi": "रंग-बिरंगा",
+    "answer": "Colourful",
+    "answer_hindi": "विविध",
+    "trick": "VARIETY(विविधता) से भरा हुआ।",
+    "sentence": "The variegated leaves of the plant lookedbeautiful."
+  },
+  {
+    "id": "Q70",
+    "word": "Vaunt",
+    "hindi": "डींगहांकना",
+    "answer": "Boast",
+    "answer_hindi": "बड़ाई करना",
+    "trick": "VAUNT sounds like'Aunt' जो अपनी बहुत तारीफ करती हैं।",
+    "sentence": "He should not vaunt his successsomuch."
+  },
+  {
+    "id": "Q71",
+    "word": "Veracity",
+    "hindi": "सत्यता",
+    "answer": "Authenticity",
+    "answer_hindi": "प्रमाणिकता",
+    "trick": "VER(सत्य) + CITY = सत्य बोलने वालों का शहर।",
+    "sentence": "They questioned theveracity of thereport."
+  },
+  {
+    "id": "Q72",
+    "word": "Verdant",
+    "hindi": "हरा-भरा",
+    "answer": "Lush",
+    "answer_hindi": "लहलहाता",
+    "trick": "VERD(Green) + ANT = हरी घास पर चींटी।",
+    "sentence": "The valley was verdant andbeautiful after rain."
+  },
+  {
+    "id": "Q73",
+    "word": "Verisimilitude",
+    "hindi": "सत्य कीझलक",
+    "answer": "Authenticity",
+    "answer_hindi": "सच्चाई",
+    "trick": "VERY + SIMILAR +TO + TRUTH (सत्य जैसा)।",
+    "sentence": "The book lacks verisimilitude despite beingbased on trueevents."
+  },
+  {
+    "id": "Q74",
+    "word": "Verbatim",
+    "hindi": "शब्दशः",
+    "answer": "Exactly",
+    "answer_hindi": "हूबहू",
+    "trick": "VERB(शब्द) + ATIM = शब्द-दर-शब्द।",
+    "sentence": "She repeated the conversationverbatim."
+  },
+  {
+    "id": "Q75",
+    "word": "Virile",
+    "hindi": "मर्दाना",
+    "answer": "Masculine",
+    "answer_hindi": "शक्तिशाली",
+    "trick": "VIRILEsounds like 'वीर' (ताकतवर आदमी)।",
+    "sentence": "He was a tall, virile man in hisprime."
+  },
+  {
+    "id": "Q76",
+    "word": "Visceral",
+    "hindi": "आंतरिक",
+    "answer": "Emotional",
+    "answer_hindi": "गहरीभावना वाला",
+    "trick": "VISCERA (अंग) = जो अंदर की गहरी भावनाओं सेआए।",
+    "sentence": "He had a visceral reaction to the horrormovie."
+  },
+  {
+    "id": "Q77",
+    "word": "Vituperation",
+    "hindi": "गाली-गलौज",
+    "answer": "Denunciation",
+    "answer_hindi": "घोरनिंदा",
+    "trick": "VITU + OPERATION = किसी की धज्जियां उड़ाना।",
+    "sentence": "Thespeaker was subjected to vituperation by thecrowd."
+  },
+  {
+    "id": "Q78",
+    "word": "Voluble",
+    "hindi": "बातूनी",
+    "answer": "Garrulous",
+    "answer_hindi": "वाचाल",
+    "trick": "VOLUME(आवाज) = जिसकी आवाज कभी बंद न हो।",
+    "sentence": "He was a voluble speaker whocould talk for hours."
+  }
+]

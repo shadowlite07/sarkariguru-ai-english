@@ -1,0 +1,818 @@
+[
+  {
+    "word": "Aberration",
+    "english_meaning": "A departure from what is normal or expected",
+    "hindi_meaning": "विपथन / सामान्य से विचलन",
+    "id": 49
+  },
+  {
+    "word": "Absorbs",
+    "english_meaning": "Takes in or soaks up",
+    "hindi_meaning": "अवशोषित करता है",
+    "id": 35
+  },
+  {
+    "word": "Acceleration",
+    "english_meaning": "A vehicle's capacity to gain speed / increase in rate",
+    "hindi_meaning": "त्वरण / गतिवर्धन",
+    "id": 148
+  },
+  {
+    "word": "Accommodate",
+    "english_meaning": "Provide lodging or sufficient space for; fit in with the wishes of",
+    "hindi_meaning": "समायोजित करना / जगह देना",
+    "id": 257
+  },
+  {
+    "word": "Acetylcholinesterase",
+    "english_meaning": "An enzyme that breaks down the neurotransmitter acetylcholine",
+    "hindi_meaning": "एसिटाइलकोलिनेस्टरेज़ (एंजाइम)",
+    "id": 267
+  },
+  {
+    "word": "Achievement",
+    "english_meaning": "A thing done successfully with effort, skill, or courage",
+    "hindi_meaning": "उपलब्धि / कामयाबी",
+    "id": 80
+  },
+  {
+    "word": "Acknowledge",
+    "english_meaning": "Accept or admit the existence or truth of",
+    "hindi_meaning": "स्वीकार करना / प्राप्ति स्वीकार करना",
+    "id": 32
+  },
+  {
+    "word": "Actually",
+    "english_meaning": "Used to emphasize the real or exact truth of a situation",
+    "hindi_meaning": "वास्तव में / दरअसल",
+    "id": 194
+  },
+  {
+    "word": "Adamant",
+    "english_meaning": "Refusing to be persuaded or to change one's mind",
+    "hindi_meaning": "अटल / अडिग",
+    "id": 79
+  },
+  {
+    "word": "Adaptability",
+    "english_meaning": "The quality of being able to adjust to new conditions",
+    "hindi_meaning": "अनुकूलनशीलता",
+    "id": 139
+  },
+  {
+    "word": "Adept",
+    "english_meaning": "Very skilled or proficient at something",
+    "hindi_meaning": "निपुण / दक्ष",
+    "id": 101
+  },
+  {
+    "word": "Admitting",
+    "english_meaning": "Confessing or allowing entry",
+    "hindi_meaning": "स्वीकार करना / भर्ती करना",
+    "id": 126
+  },
+  {
+    "word": "Adverse consequences",
+    "english_meaning": "Harmful or negative effects",
+    "hindi_meaning": "प्रतिकूल परिणाम",
+    "id": 51
+  },
+  {
+    "word": "Adversely",
+    "english_meaning": "In a harmful or negative way",
+    "hindi_meaning": "प्रतिकूल रूप से",
+    "id": 39
+  },
+  {
+    "word": "Advocate",
+    "english_meaning": "Recommend or support",
+    "hindi_meaning": "सलाह देना",
+    "id": 20
+  },
+  {
+    "word": "Afflicted",
+    "english_meaning": "Suffering from a problem or disease",
+    "hindi_meaning": "पीड़ित",
+    "id": 22
+  },
+  {
+    "word": "Affordable",
+    "english_meaning": "Reasonably priced; within one's means",
+    "hindi_meaning": "किफायती",
+    "id": 181
+  },
+  {
+    "word": "Agonizing choice",
+    "english_meaning": "A very difficult and painful decision",
+    "hindi_meaning": "अत्यंत कठिन निर्णय",
+    "id": 153
+  },
+  {
+    "word": "Air quality",
+    "english_meaning": "The condition/cleanliness of the air",
+    "hindi_meaning": "वायु गुणवत्ता",
+    "id": 9
+  },
+  {
+    "word": "Alarming",
+    "english_meaning": "Causing worry or concern",
+    "hindi_meaning": "चिंताजनक",
+    "id": 130
+  },
+  {
+    "word": "Algae",
+    "english_meaning": "Simple aquatic organisms that photosynthesise",
+    "hindi_meaning": "शैवाल",
+    "id": 29
+  },
+  {
+    "word": "Allergy",
+    "english_meaning": "A damaging immune response by the body to a substance",
+    "hindi_meaning": "एलर्जी / संवेदनशीलता",
+    "id": 255
+  },
+  {
+    "word": "Alleviates",
+    "english_meaning": "Reduces or relieves",
+    "hindi_meaning": "कम करता है",
+    "id": 25
+  },
+  {
+    "word": "Allocate",
+    "english_meaning": "Distribute or assign for a purpose",
+    "hindi_meaning": "आवंटित करना",
+    "id": 66
+  },
+  {
+    "word": "Ameliorates",
+    "english_meaning": "Improves or makes better",
+    "hindi_meaning": "सुधारता है",
+    "id": 26
+  },
+  {
+    "word": "Amnesty",
+    "english_meaning": "An official pardon for people who have been convicted of political offences",
+    "hindi_meaning": "राजक्षमा / आम माफ़ी",
+    "id": 274
+  },
+  {
+    "word": "Aneuploidy",
+    "english_meaning": "The presence of an abnormal number of chromosomes in a cell",
+    "hindi_meaning": "एन्यूप्लोइडी (गुणसूत्रों की असामान्य संख्या)",
+    "id": 144
+  },
+  {
+    "word": "Antidote",
+    "english_meaning": "A medicine taken or given to counteract a particular poison",
+    "hindi_meaning": "विषनाशक / मारक",
+    "id": 61
+  },
+  {
+    "word": "Anxiety",
+    "english_meaning": "A feeling of worry or nervousness",
+    "hindi_meaning": "चिंता",
+    "id": 218
+  },
+  {
+    "word": "Apparatus",
+    "english_meaning": "Technical equipment or machinery needed for a particular activity",
+    "hindi_meaning": "यंत्र / उपकरण",
+    "id": 96
+  },
+  {
+    "word": "Apparel",
+    "english_meaning": "Clothing or clothes",
+    "hindi_meaning": "वस्त्र / कपड़े",
+    "id": 22
+  },
+  {
+    "word": "Aquarium",
+    "english_meaning": "A transparent tank of water in which fish and other water creatures and plants are kept",
+    "hindi_meaning": "मछलीघर",
+    "id": 172
+  },
+  {
+    "word": "Aquatic ecosystems",
+    "english_meaning": "Ecosystems found in water",
+    "hindi_meaning": "जलीय पारिस्थितिकी तंत्र",
+    "id": 120
+  },
+  {
+    "word": "Assassinate",
+    "english_meaning": "Murder (an important person) for political or religious reasons",
+    "hindi_meaning": "हत्या (राजनीतिक या धार्मिक कारणों से)",
+    "id": 211
+  },
+  {
+    "word": "Assembling",
+    "english_meaning": "Putting parts together to form a whole",
+    "hindi_meaning": "जोड़ना / संयोजित करना",
+    "id": 248
+  },
+  {
+    "word": "Assets",
+    "english_meaning": "Valuable things owned by a person or organisation",
+    "hindi_meaning": "परिसंपत्तियां / मूल्यवान संपत्ति",
+    "id": 5
+  },
+  {
+    "word": "Associates",
+    "english_meaning": "Connects or relates",
+    "hindi_meaning": "संबंध जोड़ता है",
+    "id": 41
+  },
+  {
+    "word": "Attracting investment",
+    "english_meaning": "Drawing in money for business or development",
+    "hindi_meaning": "निवेश आकर्षित करना",
+    "id": 56
+  },
+  {
+    "word": "Augmenting",
+    "english_meaning": "Increasing or improving",
+    "hindi_meaning": "बढ़ाना / सुधारना",
+    "id": 14
+  },
+  {
+    "word": "Avaricious",
+    "english_meaning": "Having or showing an extreme greed for wealth or material gain",
+    "hindi_meaning": "लालची / धनलोलुप",
+    "id": 206
+  },
+  {
+    "word": "Backup",
+    "english_meaning": "A saved copy of data",
+    "hindi_meaning": "डेटा की सुरक्षित प्रति",
+    "id": 158
+  },
+  {
+    "word": "Banking correspondents",
+    "english_meaning": "Agents who provide banking services in remote areas",
+    "hindi_meaning": "बैंकिंग प्रतिनिधि",
+    "id": 187
+  },
+  {
+    "word": "Battalion",
+    "english_meaning": "A large body of troops ready for battle",
+    "hindi_meaning": "पलटन / सैन्य दल",
+    "id": 239
+  },
+  {
+    "word": "Beams and joists",
+    "english_meaning": "Horizontal structural supports in construction",
+    "hindi_meaning": "शहतीर और जॉइस्ट (संरचनात्मक आधार)",
+    "id": 252
+  },
+  {
+    "word": "Benign",
+    "english_meaning": "Gentle and kindly / Not harmful (in medical context)",
+    "hindi_meaning": "सौम्य / हानिरहित",
+    "id": 188
+  },
+  {
+    "word": "Big day",
+    "english_meaning": "An important or eagerly awaited day",
+    "hindi_meaning": "बड़ा दिन",
+    "id": 247
+  },
+  {
+    "word": "Boiled",
+    "english_meaning": "Heated a liquid until it bubbles",
+    "hindi_meaning": "उबाला",
+    "id": 75
+  },
+  {
+    "word": "Boosts",
+    "english_meaning": "Increases or improves",
+    "hindi_meaning": "बढ़ावा देता है",
+    "id": 54
+  },
+  {
+    "word": "Budgeting",
+    "english_meaning": "Allow or provide a particular amount of money in a budget",
+    "hindi_meaning": "बजट बनाना",
+    "id": 127
+  },
+  {
+    "word": "Bungalow",
+    "english_meaning": "A single-storey house",
+    "hindi_meaning": "बंगला",
+    "id": 257
+  },
+  {
+    "word": "Calendar",
+    "english_meaning": "A chart showing days, weeks, and months",
+    "hindi_meaning": "कैलेंडर / पंचांग",
+    "id": 59
+  },
+  {
+    "word": "Came together",
+    "english_meaning": "Combined or worked jointly",
+    "hindi_meaning": "एक साथ मिलना",
+    "id": 88
+  },
+  {
+    "word": "Carbon dioxide",
+    "english_meaning": "A gas used by plants during photosynthesis",
+    "hindi_meaning": "कार्बन डाइऑक्साइड",
+    "id": 33
+  },
+  {
+    "word": "Carbon-based energy",
+    "english_meaning": "Energy produced by burning carbon-containing fuels",
+    "hindi_meaning": "कार्बन-आधारित ऊर्जा",
+    "id": 7
+  },
+  {
+    "word": "Card details",
+    "english_meaning": "Information related to a payment card",
+    "hindi_meaning": "कार्ड विवरण",
+    "id": 178
+  },
+  {
+    "word": "Cardiovascular efficiency",
+    "english_meaning": "Effectiveness of the heart and blood vessels",
+    "hindi_meaning": "हृदय एवं रक्त वाहिकाओं की कार्यक्षमता",
+    "id": 15
+  },
+  {
+    "word": "Carousel",
+    "english_meaning": "A rotating amusement ride or luggage conveyor",
+    "hindi_meaning": "घूमने वाला झूला (मैरी-गो-राउंड)",
+    "id": 20
+  },
+  {
+    "word": "Cassette",
+    "english_meaning": "A small case containing magnetic tape",
+    "hindi_meaning": "कैसेट / टेप का डिब्बा",
+    "id": 15
+  },
+  {
+    "word": "Celebration",
+    "english_meaning": "A special event marking an occasion",
+    "hindi_meaning": "उत्सव",
+    "id": 244
+  },
+  {
+    "word": "Challenging",
+    "english_meaning": "Difficult and demanding",
+    "hindi_meaning": "कठिन",
+    "id": 83
+  },
+  {
+    "word": "Chemical energy",
+    "english_meaning": "Energy stored in the bonds of chemical compounds",
+    "hindi_meaning": "रासायनिक ऊर्जा",
+    "id": 30
+  },
+  {
+    "word": "Chemist",
+    "english_meaning": "A scientist who studies chemistry",
+    "hindi_meaning": "रसायनज्ञ",
+    "id": 164
+  },
+  {
+    "word": "Chlorophyll",
+    "english_meaning": "The green pigment in plants that absorbs sunlight",
+    "hindi_meaning": "क्लोरोफिल / पर्णहरित",
+    "id": 34
+  },
+  {
+    "word": "Chronic ailments",
+    "english_meaning": "Long-lasting diseases",
+    "hindi_meaning": "दीर्घकालिक बीमारियाँ",
+    "id": 18
+  },
+  {
+    "word": "Circadian cycles",
+    "english_meaning": "Natural 24-hour body rhythms",
+    "hindi_meaning": "शरीर की प्राकृतिक 24 घंटे की जैविक लय",
+    "id": 38
+  },
+  {
+    "word": "Circumstantial",
+    "english_meaning": "Pointing indirectly towards someone's guilt but not conclusively proving it",
+    "hindi_meaning": "परिस्थितिजन्य",
+    "id": 71
+  },
+  {
+    "word": "Climate change",
+    "english_meaning": "Long-term changes in Earth's climate",
+    "hindi_meaning": "जलवायु परिवर्तन",
+    "id": 6
+  },
+  {
+    "word": "Cloth",
+    "english_meaning": "A piece of woven fabric",
+    "hindi_meaning": "कपड़ा",
+    "id": 78
+  },
+  {
+    "word": "Coastal regions",
+    "english_meaning": "Areas located along the coast",
+    "hindi_meaning": "तटीय क्षेत्र",
+    "id": 134
+  },
+  {
+    "word": "Colonize",
+    "english_meaning": "Settle among and establish control over (the indigenous people of an area)",
+    "hindi_meaning": "उपनिवेश बनाना",
+    "id": 262
+  },
+  {
+    "word": "Columns",
+    "english_meaning": "Vertical structural supports",
+    "hindi_meaning": "स्तंभ",
+    "id": 254
+  },
+  {
+    "word": "Commitment",
+    "english_meaning": "Dedication to a task or goal",
+    "hindi_meaning": "प्रतिबद्धता",
+    "id": 94
+  },
+  {
+    "word": "Competence",
+    "english_meaning": "Ability to do something successfully",
+    "hindi_meaning": "क्षमता / योग्यता",
+    "id": 27
+  },
+  {
+    "word": "Completed the payment",
+    "english_meaning": "Finished the process of paying",
+    "hindi_meaning": "भुगतान पूरा किया",
+    "id": 179
+  },
+  {
+    "word": "Comprehension skills",
+    "english_meaning": "The ability to understand written or spoken material",
+    "hindi_meaning": "समझने की क्षमता",
+    "id": 221
+  },
+  {
+    "word": "Compromise",
+    "english_meaning": "An agreement or settlement of a dispute that is reached by each side making concessions",
+    "hindi_meaning": "समझौता",
+    "id": 259
+  },
+  {
+    "word": "Confectionery",
+    "english_meaning": "Sweets and chocolates",
+    "hindi_meaning": "मिठाइयाँ और हलवाई की वस्तुएं",
+    "id": 1
+  },
+  {
+    "word": "Confession",
+    "english_meaning": "A formal statement admitting that one is guilty of a crime",
+    "hindi_meaning": "इकबालिया बयान / गलती मानना",
+    "id": 50
+  },
+  {
+    "word": "Confirmed",
+    "english_meaning": "Made certain or official",
+    "hindi_meaning": "पुष्टि की गई / confirm हुई",
+    "id": 180
+  },
+  {
+    "word": "Connectivity",
+    "english_meaning": "The state of being connected, especially digitally",
+    "hindi_meaning": "संपर्क सुविधा (कनेक्टिविटी)",
+    "id": 190
+  },
+  {
+    "word": "Connoisseur",
+    "english_meaning": "An expert judge in matters of taste",
+    "hindi_meaning": "गुणज्ञ / कला-पारखी",
+    "id": 216
+  },
+  {
+    "word": "Connotation",
+    "english_meaning": "An idea or feeling which a word invokes",
+    "hindi_meaning": "अतिरिक्त अर्थ / अर्थगत अर्थ",
+    "id": 42
+  },
+  {
+    "word": "Conservatives",
+    "english_meaning": "People who favour traditional values and are resistant to change",
+    "hindi_meaning": "रूढ़िवादी",
+    "id": 104
+  },
+  {
+    "word": "Consistent",
+    "english_meaning": "Regular and continuous",
+    "hindi_meaning": "निरंतर",
+    "id": 72
+  },
+  {
+    "word": "Consistent regimen",
+    "english_meaning": "A regular and systematic routine",
+    "hindi_meaning": "नियमित दिनचर्या",
+    "id": 21
+  },
+  {
+    "word": "Constitute",
+    "english_meaning": "Form or make up",
+    "hindi_meaning": "बनाना / गठित करना",
+    "id": 63
+  },
+  {
+    "word": "Consultation room",
+    "english_meaning": "A room where a doctor examines patients",
+    "hindi_meaning": "परामर्श कक्ष",
+    "id": 213
+  },
+  {
+    "word": "Consumed",
+    "english_meaning": "Eaten or ingested",
+    "hindi_meaning": "सेवन किया गया",
+    "id": 140
+  },
+  {
+    "word": "Contamination",
+    "english_meaning": "The act of polluting something",
+    "hindi_meaning": "प्रदूषण",
+    "id": 129
+  },
+  {
+    "word": "Contributions to science",
+    "english_meaning": "Valuable additions to scientific knowledge",
+    "hindi_meaning": "विज्ञान में योगदान",
+    "id": 162
+  },
+  {
+    "word": "Conventional fossil fuels",
+    "english_meaning": "Traditional fuels such as coal, oil and gas",
+    "hindi_meaning": "पारंपरिक जीवाश्म ईंधन",
+    "id": 65
+  },
+  {
+    "word": "Convergence",
+    "english_meaning": "Coming together at a point",
+    "hindi_meaning": "अभिसरण / एक साथ मिलना",
+    "id": 26
+  },
+  {
+    "word": "Cool down",
+    "english_meaning": "To become less hot",
+    "hindi_meaning": "ठंडा होना",
+    "id": 77
+  },
+  {
+    "word": "Cooperation",
+    "english_meaning": "Working together towards a common goal",
+    "hindi_meaning": "सहयोग",
+    "id": 95
+  },
+  {
+    "word": "Corvette",
+    "english_meaning": "A small fast warship",
+    "hindi_meaning": "एक छोटा तेज़ युद्धपोत",
+    "id": 14
+  },
+  {
+    "word": "Countless",
+    "english_meaning": "Too many to count",
+    "hindi_meaning": "अनगिनत",
+    "id": 161
+  },
+  {
+    "word": "Courageous",
+    "english_meaning": "Not deterred by danger or pain; brave",
+    "hindi_meaning": "साहसी / बहादुर",
+    "id": 103
+  },
+  {
+    "word": "Creepers",
+    "english_meaning": "Climbing plants",
+    "hindi_meaning": "बेलें",
+    "id": 260
+  },
+  {
+    "word": "Critical data",
+    "english_meaning": "Extremely important information",
+    "hindi_meaning": "अत्यंत महत्वपूर्ण डेटा",
+    "id": 149
+  },
+  {
+    "word": "Criticism",
+    "english_meaning": "The expression of disapproval of someone or something on the basis of perceived faults",
+    "hindi_meaning": "आलोचना",
+    "id": 235
+  },
+  {
+    "word": "Crucial",
+    "english_meaning": "Extremely important",
+    "hindi_meaning": "अत्यंत महत्वपूर्ण",
+    "id": 70
+  },
+  {
+    "word": "Culinary",
+    "english_meaning": "Of or for cooking",
+    "hindi_meaning": "पाक-कला संबंधी",
+    "id": 230
+  },
+  {
+    "word": "Curtail",
+    "english_meaning": "Reduce or restrict",
+    "hindi_meaning": "कम करना / रोकना",
+    "id": 111
+  },
+  {
+    "word": "Cybercriminals",
+    "english_meaning": "Criminals who commit crimes using computers or networks",
+    "hindi_meaning": "साइबर अपराधी",
+    "id": 147
+  },
+  {
+    "word": "Cytokinesis",
+    "english_meaning": "Division of a cell's cytoplasm",
+    "hindi_meaning": "कोशिका द्रव्य विभाजन (साइटोकाइनेसिस)",
+    "id": 11
+  },
+  {
+    "word": "Damaged samples",
+    "english_meaning": "Specimens that have been harmed or spoiled",
+    "hindi_meaning": "क्षतिग्रस्त नमूने",
+    "id": 235
+  },
+  {
+    "word": "Data plans",
+    "english_meaning": "Mobile internet subscription packages",
+    "hindi_meaning": "डेटा योजनाएँ",
+    "id": 184
+  },
+  {
+    "word": "Debonair",
+    "english_meaning": "Confident, stylish, and charming (typically used of a man)",
+    "hindi_meaning": "खुशमिज़ाज / सजीला",
+    "id": 258
+  },
+  {
+    "word": "Deceive",
+    "english_meaning": "Deliberately cause someone to believe something that is not true",
+    "hindi_meaning": "धोखा देना / बहकाना",
+    "id": 70
+  },
+  {
+    "word": "Deck planks",
+    "english_meaning": "Flat wooden boards used to build a deck",
+    "hindi_meaning": "डेक के तख्ते",
+    "id": 249
+  },
+  {
+    "word": "Decorators",
+    "english_meaning": "People who arrange decorations for an event",
+    "hindi_meaning": "सज्जाकार",
+    "id": 245
+  },
+  {
+    "word": "Dedicating decades",
+    "english_meaning": "Devoting many years",
+    "hindi_meaning": "दशकों समर्पित करना",
+    "id": 165
+  },
+  {
+    "word": "Deferred",
+    "english_meaning": "Put off to a later time; postponed",
+    "hindi_meaning": "आस्थगित / टाला गया",
+    "id": 110
+  },
+  {
+    "word": "Definitely",
+    "english_meaning": "Without doubt (used for emphasis)",
+    "hindi_meaning": "निश्चित रूप से",
+    "id": 68
+  },
+  {
+    "word": "Deleterious",
+    "english_meaning": "Causing harm or damage",
+    "hindi_meaning": "हानिकारक",
+    "id": 99
+  },
+  {
+    "word": "Delicate balance",
+    "english_meaning": "A fragile state of equilibrium",
+    "hindi_meaning": "नाज़ुक संतुलन",
+    "id": 132
+  },
+  {
+    "word": "Delicious",
+    "english_meaning": "Highly pleasant to the taste",
+    "hindi_meaning": "स्वादिष्ट",
+    "id": 69
+  },
+  {
+    "word": "Demand payment",
+    "english_meaning": "Ask for money forcefully",
+    "hindi_meaning": "भुगतान की माँग करना",
+    "id": 150
+  },
+  {
+    "word": "Demonstrated",
+    "english_meaning": "Showed or proved clearly",
+    "hindi_meaning": "प्रदर्शित / साबित किया",
+    "id": 93
+  },
+  {
+    "word": "Deontological",
+    "english_meaning": "Related to an ethical theory based on duty",
+    "hindi_meaning": "कर्तव्य-आधारित नैतिक सिद्धांत",
+    "id": 7
+  },
+  {
+    "word": "Dependable",
+    "english_meaning": "Reliable or trustworthy",
+    "hindi_meaning": "भरोसेमंद",
+    "id": 73
+  },
+  {
+    "word": "Dependent",
+    "english_meaning": "Requiring someone or something for financial or other support",
+    "hindi_meaning": "आश्रित / निर्भर",
+    "id": 242
+  },
+  {
+    "word": "Depression",
+    "english_meaning": "A condition of persistent sadness",
+    "hindi_meaning": "अवसाद",
+    "id": 44
+  },
+  {
+    "word": "Descent",
+    "english_meaning": "The act of going down",
+    "hindi_meaning": "उतरना / अवतरण",
+    "id": 193
+  },
+  {
+    "word": "Design abilities",
+    "english_meaning": "Skills used to plan and create something",
+    "hindi_meaning": "डिजाइन कौशल",
+    "id": 87
+  },
+  {
+    "word": "Dietician",
+    "english_meaning": "An expert on diet and nutrition",
+    "hindi_meaning": "आहार विशेषज्ञ",
+    "id": 88
+  },
+  {
+    "word": "Dilemma",
+    "english_meaning": "A situation in which a difficult choice has to be made",
+    "hindi_meaning": "दुविधा / कशमकश",
+    "id": 33
+  },
+  {
+    "word": "Dimension",
+    "english_meaning": "A measurable extent (length, breadth, depth, or height)",
+    "hindi_meaning": "आयाम / परिमाण",
+    "id": 51
+  },
+  {
+    "word": "Dirt",
+    "english_meaning": "Unclean substance or impurity",
+    "hindi_meaning": "गंदगी / मैल",
+    "id": 79
+  },
+  {
+    "word": "Disambiguate",
+    "english_meaning": "Remove uncertainty of meaning",
+    "hindi_meaning": "स्पष्ट करना (संदेह दूर करना)",
+    "id": 131
+  },
+  {
+    "word": "Disastrous",
+    "english_meaning": "Causing great damage",
+    "hindi_meaning": "विनाशकारी / भयानक",
+    "id": 186
+  },
+  {
+    "word": "Discarded materials",
+    "english_meaning": "Materials that have been thrown away",
+    "hindi_meaning": "फेंकी गई सामग्री",
+    "id": 115
+  },
+  {
+    "word": "Discarded plastic waste",
+    "english_meaning": "Plastic material thrown away",
+    "hindi_meaning": "फेंका गया प्लास्टिक कचरा",
+    "id": 135
+  },
+  {
+    "word": "Discrimination",
+    "english_meaning": "The unjust or prejudicial treatment of different categories of people",
+    "hindi_meaning": "भेदभाव",
+    "id": 203
+  },
+  {
+    "word": "Dismantling",
+    "english_meaning": "Taking apart or destroying a system",
+    "hindi_meaning": "ध्वस्त करना",
+    "id": 102
+  },
+  {
+    "word": "Displayed",
+    "english_meaning": "Shown or exhibited",
+    "hindi_meaning": "दिखाया गया",
+    "id": 176
+  }
+]

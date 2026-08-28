@@ -1,0 +1,1720 @@
+[
+  {
+    "id": 1,
+    "word": "Acrobat",
+    "english_meaning": "An entertainer or gymnast who performs difficult, daring physical feats",
+    "hindi_meaning": "कलावाज़/नट",
+    "trick": "ACRO = Height + BAT — height pe bat karta hai (circus wala)"
+  },
+  {
+    "id": 2,
+    "word": "Adventurer",
+    "english_meaning": "One who seeks excitement & danger",
+    "hindi_meaning": "साहसी",
+    "trick": ""
+  },
+  {
+    "id": 3,
+    "word": "Aesthete",
+    "english_meaning": "A lover of fine arts",
+    "hindi_meaning": "कला प्रेमी",
+    "trick": ""
+  },
+  {
+    "id": 4,
+    "word": "Agnostic",
+    "english_meaning": "An individual who is fundamentally unsure about God's existence",
+    "hindi_meaning": "अज्ञेयवादी",
+    "trick": "A = Not + GNOSTIC = Knowing — 'mujhe nahi pata'"
+  },
+  {
+    "id": 5,
+    "word": "Ambidextrous",
+    "english_meaning": "Able to use both hands with equal skill",
+    "hindi_meaning": "उभयहस्त/दोनों हाथों से निपुण",
+    "trick": "AMBI = Both + DEXTER = Right hand — dono haath right jaisi takaat"
+  },
+  {
+    "id": 6,
+    "word": "Anarchist",
+    "english_meaning": "One who opposes authority",
+    "hindi_meaning": "अराजकतावादी",
+    "trick": ""
+  },
+  {
+    "id": 7,
+    "word": "Anthropologist",
+    "english_meaning": "Student of human societies/evolution",
+    "hindi_meaning": "मानवशास्त्री",
+    "trick": ""
+  },
+  {
+    "id": 8,
+    "word": "Antiquarian",
+    "english_meaning": "Collector/student of antiques",
+    "hindi_meaning": "प्राचीन वस्तु संग्रहकर्ता",
+    "trick": ""
+  },
+  {
+    "id": 9,
+    "word": "Apostate",
+    "english_meaning": "One who abandons his religion",
+    "hindi_meaning": "धर्मत्यागी",
+    "trick": ""
+  },
+  {
+    "id": 10,
+    "word": "Apothecary",
+    "english_meaning": "A person who prepares and sells medicines",
+    "hindi_meaning": "दवाइयाँ तैयार करके बेचने वाला व्यक्ति",
+    "trick": "Old term for a Pharmacist"
+  },
+  {
+    "id": 11,
+    "word": "Appointee",
+    "english_meaning": "A person appointed to a position",
+    "hindi_meaning": "किसी पद पर नियुक्त व्यक्ति",
+    "trick": "One who is appointed"
+  },
+  {
+    "id": 12,
+    "word": "Apprentice",
+    "english_meaning": "Learner working under a master",
+    "hindi_meaning": "प्रशिक्षु",
+    "trick": ""
+  },
+  {
+    "id": 13,
+    "word": "Archaeologist",
+    "english_meaning": "Student of ancient civilizations",
+    "hindi_meaning": "पुरातत्वविद्",
+    "trick": ""
+  },
+  {
+    "id": 14,
+    "word": "Ascetic",
+    "english_meaning": "One who lives a life of self-denial",
+    "hindi_meaning": "तपस्वी",
+    "trick": ""
+  },
+  {
+    "id": 15,
+    "word": "Astrologer",
+    "english_meaning": "One who predicts through stars",
+    "hindi_meaning": "ज्योतिषी",
+    "trick": ""
+  },
+  {
+    "id": 16,
+    "word": "Astronomer",
+    "english_meaning": "One who studies stars and space",
+    "hindi_meaning": "खगोलशास्त्री",
+    "trick": ""
+  },
+  {
+    "id": 17,
+    "word": "Atheist",
+    "english_meaning": "A person who does not believe in the existence of God",
+    "hindi_meaning": "नास्तिक",
+    "trick": "A + THEIST — THEIST ke aage A lagao, God nikal jaata hai"
+  },
+  {
+    "id": 18,
+    "word": "Autobiographer",
+    "english_meaning": "Writer of own life story",
+    "hindi_meaning": "आत्मकथाकार",
+    "trick": ""
+  },
+  {
+    "id": 19,
+    "word": "Bankrupt",
+    "english_meaning": "A person unable to pay debts",
+    "hindi_meaning": "दिवालिया",
+    "trick": ""
+  },
+  {
+    "id": 20,
+    "word": "Bard",
+    "english_meaning": "A writer of traditional poems",
+    "hindi_meaning": "कवि / भट",
+    "trick": ""
+  },
+  {
+    "id": 21,
+    "word": "Betrothed",
+    "english_meaning": "A woman (or man) who is formally engaged to be married",
+    "hindi_meaning": "वाग्दत्त/मंगेतर",
+    "trick": "BE + TROTH = Promise — promise ki gayi engaged person"
+  },
+  {
+    "id": 22,
+    "word": "Bibliophile",
+    "english_meaning": "A person who loves and collects books",
+    "hindi_meaning": "पुस्तक-प्रेमी",
+    "trick": "BIBLIO = Book + PHILE = Lover — books ka aashiq"
+  },
+  {
+    "id": 23,
+    "word": "Bibliophobe",
+    "english_meaning": "One who hates or fears books",
+    "hindi_meaning": "पुस्तक-द्वेषी",
+    "trick": ""
+  },
+  {
+    "id": 24,
+    "word": "Biographer",
+    "english_meaning": "Writer of someone's life story",
+    "hindi_meaning": "जीवनीकार",
+    "trick": ""
+  },
+  {
+    "id": 25,
+    "word": "Bookworm",
+    "english_meaning": "A person whose primary obsessive interest lies solely in reading books",
+    "hindi_meaning": "किताबी कीड़ा",
+    "trick": "Book + Worm — keeda jo books mein ghusa rehta hai"
+  },
+  {
+    "id": 26,
+    "word": "Botanist",
+    "english_meaning": "A person who studies plants",
+    "hindi_meaning": "पौधों का अध्ययन करने वाला",
+    "trick": "Botany = Study of plants"
+  },
+  {
+    "id": 27,
+    "word": "Calligrapher",
+    "english_meaning": "A person skilled in beautiful handwriting",
+    "hindi_meaning": "सुंदर लिखावट लिखने वाला व्यक्ति",
+    "trick": "Calli (Beautiful) + Graph (Writing)"
+  },
+  {
+    "id": 28,
+    "word": "Captain",
+    "english_meaning": "A person in charge of a ship",
+    "hindi_meaning": "कप्तान",
+    "trick": ""
+  },
+  {
+    "id": 29,
+    "word": "Cartographer",
+    "english_meaning": "A skilled specialist who professionally designs, draws, or constructs maps",
+    "hindi_meaning": "मानचित्रकार",
+    "trick": "CARTA = Map + GRAPHER = One who writes/draws — naksha banana wala"
+  },
+  {
+    "id": 30,
+    "word": "Charlatan",
+    "english_meaning": "One who pretends to be skilled",
+    "hindi_meaning": "ज्ञान या कौशल का झूठा दिखावा करने वाला",
+    "trick": "Fake doctor/expert; a quack"
+  },
+  {
+    "id": 31,
+    "word": "Choreographer",
+    "english_meaning": "An artist who plans, designs, and directs dance movements",
+    "hindi_meaning": "नृत्य-निर्देशक",
+    "trick": "CHOREO = Dance + GRAPHER — dance ke steps likhne/banana wala"
+  },
+  {
+    "id": 32,
+    "word": "Clairvoyant",
+    "english_meaning": "Someone who claims to possess supernatural perception or 'second sight'",
+    "hindi_meaning": "अलौकिक दृष्टि वाला",
+    "trick": "CLAIR = Clear + VOYANT = See (voyage = safar, seeing ahead) — clearly dekhta hai future"
+  },
+  {
+    "id": 33,
+    "word": "Cleric",
+    "english_meaning": "Religious leader or priest",
+    "hindi_meaning": "धर्मगुरु",
+    "trick": ""
+  },
+  {
+    "id": 34,
+    "word": "Cobbler",
+    "english_meaning": "One who repairs shoes",
+    "hindi_meaning": "मोची",
+    "trick": ""
+  },
+  {
+    "id": 35,
+    "word": "Columnist",
+    "english_meaning": "Newspaper opinion writer",
+    "hindi_meaning": "स्तंभकार",
+    "trick": ""
+  },
+  {
+    "id": 36,
+    "word": "Connoisseur",
+    "english_meaning": "A discerning expert with critical taste and judgment in art, music, or fine food",
+    "hindi_meaning": "रसभिज्ञ/पारखी",
+    "trick": "CONNOISS = Recognize (cognizant) — pehchaanne wala expert"
+  },
+  {
+    "id": 37,
+    "word": "Conservative",
+    "english_meaning": "One who supports traditional values",
+    "hindi_meaning": "परंपरावादी",
+    "trick": ""
+  },
+  {
+    "id": 38,
+    "word": "Consumers",
+    "english_meaning": "People who use goods",
+    "hindi_meaning": "वस्तुओं का उपयोग करने वाले",
+    "trick": "Those who 'Consume' or use products"
+  },
+  {
+    "id": 39,
+    "word": "Contemporary",
+    "english_meaning": "Belonging to or living in the same period",
+    "hindi_meaning": "समकालीन",
+    "trick": "CONTEMPO = Same time (tempo = time/rhythm) — ek hi time mein jeene wale"
+  },
+  {
+    "id": 40,
+    "word": "Cosmopolitan",
+    "english_meaning": "Citizen of the world",
+    "hindi_meaning": "विश्वनागरिक",
+    "trick": ""
+  },
+  {
+    "id": 41,
+    "word": "Credulous",
+    "english_meaning": "A person who easily believes everything told to them",
+    "hindi_meaning": "कान का कच्चा/शीघ्र विश्वासी",
+    "trick": "CREDULOUS = Credit — kisi bhi baat ko credit de dete hain bina sooche"
+  },
+  {
+    "id": 42,
+    "word": "Critic",
+    "english_meaning": "One who evaluates literary/artistic works",
+    "hindi_meaning": "आलोचक",
+    "trick": ""
+  },
+  {
+    "id": 43,
+    "word": "Dandy",
+    "english_meaning": "A man who is obsessively preoccupied with his clothes, fashion, and physical appearance",
+    "hindi_meaning": "बाँका/शौकीन पुरुष",
+    "trick": "DANDY = Dashing — apne aap ko dashing samajhne wala"
+  },
+  {
+    "id": 44,
+    "word": "Deltiologist",
+    "english_meaning": "A person who collects and studies postcards",
+    "hindi_meaning": "पोस्टकार्डों का संग्रह और अध्ययन करने वाला व्यक्ति",
+    "trick": "Deltio (Writing tablet/Postcard) + Logist"
+  },
+  {
+    "id": 45,
+    "word": "Demagogue",
+    "english_meaning": "A rabble-rousing political leader who appeals to popular desires and prejudices",
+    "hindi_meaning": "उत्तेजक जननेता",
+    "trick": "DEMO = People + AGOGUE = Leader — bheed ko bhadkane wala neta"
+  },
+  {
+    "id": 46,
+    "word": "Dilettante",
+    "english_meaning": "One who studies casually without seriousness",
+    "hindi_meaning": "अधूरी समझ वाला",
+    "trick": ""
+  },
+  {
+    "id": 47,
+    "word": "Disciple",
+    "english_meaning": "Follower of a teacher or philosophy",
+    "hindi_meaning": "शिष्य",
+    "trick": ""
+  },
+  {
+    "id": 48,
+    "word": "Dissident",
+    "english_meaning": "One who opposes official policy",
+    "hindi_meaning": "मतभेदी",
+    "trick": ""
+  },
+  {
+    "id": 49,
+    "word": "Dramatist",
+    "english_meaning": "Writer of plays / dramas",
+    "hindi_meaning": "नाटककार",
+    "trick": ""
+  },
+  {
+    "id": 50,
+    "word": "Effeminate",
+    "english_meaning": "A man who shows qualities or traits traditionally associated with a woman",
+    "hindi_meaning": "नारी जैसा/जनाना",
+    "trick": "E + FEMIN = Female (feminine) — mard mein female traits"
+  },
+  {
+    "id": 51,
+    "word": "Egalitarian",
+    "english_meaning": "An advocate who firmly believes in equal rights and social opportunities for all mankind",
+    "hindi_meaning": "समानतावादी",
+    "trick": "EQUAL + ITARIAN — sab equal, equality ka champion"
+  },
+  {
+    "id": 52,
+    "word": "Emigrant",
+    "english_meaning": "A person who leaves his native country to permanently settle in another",
+    "hindi_meaning": "देशांतरवासी (बाहर जाने वाला)",
+    "trick": "E = Out + MIGRATE = Move — bahar jaane wala. Immigrant = andar aane wala"
+  },
+  {
+    "id": 53,
+    "word": "Essayist",
+    "english_meaning": "Writer of short essays",
+    "hindi_meaning": "निबंधकार",
+    "trick": ""
+  },
+  {
+    "id": 54,
+    "word": "Evangelist",
+    "english_meaning": "Preacher of the Gospel",
+    "hindi_meaning": "सुसमाचार प्रचारक",
+    "trick": ""
+  },
+  {
+    "id": 55,
+    "word": "Expatriate",
+    "english_meaning": "A person living in a foreign country",
+    "hindi_meaning": "प्रवासी",
+    "trick": ""
+  },
+  {
+    "id": 56,
+    "word": "Fugitive",
+    "english_meaning": "A person who runs away from justice or the law",
+    "hindi_meaning": "भगोड़ा/फरार",
+    "trick": "FUGIT = Flee (Latin: fugere) — bhaagna. Fugitive = BHAAGTA hua"
+  },
+  {
+    "id": 57,
+    "word": "Funambulist",
+    "english_meaning": "One who walks gracefully on ropes or high-wire installations",
+    "hindi_meaning": "नट/रस्सी पर चलने वाला",
+    "trick": "FUN + AMBU = Walk — fun mein chalna (rope pe)"
+  },
+  {
+    "id": 58,
+    "word": "Gemologist",
+    "english_meaning": "A person who studies gemstones",
+    "hindi_meaning": "रत्न विज्ञानी",
+    "trick": ""
+  },
+  {
+    "id": 59,
+    "word": "Graphologist",
+    "english_meaning": "A person who studies handwriting and its patterns",
+    "hindi_meaning": "लिखावट और उसके ढंग का अध्ययन करने वाला",
+    "trick": "Graph (Writing) + Logy (Study)"
+  },
+  {
+    "id": 60,
+    "word": "Gregarious",
+    "english_meaning": "Animals that live in a group or flock",
+    "hindi_meaning": "झुंड में रहने वाले/सामाजिक",
+    "trick": "GREGARIOUS = Gregarious. Greg jaisa — sabke saath rehna pasand"
+  },
+  {
+    "id": 61,
+    "word": "Helmsman",
+    "english_meaning": "One who steers a ship",
+    "hindi_meaning": "जहाज चलाने वाला",
+    "trick": "Helm (Steering) + Man"
+  },
+  {
+    "id": 62,
+    "word": "Hermit",
+    "english_meaning": "A person who lives alone, away from society",
+    "hindi_meaning": "एकांतवासी",
+    "trick": "HERMIT = Alone — Hermit Crab akela rehta hai"
+  },
+  {
+    "id": 63,
+    "word": "Herpetologist",
+    "english_meaning": "A person who studies reptiles and amphibians",
+    "hindi_meaning": "सरीसृपों और उभयचरों का अध्ययन करने वाला व्यक्ति",
+    "trick": "Herpe (Crawl/Snake) + Logy"
+  },
+  {
+    "id": 64,
+    "word": "Ichthyologist",
+    "english_meaning": "A person who studies fish",
+    "hindi_meaning": "मछलियों का अध्ययन करने वाला",
+    "trick": "Ichthyo (Fish) + Logy (Study)"
+  },
+  {
+    "id": 65,
+    "word": "Impostor",
+    "english_meaning": "One who pretends to be someone else",
+    "hindi_meaning": "बहुरूपिया / ढोंगी",
+    "trick": ""
+  },
+  {
+    "id": 66,
+    "word": "Incorrigible",
+    "english_meaning": "Incapable of being corrected or reformed",
+    "hindi_meaning": "असंशोधनीय/जो सुधारा न जा सके",
+    "trick": "IN = Not + CORRIG = Correct — correct nahi ho sakta"
+  },
+  {
+    "id": 67,
+    "word": "Infallible",
+    "english_meaning": "Incapable of making mistakes or being wrong",
+    "hindi_meaning": "अचूक/जो कभी गलती न करे",
+    "trick": "IN = Not + FALL + IBLE — kabhi fall/fail nahi hota"
+  },
+  {
+    "id": 68,
+    "word": "Intellectual",
+    "english_meaning": "Deep thinker with high intellect",
+    "hindi_meaning": "बुद्धिजीवी",
+    "trick": ""
+  },
+  {
+    "id": 69,
+    "word": "Jockey",
+    "english_meaning": "A professional licensed athlete who rides horses in competitive racing",
+    "hindi_meaning": "घुड़दौड़ का सवार",
+    "trick": "JOCKEY = Jock (sports person) who rides — horse pe jockey"
+  },
+  {
+    "id": 70,
+    "word": "Journalist",
+    "english_meaning": "News reporter / writer",
+    "hindi_meaning": "पत्रकार",
+    "trick": ""
+  },
+  {
+    "id": 71,
+    "word": "Kleptomaniac",
+    "english_meaning": "A person with an uncontrollable urge to steal",
+    "hindi_meaning": "चोरी करने की अनियंत्रित प्रवृत्ति वाला",
+    "trick": ""
+  },
+  {
+    "id": 72,
+    "word": "Lepidopterist",
+    "english_meaning": "A person who studies butterflies and moths",
+    "hindi_meaning": "तितलियों और पतंगों का अध्ययन करने वाला",
+    "trick": "Lepi (Scale) + Ptera (Wing) — Butterfly wing study"
+  },
+  {
+    "id": 73,
+    "word": "Lexicographer",
+    "english_meaning": "A person who writes dictionaries",
+    "hindi_meaning": "शब्दकोश निर्माता",
+    "trick": ""
+  },
+  {
+    "id": 74,
+    "word": "Linguist",
+    "english_meaning": "Expert in languages",
+    "hindi_meaning": "भाषाविद्",
+    "trick": ""
+  },
+  {
+    "id": 75,
+    "word": "Magician",
+    "english_meaning": "A person who performs magic tricks",
+    "hindi_meaning": "जादूगर",
+    "trick": ""
+  },
+  {
+    "id": 76,
+    "word": "Martinet",
+    "english_meaning": "A strict disciplinarian",
+    "hindi_meaning": "कठोर अनुशासक",
+    "trick": ""
+  },
+  {
+    "id": 77,
+    "word": "Martyr",
+    "english_meaning": "One who willingly sacrifices his life or suffers for a grand cause or faith",
+    "hindi_meaning": "शहीद",
+    "trick": "MARTYRDOM — Bhagat Singh was a martyr. Desh ke liye kurban"
+  },
+  {
+    "id": 78,
+    "word": "Meddler",
+    "english_meaning": "A person who interferes in others' affairs",
+    "hindi_meaning": "दखल देने वाला",
+    "trick": ""
+  },
+  {
+    "id": 79,
+    "word": "Mentor",
+    "english_meaning": "Wise and trusted guide",
+    "hindi_meaning": "मार्गदर्शक",
+    "trick": ""
+  },
+  {
+    "id": 80,
+    "word": "Mineralogist",
+    "english_meaning": "A person who studies minerals",
+    "hindi_meaning": "खनिज विज्ञानी",
+    "trick": ""
+  },
+  {
+    "id": 81,
+    "word": "Misogamist",
+    "english_meaning": "A person who hates marriage",
+    "hindi_meaning": "विवाह से घृणा करने वाला",
+    "trick": ""
+  },
+  {
+    "id": 82,
+    "word": "Missionary",
+    "english_meaning": "One sent to spread religion",
+    "hindi_meaning": "धर्मप्रचारक",
+    "trick": ""
+  },
+  {
+    "id": 83,
+    "word": "Monk",
+    "english_meaning": "Religious man living in a monastery",
+    "hindi_meaning": "भिक्षु",
+    "trick": ""
+  },
+  {
+    "id": 84,
+    "word": "Nomad",
+    "english_meaning": "One with no fixed home",
+    "hindi_meaning": "घुमंतू",
+    "trick": ""
+  },
+  {
+    "id": 85,
+    "word": "Novelist",
+    "english_meaning": "Writer of novels",
+    "hindi_meaning": "उपन्यासकार",
+    "trick": ""
+  },
+  {
+    "id": 86,
+    "word": "Numismatist",
+    "english_meaning": "A collector of coins",
+    "hindi_meaning": "सिक्कों का संग्रह करने वाला",
+    "trick": "Numis (Currency/Coins) + ist"
+  },
+  {
+    "id": 87,
+    "word": "Nun",
+    "english_meaning": "Religious woman living in a convent",
+    "hindi_meaning": "साध्वी",
+    "trick": ""
+  },
+  {
+    "id": 88,
+    "word": "Ombudsman",
+    "english_meaning": "Official appointed to investigate public complaints and grievances",
+    "hindi_meaning": "लोकपाल",
+    "trick": "OMBUD = Proxy/Delegate (Swedish) + MAN — awaam ka proxy wala banda"
+  },
+  {
+    "id": 89,
+    "word": "Opportunist",
+    "english_meaning": "One who exploits opportunities for personal gain",
+    "hindi_meaning": "अवसरवादी",
+    "trick": ""
+  },
+  {
+    "id": 90,
+    "word": "Orator",
+    "english_meaning": "Skilled public speaker",
+    "hindi_meaning": "सुवक्ता",
+    "trick": ""
+  },
+  {
+    "id": 91,
+    "word": "Ornithologist",
+    "english_meaning": "A person who studies birds",
+    "hindi_meaning": "पक्षियों का अध्ययन करने वाला",
+    "trick": "Ornitho (Bird) + Logist (Specialist)"
+  },
+  {
+    "id": 92,
+    "word": "Pacifist",
+    "english_meaning": "A person who opposes war or violence",
+    "hindi_meaning": "शांतिवादी",
+    "trick": ""
+  },
+  {
+    "id": 93,
+    "word": "Patriot",
+    "english_meaning": "One who loves their country",
+    "hindi_meaning": "देशभक्त",
+    "trick": ""
+  },
+  {
+    "id": 94,
+    "word": "Patron",
+    "english_meaning": "Someone who supports an artist or cause financially",
+    "hindi_meaning": "संरक्षक/दाता",
+    "trick": "PATRON = Father-like (pater = father) — kisi ka financial baap"
+  },
+  {
+    "id": 95,
+    "word": "Peer",
+    "english_meaning": "A person who is completely equal in rank, age, merit, or social status",
+    "hindi_meaning": "समकक्षी/साथी",
+    "trick": "PEER = Equal — apne peer group (same age group) mein sabse barabar"
+  },
+  {
+    "id": 96,
+    "word": "Philatelist",
+    "english_meaning": "A collector of postage stamps",
+    "hindi_meaning": "डाक टिकटों का संग्रह करने वाला",
+    "trick": "Phil (Love) + Atel (Stamps)"
+  },
+  {
+    "id": 97,
+    "word": "Philographist",
+    "english_meaning": "A person who collects autographs",
+    "hindi_meaning": "प्रसिद्ध व्यक्तियों के हस्ताक्षरों का संग्रह करने वाला व्यक्ति",
+    "trick": "Phil (Love) + Graph (Writing/Autograph)"
+  },
+  {
+    "id": 98,
+    "word": "Philosopher",
+    "english_meaning": "Lover of wisdom and truth",
+    "hindi_meaning": "दार्शनिक",
+    "trick": ""
+  },
+  {
+    "id": 99,
+    "word": "Pilgrim",
+    "english_meaning": "A person who travels to a sacred or holy place as an act of religious devotion",
+    "hindi_meaning": "तीर्थयात्री",
+    "trick": "PILGRIM — The Pilgrim's Progress — tirtha ke liye chalna"
+  },
+  {
+    "id": 100,
+    "word": "Plangonologist",
+    "english_meaning": "A person who collects dolls",
+    "hindi_meaning": "गुड़ियों का संग्रह करने वाला व्यक्ति",
+    "trick": "P-L-A-N-G-O sounds like 'Play' with dolls"
+  },
+  {
+    "id": 101,
+    "word": "Polymath",
+    "english_meaning": "A person skilled in many subjects",
+    "hindi_meaning": "बहुश्रुत / बहुविद",
+    "trick": ""
+  },
+  {
+    "id": 102,
+    "word": "Proselyte",
+    "english_meaning": "A person who has newly converted from one religion or belief to another",
+    "hindi_meaning": "नव-धर्मांतरित",
+    "trick": "PROS + ELYTE = Come toward — nayi taraf aa gaya"
+  },
+  {
+    "id": 103,
+    "word": "Protégé",
+    "english_meaning": "One guided and helped by a mentor",
+    "hindi_meaning": "शिष्य",
+    "trick": ""
+  },
+  {
+    "id": 104,
+    "word": "Recluse",
+    "english_meaning": "A person who lives in solitude",
+    "hindi_meaning": "एकांतवासी",
+    "trick": ""
+  },
+  {
+    "id": 105,
+    "word": "Reformer",
+    "english_meaning": "A person who brings reforms",
+    "hindi_meaning": "सुधारक",
+    "trick": ""
+  },
+  {
+    "id": 106,
+    "word": "Retailers",
+    "english_meaning": "People who sell goods to the public",
+    "hindi_meaning": "जनता को सामान बेचने वाले",
+    "trick": "Local shopkeepers"
+  },
+  {
+    "id": 107,
+    "word": "Satirist",
+    "english_meaning": "Writer using satire to criticize",
+    "hindi_meaning": "व्यंग्यकार",
+    "trick": ""
+  },
+  {
+    "id": 108,
+    "word": "Savant",
+    "english_meaning": "A highly learned person",
+    "hindi_meaning": "बहुत विद्वान व्यक्ति",
+    "trick": "Save-the-brain / Highly intelligent"
+  },
+  {
+    "id": 109,
+    "word": "Scholar",
+    "english_meaning": "Learned person / academic",
+    "hindi_meaning": "विद्वान",
+    "trick": ""
+  },
+  {
+    "id": 110,
+    "word": "Septuagenarian",
+    "english_meaning": "A person who is exactly between 70 and 79 years old",
+    "hindi_meaning": "सत्तर वर्ष की अवस्था का मनुष्य",
+    "trick": "SEPTU = Seven (September = 7th month originally) + GENARIAN — 70s wala"
+  },
+  {
+    "id": 111,
+    "word": "Sesquipedalian",
+    "english_meaning": "A person who uses very long words",
+    "hindi_meaning": "लंबे शब्दों का प्रयोग करने वाला",
+    "trick": ""
+  },
+  {
+    "id": 112,
+    "word": "Sociologist",
+    "english_meaning": "Student of human society",
+    "hindi_meaning": "समाजशास्त्री",
+    "trick": ""
+  },
+  {
+    "id": 113,
+    "word": "Somnambulist",
+    "english_meaning": "A person who walks in sleep",
+    "hindi_meaning": "नींद में चलने वाला",
+    "trick": "SOMNO = Sleep + AMBU = Walk — so ke chalna"
+  },
+  {
+    "id": 114,
+    "word": "Somniloquist",
+    "english_meaning": "One who talks in sleep",
+    "hindi_meaning": "नींद में बोलने वाला",
+    "trick": "Somni (Sleep) + Loqui (Speak)"
+  },
+  {
+    "id": 115,
+    "word": "Spinster",
+    "english_meaning": "An older woman who has remained unmarried beyond standard age",
+    "hindi_meaning": "अविवाहित महिला/प्रौढ़ा",
+    "trick": "SPIN + STER — purane zamane mein unmarried women spun thread"
+  },
+  {
+    "id": 116,
+    "word": "Stevedore",
+    "english_meaning": "A person employed to load and unload ships",
+    "hindi_meaning": "जहाज़ों पर सामान चढ़ाने और उतारने वाला व्यक्ति",
+    "trick": "Dockworker"
+  },
+  {
+    "id": 117,
+    "word": "Steward",
+    "english_meaning": "One who serves passengers",
+    "hindi_meaning": "यात्रियों की सेवा करने वाला",
+    "trick": "Server on a ship/plane"
+  },
+  {
+    "id": 118,
+    "word": "Stoker",
+    "english_meaning": "A person who tends the fire of a furnace or steam engine",
+    "hindi_meaning": "भट्टी या भाप के इंजन में कोयला डालकर आग जलाए रखने वाला व्यक्ति",
+    "trick": "One who 'Stokes' the fire"
+  },
+  {
+    "id": 119,
+    "word": "Sybarite",
+    "english_meaning": "A person devoted to luxury",
+    "hindi_meaning": "विलासी",
+    "trick": ""
+  },
+  {
+    "id": 120,
+    "word": "Teetotaler",
+    "english_meaning": "One who completely abstains from alcohol",
+    "hindi_meaning": "पूर्ण मद्य-त्यागी",
+    "trick": "TEE = T + TOTAL — T se Total abstinence. Bilkul nahi pita"
+  },
+  {
+    "id": 121,
+    "word": "Vendor",
+    "english_meaning": "A person who sells goods or services",
+    "hindi_meaning": "वस्तुएँ या सेवाएँ बेचने वाला व्यक्ति",
+    "trick": "Vending machine sells — Vendor sells"
+  },
+  {
+    "id": 122,
+    "word": "Versatile",
+    "english_meaning": "One who is dynamic and fits multiple fields",
+    "hindi_meaning": "बहुमुखी प्रतिभा वाला",
+    "trick": "VERSE = Turn in many directions — kahin bhi fit ho jaata hai"
+  },
+  {
+    "id": 123,
+    "word": "Virtuoso",
+    "english_meaning": "A highly skilled artist or musician",
+    "hindi_meaning": "कला-प्रवीण/निपुण",
+    "trick": "VIRTUE = Excellence — virtue (gun) itne zyada ki virtuoso ban gaya"
+  },
+  {
+    "id": 124,
+    "word": "Visionary",
+    "english_meaning": "One with great foresight",
+    "hindi_meaning": "दूरदर्शी",
+    "trick": ""
+  },
+  {
+    "id": 125,
+    "word": "Volunteer",
+    "english_meaning": "A person who offers their services willingly without being paid",
+    "hindi_meaning": "स्वयंसेवक",
+    "trick": "VOLUNT = Will (voluntary = iccha se) — khud se aana, bina paise ke"
+  },
+  {
+    "id": 126,
+    "word": "Wanderer",
+    "english_meaning": "One who travels aimlessly",
+    "hindi_meaning": "पथिक / घुमक्कड़",
+    "trick": ""
+  },
+  {
+    "id": 127,
+    "word": "Wholesaler",
+    "english_meaning": "A person who sells goods in large quantities to retailers",
+    "hindi_meaning": "खुदरा विक्रेताओं को बड़ी मात्रा में सामान बेचने वाला व्यक्ति",
+    "trick": "Sells the 'Whole' lot together"
+  },
+  {
+    "id": 128,
+    "word": "Zoologist",
+    "english_meaning": "One who studies animals",
+    "hindi_meaning": "जानवरों का अध्ययन करने वाला",
+    "trick": "Zoo = Animal"
+  },
+  {
+    "id": 129,
+    "word": "Accomplice",
+    "english_meaning": "A person who helps another commit a crime; a partner in crime",
+    "hindi_meaning": "सह-अपराधी"
+  },
+  {
+    "id": 130,
+    "word": "Addict",
+    "english_meaning": "A person who is unable to stop using a harmful substance",
+    "hindi_meaning": "नशेड़ी, व्यसनी"
+  },
+  {
+    "id": 131,
+    "word": "Advocate",
+    "english_meaning": "A person who publicly supports or speaks in favour of a cause; a lawyer",
+    "hindi_meaning": "समर्थक, वकील"
+  },
+  {
+    "id": 132,
+    "word": "Amateur",
+    "english_meaning": "One who engages in an activity for pleasure rather than as a profession",
+    "hindi_meaning": "शौकिया व्यक्ति"
+  },
+  {
+    "id": 133,
+    "word": "Amputee",
+    "english_meaning": "A person who has had one or more limbs removed",
+    "hindi_meaning": "अपंग"
+  },
+  {
+    "id": 134,
+    "word": "Anchor",
+    "english_meaning": "A person who presents a radio or television programme",
+    "hindi_meaning": "कार्यक्रम संचालक"
+  },
+  {
+    "id": 135,
+    "word": "Applicant",
+    "english_meaning": "A person who formally requests something, especially a job",
+    "hindi_meaning": "आवेदक"
+  },
+  {
+    "id": 136,
+    "word": "Arsonist",
+    "english_meaning": "A person who deliberately sets fire to property",
+    "hindi_meaning": "आगजनी करने वाला"
+  },
+  {
+    "id": 137,
+    "word": "Artist",
+    "english_meaning": "One who practises one of the fine arts",
+    "hindi_meaning": "कलाकार"
+  },
+  {
+    "id": 138,
+    "word": "Assailant",
+    "english_meaning": "A person who physically attacks another",
+    "hindi_meaning": "आक्रमणकारी"
+  },
+  {
+    "id": 139,
+    "word": "Assassin",
+    "english_meaning": "A person who kills somebody, especially for political reasons",
+    "hindi_meaning": "हत्यारा"
+  },
+  {
+    "id": 140,
+    "word": "Auditor",
+    "english_meaning": "One who officially examines financial accounts or records",
+    "hindi_meaning": "लेखा-परीक्षक"
+  },
+  {
+    "id": 141,
+    "word": "Author",
+    "english_meaning": "A person who writes books",
+    "hindi_meaning": "लेखक"
+  },
+  {
+    "id": 142,
+    "word": "Autocrat",
+    "english_meaning": "A ruler who has complete power",
+    "hindi_meaning": "तानाशाह"
+  },
+  {
+    "id": 143,
+    "word": "Bellicose",
+    "english_meaning": "One who is fond of fighting",
+    "hindi_meaning": "लड़ाकू"
+  },
+  {
+    "id": 144,
+    "word": "Benefactor",
+    "english_meaning": "One who helps others by giving money",
+    "hindi_meaning": "परोपकारी"
+  },
+  {
+    "id": 145,
+    "word": "Beneficiary",
+    "english_meaning": "A person who gains as a result of something",
+    "hindi_meaning": "लाभार्थी"
+  },
+  {
+    "id": 146,
+    "word": "Blind",
+    "english_meaning": "A person who cannot see",
+    "hindi_meaning": "अंधा"
+  },
+  {
+    "id": 147,
+    "word": "Bohemian",
+    "english_meaning": "One who does not follow the usual rules of social life",
+    "hindi_meaning": "रूढ़िमुक्त"
+  },
+  {
+    "id": 148,
+    "word": "Burglar",
+    "english_meaning": "A person who breaks into buildings illegally to steal",
+    "hindi_meaning": "सेंधमार"
+  },
+  {
+    "id": 149,
+    "word": "Cacographer",
+    "english_meaning": "One who is bad at spelling",
+    "hindi_meaning": "अशुद्ध लिखने वाला"
+  },
+  {
+    "id": 150,
+    "word": "Callous",
+    "english_meaning": "One who is devoid of kind feeling",
+    "hindi_meaning": "संवेदनाहीन"
+  },
+  {
+    "id": 151,
+    "word": "Centenarian",
+    "english_meaning": "A person who is one hundred years old or more",
+    "hindi_meaning": "सौ वर्ष का व्यक्ति"
+  },
+  {
+    "id": 152,
+    "word": "Compere",
+    "english_meaning": "A person who introduces the performers in a show",
+    "hindi_meaning": "कार्यक्रम प्रस्तुतकर्ता"
+  },
+  {
+    "id": 153,
+    "word": "Compositor",
+    "english_meaning": "A person who arranges type for printing",
+    "hindi_meaning": "अक्षर-योजक"
+  },
+  {
+    "id": 154,
+    "word": "Confectioner",
+    "english_meaning": "A person who makes or sells sweets",
+    "hindi_meaning": "हलवाई"
+  },
+  {
+    "id": 155,
+    "word": "Conscientious",
+    "english_meaning": "One who does their work thoroughly and seriously",
+    "hindi_meaning": "कर्तव्यनिष्ठ"
+  },
+  {
+    "id": 156,
+    "word": "Cosmographer",
+    "english_meaning": "A person who makes maps of the universe",
+    "hindi_meaning": "ब्रह्मांडविद्"
+  },
+  {
+    "id": 157,
+    "word": "Cowherd",
+    "english_meaning": "A person who takes care of cattle",
+    "hindi_meaning": "ग्वाला"
+  },
+  {
+    "id": 158,
+    "word": "Deponent",
+    "english_meaning": "A person who gives sworn written testimony",
+    "hindi_meaning": "साक्षी"
+  },
+  {
+    "id": 159,
+    "word": "Depraved",
+    "english_meaning": "One who is morally corrupt",
+    "hindi_meaning": "चरित्रभ्रष्ट"
+  },
+  {
+    "id": 160,
+    "word": "Detective",
+    "english_meaning": "One who investigates and solves crimes",
+    "hindi_meaning": "जासूस"
+  },
+  {
+    "id": 161,
+    "word": "Eavesdropper",
+    "english_meaning": "One who listens secretly to private conversations",
+    "hindi_meaning": "छिपकर बातें सुनने वाला"
+  },
+  {
+    "id": 162,
+    "word": "Ecologist",
+    "english_meaning": "A person who studies the relationships between organisms and their environment",
+    "hindi_meaning": "पारिस्थितिकी विज्ञानी"
+  },
+  {
+    "id": 163,
+    "word": "Egotist",
+    "english_meaning": "A person who talks excessively about themselves",
+    "hindi_meaning": "अहंकारी"
+  },
+  {
+    "id": 164,
+    "word": "Employer",
+    "english_meaning": "One who hires others for work",
+    "hindi_meaning": "नियोक्ता"
+  },
+  {
+    "id": 165,
+    "word": "Ergophile",
+    "english_meaning": "A person who loves work",
+    "hindi_meaning": "कार्य प्रेमी"
+  },
+  {
+    "id": 166,
+    "word": "Escort",
+    "english_meaning": "One who accompanies another for protection or guidance",
+    "hindi_meaning": "रक्षक दल, अनुरक्षक"
+  },
+  {
+    "id": 167,
+    "word": "Examinee",
+    "english_meaning": "A person who is examined",
+    "hindi_meaning": "परीक्षार्थी"
+  },
+  {
+    "id": 168,
+    "word": "Expert",
+    "english_meaning": "A person who has a lot of special knowledge",
+    "hindi_meaning": "विशेषज्ञ"
+  },
+  {
+    "id": 169,
+    "word": "Explorer",
+    "english_meaning": "A person who travels to unknown places",
+    "hindi_meaning": "खोजकर्ता"
+  },
+  {
+    "id": 170,
+    "word": "Extravagant",
+    "english_meaning": "A person who wastes money on luxury",
+    "hindi_meaning": "फिजूलखर्च"
+  },
+  {
+    "id": 171,
+    "word": "Florist",
+    "english_meaning": "A person who sells cut flowers",
+    "hindi_meaning": "फूलवाला"
+  },
+  {
+    "id": 172,
+    "word": "Foreman",
+    "english_meaning": "A worker who supervises other workers",
+    "hindi_meaning": "मिस्त्री, पर्यवेक्षक"
+  },
+  {
+    "id": 173,
+    "word": "Fundraiser",
+    "english_meaning": "A person who collects donations for a cause",
+    "hindi_meaning": "धन जुटाने वाला"
+  },
+  {
+    "id": 174,
+    "word": "Geologist",
+    "english_meaning": "A person who studies Earth materials",
+    "hindi_meaning": "भूविज्ञानी"
+  },
+  {
+    "id": 175,
+    "word": "Glazier",
+    "english_meaning": "A person who fits glass in windows",
+    "hindi_meaning": "कांच लगाने वाला"
+  },
+  {
+    "id": 176,
+    "word": "Gullible",
+    "english_meaning": "One who is easily deceived",
+    "hindi_meaning": "भोला"
+  },
+  {
+    "id": 177,
+    "word": "Heir",
+    "english_meaning": "A person who is legally entitled to inherit the property or rank of another",
+    "hindi_meaning": "वारिस"
+  },
+  {
+    "id": 178,
+    "word": "Horticulturist",
+    "english_meaning": "One who studies the art of gardening",
+    "hindi_meaning": "उद्यान विशेषज्ञ"
+  },
+  {
+    "id": 179,
+    "word": "Hostess",
+    "english_meaning": "A woman who entertains guests",
+    "hindi_meaning": "मेजवान महिला"
+  },
+  {
+    "id": 180,
+    "word": "Hot-headed",
+    "english_meaning": "One who loses temper very soon",
+    "hindi_meaning": "गर्म दिमाग वाला"
+  },
+  {
+    "id": 181,
+    "word": "Hypocrite",
+    "english_meaning": "A person who pretends to be what they are not",
+    "hindi_meaning": "ढोंगी"
+  },
+  {
+    "id": 182,
+    "word": "Immigrant",
+    "english_meaning": "A person who comes to a foreign country to settle",
+    "hindi_meaning": "आप्रवासी"
+  },
+  {
+    "id": 183,
+    "word": "Improvident",
+    "english_meaning": "One who is too careless to plan for the future",
+    "hindi_meaning": "अदूरदर्शी"
+  },
+  {
+    "id": 184,
+    "word": "Insolvent",
+    "english_meaning": "One who is unable to pay debts",
+    "hindi_meaning": "दिवालिया"
+  },
+  {
+    "id": 185,
+    "word": "Insurgent",
+    "english_meaning": "A person who rebels against authority",
+    "hindi_meaning": "विद्रोही"
+  },
+  {
+    "id": 186,
+    "word": "Interloper",
+    "english_meaning": "One who interferes in the affairs of others",
+    "hindi_meaning": "हस्तक्षेप करने वाला"
+  },
+  {
+    "id": 187,
+    "word": "Intermediary",
+    "english_meaning": "One who intervenes between two parties to settle differences",
+    "hindi_meaning": "मध्यस्थ"
+  },
+  {
+    "id": 188,
+    "word": "Intestate",
+    "english_meaning": "One who dies without making a valid will",
+    "hindi_meaning": "बिना वसीयत मरा हुआ"
+  },
+  {
+    "id": 189,
+    "word": "Intruder",
+    "english_meaning": "A person who enters without any invitation",
+    "hindi_meaning": "घुसपैठिया"
+  },
+  {
+    "id": 190,
+    "word": "Invigilator",
+    "english_meaning": "A person who supervises during an examination",
+    "hindi_meaning": "निरीक्षक"
+  },
+  {
+    "id": 191,
+    "word": "Lapidary",
+    "english_meaning": "A person who cuts and polishes gems",
+    "hindi_meaning": "रत्न तराशने वाला"
+  },
+  {
+    "id": 192,
+    "word": "Libertarian",
+    "english_meaning": "A person who believes in personal freedom of thought",
+    "hindi_meaning": "मुक्तिवादी"
+  },
+  {
+    "id": 193,
+    "word": "Literate",
+    "english_meaning": "One who can read and write",
+    "hindi_meaning": "साक्षर"
+  },
+  {
+    "id": 194,
+    "word": "Luminary",
+    "english_meaning": "A person who inspires others intellectually or morally",
+    "hindi_meaning": "विद्वान, प्रकाशमान"
+  },
+  {
+    "id": 195,
+    "word": "Malcontent",
+    "english_meaning": "One who is never happy with what he has",
+    "hindi_meaning": "असंतोषी"
+  },
+  {
+    "id": 196,
+    "word": "Masochist",
+    "english_meaning": "One who obtains pleasure from receiving pain",
+    "hindi_meaning": "पीड़ा प्रेमी"
+  },
+  {
+    "id": 197,
+    "word": "Matriarch",
+    "english_meaning": "A woman who is the head of the family",
+    "hindi_meaning": "मातृ-सत्ता"
+  },
+  {
+    "id": 198,
+    "word": "Mechanic",
+    "english_meaning": "A person who repairs and maintains machines",
+    "hindi_meaning": "मिस्त्री"
+  },
+  {
+    "id": 199,
+    "word": "Melophile",
+    "english_meaning": "One who loves music",
+    "hindi_meaning": "संगीत प्रेमी"
+  },
+  {
+    "id": 200,
+    "word": "Mendicant",
+    "english_meaning": "One who goes from place to place, begging",
+    "hindi_meaning": "भिखारी"
+  },
+  {
+    "id": 201,
+    "word": "Migrant",
+    "english_meaning": "A traveller who moves from one region to another",
+    "hindi_meaning": "प्रवासी"
+  },
+  {
+    "id": 202,
+    "word": "Miser",
+    "english_meaning": "One who loves money and hates spending it",
+    "hindi_meaning": "कंजूस"
+  },
+  {
+    "id": 203,
+    "word": "Misogynist",
+    "english_meaning": "A person who hates women",
+    "hindi_meaning": "स्त्री-द्वेषी"
+  },
+  {
+    "id": 204,
+    "word": "Misoneist",
+    "english_meaning": "One who hates new things",
+    "hindi_meaning": "नूतनता-द्वेषी"
+  },
+  {
+    "id": 205,
+    "word": "Monogamist",
+    "english_meaning": "A person who has only one spouse at a time",
+    "hindi_meaning": "एकविवाहवादी"
+  },
+  {
+    "id": 206,
+    "word": "Negotiator",
+    "english_meaning": "One who mediates in a deal or complex situation",
+    "hindi_meaning": "समझौताकार"
+  },
+  {
+    "id": 207,
+    "word": "Neophyte",
+    "english_meaning": "A person who has recently started an activity",
+    "hindi_meaning": "नौसिखिया"
+  },
+  {
+    "id": 208,
+    "word": "Nonagenarian",
+    "english_meaning": "One who is between ninety and one hundred years old",
+    "hindi_meaning": "नब्बे वर्ष का"
+  },
+  {
+    "id": 209,
+    "word": "Novice",
+    "english_meaning": "A person who is new to a profession",
+    "hindi_meaning": "नौसिखिया"
+  },
+  {
+    "id": 210,
+    "word": "Numerologist",
+    "english_meaning": "One who studies the occult meanings of numbers",
+    "hindi_meaning": "अंक-शास्त्री"
+  },
+  {
+    "id": 211,
+    "word": "Octogenarian",
+    "english_meaning": "A person who is between eighty and eighty-nine years old",
+    "hindi_meaning": "अस्सी वर्ष का"
+  },
+  {
+    "id": 212,
+    "word": "Ostler",
+    "english_meaning": "A person who looks after horses at an inn",
+    "hindi_meaning": "घोड़ों की देखभाल करने वाला"
+  },
+  {
+    "id": 213,
+    "word": "Outlaw",
+    "english_meaning": "A person who has broken the law and is a fugitive",
+    "hindi_meaning": "डाकू, अपराधी"
+  },
+  {
+    "id": 214,
+    "word": "Palaeontologist",
+    "english_meaning": "A person who studies fossils",
+    "hindi_meaning": "जीवाश्म विज्ञानी"
+  },
+  {
+    "id": 215,
+    "word": "Parasite",
+    "english_meaning": "One who lives or survives on others",
+    "hindi_meaning": "परजीवी"
+  },
+  {
+    "id": 216,
+    "word": "Pariah",
+    "english_meaning": "A person who is rejected and avoided by society",
+    "hindi_meaning": "बहिष्कृत"
+  },
+  {
+    "id": 217,
+    "word": "Parvenu",
+    "english_meaning": "One who has suddenly become rich but lacks social grace",
+    "hindi_meaning": "नवधनिक"
+  },
+  {
+    "id": 218,
+    "word": "Pauper",
+    "english_meaning": "One who has no money or means of livelihood",
+    "hindi_meaning": "कंगाल"
+  },
+  {
+    "id": 219,
+    "word": "Pedestrian",
+    "english_meaning": "A person who walks on foot rather than travelling in a vehicle",
+    "hindi_meaning": "पैदल यात्री"
+  },
+  {
+    "id": 220,
+    "word": "Perceptive",
+    "english_meaning": "One who quickly understands and responds to situations",
+    "hindi_meaning": "समझदार, संवेदनशील"
+  },
+  {
+    "id": 221,
+    "word": "Philistine",
+    "english_meaning": "A person who lacks interest in art, culture, or refined ideas",
+    "hindi_meaning": "कलाहीन"
+  },
+  {
+    "id": 222,
+    "word": "Philogynist",
+    "english_meaning": "A person who likes or admires women",
+    "hindi_meaning": "नारी प्रेमी"
+  },
+  {
+    "id": 223,
+    "word": "Physician",
+    "english_meaning": "A doctor who specialises in general medicine",
+    "hindi_meaning": "चिकित्सक"
+  },
+  {
+    "id": 224,
+    "word": "Pioneer",
+    "english_meaning": "One who is among the first to explore or develop something",
+    "hindi_meaning": "अग्रणी"
+  },
+  {
+    "id": 225,
+    "word": "Pirate",
+    "english_meaning": "A person who attacks and robs ships at sea",
+    "hindi_meaning": "समुद्री डाकू"
+  },
+  {
+    "id": 226,
+    "word": "Plagiarist",
+    "english_meaning": "One who uses another person's work as their own",
+    "hindi_meaning": "साहित्यिक चोर"
+  },
+  {
+    "id": 227,
+    "word": "Plaintiff",
+    "english_meaning": "A person who brings a case against another in court",
+    "hindi_meaning": "वादी, अभियोगी"
+  },
+  {
+    "id": 228,
+    "word": "Plumber",
+    "english_meaning": "One who repairs leaking water pipes",
+    "hindi_meaning": "नलसाज"
+  },
+  {
+    "id": 229,
+    "word": "Polygamist",
+    "english_meaning": "A person who has more than one spouse",
+    "hindi_meaning": "बहुविवाही"
+  },
+  {
+    "id": 230,
+    "word": "Predecessor",
+    "english_meaning": "A person who held a position before the current holder",
+    "hindi_meaning": "पूर्वज, पूर्वगामी"
+  },
+  {
+    "id": 231,
+    "word": "Prowler",
+    "english_meaning": "A person who moves stealthily with a view to committing a crime",
+    "hindi_meaning": "चोर"
+  },
+  {
+    "id": 232,
+    "word": "Psephologist",
+    "english_meaning": "One who studies election trends using polls",
+    "hindi_meaning": "चुनाव विश्लेषक"
+  },
+  {
+    "id": 233,
+    "word": "Punter",
+    "english_meaning": "A person who gambles or makes a risky investment",
+    "hindi_meaning": "जुआरी"
+  },
+  {
+    "id": 234,
+    "word": "Raconteur",
+    "english_meaning": "A person who is good at telling stories",
+    "hindi_meaning": "किस्सागो"
+  },
+  {
+    "id": 235,
+    "word": "Rebel",
+    "english_meaning": "One who opposes a government",
+    "hindi_meaning": "विद्रोही"
+  },
+  {
+    "id": 236,
+    "word": "Renegade",
+    "english_meaning": "One who deserts their principles or party",
+    "hindi_meaning": "पाखंडी, दलबदलू"
+  },
+  {
+    "id": 237,
+    "word": "Samaritan",
+    "english_meaning": "One who helps a person in need",
+    "hindi_meaning": "नेक इंसान"
+  },
+  {
+    "id": 238,
+    "word": "Scapegoat",
+    "english_meaning": "A person who is blamed for the wrongdoings of others",
+    "hindi_meaning": "बली का बकरा"
+  },
+  {
+    "id": 239,
+    "word": "Scatterbrain",
+    "english_meaning": "A person who is forgetful and unable to concentrate",
+    "hindi_meaning": "भूलक्कड़"
+  },
+  {
+    "id": 240,
+    "word": "Scriptwriter",
+    "english_meaning": "A person who writes screenplays",
+    "hindi_meaning": "पटकथा लेखक"
+  },
+  {
+    "id": 241,
+    "word": "Sculptor",
+    "english_meaning": "A person who shapes figures out of stone or clay",
+    "hindi_meaning": "मूर्तिकार"
+  },
+  {
+    "id": 242,
+    "word": "Seer",
+    "english_meaning": "A person who can foresee future events",
+    "hindi_meaning": "द्रष्टा, भविष्यवक्ता"
+  },
+  {
+    "id": 243,
+    "word": "Sexagenarian",
+    "english_meaning": "A person who is between 60 and 69 years old",
+    "hindi_meaning": "साठ वर्ष की आयु का मनुष्य"
+  },
+  {
+    "id": 244,
+    "word": "Snob",
+    "english_meaning": "A person who believes that their tastes and interests are superior to those of others",
+    "hindi_meaning": "घमंडी"
+  },
+  {
+    "id": 245,
+    "word": "Soliloquist",
+    "english_meaning": "A person who speaks their thoughts aloud when alone",
+    "hindi_meaning": "अपने आप से बातें करने वाला"
+  },
+  {
+    "id": 246,
+    "word": "Spendthrift",
+    "english_meaning": "A person who spends money in an extravagant, irresponsible way",
+    "hindi_meaning": "फिजूलखर्च"
+  },
+  {
+    "id": 247,
+    "word": "Spokesperson",
+    "english_meaning": "A person who makes statements on behalf of a group or individual",
+    "hindi_meaning": "प्रवक्ता"
+  },
+  {
+    "id": 248,
+    "word": "Stowaway",
+    "english_meaning": "A person who hides aboard a ship, aircraft, or other vehicle for a free passage",
+    "hindi_meaning": "चोरी-छिपे यात्रा करने वाला"
+  },
+  {
+    "id": 249,
+    "word": "Sycophant",
+    "english_meaning": "A person who acts obsequiously towards someone important in order to gain advantage",
+    "hindi_meaning": "चापलूस"
+  },
+  {
+    "id": 250,
+    "word": "Taxidermist",
+    "english_meaning": "A person who prepares, stuffs, and mounts the skins of animals",
+    "hindi_meaning": "चर्मप्रसाधक"
+  },
+  {
+    "id": 251,
+    "word": "Theologian",
+    "english_meaning": "A person who engages or is an expert in theology",
+    "hindi_meaning": "धर्मविज्ञानी"
+  },
+  {
+    "id": 252,
+    "word": "Traitor",
+    "english_meaning": "A person who betrays a friend, country, or principle",
+    "hindi_meaning": "देशद्रोही"
+  },
+  {
+    "id": 253,
+    "word": "Transgressor",
+    "english_meaning": "One who violates a law",
+    "hindi_meaning": "नियम तोड़ने वाला"
+  },
+  {
+    "id": 254,
+    "word": "Truant",
+    "english_meaning": "A pupil who stays away from school without leave or explanation",
+    "hindi_meaning": "भगोड़ा विद्यार्थी"
+  },
+  {
+    "id": 255,
+    "word": "Turncoat",
+    "english_meaning": "A person who deserts one party or cause in order to join an opposing one",
+    "hindi_meaning": "दलबदलू"
+  },
+  {
+    "id": 256,
+    "word": "Usher",
+    "english_meaning": "A person who shows people to their seats, especially in a cinema or theatre or at a wedding",
+    "hindi_meaning": "प्रवेशक"
+  },
+  {
+    "id": 257,
+    "word": "Usurer",
+    "english_meaning": "A person who lends money at unreasonably high rates of interest",
+    "hindi_meaning": "सूदखोर"
+  },
+  {
+    "id": 258,
+    "word": "Vagabond",
+    "english_meaning": "A person who wanders from place to place without a home or job",
+    "hindi_meaning": "खानाबदोश"
+  },
+  {
+    "id": 259,
+    "word": "Valetudinarian",
+    "english_meaning": "A person who is unduly anxious about their health",
+    "hindi_meaning": "स्वस्थाय-चिंतक"
+  },
+  {
+    "id": 260,
+    "word": "Vandal",
+    "english_meaning": "A person who deliberately destroys or damages public or private property",
+    "hindi_meaning": "तोड़-फोड़ करने वाला"
+  },
+  {
+    "id": 261,
+    "word": "Veteran",
+    "english_meaning": "A person who has had long experience in a particular field",
+    "hindi_meaning": "अनुभवी"
+  },
+  {
+    "id": 262,
+    "word": "Voyager",
+    "english_meaning": "A person who goes on a long journey, especially by sea",
+    "hindi_meaning": "यात्री"
+  },
+  {
+    "id": 263,
+    "word": "Wag",
+    "english_meaning": "A person who likes to make jokes",
+    "hindi_meaning": "मजाकिया"
+  },
+  {
+    "id": 264,
+    "word": "Entomologist",
+    "english_meaning": "An analytical researcher specializing in the study of insects",
+    "hindi_meaning": "कीट-वैज्ञानिक"
+  },
+  {
+    "id": 265,
+    "word": "Pluviologist",
+    "english_meaning": "A professional who studies rainfall and weather patterns",
+    "hindi_meaning": "वर्षा-विज्ञानी"
+  }
+]

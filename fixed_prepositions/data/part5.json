@@ -1,0 +1,702 @@
+[
+  {
+    "id": 401,
+    "word": "Run over (revisit)",
+    "hindi_meaning": "किसी चीज को दोहराना / दुर्घटना में कुचल देना।",
+    "explanation": "To review or hit with a vehicle.",
+    "usage_sentence": "Let's run over the details again."
+  },
+  {
+    "id": 402,
+    "word": "Satisfied with",
+    "hindi_meaning": "संतुष्ट होना",
+    "explanation": "Happy or content with something.",
+    "usage_sentence": "She is satisfied with her job."
+  },
+  {
+    "id": 403,
+    "word": "Seek for",
+    "hindi_meaning": "खोजना।",
+    "explanation": "To search for.",
+    "usage_sentence": "She is seeking for a solution."
+  },
+  {
+    "id": 404,
+    "word": "Sell by (date)",
+    "hindi_meaning": "एक तारीख तक बेचा जाना चाहिए",
+    "explanation": "Used to indicate the date by which a product should be sold.",
+    "usage_sentence": "This milk should be sold by April 10."
+  },
+  {
+    "id": 405,
+    "word": "Senior/junior/prior/prefer/inferior/superior to",
+    "hindi_meaning": "से ऊँचा / निचला / बेहतर / पहले",
+    "explanation": "Used for comparison.",
+    "usage_sentence": "He is senior to me in rank."
+  },
+  {
+    "id": 406,
+    "word": "Sentence to",
+    "hindi_meaning": "सजा देना।",
+    "explanation": "To punish legally.",
+    "usage_sentence": "He was sentenced to five years in prison."
+  },
+  {
+    "id": 407,
+    "word": "Set aside",
+    "hindi_meaning": "अलग रखना या रद्द करना",
+    "explanation": "To reserve or ignore for a special purpose.",
+    "usage_sentence": "The judge set aside the verdict."
+  },
+  {
+    "id": 408,
+    "word": "Set off",
+    "hindi_meaning": "यात्रा शुरू करना / विस्फोट करना।",
+    "explanation": "To start a journey or cause explosion.",
+    "usage_sentence": "They set off early in the morning."
+  },
+  {
+    "id": 409,
+    "word": "Set out for",
+    "hindi_meaning": "यात्रा पर निकलना।",
+    "explanation": "To start a journey.",
+    "usage_sentence": "They set out for the village early."
+  },
+  {
+    "id": 410,
+    "word": "Set up",
+    "hindi_meaning": "स्थापित करना / फंसाना।",
+    "explanation": "To establish or frame someone.",
+    "usage_sentence": "They set up a new business."
+  },
+  {
+    "id": 411,
+    "word": "Settle down",
+    "hindi_meaning": "स्थायी हो जाना / शांत होना।",
+    "explanation": "To become calm or stable.",
+    "usage_sentence": "He finally settled down in his career."
+  },
+  {
+    "id": 412,
+    "word": "Short of",
+    "hindi_meaning": "की कमी होना।",
+    "explanation": "Lacking something.",
+    "usage_sentence": "We are short of time."
+  },
+  {
+    "id": 413,
+    "word": "Shout at",
+    "hindi_meaning": "चिल्लाना (गुस्से में)।",
+    "explanation": "To yell angrily.",
+    "usage_sentence": "He shouted at his brother."
+  },
+  {
+    "id": 414,
+    "word": "Shout to",
+    "hindi_meaning": "चिल्लाना (सुनाने के लिए)।",
+    "explanation": "To call out loudly.",
+    "usage_sentence": "She shouted to her friend across the street."
+  },
+  {
+    "id": 415,
+    "word": "Show off",
+    "hindi_meaning": "दिखावा करना।",
+    "explanation": "To boast or brag.",
+    "usage_sentence": "He always shows off his gadgets."
+  },
+  {
+    "id": 416,
+    "word": "Show off",
+    "hindi_meaning": "दिखावा करना।",
+    "explanation": "To boast.",
+    "usage_sentence": "He always shows off his new gadgets."
+  },
+  {
+    "id": 417,
+    "word": "Show up",
+    "hindi_meaning": "दिखाई देना / उपस्थित होना।",
+    "explanation": "To appear.",
+    "usage_sentence": "She showed up late to the party."
+  },
+  {
+    "id": 418,
+    "word": "Sick at heart",
+    "hindi_meaning": "बहुत दुखी होना",
+    "explanation": "To feel deeply sad or emotionally distressed.",
+    "usage_sentence": "She was sick at heart after hearing the news."
+  },
+  {
+    "id": 419,
+    "word": "Sick of",
+    "hindi_meaning": "ऊब जाना",
+    "explanation": "Fed up with something.",
+    "usage_sentence": "I am sick of all these complaints."
+  },
+  {
+    "id": 420,
+    "word": "Similar to",
+    "hindi_meaning": "मिलता-जुलता।",
+    "explanation": "Resembling.",
+    "usage_sentence": "This painting is similar to that one."
+  },
+  {
+    "id": 421,
+    "word": "Slave to",
+    "hindi_meaning": "गुलाम होना।",
+    "explanation": "Controlled by something.",
+    "usage_sentence": "He is a slave to his habits."
+  },
+  {
+    "id": 422,
+    "word": "Smile at",
+    "hindi_meaning": "मुस्कुराकर प्रतिक्रिया देना",
+    "explanation": "To show a smile directed toward someone.",
+    "usage_sentence": "She smiled at the baby."
+  },
+  {
+    "id": 423,
+    "word": "Solution to a problem",
+    "hindi_meaning": "समस्या का हल।",
+    "explanation": "Answer or fix to a problem.",
+    "usage_sentence": "We need a solution to this problem."
+  },
+  {
+    "id": 424,
+    "word": "Speak for",
+    "hindi_meaning": "किसी की ओर से बोलना।",
+    "explanation": "To represent or advocate.",
+    "usage_sentence": "He spoke for the entire group."
+  },
+  {
+    "id": 425,
+    "word": "Speak of",
+    "hindi_meaning": "किसी बात का जिक्र करना या उसके बारे में बात करना",
+    "explanation": "To mention or talk about something or someone.",
+    "usage_sentence": "He never spoke of his problems to anyone."
+  },
+  {
+    "id": 426,
+    "word": "Speak out",
+    "hindi_meaning": "स्पष्ट रूप से बोलना।",
+    "explanation": "To express openly.",
+    "usage_sentence": "He spoke out against injustice."
+  },
+  {
+    "id": 427,
+    "word": "Spring from something",
+    "hindi_meaning": "किसी चीज से उत्पन्न होना",
+    "explanation": "To originate or arise from something.",
+    "usage_sentence": "Her anger springs from deep frustration."
+  },
+  {
+    "id": 428,
+    "word": "Stand by",
+    "hindi_meaning": "साथ देना / समर्थन करना",
+    "explanation": "To support someone.",
+    "usage_sentence": "True friends stand by you in trouble."
+  },
+  {
+    "id": 429,
+    "word": "Stand for",
+    "hindi_meaning": "प्रतीक होना / समर्थन करना।",
+    "explanation": "To represent or support.",
+    "usage_sentence": "UN stands for United Nations."
+  },
+  {
+    "id": 430,
+    "word": "Stand out",
+    "hindi_meaning": "उभर कर सामने आना।",
+    "explanation": "To be noticeable.",
+    "usage_sentence": "She stands out in a crowd."
+  },
+  {
+    "id": 431,
+    "word": "Stand up for",
+    "hindi_meaning": "समर्थन करना।",
+    "explanation": "To defend or support.",
+    "usage_sentence": "She stood up for her rights."
+  },
+  {
+    "id": 432,
+    "word": "Stare at",
+    "hindi_meaning": "घूरना",
+    "explanation": "To look at someone/something fixedly.",
+    "usage_sentence": "Stop staring at him."
+  },
+  {
+    "id": 433,
+    "word": "Start for + place",
+    "hindi_meaning": "कहीं के लिए रवाना होना",
+    "explanation": "To begin a journey toward a place.",
+    "usage_sentence": "They started for Mumbai in the morning."
+  },
+  {
+    "id": 434,
+    "word": "Steeped in",
+    "hindi_meaning": "में डूबा हुआ।",
+    "explanation": "Deeply involved or surrounded by.",
+    "usage_sentence": "The town is steeped in history."
+  },
+  {
+    "id": 435,
+    "word": "Stick out",
+    "hindi_meaning": "दिखाई देना / बाहर निकलना।",
+    "explanation": "To protrude or be noticeable.",
+    "usage_sentence": "His shirt was sticking out."
+  },
+  {
+    "id": 436,
+    "word": "Stick to",
+    "hindi_meaning": "बने रहना।",
+    "explanation": "To remain faithful or consistent.",
+    "usage_sentence": "Stick to your principles."
+  },
+  {
+    "id": 437,
+    "word": "Submit to",
+    "hindi_meaning": "किसी के अधीन होना या किसी के नियंत्रण को स्वीकार करना",
+    "explanation": "To accept the authority or control of someone or something.",
+    "usage_sentence": "He refused to submit to the new rules."
+  },
+  {
+    "id": 438,
+    "word": "Subscription to",
+    "hindi_meaning": "सदस्यता या सदस्य शुल्क।",
+    "explanation": "Agreement to receive something regularly.",
+    "usage_sentence": "He took a subscription to the magazine."
+  },
+  {
+    "id": 439,
+    "word": "Succeed in",
+    "hindi_meaning": "किसी कार्य में सफल होना",
+    "explanation": "To achieve success in doing something.",
+    "usage_sentence": "She succeeded in passing the tough exam."
+  },
+  {
+    "id": 440,
+    "word": "Succumb to",
+    "hindi_meaning": "किसी चीज के सामने झुक जाना या हार मान लेना।",
+    "explanation": "To yield or give in to something.",
+    "usage_sentence": "He succumbed to pressure from his family."
+  },
+  {
+    "id": 441,
+    "word": "Suffer from",
+    "hindi_meaning": "किसी रोग या परेशानी से पीड़ित होना",
+    "explanation": "To experience a disease or hardship.",
+    "usage_sentence": "He suffers from diabetes."
+  },
+  {
+    "id": 442,
+    "word": "Suggest to / Propose to + person",
+    "hindi_meaning": "किसी को सुझाव देना",
+    "explanation": "To offer an idea to someone.",
+    "usage_sentence": "I suggested to him that he should take rest."
+  },
+  {
+    "id": 443,
+    "word": "Sure of",
+    "hindi_meaning": "निश्चित होना।",
+    "explanation": "Confident or certain.",
+    "usage_sentence": "I am sure of his success."
+  },
+  {
+    "id": 444,
+    "word": "Surprise at",
+    "hindi_meaning": "आश्चर्य होना",
+    "explanation": "To be amazed by something.",
+    "usage_sentence": "We were surprised at the results."
+  },
+  {
+    "id": 445,
+    "word": "Surprised at",
+    "hindi_meaning": "किसी बात पर हैरान होना",
+    "explanation": "To feel shock or amazement due to something.",
+    "usage_sentence": "I was surprised at his reaction."
+  },
+  {
+    "id": 446,
+    "word": "Suspicious of",
+    "hindi_meaning": "संदेह करना।",
+    "explanation": "Distrustful or doubtful.",
+    "usage_sentence": "He was suspicious of her behavior."
+  },
+  {
+    "id": 447,
+    "word": "Take after",
+    "hindi_meaning": "किसी की तरह होना (आमतौर पर परिवार में)।",
+    "explanation": "To resemble.",
+    "usage_sentence": "She takes after her mother."
+  },
+  {
+    "id": 448,
+    "word": "Take care of something/someone",
+    "hindi_meaning": "किसी की देखभाल करना या ध्यान रखना",
+    "explanation": "To look after or be responsible for someone or something.",
+    "usage_sentence": "He takes care of his younger brother."
+  },
+  {
+    "id": 449,
+    "word": "Take in",
+    "hindi_meaning": "समझना / अपनाना / धोखा खाना।",
+    "explanation": "To absorb or deceive.",
+    "usage_sentence": "She was taken in by his charm."
+  },
+  {
+    "id": 450,
+    "word": "Take off",
+    "hindi_meaning": "उड़ान भरना / प्रचलित होना।",
+    "explanation": "To become successful or depart.",
+    "usage_sentence": "The plane took off on time."
+  },
+  {
+    "id": 451,
+    "word": "Take out",
+    "hindi_meaning": "निकालना / ले जाना।",
+    "explanation": "To remove or take someone out.",
+    "usage_sentence": "He took out his phone."
+  },
+  {
+    "id": 452,
+    "word": "Take over",
+    "hindi_meaning": "प्रभार लेना।",
+    "explanation": "To assume control.",
+    "usage_sentence": "He took over the company last year."
+  },
+  {
+    "id": 453,
+    "word": "Take over",
+    "hindi_meaning": "संभालना / कार्यभार लेना।",
+    "explanation": "To assume control.",
+    "usage_sentence": "He took over the company."
+  },
+  {
+    "id": 454,
+    "word": "Take to",
+    "hindi_meaning": "आदत डाल लेना।",
+    "explanation": "To develop a liking or habit.",
+    "usage_sentence": "He has taken to gardening."
+  },
+  {
+    "id": 455,
+    "word": "Talk over",
+    "hindi_meaning": "विचार विमर्श करना।",
+    "explanation": "To discuss.",
+    "usage_sentence": "Let's talk it over before deciding."
+  },
+  {
+    "id": 456,
+    "word": "Thank + someone + for + (reason)",
+    "hindi_meaning": "किसी को धन्यवाद देना",
+    "explanation": "To express gratitude for a specific action, help, gift, or kindness.",
+    "usage_sentence": "They thanked the teacher for her guidance."
+  },
+  {
+    "id": 457,
+    "word": "Thank someone for",
+    "hindi_meaning": "किसी को किसी चीज के लिए धन्यवाद देना",
+    "explanation": "To express gratitude to someone for something.",
+    "usage_sentence": "She thanked him for his help."
+  },
+  {
+    "id": 458,
+    "word": "Think about",
+    "hindi_meaning": "विचार करना।",
+    "explanation": "To reflect or consider deeply.",
+    "usage_sentence": "I'll think about your proposal."
+  },
+  {
+    "id": 459,
+    "word": "Think of",
+    "hindi_meaning": "ध्यान में लाना / याद करना।",
+    "explanation": "To recall or consider.",
+    "usage_sentence": "Think of a number between one and ten."
+  },
+  {
+    "id": 460,
+    "word": "Through thick and thin",
+    "hindi_meaning": "हर परिस्थिति में साथ देना",
+    "explanation": "In both good and bad times.",
+    "usage_sentence": "She stood by him through thick and thin."
+  },
+  {
+    "id": 461,
+    "word": "Tide over",
+    "hindi_meaning": "कठिन समय को पार करने में मदद करना",
+    "explanation": "To help someone manage through a difficult time.",
+    "usage_sentence": "His savings helped him tide over the crisis."
+  },
+  {
+    "id": 462,
+    "word": "Time by your watch",
+    "hindi_meaning": "किसी की घड़ी के अनुसार समय बताना",
+    "explanation": "To tell the time according to someone's watch.",
+    "usage_sentence": "What's the time by your watch?"
+  },
+  {
+    "id": 463,
+    "word": "Tired of",
+    "hindi_meaning": "थक जाना / ऊब जाना",
+    "explanation": "Fed up or exhausted with something.",
+    "usage_sentence": "I am tired of waiting."
+  },
+  {
+    "id": 464,
+    "word": "Track down",
+    "hindi_meaning": "ढूँढ निकालना।",
+    "explanation": "To locate.",
+    "usage_sentence": "Police tracked down the criminal."
+  },
+  {
+    "id": 465,
+    "word": "Traitor to",
+    "hindi_meaning": "गद्दार होना।",
+    "explanation": "A person who betrays.",
+    "usage_sentence": "He was labeled a traitor to his country."
+  },
+  {
+    "id": 466,
+    "word": "Tremble with",
+    "hindi_meaning": "काँपना।",
+    "explanation": "To shake due to an emotion.",
+    "usage_sentence": "He trembled with fear."
+  },
+  {
+    "id": 467,
+    "word": "True to + word",
+    "hindi_meaning": "कथन के प्रति सच्चा।",
+    "explanation": "Loyal or faithful.",
+    "usage_sentence": "He was true to his word."
+  },
+  {
+    "id": 468,
+    "word": "Trust in",
+    "hindi_meaning": "किसी पर पूरा भरोसा करना",
+    "explanation": "To have strong faith or confidence in someone or something.",
+    "usage_sentence": "He trusts in the power of prayer."
+  },
+  {
+    "id": 469,
+    "word": "Turn back",
+    "hindi_meaning": "वापस लौट जाना।",
+    "explanation": "To return.",
+    "usage_sentence": "They had to turn back due to rain."
+  },
+  {
+    "id": 470,
+    "word": "Turn down",
+    "hindi_meaning": "इंकार करना या अस्वीकार करना",
+    "explanation": "To reject an offer or request.",
+    "usage_sentence": "He turned down the job offer."
+  },
+  {
+    "id": 471,
+    "word": "Turn in",
+    "hindi_meaning": "सौंप देना / सोने जाना।",
+    "explanation": "To submit or go to bed.",
+    "usage_sentence": "He turned in his assignment."
+  },
+  {
+    "id": 472,
+    "word": "Turn in",
+    "hindi_meaning": "सौंपना / सोने जाना।",
+    "explanation": "To submit or go to bed.",
+    "usage_sentence": "I turned in my report on time."
+  },
+  {
+    "id": 473,
+    "word": "Turn off",
+    "hindi_meaning": "बंद करना / बोर करना।",
+    "explanation": "To stop or really turned me off.",
+    "usage_sentence": "That movie really turned me off."
+  },
+  {
+    "id": 474,
+    "word": "Turn on",
+    "hindi_meaning": "चालू करना / उत्तेजित करना।",
+    "explanation": "To start or excite.",
+    "usage_sentence": "She turned on the TV."
+  },
+  {
+    "id": 475,
+    "word": "Turn on",
+    "hindi_meaning": "चालू करना / उत्तेजित करना।",
+    "explanation": "To activate or excite.",
+    "usage_sentence": "He turned on the lights."
+  },
+  {
+    "id": 476,
+    "word": "Turn out",
+    "hindi_meaning": "परिणाम निकलना / उपस्थित होना।",
+    "explanation": "To result or attend.",
+    "usage_sentence": "It turned out to be a great evening."
+  },
+  {
+    "id": 477,
+    "word": "Turn up",
+    "hindi_meaning": "पहुँचना / आना।",
+    "explanation": "To appear or arrive.",
+    "usage_sentence": "He turned up late to the party."
+  },
+  {
+    "id": 478,
+    "word": "Turn up",
+    "hindi_meaning": "आ जाना / दिखाई देना।",
+    "explanation": "To arrive or appear.",
+    "usage_sentence": "He turned up late to the meeting."
+  },
+  {
+    "id": 479,
+    "word": "Use up",
+    "hindi_meaning": "पूरी तरह से इस्तेमाल कर लेना।",
+    "explanation": "To consume completely.",
+    "usage_sentence": "We used up all the milk."
+  },
+  {
+    "id": 480,
+    "word": "Wait for",
+    "hindi_meaning": "किसी का इंतज़ार करना",
+    "explanation": "To stay until someone or something arrives.",
+    "usage_sentence": "I waited for the bus for an hour."
+  },
+  {
+    "id": 481,
+    "word": "Walk in on",
+    "hindi_meaning": "अचानक पहुँच जाना।",
+    "explanation": "To enter suddenly.",
+    "usage_sentence": "She walked in on their conversation."
+  },
+  {
+    "id": 482,
+    "word": "Walk out on",
+    "hindi_meaning": "छोड़ देना (अचानक)।",
+    "explanation": "To abandon.",
+    "usage_sentence": "He walked out on his family."
+  },
+  {
+    "id": 483,
+    "word": "Warn off",
+    "hindi_meaning": "चेतावनी देकर दूर करना",
+    "explanation": "To tell someone to stay away.",
+    "usage_sentence": "The guard warned them off the property."
+  },
+  {
+    "id": 484,
+    "word": "Watch out for",
+    "hindi_meaning": "सावधान रहना।",
+    "explanation": "To be careful about.",
+    "usage_sentence": "Watch out for that step."
+  },
+  {
+    "id": 485,
+    "word": "Wear out",
+    "hindi_meaning": "थकाना / घिस जाना।",
+    "explanation": "To exhaust or become damaged.",
+    "usage_sentence": "These shoes are completely worn out."
+  },
+  {
+    "id": 486,
+    "word": "Wind up",
+    "hindi_meaning": "समाप्त करना।",
+    "explanation": "To end.",
+    "usage_sentence": "Let's wind up the meeting."
+  },
+  {
+    "id": 487,
+    "word": "Wind up",
+    "hindi_meaning": "समाप्त करना / फँस जाना।",
+    "explanation": "To finish or end up.",
+    "usage_sentence": "Let's wind up the meeting."
+  },
+  {
+    "id": 488,
+    "word": "With the exception of",
+    "hindi_meaning": "को छोड़कर।",
+    "explanation": "Apart from.",
+    "usage_sentence": "Everyone was present with the exception of John."
+  },
+  {
+    "id": 489,
+    "word": "Withdraw from",
+    "hindi_meaning": "किसी चीज से हट जाना",
+    "explanation": "To pull out or remove oneself from something.",
+    "usage_sentence": "She withdrew from the competition."
+  },
+  {
+    "id": 490,
+    "word": "Work against",
+    "hindi_meaning": "विरोध में काम करना।",
+    "explanation": "To be detrimental to.",
+    "usage_sentence": "Stress works against productivity."
+  },
+  {
+    "id": 491,
+    "word": "Work out",
+    "hindi_meaning": "समझ जाना / हल करना।",
+    "explanation": "To solve or exercise.",
+    "usage_sentence": "We worked out the solution."
+  },
+  {
+    "id": 492,
+    "word": "Work out",
+    "hindi_meaning": "हल निकालना / व्यायाम करना।",
+    "explanation": "To resolve or exercise.",
+    "usage_sentence": "Let's work out the problem together."
+  },
+  {
+    "id": 493,
+    "word": "Worthy of",
+    "hindi_meaning": "योग्य होना",
+    "explanation": "Deserving of something.",
+    "usage_sentence": "His actions are worthy of praise."
+  },
+  {
+    "id": 494,
+    "word": "Write down",
+    "hindi_meaning": "लिख लेना।",
+    "explanation": "To record in writing.",
+    "usage_sentence": "Write down your homework."
+  },
+  {
+    "id": 495,
+    "word": "Write on something",
+    "hindi_meaning": "किसी विषय पर लिखना",
+    "explanation": "To compose something about a specific topic.",
+    "usage_sentence": "He wrote an article on climate change."
+  },
+  {
+    "id": 496,
+    "word": "Write to someone at the address",
+    "hindi_meaning": "किसी को विशेष पते पर पत्र लिखना",
+    "explanation": "To send a written communication to someone at a specific address.",
+    "usage_sentence": "You can write to me at this address."
+  },
+  {
+    "id": 497,
+    "word": "Yield to something",
+    "hindi_meaning": "आत्मसमर्पण करना।",
+    "explanation": "To surrender or give way.",
+    "usage_sentence": "He yielded to temptation."
+  },
+  {
+    "id": 498,
+    "word": "Zero in on",
+    "hindi_meaning": "ध्यान केंद्रित करना।",
+    "explanation": "To focus on.",
+    "usage_sentence": "They zeroed in on the main suspect."
+  },
+  {
+    "id": 499,
+    "word": "Zone out",
+    "hindi_meaning": "ध्यान भटकना।",
+    "explanation": "To lose focus.",
+    "usage_sentence": "I zoned out during the lecture."
+  },
+  {
+    "id": 500,
+    "word": "Zoom in on",
+    "hindi_meaning": "केंद्रित करना।",
+    "explanation": "To focus closely.",
+    "usage_sentence": "The camera zoomed in on her face."
+  }
+]

@@ -1,0 +1,198 @@
+[
+  {
+    "id": "phobia",
+    "name": "Phobias",
+    "icon": "😨",
+    "count": 28,
+    "tag": "v0"
+  },
+  {
+    "id": "government",
+    "name": "Government & Power",
+    "icon": "🏛️",
+    "count": 17,
+    "tag": "v0"
+  },
+  {
+    "id": "ology",
+    "name": "Studies & Sciences",
+    "icon": "🔬",
+    "count": 58,
+    "tag": "v0"
+  },
+  {
+    "id": "biography",
+    "name": "Life & Writing",
+    "icon": "📖",
+    "count": 35,
+    "tag": "v0"
+  },
+  {
+    "id": "killing",
+    "name": "Acts of Killing",
+    "icon": "💀",
+    "count": 19,
+    "tag": "v0"
+  },
+  {
+    "id": "marriage",
+    "name": "Marriage Types",
+    "icon": "💍",
+    "count": 5,
+    "tag": "v0"
+  },
+  {
+    "id": "eating",
+    "name": "Eating Habits",
+    "icon": "🍽️",
+    "count": 30,
+    "tag": "v0"
+  },
+  {
+    "id": "places",
+    "name": "Places Where Things Are Kept",
+    "icon": "🏠",
+    "count": 38,
+    "tag": "v0"
+  },
+  {
+    "id": "believers",
+    "name": "Believers & Their -isms",
+    "icon": "🛐",
+    "count": 15,
+    "tag": "v0"
+  },
+  {
+    "id": "personality",
+    "name": "Personality Types",
+    "icon": "🧠",
+    "count": 22,
+    "tag": "v0"
+  },
+  {
+    "id": "condition",
+    "name": "Medical & Mental Conditions",
+    "icon": "🩺",
+    "count": 30,
+    "tag": "v0"
+  },
+  {
+    "id": "specialists",
+    "name": "Medical Specialists",
+    "icon": "👨‍⚕️",
+    "count": 17,
+    "tag": "v0"
+  },
+  {
+    "id": "language",
+    "name": "Language & Literature",
+    "icon": "💬",
+    "count": 102,
+    "tag": "v0"
+  },
+  {
+    "id": "people",
+    "name": "Special Person Categories",
+    "icon": "👥",
+    "count": 265,
+    "tag": "v0"
+  },
+  {
+    "id": "abstract",
+    "name": "Abstract Concepts",
+    "icon": "💭",
+    "count": 56,
+    "tag": "v0"
+  },
+  {
+    "id": "events",
+    "name": "Events & Processes",
+    "icon": "🔄",
+    "count": 22,
+    "tag": "v0"
+  },
+  {
+    "id": "objects",
+    "name": "Objects & Things",
+    "icon": "📦",
+    "count": 41,
+    "tag": "v0"
+  },
+  {
+    "id": "animals",
+    "name": "Animals & Their Young",
+    "icon": "🐾",
+    "count": 15,
+    "tag": "v0"
+  },
+  {
+    "id": "groupings",
+    "name": "Groups & Collections",
+    "icon": "🧩",
+    "count": 29,
+    "tag": "v0"
+  },
+  {
+    "id": "qualities",
+    "name": "Character Traits",
+    "icon": "✨",
+    "count": 55,
+    "tag": "v0"
+  },
+  {
+    "id": "relationships",
+    "name": "Social Roles",
+    "icon": "🤝",
+    "count": 20,
+    "tag": "v0"
+  },
+  {
+    "id": "disasters",
+    "name": "Disasters & Chaos",
+    "icon": "🌪",
+    "count": 10,
+    "tag": "v0"
+  },
+  {
+    "id": "sleep",
+    "name": "Sleep & Rest",
+    "icon": "😴",
+    "count": 9,
+    "tag": "v0"
+  },
+  {
+    "id": "ideology",
+    "name": "Ideologies & Philosophies",
+    "icon": "🚩",
+    "count": 28,
+    "tag": "v0"
+  },
+  {
+    "id": "top_200",
+    "name": "Others",
+    "icon": "🗂️",
+    "count": 33,
+    "tag": "B200"
+  },
+  {
+    "id": "law_crime",
+    "name": "Law & Crime",
+    "icon": "⚖️",
+    "count": 13,
+    "tag": "v0"
+  },
+  {
+    "id": "money",
+    "name": "Money & Wealth",
+    "icon": "💰",
+    "count": 29,
+    "tag": "v0"
+  },
+  {
+    "id": "new",
+    "name": "The Grand Vault",
+    "icon": "💎",
+    "count": 1209,
+    "tag": "BALL"
+  }
+]

@@ -1,0 +1,20 @@
+[
+  {
+    "id": "Q1",
+    "word": "Dubious",
+    "hindi": "संदिग्ध",
+    "answer": "Reluctant",
+    "answer_hindi": "अनिच्छुक",
+    "trick": "DOUBT= शक के कारण हिचकना",
+    "sentence": "He was dubious about joining the newcompany."
+  },
+  {
+    "id": "Q2",
+    "word": "Disguise",
+    "hindi": "भेषबदलना",
+    "answer": "Concealment",
+    "answer_hindi": "छिपाना",
+    "trick": "DIS + GUISE(Guys) - लड़कों का पहचान छिपाने के लिए भेष बदलना।",
+    "sentence": "She wore a wigand glasses as a disguise."
+  }
+]

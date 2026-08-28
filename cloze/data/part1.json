@@ -1,0 +1,176 @@
+[
+  {
+    "test_id": "cloze_test_01",
+    "title": "Cloze Test – 01: Governance and Transparency",
+    "passage": "The committee's findings were deliberately (1), avoiding direct criticism of senior officials while hinting at procedural lapses. Such (2) language, though diplomatically framed, failed to satisfy observers demanding transparency. Critics argued that the report (3) the seriousness of the issue, thereby weakening its overall impact. This approach further (4) public skepticism, raising doubts about institutional credibility. Consequently, experts stressed the necessity of restoring public (5) in governance mechanisms.",
+    "questions": [
+      {
+        "question_id": "Q1",
+        "question_number": 1,
+        "blank_position": "(1)",
+        "options": [
+          {"option_id": "A", "option_text": "Explicit"},
+          {"option_id": "B", "option_text": "Candid"},
+          {"option_id": "C", "option_text": "Ambiguous"},
+          {"option_id": "D", "option_text": "Blunt"}
+        ],
+        "correct_answer": {
+          "option_id": "C",
+          "option_text": "Ambiguous"
+        },
+        "solution": "Ambiguous: Unclear or open to more than one interpretation (matches \"avoiding direct criticism\")."
+      },
+      {
+        "question_id": "Q2",
+        "question_number": 2,
+        "blank_position": "(2)",
+        "options": [
+          {"option_id": "A", "option_text": "Emphatic"},
+          {"option_id": "B", "option_text": "Circumspect"},
+          {"option_id": "C", "option_text": "Caustic"},
+          {"option_id": "D", "option_text": "Peremptory"}
+        ],
+        "correct_answer": {
+          "option_id": "B",
+          "option_text": "Circumspect"
+        },
+        "solution": "Circumspect: Cautious and unwilling to take risks (matches \"diplomatically framed\")."
+      },
+      {
+        "question_id": "Q3",
+        "question_number": 3,
+        "blank_position": "(3)",
+        "options": [
+          {"option_id": "A", "option_text": "Downplayed"},
+          {"option_id": "B", "option_text": "Exaggerated"},
+          {"option_id": "C", "option_text": "Amplified"},
+          {"option_id": "D", "option_text": "Highlighted"}
+        ],
+        "correct_answer": {
+          "option_id": "A",
+          "option_text": "Downplayed"
+        },
+        "solution": "Downplayed: Made something appear less important than it really is."
+      },
+      {
+        "question_id": "Q4",
+        "question_number": 4,
+        "blank_position": "(4)",
+        "options": [
+          {"option_id": "A", "option_text": "Dispensed"},
+          {"option_id": "B", "option_text": "Allayed"},
+          {"option_id": "C", "option_text": "Perpetuated"},
+          {"option_id": "D", "option_text": "Resolved"}
+        ],
+        "correct_answer": {
+          "option_id": "C",
+          "option_text": "Perpetuated"
+        },
+        "solution": "Perpetuated: Made a situation (typically an undesirable one) continue indefinitely."
+      },
+      {
+        "question_id": "Q5",
+        "question_number": 5,
+        "blank_position": "(5)",
+        "options": [
+          {"option_id": "A", "option_text": "Faith"},
+          {"option_id": "B", "option_text": "Reliance"},
+          {"option_id": "C", "option_text": "Belief"},
+          {"option_id": "D", "option_text": "Trust"}
+        ],
+        "correct_answer": {
+          "option_id": "D",
+          "option_text": "Trust"
+        },
+        "solution": "Trust: The firm belief in the reliability or truth of someone/something (standard term for governance)."
+      }
+    ]
+  },
+  {
+    "test_id": "cloze_test_02",
+    "title": "Cloze Test – 02: Organizational Crisis",
+    "passage": "The sudden resignation of the senior official was met with widespread (1), as no prior indication of dissatisfaction had surfaced. Analysts described the move as (2), given the stability the department had enjoyed under his leadership. However, internal documents later revealed a pattern of (3) decision-making that had gradually alienated key stakeholders. The controversy further (4) tensions within the organization, making reconciliation increasingly difficult. Ultimately, the episode highlighted the need for strict (5) to organizational protocols.",
+    "questions": [
+      {
+        "question_id": "Q1",
+        "question_number": 1,
+        "blank_position": "(1)",
+        "options": [
+          {"option_id": "A", "option_text": "Indifference"},
+          {"option_id": "B", "option_text": "Astonishment"},
+          {"option_id": "C", "option_text": "Apprehension"},
+          {"option_id": "D", "option_text": "Resignation"}
+        ],
+        "correct_answer": {
+          "option_id": "B",
+          "option_text": "Astonishment"
+        },
+        "solution": "Astonishment: Great surprise (matches \"sudden\" and \"no prior indication\")."
+      },
+      {
+        "question_id": "Q2",
+        "question_number": 2,
+        "blank_position": "(2)",
+        "options": [
+          {"option_id": "A", "option_text": "Predictable"},
+          {"option_id": "B", "option_text": "Fortuitous"},
+          {"option_id": "C", "option_text": "Inexplicable"},
+          {"option_id": "D", "option_text": "Deliberate"}
+        ],
+        "correct_answer": {
+          "option_id": "C",
+          "option_text": "Inexplicable"
+        },
+        "solution": "Inexplicable: Unable to be explained or accounted for."
+      },
+      {
+        "question_id": "Q3",
+        "question_number": 3,
+        "blank_position": "(3)",
+        "options": [
+          {"option_id": "A", "option_text": "Impulsive"},
+          {"option_id": "B", "option_text": "Judicious"},
+          {"option_id": "C", "option_text": "Meticulous"},
+          {"option_id": "D", "option_text": "Systematic"}
+        ],
+        "correct_answer": {
+          "option_id": "A",
+          "option_text": "Impulsive"
+        },
+        "solution": "Impulsive: Acting or done without forethought (explains why stakeholders were alienated)."
+      },
+      {
+        "question_id": "Q4",
+        "question_number": 4,
+        "blank_position": "(4)",
+        "options": [
+          {"option_id": "A", "option_text": "Mitigated"},
+          {"option_id": "B", "option_text": "Alleviated"},
+          {"option_id": "C", "option_text": "Neutralized"},
+          {"option_id": "D", "option_text": "Escalated"}
+        ],
+        "correct_answer": {
+          "option_id": "D",
+          "option_text": "Escalated"
+        },
+        "solution": "Escalated: To increase rapidly or become more intense."
+      },
+      {
+        "question_id": "Q5",
+        "question_number": 5,
+        "blank_position": "(5)",
+        "options": [
+          {"option_id": "A", "option_text": "Abidance"},
+          {"option_id": "B", "option_text": "Compliance"},
+          {"option_id": "C", "option_text": "Submission"},
+          {"option_id": "D", "option_text": "Observance"}
+        ],
+        "correct_answer": {
+          "option_id": "B",
+          "option_text": "Compliance"
+        },
+        "solution": "Compliance: The act of obeying a particular rule or protocol."
+      }
+    ]
+  }
+]

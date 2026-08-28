@@ -1,0 +1,156 @@
+[
+  {
+    "id": 1,
+    "word": "Altruist",
+    "english_meaning": "A completely selfless helper devoted to the welfare of others",
+    "hindi_meaning": "परोपकारी",
+    "trick": "ALTRU = Other (Latin: alter) — doosron ke liye jeena"
+  },
+  {
+    "id": 2,
+    "word": "Ambivert",
+    "english_meaning": "An individual who exhibits a blend of both introvert and extrovert personality traits",
+    "hindi_meaning": "उभयमुखी",
+    "trick": "AMBI = Both (ambidextrous = dono haath) + VERT = Turn — dono taraf"
+  },
+  {
+    "id": 3,
+    "word": "Cynic",
+    "english_meaning": "A person who believes that people are selfish and cannot be trusted",
+    "hindi_meaning": "ऐसा व्यक्ति जो लोगों को स्वार्थी और अविश्वसनीय मानता है",
+    "trick": "Doubts everyone's goodness"
+  },
+  {
+    "id": 4,
+    "word": "Egoist",
+    "english_meaning": "A self-centred person",
+    "hindi_meaning": "केवल अपने बारे में सोचने वाला",
+    "trick": "Ego = I (Thinks only of I)"
+  },
+  {
+    "id": 5,
+    "word": "Epicure",
+    "english_meaning": "One who loves or values high-quality food, drinks, and physical pleasures",
+    "hindi_meaning": "भोगी/रसिक",
+    "trick": "EPICURUS = Greek philosopher who loved pleasure — pleasure seeker"
+  },
+  {
+    "id": 6,
+    "word": "Epicurean",
+    "english_meaning": "Lover of fine food and luxury",
+    "hindi_meaning": "रसिक / भोगी",
+    "trick": ""
+  },
+  {
+    "id": 7,
+    "word": "Extrovert",
+    "english_meaning": "An energetic, animated, and deeply outgoing or sociable individual",
+    "hindi_meaning": "बहिर्मुखी",
+    "trick": "EXTRO = Outside + VERT = Turn — baahar ki taraf muDa hua"
+  },
+  {
+    "id": 8,
+    "word": "Glutton",
+    "english_meaning": "One who gluttonously overeats or consumes an excessive amount of food",
+    "hindi_meaning": "अतिखाऊ/पेटू",
+    "trick": "GLUT = Overflow — pet mein sab GLUT ho jaata hai"
+  },
+  {
+    "id": 9,
+    "word": "Hypochondriac",
+    "english_meaning": "One worried about illness",
+    "hindi_meaning": "बीमारी को लेकर चिंतित रहने वाला",
+    "trick": "Hyper-anxious about health"
+  },
+  {
+    "id": 10,
+    "word": "Iconoclast",
+    "english_meaning": "A person who breaks or challenges established images or traditions",
+    "hindi_meaning": "मूर्तिभंजक/परंपरा तोड़ने वाला",
+    "trick": "ICON = Image + CLAST = Break — ikon todne wala"
+  },
+  {
+    "id": 11,
+    "word": "Mercenary",
+    "english_meaning": "One who works or serves only for money or personal gain",
+    "hindi_meaning": "किराए का टट्टू/लोभी",
+    "trick": "MERC = Pay (merchant = vyapari) — paise ke liye kuch bhi"
+  },
+  {
+    "id": 12,
+    "word": "Misanthrope",
+    "english_meaning": "Hater of mankind",
+    "hindi_meaning": "मानवद्वेषी",
+    "trick": ""
+  },
+  {
+    "id": 13,
+    "word": "Misologist",
+    "english_meaning": "One who hates learning, knowledge, or arguments",
+    "hindi_meaning": "ज्ञान-द्वेषी",
+    "trick": "MISO = Hate + LOGOS = Knowledge — gyan se nafrat"
+  },
+  {
+    "id": 14,
+    "word": "Narcissist",
+    "english_meaning": "A person who has excessive admiration for oneself",
+    "hindi_meaning": "स्वयं की अत्यधिक प्रशंसा करने वाला व्यक्ति",
+    "trick": "Self-obsessed"
+  },
+  {
+    "id": 15,
+    "word": "Optimist",
+    "english_meaning": "One who looks at the bright or positive side of things",
+    "hindi_meaning": "आशावादी",
+    "trick": "OPTIM = Best (optimal = sabse achha) — always sees the best"
+  },
+  {
+    "id": 16,
+    "word": "Pedant",
+    "english_meaning": "A person who shows off their narrow academic learning ostentatiously",
+    "hindi_meaning": "रूढ़िवादी विद्वान",
+    "trick": "PEDANT sounds like 'padant' — padhata rehta hai aur dikhata bhi"
+  },
+  {
+    "id": 17,
+    "word": "Pessimist",
+    "english_meaning": "One who looks at the dark or negative side of things",
+    "hindi_meaning": "निराशावादी",
+    "trick": "PESSIM = Worst (Latin: pessimus) — always sees the worst"
+  },
+  {
+    "id": 18,
+    "word": "Philanthropist",
+    "english_meaning": "A rich benefactor who loves all mankind and works for their welfare",
+    "hindi_meaning": "जनहितैषी/मानव-प्रेमी",
+    "trick": "PHILO = Love + ANTHRO = Human — insaniyat se pyar"
+  },
+  {
+    "id": 19,
+    "word": "Sadist",
+    "english_meaning": "A person who enjoys causing pain or suffering to others",
+    "hindi_meaning": "दूसरों को पीड़ा या कष्ट देकर आनंद लेने वाला व्यक्ति",
+    "trick": "Sad (bad) — enjoys others being sad/in pain"
+  },
+  {
+    "id": 20,
+    "word": "Stoic",
+    "english_meaning": "One who remains entirely indifferent to pain, pleasure, or emotions",
+    "hindi_meaning": "वैरागी/उदासीन",
+    "trick": "STOICS = Greek philosophers who felt nothing — patthar dil"
+  },
+  {
+    "id": 21,
+    "word": "Vigilante",
+    "english_meaning": "A self-appointed enforcer who takes the law into his own hands to punish criminals",
+    "hindi_meaning": "निगरानीकर्ता",
+    "trick": "VIGILANT (सतर्क) + E — self-appointed police"
+  },
+  {
+    "id": 22,
+    "word": "Zealot",
+    "english_meaning": "Blindly, fiercely, and excessively devoted to a cause",
+    "hindi_meaning": "कट्टर समर्थक",
+    "trick": "ZEAL = Passion (zealous = josh wala) — extreme zeal wala"
+  }
+]

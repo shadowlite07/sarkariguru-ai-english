@@ -1,0 +1,105 @@
+[
+  {
+    "id": 1,
+    "word": "Agnostic",
+    "english_meaning": "An individual who is fundamentally unsure or skeptical about God's existence",
+    "hindi_meaning": "अज्ञेयवादी",
+    "trick": "A = Not + GNOSIS = Knowledge — 'I don't know if God exists'"
+  },
+  {
+    "id": 2,
+    "word": "Animist",
+    "english_meaning": "One who believes spirits exist in nature",
+    "hindi_meaning": "प्रकृतिपूजक",
+    "trick": ""
+  },
+  {
+    "id": 3,
+    "word": "Atheist",
+    "english_meaning": "A person who does not believe in the existence of God",
+    "hindi_meaning": "नास्तिक",
+    "trick": "A = Not + THEIST = God believer — No God"
+  },
+  {
+    "id": 4,
+    "word": "Deist",
+    "english_meaning": "One who believes God created universe without interference",
+    "hindi_meaning": "ईश्वरवादी",
+    "trick": ""
+  },
+  {
+    "id": 5,
+    "word": "Fatalist",
+    "english_meaning": "A person who intensely believes that all events are predetermined by destiny",
+    "hindi_meaning": "भाग्यवादी",
+    "trick": "FATE + LIST — apni fate ki list pakki maanta hai"
+  },
+  {
+    "id": 6,
+    "word": "Heresy",
+    "english_meaning": "Belief contrary to accepted doctrine",
+    "hindi_meaning": "धर्मविरोधी विचार",
+    "trick": ""
+  },
+  {
+    "id": 7,
+    "word": "Monotheist",
+    "english_meaning": "One who believes in one God",
+    "hindi_meaning": "एकेश्वरवादी",
+    "trick": ""
+  },
+  {
+    "id": 8,
+    "word": "Nihilism",
+    "english_meaning": "Belief that nothing really exists",
+    "hindi_meaning": "यह विश्वास कि कुछ भी वास्तव में मौजूद नहीं है",
+    "trick": "Nihil (Nothing) — Total disbelief in existence"
+  },
+  {
+    "id": 9,
+    "word": "Nihilist",
+    "english_meaning": "One who doubts everything, rejects all religious and moral principles",
+    "hindi_meaning": "शून्यवादी",
+    "trick": "NIHIL = Nothing (nihilism = sab kuch shunya) — nothing matters"
+  },
+  {
+    "id": 10,
+    "word": "Pagan",
+    "english_meaning": "A person who follows a polytheistic or non-mainstream religion",
+    "hindi_meaning": "बहुदेववादी या गैर-प्रमुख धर्म का पालन करने वाला व्यक्ति",
+    "trick": "Follows ancient nature religions"
+  },
+  {
+    "id": 11,
+    "word": "Pantheist",
+    "english_meaning": "One who believes God is everything and everywhere",
+    "hindi_meaning": "सर्वेश्वरवादी",
+    "trick": "PAN = All + THEIST — Bhagwan hi sab kuch hai"
+  },
+  {
+    "id": 12,
+    "word": "Polytheist",
+    "english_meaning": "One who believes in many gods",
+    "hindi_meaning": "बहुदेववादी",
+    "trick": ""
+  },
+  {
+    "id": 13,
+    "word": "Theist",
+    "english_meaning": "A person who believes in the existence of God",
+    "hindi_meaning": "आस्तिक",
+    "trick": "THEO = God (theology = dharmshastra) — God exists"
+  },
+  {
+    "id": 14,
+    "word": "Apostle",
+    "english_meaning": "A person who is sent to spread a religious message or doctrine",
+    "hindi_meaning": "धर्मदूत"
+  },
+  {
+    "id": 15,
+    "word": "Heretic",
+    "english_meaning": "A person who holds beliefs contrary to established religious doctrine",
+    "hindi_meaning": "धर्मविरोधी"
+  }
+]

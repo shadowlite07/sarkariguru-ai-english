@@ -1,0 +1,218 @@
+[
+  {
+    "id": "Q1",
+    "word": "Quell",
+    "hindi": "शांतकरना",
+    "answer": "Suppress",
+    "answer_hindi": "दबाना",
+    "trick": "QU + WELL = कुएं मेंडालकर शांत कर देना",
+    "sentence": "The police were called to quell theriot."
+  },
+  {
+    "id": "Q2",
+    "word": "Quail",
+    "hindi": "डरना",
+    "answer": "Cringe",
+    "answer_hindi": "सहमजाना",
+    "trick": "QUAIL (बटेर) पक्षी शिकारी को देख डरता है",
+    "sentence": "He began toquail in the face of suchdanger."
+  },
+  {
+    "id": "Q3",
+    "word": "Quaint",
+    "hindi": "विचित्र/पुराना",
+    "answer": "Queer",
+    "answer_hindi": "अनोखा",
+    "trick": "QUAINT= Unique and old-fashioned paint.",
+    "sentence": "The village had many quaintlittlecottages."
+  },
+  {
+    "id": "Q4",
+    "word": "Quintessential",
+    "hindi": "सर्वोत्कृष्ट",
+    "answer": "Typical",
+    "answer_hindi": "आदर्श",
+    "trick": "QUINT(5) + ESSENCE = सबसे शुद्ध रूप",
+    "sentence": "She is the quintessentialhard-workingstudent."
+  },
+  {
+    "id": "Q5",
+    "word": "Queer",
+    "hindi": "अजीब",
+    "answer": "Strange",
+    "answer_hindi": "विचित्र",
+    "trick": "QUEERsounds like 'कुआर' (odd/different).",
+    "sentence": "I had a queer feeling that Iwas beingwatched."
+  },
+  {
+    "id": "Q6",
+    "word": "Quandary",
+    "hindi": "दुविधा",
+    "answer": "Dilemma",
+    "answer_hindi": "कठिनपरिस्थिति",
+    "trick": "KAUN + DARY = कौन डरेगा इस मुश्किल में?",
+    "sentence": "Thesudden decision left him in aquandary."
+  },
+  {
+    "id": "Q7",
+    "word": "Quite",
+    "hindi": "काफी",
+    "answer": "Noticeably",
+    "answer_hindi": "उल्लेखनीय",
+    "trick": "QUITE= significant amount.",
+    "sentence": "The new policy made a quite noticeablechange."
+  },
+  {
+    "id": "Q8",
+    "word": "Quip",
+    "hindi": "चुटकुला",
+    "answer": "Joke",
+    "answer_hindi": "मजाक",
+    "trick": "QUICK+ LIP = होंठों से तुरंत निकला मजाक",
+    "sentence": "He answered the reporter'squestion with aquip."
+  },
+  {
+    "id": "Q9",
+    "word": "Query",
+    "hindi": "सवाल",
+    "answer": "Question",
+    "answer_hindi": "प्रश्न",
+    "trick": "QUERYsounds like Question.",
+    "sentence": "I have a query regarding my bankaccount."
+  },
+  {
+    "id": "Q10",
+    "word": "Quisling",
+    "hindi": "गद्दार",
+    "answer": "Traitor",
+    "answer_hindi": "धोखेबाज",
+    "trick": "QUISLING= KISSING the enemy.",
+    "sentence": "The country will never forget the act of thequisling."
+  },
+  {
+    "id": "Q11",
+    "word": "Quack",
+    "hindi": "झोलाछाप",
+    "answer": "Fakedoctor",
+    "answer_hindi": "नकली डॉक्टर",
+    "trick": "DUCK QUACKS = बत्तख की तरह शोरमचाने वाला फर्जी डॉक्टर",
+    "sentence": "Don't trust him; he is just aquack."
+  },
+  {
+    "id": "Q12",
+    "word": "Quasi",
+    "hindi": "लगभग/आभासी",
+    "answer": "Seeming",
+    "answer_hindi": "प्रतीतहोने वाला",
+    "trick": "QUASI = Almost real.",
+    "sentence": "He runs aquasi-independent researchgroup."
+  },
+  {
+    "id": "Q13",
+    "word": "Quest",
+    "hindi": "खोज",
+    "answer": "Search",
+    "answer_hindi": "तलाश",
+    "trick": "QUEST= QUESTION for the path.",
+    "sentence": "The king went on a quest for the goldenfleece."
+  },
+  {
+    "id": "Q14",
+    "word": "Questionable",
+    "hindi": "संदिग्ध",
+    "answer": "Doubtful",
+    "answer_hindi": "शंकास्पद",
+    "trick": "QUESTION+ ABLE = जिस पर सवाल उठ सके",
+    "sentence": "His business practices are highlyquestionable."
+  },
+  {
+    "id": "Q15",
+    "word": "Quash",
+    "hindi": "खारिजकरना",
+    "answer": "Reject",
+    "answer_hindi": "अस्वीकार करना",
+    "trick": "QUASH = CRASH(कुचल देना/खारिज करना)",
+    "sentence": "The High Court decided to quash the lowercourt's order."
+  },
+  {
+    "id": "Q16",
+    "word": "Quench",
+    "hindi": "बुझाना/शांतकरना",
+    "answer": "Mitigate",
+    "answer_hindi": "कम करना",
+    "trick": "QUENCH sounds like'केंच' (cool down thirsty throat).",
+    "sentence": "She drank two glasses of waterto quench herthirst."
+  },
+  {
+    "id": "Q17",
+    "word": "Qualms",
+    "hindi": "हिचकिचाहट",
+    "answer": "Doubts",
+    "answer_hindi": "शंका",
+    "trick": "QUALMS= 'कलम' (pen) से गलत लिखने का डर",
+    "sentence": "He had no qualms about cheating intheexam."
+  },
+  {
+    "id": "Q18",
+    "word": "Quixotic",
+    "hindi": "काल्पनिक/आदर्शवादी",
+    "answer": "Idealistic",
+    "answer_hindi": "अव्यावहारिक",
+    "trick": "QUICK+ EXOTIC = जल्दी में सोची गई काल्पनिक बात",
+    "sentence": "Starting a businesswithout money is a quixoticplan."
+  },
+  {
+    "id": "Q19",
+    "word": "Querulous",
+    "hindi": "शिकायती",
+    "answer": "Complaining",
+    "answer_hindi": "शिकायतकरने वाला",
+    "trick": "QUARREL + OUS = जो हमेशा झगड़ा या शिकायतकरे",
+    "sentence": "The sick old man was veryquerulous."
+  },
+  {
+    "id": "Q20",
+    "word": "Quibble",
+    "hindi": "तकरार",
+    "answer": "Argue",
+    "answer_hindi": "बहसकरना",
+    "trick": "QUICK + BABBLE = छोटी बातों पर बड़बड़ाना",
+    "sentence": "Let's notquibble over such minor details."
+  },
+  {
+    "id": "Q21",
+    "word": "Quarantine",
+    "hindi": "अलगकरना",
+    "answer": "Isolation",
+    "answer_hindi": "अलगाव",
+    "trick": "QUAR (40) days ofisolation in old times.",
+    "sentence": "The crew was kept in quarantine for twoweeks."
+  },
+  {
+    "id": "Q22",
+    "word": "Quotidian",
+    "hindi": "दैनिक",
+    "answer": "Daily",
+    "answer_hindi": "रोजाना",
+    "trick": "QUOTE+ DAILY = रोज होने वाली बात",
+    "sentence": "Television has become a part of ourquotidianlife."
+  },
+  {
+    "id": "Q23",
+    "word": "Quaff",
+    "hindi": "गटकना",
+    "answer": "Drink",
+    "answer_hindi": "पीना",
+    "trick": "QUICK+ PUFF = जल्दी से पी जाना",
+    "sentence": "He quaffed the entire bottle of juice inone go."
+  },
+  {
+    "id": "Q24",
+    "word": "Quirk",
+    "hindi": "अजीबआदत",
+    "answer": "Eccentricity",
+    "answer_hindi": "विचित्रता",
+    "trick": "QUICK + JERK =अचानक होने वाली अजीब हरकत",
+    "sentence": "Every writer has some peculiarquirk."
+  }
+]

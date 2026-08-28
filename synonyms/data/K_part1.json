@@ -1,0 +1,146 @@
+[
+  {
+    "id": "Q1",
+    "word": "Knowledge",
+    "hindi": "ज्ञान",
+    "answer": "Wisdom",
+    "answer_hindi": "बुद्धिमानी",
+    "trick": "KNOW = किसी चीज़ को जानना",
+    "sentence": "He has a vast knowledge of history."
+  },
+  {
+    "id": "Q2",
+    "word": "Keen",
+    "hindi": "उत्सुक",
+    "answer": "Eager",
+    "answer_hindi": "बेताब",
+    "trick": "KAREN = जो हर चीज़ जानने को उत्सुक रहे",
+    "sentence": "She is keen to start her new job."
+  },
+  {
+    "id": "Q3",
+    "word": "Kinship",
+    "hindi": "रिश्तेदारी",
+    "answer": "Relationship",
+    "answer_hindi": "सम्बन्ध",
+    "trick": "KIN = अपने सगे संबंधी",
+    "sentence": "They felt a sense ofkinship with each other."
+  },
+  {
+    "id": "Q4",
+    "word": "Knave",
+    "hindi": "धूर्त",
+    "answer": "Rogue",
+    "answer_hindi": "बदमाश",
+    "trick": "K + NAVE = जो नाव मेंबैठकर चोरी करे",
+    "sentence": "He was known as a knave in the whole village."
+  },
+  {
+    "id": "Q5",
+    "word": "Kilter",
+    "hindi": "क्रम",
+    "answer": "Order",
+    "answer_hindi": "व्यवस्था",
+    "trick": "FILTER = जो चीज़ों को सही ऑर्डर में रखे",
+    "sentence": "The machine was out of kilter."
+  },
+  {
+    "id": "Q6",
+    "word": "Kudos",
+    "hindi": "प्रशंसा",
+    "answer": "Praise",
+    "answer_hindi": "तारीफ",
+    "trick": "KUDO= अच्छा काम करने पर 'कूद' कर तारीफ मिलना",
+    "sentence": "Kudos to everyone whohelped with the event."
+  },
+  {
+    "id": "Q7",
+    "word": "Kindle",
+    "hindi": "सुलगाना",
+    "answer": "Ignite",
+    "answer_hindi": "आग जलाना",
+    "trick": "CANDLE = मोमबत्तीजलाना",
+    "sentence": "Her words helped to kindle his interest in music."
+  },
+  {
+    "id": "Q8",
+    "word": "Kindred",
+    "hindi": "सजातीय",
+    "answer": "Related",
+    "answer_hindi": "सम्बन्धित",
+    "trick": "KIND + RED = एक ही तरह के लोग",
+    "sentence": "They arekindred spirits who love nature."
+  },
+  {
+    "id": "Q9",
+    "word": "Knack",
+    "hindi": "कौशल",
+    "answer": "Skill",
+    "answer_hindi": "निपुणता",
+    "trick": "NAK + NAK =बार-बार करने से आया हुनर",
+    "sentence": "She has a knack for making people feelcomfortable."
+  },
+  {
+    "id": "Q10",
+    "word": "Knotty",
+    "hindi": "जटिल",
+    "answer": "Complex",
+    "answer_hindi": "उलझा हुआ",
+    "trick": "KNOT = रस्सी की गांठ जो उलझीहो",
+    "sentence": "This is a knotty problem with no easy solution."
+  },
+  {
+    "id": "Q11",
+    "word": "Kiosk",
+    "hindi": "छोटा बूथ",
+    "answer": "Booth",
+    "answer_hindi": "केबिन",
+    "trick": "KIOSK sounds like DISK = जहाँ छोटी चीज़ें बिकती हों",
+    "sentence": "I bought a newspaper from the kiosk at the station."
+  },
+  {
+    "id": "Q12",
+    "word": "Kernel",
+    "hindi": "मुख्य भाग",
+    "answer": "Core",
+    "answer_hindi": "केंद्र",
+    "trick": "CORNER = फल के कोने/अंदर का मुख्य हिस्सा",
+    "sentence": "There is a kernel of truth in what he says."
+  },
+  {
+    "id": "Q13",
+    "word": "Key",
+    "hindi": "महत्वपूर्ण",
+    "answer": "Crucial",
+    "answer_hindi": "निर्णायक",
+    "trick": "KEY = ताले की चाबी जो सबसे ज़रूरी है",
+    "sentence": "Education is the key tosuccess."
+  },
+  {
+    "id": "Q14",
+    "word": "Kidding",
+    "hindi": "मज़ाक करना",
+    "answer": "Bantering",
+    "answer_hindi": "हंसी-ठिठोली",
+    "trick": "KIDS = बच्चों की तरह मज़ाककरना",
+    "sentence": "I'm just kidding, don't take it seriously."
+  },
+  {
+    "id": "Q15",
+    "word": "Knavish",
+    "hindi": "बेईमान",
+    "answer": "Mendacious",
+    "answer_hindi": "झूठा",
+    "trick": "KNAVE + ISH = बदमाश जैसा व्यवहार",
+    "sentence": "He waspunished for his knavish tricks."
+  },
+  {
+    "id": "Q16",
+    "word": "Kowtow",
+    "hindi": "चापलूसी करना",
+    "answer": "Obsequious",
+    "answer_hindi": "चापलूस",
+    "trick": "KOW-TOW = झुक कर सलाम करना",
+    "sentence": "They had to kowtow to the newboss."
+  }
+]

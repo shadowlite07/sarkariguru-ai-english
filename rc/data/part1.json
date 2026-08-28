@@ -1,0 +1,68 @@
+[
+  {
+    "id": 1,
+    "passage": "While education and wisdom are often conflated in common discourse, a discerning mind perceives a fundamental divergence between the two. Education is the formal acquisition of knowledge, often measured through degrees, academic accolades, and proficiency in structured disciplines. It is delivered through systematic curricula, institutionalized assessments, and theoretical frameworks.\n\nHowever, wisdom transcends this rigidity. It is the judicious application of knowledge to real-life contexts, enriched by experience, introspection, and emotional intelligence. A discerning mind understands that wisdom is not confined to textbooks or formal schooling. Many wise individuals\u2014farmers, artisans, and elders\u2014may lack formal education, yet their decisions exhibit a prudence and sagacity cultivated through lived realities.\n\nEducation equips the mind, but wisdom enriches the soul. In an era dominated by information overload and algorithmic thinking, the schism between education and wisdom has widened. Educational institutions often prioritize rote memorization and standardized testing over critical thinking and moral reasoning. Consequently, society produces individuals proficient in problem-solving but deficient in decision-making that requires empathy, patience, and foresight.\n\nWisdom, being inherently human, cannot be downloaded or fast-tracked. It is earned through trial, failure, reflection, and a nuanced understanding of human nature. While education is often temporary and bounded by academic milestones, wisdom is a lifelong pursuit. It does not boast certificates; instead, it manifests in humility, ethical consistency, and the ability to navigate ambiguity with grace. Ultimately, the highest form of intelligence lies not merely in knowing what is right, but in consistently choosing to do it\u2014especially when it is inconvenient.",
+    "questions": [
+      {
+        "id": 1,
+        "question": "According to the passage, how is wisdom primarily acquired?",
+        "options": [
+          "(A) Through formal degrees and high-level academic accolades.",
+          "(B) By mastering theoretical frameworks and systematic curricula.",
+          "(C) Through experience, introspection, and emotional intelligence.",
+          "(D) By prioritizing standardized testing and institutional assessments."
+        ],
+        "answer": "(C) Through experience, introspection, and emotional intelligence.",
+        "solution": "The passage explicitly defines wisdom as the \"judicious application of knowledge... enriched by experience, introspection, and emotional intelligence.\""
+      },
+      {
+        "id": 2,
+        "question": "What does the author imply by the phrase \"wisdom enriches the soul\"?",
+        "options": [
+          "(A) It ensures success in academic and professional competitions.",
+          "(B) It fosters deeper moral insight and ethical consistency.",
+          "(C) It improves one's ability to communicate in formal settings.",
+          "(D) It sharpens technical and mathematical problem-solving skills."
+        ],
+        "answer": "(B) It fosters deeper moral insight and ethical consistency.",
+        "solution": "The \"soul\" refers to the inner character. The passage connects wisdom to humility, ethical consistency, and choosing to do what is right, which aligns with moral insight."
+      },
+      {
+        "id": 3,
+        "question": "According to the author, who can be wise despite lacking formal education?",
+        "options": [
+          "(A) Highly specialized scientists and technocrats.",
+          "(B) Students who excel in standardized school environments.",
+          "(C) Elders, artisans, and those with rich lived experiences.",
+          "(D) Individuals proficient in algorithmic and data-driven thinking."
+        ],
+        "answer": "(C) Elders, artisans, and those with rich lived experiences.",
+        "solution": "The second paragraph specifically cites \"farmers, artisans, elders\" as examples of wise individuals who may lack formal schooling but possess sagacity."
+      },
+      {
+        "id": 4,
+        "question": "What is the central contrast drawn throughout the passage?",
+        "options": [
+          "(A) The difference between professional career growth and academic degrees.",
+          "(B) The tension between human intelligence and artificial intelligence.",
+          "(C) The gap between theoretical reading skills and practical writing skills.",
+          "(D) The distinction between formal institutional learning and applied experiential wisdom."
+        ],
+        "answer": "(D) The distinction between formal institutional learning and applied experiential wisdom.",
+        "solution": "The entire text contrasts the rigid, institutionalized nature of \"Education\" with the fluid, experiential, and applied nature of \"Wisdom.\""
+      },
+      {
+        "id": 5,
+        "question": "According to the author, why has the gap between education and wisdom widened in recent times?",
+        "options": [
+          "(A) Due to the lack of access to digital technology and internet resources.",
+          "(B) Because society no longer values the concept of individual intelligence.",
+          "(C) Because institutions prioritize rote learning and standardized testing over moral reasoning.",
+          "(D) Because people generally stop the learning process after completing formal schooling."
+        ],
+        "answer": "(C) Because institutions prioritize rote learning and standardized testing over moral reasoning.",
+        "solution": "The author laments that modern institutions focus on \"rote memorization\" and \"algorithmic thinking,\" which leads to proficiency in technical tasks but a deficiency in wise decision-making."
+      }
+    ]
+  }
+]

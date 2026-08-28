@@ -1,0 +1,119 @@
+[
+  {
+    "id": 1,
+    "word": "Anarchy",
+    "english_meaning": "An absolute state of lawlessness and disorder without government rule",
+    "hindi_meaning": "अराजकता",
+    "trick": "AN (No) + ARCHY (Rule) = No ruler, no rules — total chaos"
+  },
+  {
+    "id": 2,
+    "word": "Aristocracy",
+    "english_meaning": "Government run by the noble, elite, or high class",
+    "hindi_meaning": "कुलीनतंत्र",
+    "trick": "ARISTO = Best (aristocrat = sabse ucha warg) + CRACY"
+  },
+  {
+    "id": 3,
+    "word": "Autocracy",
+    "english_meaning": "Government run by a single person with absolute power",
+    "hindi_meaning": "एकतंत्र/तानाशाही",
+    "trick": "AUTO = Self (automobile = khud chalti gaadi) — self-rule"
+  },
+  {
+    "id": 4,
+    "word": "Bureaucracy",
+    "english_meaning": "Administrative system run strictly by non-elected state officials",
+    "hindi_meaning": "नौकरशाही",
+    "trick": "BUREAU = Desk/Office — office waale hi sab chalate hain"
+  },
+  {
+    "id": 5,
+    "word": "Democracy",
+    "english_meaning": "Government elected by the people",
+    "hindi_meaning": "जनता द्वारा चुना गया शासन",
+    "trick": "Demo (People) + Cracy (Rule)"
+  },
+  {
+    "id": 6,
+    "word": "Federalism",
+    "english_meaning": "Political system where governance power is shared between central and state units",
+    "hindi_meaning": "संघवाद",
+    "trick": "FEDERAL = Together — ek saath milke chalana"
+  },
+  {
+    "id": 7,
+    "word": "Gerontocracy",
+    "english_meaning": "State governed by old people",
+    "hindi_meaning": "वृद्धतंत्र",
+    "trick": "GERONTO = Old (geriatric = boodhe logon ki chikitsa) — oldies rule"
+  },
+  {
+    "id": 8,
+    "word": "Kleptocracy",
+    "english_meaning": "Government by thieves or extremely corrupt rulers",
+    "hindi_meaning": "चोरतंत्र",
+    "trick": "KLEPTO = Steal (kleptomaniac = chor) — chor ki sarkar"
+  },
+  {
+    "id": 9,
+    "word": "Meritocracy",
+    "english_meaning": "Rule based on merit",
+    "hindi_meaning": "योग्यता पर आधारित शासन",
+    "trick": "Rule by talented/deserving people"
+  },
+  {
+    "id": 10,
+    "word": "Monarchy",
+    "english_meaning": "Rule or government by a king or queen",
+    "hindi_meaning": "राजतंत्र",
+    "trick": "MONO = One + ARCH = Ruler — ek raja, ek raaj"
+  },
+  {
+    "id": 11,
+    "word": "Ochlocracy",
+    "english_meaning": "Government or rule controlled by a chaotic mob",
+    "hindi_meaning": "भीड़तंत्र",
+    "trick": "OCHLO = Mob/Crowd — bheed ka raaj"
+  },
+  {
+    "id": 12,
+    "word": "Oligarchy",
+    "english_meaning": "A state governed and controlled by a few powerful people",
+    "hindi_meaning": "अल्पतंत्र",
+    "trick": "OLIGO = Few (oligopoly = few sellers) — chande logon ka raj"
+  },
+  {
+    "id": 13,
+    "word": "Plutocracy",
+    "english_meaning": "Government run by wealthy people or elite class",
+    "hindi_meaning": "धनिक-तंत्र",
+    "trick": "PLUTO = Wealth (Pluto god of underworld wealth) — ameezon ka raj"
+  },
+  {
+    "id": 14,
+    "word": "Stratocracy",
+    "english_meaning": "A system of government ruled by the military",
+    "hindi_meaning": "सेना द्वारा संचालित शासन-व्यवस्था",
+    "trick": "Strato (Army) + Cracy"
+  },
+  {
+    "id": 15,
+    "word": "Theocracy",
+    "english_meaning": "Government run by religious leaders or divine authority",
+    "hindi_meaning": "धर्मतंत्र",
+    "trick": "THEO = God + CRACY — bhagwan ke naam pe sarkar"
+  },
+  {
+    "id": 16,
+    "word": "Diarchy",
+    "english_meaning": "Government by two rulers or authorities",
+    "hindi_meaning": "द्वैध शासन"
+  },
+  {
+    "id": 17,
+    "word": "Patriarchy",
+    "english_meaning": "A system of society or government in which men hold power",
+    "hindi_meaning": "पितृसत्ता"
+  }
+]

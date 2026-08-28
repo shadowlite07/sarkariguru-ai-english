@@ -1,0 +1,818 @@
+[
+  {
+    "word": "Revolutionary effect",
+    "english_meaning": "A dramatic, transformative impact",
+    "hindi_meaning": "क्रांतिकारी प्रभाव",
+    "id": 175
+  },
+  {
+    "word": "Rhythm",
+    "english_meaning": "A strong, regular, repeated pattern of movement or sound",
+    "hindi_meaning": "ताल / लय",
+    "id": 142
+  },
+  {
+    "word": "Rituals",
+    "english_meaning": "Regularly repeated actions or habits",
+    "hindi_meaning": "रस्में / नियमित आदतें",
+    "id": 259
+  },
+  {
+    "word": "Robust",
+    "english_meaning": "Strong and effective",
+    "hindi_meaning": "मजबूत",
+    "id": 157
+  },
+  {
+    "word": "Rudimentary",
+    "english_meaning": "Involving or limited to basic principles",
+    "hindi_meaning": "बुनियादी / अल्पविकसित",
+    "id": 269
+  },
+  {
+    "word": "Rural empowerment",
+    "english_meaning": "The process of giving rural people more power and resources",
+    "hindi_meaning": "ग्रामीण सशक्तिकरण",
+    "id": 191
+  },
+  {
+    "word": "Rusty iron gate",
+    "english_meaning": "An old gate corroded with rust",
+    "hindi_meaning": "जंग लगा लोहे का फाटक",
+    "id": 261
+  },
+  {
+    "word": "Safeguarding",
+    "english_meaning": "Protecting from harm",
+    "hindi_meaning": "सुरक्षा करना",
+    "id": 62
+  },
+  {
+    "word": "Sanguine",
+    "english_meaning": "Optimistic or positive, especially in an apparently bad situation",
+    "hindi_meaning": "आशावादी / उत्साहपूर्ण",
+    "id": 98
+  },
+  {
+    "word": "Satiate",
+    "english_meaning": "Satisfied to the full",
+    "hindi_meaning": "तृप्त करना / संतुष्ट करना",
+    "id": 125
+  },
+  {
+    "word": "Satisfying",
+    "english_meaning": "Fulfilling a need or desire",
+    "hindi_meaning": "संतुष्ट करना",
+    "id": 80
+  },
+  {
+    "word": "Schedule",
+    "english_meaning": "A plan for carrying out a process or procedure",
+    "hindi_meaning": "अनुसूची / समय-सारणी",
+    "id": 147
+  },
+  {
+    "word": "Schizotypal",
+    "english_meaning": "Mental disorder with severe social anxiety and unconventional beliefs",
+    "hindi_meaning": "विचित्र व्यवहार संबंधी विकार",
+    "id": 151
+  },
+  {
+    "word": "Scrutinize",
+    "english_meaning": "Examine or inspect closely and thoroughly",
+    "hindi_meaning": "सूक्ष्म परीक्षण करना / जाँचना",
+    "id": 261
+  },
+  {
+    "word": "Sedentary lifestyles",
+    "english_meaning": "Lifestyles with little physical activity",
+    "hindi_meaning": "कम शारीरिक गतिविधि वाली जीवनशैली",
+    "id": 23
+  },
+  {
+    "word": "Segments",
+    "english_meaning": "Distinct parts or sections",
+    "hindi_meaning": "खंड",
+    "id": 205
+  },
+  {
+    "word": "Seize",
+    "english_meaning": "Take hold of suddenly and forcibly",
+    "hindi_meaning": "ज़ब्त करना / पकड़ना",
+    "id": 195
+  },
+  {
+    "word": "Selected",
+    "english_meaning": "Chosen from a range of options",
+    "hindi_meaning": "चुना गया",
+    "id": 177
+  },
+  {
+    "word": "Self-help books",
+    "english_meaning": "Books intended to help readers solve personal problems",
+    "hindi_meaning": "स्व-सहायता पुस्तकें",
+    "id": 222
+  },
+  {
+    "word": "Serene",
+    "english_meaning": "Calm, peaceful, and untroubled",
+    "hindi_meaning": "शांत / निर्मल",
+    "id": 143
+  },
+  {
+    "word": "Sesquipedalian",
+    "english_meaning": "Characterized by long words",
+    "hindi_meaning": "लंबे शब्दों का प्रयोग करने वाला",
+    "id": 214
+  },
+  {
+    "word": "Set up",
+    "english_meaning": "Arranged or put in place",
+    "hindi_meaning": "स्थापित किया",
+    "id": 246
+  },
+  {
+    "word": "Silhouette",
+    "english_meaning": "Dark outline of someone/something against a light background",
+    "hindi_meaning": "छाया-आकृति / विरूपण रेखा",
+    "id": 12
+  },
+  {
+    "word": "Similitude",
+    "english_meaning": "The quality or state of being similar to something",
+    "hindi_meaning": "समानता / समरूपता",
+    "id": 183
+  },
+  {
+    "word": "Single-use plastics",
+    "english_meaning": "Plastic items intended to be used only once",
+    "hindi_meaning": "एक बार उपयोग होने वाला प्लास्टिक",
+    "id": 113
+  },
+  {
+    "word": "Sluggard",
+    "english_meaning": "A lazy, sluggish person",
+    "hindi_meaning": "आलसी व्यक्ति",
+    "id": 275
+  },
+  {
+    "word": "Social discrimination",
+    "english_meaning": "Unfair treatment based on social factors",
+    "hindi_meaning": "सामाजिक भेदभाव",
+    "id": 98
+  },
+  {
+    "word": "Societal attitudes",
+    "english_meaning": "General opinions and beliefs held by society",
+    "hindi_meaning": "सामाजिक दृष्टिकोण",
+    "id": 107
+  },
+  {
+    "word": "Solar radiation",
+    "english_meaning": "Energy emitted from the sun",
+    "hindi_meaning": "सौर विकिरण",
+    "id": 136
+  },
+  {
+    "word": "Sound effects",
+    "english_meaning": "Artificially created or enhanced sounds",
+    "hindi_meaning": "ध्वनि प्रभाव",
+    "id": 204
+  },
+  {
+    "word": "Sovereignty",
+    "english_meaning": "Supreme power or authority",
+    "hindi_meaning": "संप्रभुता / प्रभुसत्ता",
+    "id": 150
+  },
+  {
+    "word": "Spacious",
+    "english_meaning": "Having ample space",
+    "hindi_meaning": "विशाल / खुला",
+    "id": 106
+  },
+  {
+    "word": "Speculated",
+    "english_meaning": "Made guesses without full information",
+    "hindi_meaning": "अटकलें लगाईं",
+    "id": 262
+  },
+  {
+    "word": "Standardize",
+    "english_meaning": "Make consistent according to a set standard",
+    "hindi_meaning": "मानकीकृत करना",
+    "id": 232
+  },
+  {
+    "word": "Staphylococcus",
+    "english_meaning": "A type of bacteria",
+    "hindi_meaning": "स्टेफिलोकोकस (जीवाणु)",
+    "id": 218
+  },
+  {
+    "word": "Statistician",
+    "english_meaning": "An expert in the preparation and analysis of statistics",
+    "hindi_meaning": "सांख्यिकीविद्",
+    "id": 87
+  },
+  {
+    "word": "Stealthily",
+    "english_meaning": "In a cautious and surreptitious manner",
+    "hindi_meaning": "चुपके से / चोरी-छिपे",
+    "id": 233
+  },
+  {
+    "word": "Strategic",
+    "english_meaning": "Relating to the identification of long-term or overall aims and interests",
+    "hindi_meaning": "रणनीतिक",
+    "id": 265
+  },
+  {
+    "word": "Strategic illumination",
+    "english_meaning": "Planned use of lighting",
+    "hindi_meaning": "योजनाबद्ध प्रकाश व्यवस्था",
+    "id": 48
+  },
+  {
+    "word": "Strategy",
+    "english_meaning": "A planned approach to achieve a goal",
+    "hindi_meaning": "रणनीति",
+    "id": 1
+  },
+  {
+    "word": "Stream",
+    "english_meaning": "A small, narrow river",
+    "hindi_meaning": "धारा / नाला",
+    "id": 74
+  },
+  {
+    "word": "Stringent",
+    "english_meaning": "Very strict or severe",
+    "hindi_meaning": "कठोर",
+    "id": 109
+  },
+  {
+    "word": "Sturdy",
+    "english_meaning": "Strongly and solidly built",
+    "hindi_meaning": "मज़बूत",
+    "id": 255
+  },
+  {
+    "word": "Submission",
+    "english_meaning": "The action of yielding to a superior force or submitting a document",
+    "hindi_meaning": "प्रस्तुतीकरण / अधीनता",
+    "id": 58
+  },
+  {
+    "word": "Substantial resources",
+    "english_meaning": "Large or considerable resources",
+    "hindi_meaning": "पर्याप्त संसाधन",
+    "id": 67
+  },
+  {
+    "word": "Suffered",
+    "english_meaning": "Experienced something bad or painful",
+    "hindi_meaning": "पीड़ित / भुगतना पड़ा",
+    "id": 109
+  },
+  {
+    "word": "Supersede",
+    "english_meaning": "Take the place of (a person or thing previously in authority or use)",
+    "hindi_meaning": "जगह लेना / अधिक्रमण करना",
+    "id": 212
+  },
+  {
+    "word": "Surged dramatically",
+    "english_meaning": "Increased very rapidly",
+    "hindi_meaning": "बहुत तेजी से बढ़ना",
+    "id": 144
+  },
+  {
+    "word": "Surreptitious",
+    "english_meaning": "Kept secret, especially because it would not be approved of",
+    "hindi_meaning": "गुप्त / छल से किया हुआ",
+    "id": 217
+  },
+  {
+    "word": "Susceptibility",
+    "english_meaning": "Likelihood of being affected",
+    "hindi_meaning": "प्रभावित होने की संभावना",
+    "id": 17
+  },
+  {
+    "word": "Susceptible",
+    "english_meaning": "Likely or liable to be influenced or harmed by a particular thing",
+    "hindi_meaning": "अतिसंवेदनशील / प्रभावग्राही",
+    "id": 159
+  },
+  {
+    "word": "Suspension",
+    "english_meaning": "Temporary stoppage or hanging",
+    "hindi_meaning": "निलंबन",
+    "id": 18
+  },
+  {
+    "word": "Suspiciously",
+    "english_meaning": "In a way that arouses suspicion or shows distrust",
+    "hindi_meaning": "संदेहपूर्वक",
+    "id": 231
+  },
+  {
+    "word": "Sustainable policies",
+    "english_meaning": "Long-term plans that balance growth and resources responsibly",
+    "hindi_meaning": "संधारणीय नीतियां",
+    "id": 52
+  },
+  {
+    "word": "Sustainable substitutes",
+    "english_meaning": "Environment-friendly alternatives",
+    "hindi_meaning": "टिकाऊ पर्यावरण-अनुकूल विकल्प",
+    "id": 114
+  },
+  {
+    "word": "Sympathize",
+    "english_meaning": "Feel or express pity or sorrow for someone",
+    "hindi_meaning": "सहानुभूति रखना",
+    "id": 260
+  },
+  {
+    "word": "Synced",
+    "english_meaning": "Coordinated to occur or match in time",
+    "hindi_meaning": "समन्वित / sync किया",
+    "id": 206
+  },
+  {
+    "word": "Syzygy",
+    "english_meaning": "Alignment of three celestial bodies in a straight line",
+    "hindi_meaning": "युति-वियुति (खगोलीय संरेखण)",
+    "id": 84
+  },
+  {
+    "word": "Taciturn",
+    "english_meaning": "Reserved or uncommunicative in speech",
+    "hindi_meaning": "अल्पभाषी / कम बोलने वाला",
+    "id": 135
+  },
+  {
+    "word": "Tackle",
+    "english_meaning": "Deal with or solve a problem",
+    "hindi_meaning": "समस्या से निपटना",
+    "id": 82
+  },
+  {
+    "word": "Targeting",
+    "english_meaning": "Selecting for attack",
+    "hindi_meaning": "निशाना बनाना",
+    "id": 145
+  },
+  {
+    "word": "Technological breakthroughs",
+    "english_meaning": "Important advances in technology",
+    "hindi_meaning": "तकनीकी उपलब्धियाँ",
+    "id": 169
+  },
+  {
+    "word": "Telecom infrastructure",
+    "english_meaning": "The physical systems supporting telecommunication",
+    "hindi_meaning": "दूरसंचार अवसंरचना",
+    "id": 183
+  },
+  {
+    "word": "Telecommunication",
+    "english_meaning": "Communication over a distance by cable, telegraph, telephone, or broadcasting",
+    "hindi_meaning": "दूरसंचार",
+    "id": 192
+  },
+  {
+    "word": "Temerarious",
+    "english_meaning": "Reckless; rash",
+    "hindi_meaning": "अतिसाहसी / उतावला",
+    "id": 207
+  },
+  {
+    "word": "Temerity",
+    "english_meaning": "Excessive confidence or boldness; audacity",
+    "hindi_meaning": "दुस्साहस / उतावलापन",
+    "id": 137
+  },
+  {
+    "word": "Temperamental",
+    "english_meaning": "Liable to unreasonable changes of mood",
+    "hindi_meaning": "तुनकमिज़ाज / मिजाजी",
+    "id": 191
+  },
+  {
+    "word": "Terminator",
+    "english_meaning": "One who ends something",
+    "hindi_meaning": "समाप्त करने वाला",
+    "id": 28
+  },
+  {
+    "word": "Thermodynamically",
+    "english_meaning": "In a way that relates to thermodynamics",
+    "hindi_meaning": "ऊष्मागतिकी के अनुसार",
+    "id": 228
+  },
+  {
+    "word": "Thirst",
+    "english_meaning": "The need or desire to drink",
+    "hindi_meaning": "प्यास",
+    "id": 81
+  },
+  {
+    "word": "Tightening",
+    "english_meaning": "Making something more secure or firm",
+    "hindi_meaning": "कसना",
+    "id": 199
+  },
+  {
+    "word": "Tirade",
+    "english_meaning": "A long, angry speech of criticism or accusation",
+    "hindi_meaning": "कड़ी निंदा / उग्र भाषण",
+    "id": 138
+  },
+  {
+    "word": "Tomatoes",
+    "english_meaning": "Edible red fruits/vegetables",
+    "hindi_meaning": "टमाटर",
+    "id": 253
+  },
+  {
+    "word": "Torpedoes",
+    "english_meaning": "Self-propelled underwater missiles",
+    "hindi_meaning": "तारपीडो (पनडुब्बी मारक अस्त्र)",
+    "id": 250
+  },
+  {
+    "word": "Traditional roles",
+    "english_meaning": "Customary duties assigned by society",
+    "hindi_meaning": "पारंपरिक भूमिकाएँ",
+    "id": 105
+  },
+  {
+    "word": "Tranquillity",
+    "english_meaning": "The quality or state of being calm",
+    "hindi_meaning": "शांति / स्थिरता",
+    "id": 146
+  },
+  {
+    "word": "Transcendent",
+    "english_meaning": "Surpassing ordinary limits; superior",
+    "hindi_meaning": "सर्वोत्कृष्ट / अतीन्द्रिय",
+    "id": 46
+  },
+  {
+    "word": "Transcontinental",
+    "english_meaning": "Crossing a continent",
+    "hindi_meaning": "पार-महाद्वीपीय",
+    "id": 193
+  },
+  {
+    "word": "Transferred",
+    "english_meaning": "Moved from one place to another",
+    "hindi_meaning": "स्थानांतरित",
+    "id": 107
+  },
+  {
+    "word": "Transformative",
+    "english_meaning": "Causing a marked change in someone or something",
+    "hindi_meaning": "परिवर्तनकारी",
+    "id": 264
+  },
+  {
+    "word": "Transformative journey",
+    "english_meaning": "A process involving significant change",
+    "hindi_meaning": "परिवर्तनकारी यात्रा",
+    "id": 106
+  },
+  {
+    "word": "Transformed",
+    "english_meaning": "Changed markedly",
+    "hindi_meaning": "रूपांतरित कर दिया",
+    "id": 172
+  },
+  {
+    "word": "Transgression",
+    "english_meaning": "An act that goes against a law, rule, or code of conduct",
+    "hindi_meaning": "उल्लंघन / पाप / अपराध",
+    "id": 48
+  },
+  {
+    "word": "Transitioning",
+    "english_meaning": "Changing from one system to another",
+    "hindi_meaning": "परिवर्तन करना",
+    "id": 59
+  },
+  {
+    "word": "Transmitted",
+    "english_meaning": "Passed on from one person or place to another",
+    "hindi_meaning": "प्रसारित / संचरित",
+    "id": 39
+  },
+  {
+    "word": "Transmutation",
+    "english_meaning": "The action of changing or the state of being changed into another form",
+    "hindi_meaning": "कायापलट / रूप-परिवर्तन",
+    "id": 190
+  },
+  {
+    "word": "Transportation",
+    "english_meaning": "Systems used for moving people or goods",
+    "hindi_meaning": "परिवहन",
+    "id": 11
+  },
+  {
+    "word": "Travelling",
+    "english_meaning": "The action of making a journey",
+    "hindi_meaning": "यात्रा करना",
+    "id": 129
+  },
+  {
+    "word": "Traverse",
+    "english_meaning": "Move across or through",
+    "hindi_meaning": "पार करना",
+    "id": 90
+  },
+  {
+    "word": "Treacherous",
+    "english_meaning": "Dangerous, especially due to hidden risks",
+    "hindi_meaning": "खतरनाक",
+    "id": 197
+  },
+  {
+    "word": "Treacherous",
+    "english_meaning": "Guilty of or involving betrayal or deception",
+    "hindi_meaning": "विश्वासघाती / खतरनाक",
+    "id": 45
+  },
+  {
+    "word": "Treaty",
+    "english_meaning": "A formally concluded and ratified agreement between states",
+    "hindi_meaning": "संधि / समझौता",
+    "id": 268
+  },
+  {
+    "word": "Triboluminescence",
+    "english_meaning": "Light produced by rubbing or breaking sugar crystals/glass",
+    "hindi_meaning": "घर्षण-दीप्ति",
+    "id": 145
+  },
+  {
+    "word": "Triumphant",
+    "english_meaning": "Having won a battle or contest; victorious",
+    "hindi_meaning": "विजयी / सफल",
+    "id": 47
+  },
+  {
+    "word": "Truncate",
+    "english_meaning": "Shorten by cutting off the top or the end",
+    "hindi_meaning": "काट-छाँट कर छोटा करना",
+    "id": 136
+  },
+  {
+    "word": "Tuition",
+    "english_meaning": "Teaching or instruction, especially of individual pupils or small groups",
+    "hindi_meaning": "अध्यापन / ट्यूशन",
+    "id": 122
+  },
+  {
+    "word": "Twelfth",
+    "english_meaning": "Coming after the eleventh",
+    "hindi_meaning": "बारहवाँ",
+    "id": 113
+  },
+  {
+    "word": "Ubiquitous",
+    "english_meaning": "Present or found everywhere",
+    "hindi_meaning": "सर्वव्यापी",
+    "id": 126
+  },
+  {
+    "word": "Unconventional hours",
+    "english_meaning": "Unusual working hours",
+    "hindi_meaning": "असामान्य कार्य-समय",
+    "id": 46
+  },
+  {
+    "word": "Unequivocal",
+    "english_meaning": "Leaving no doubt; unambiguous",
+    "hindi_meaning": "स्पष्ट / असंदिग्ध",
+    "id": 133
+  },
+  {
+    "word": "Unexpected results",
+    "english_meaning": "Outcomes that were not anticipated",
+    "hindi_meaning": "अप्रत्याशित परिणाम",
+    "id": 236
+  },
+  {
+    "word": "Unwary traveller",
+    "english_meaning": "A traveller who is not cautious",
+    "hindi_meaning": "असावधान यात्री",
+    "id": 198
+  },
+  {
+    "word": "Urban poverty",
+    "english_meaning": "Poverty experienced by people living in cities",
+    "hindi_meaning": "शहरी गरीबी",
+    "id": 57
+  },
+  {
+    "word": "Urbanization",
+    "english_meaning": "The process of population shifting to cities",
+    "hindi_meaning": "नगरीकरण",
+    "id": 53
+  },
+  {
+    "word": "Utilitarianism",
+    "english_meaning": "The idea of doing the greatest good for the greatest number",
+    "hindi_meaning": "उपयोगितावाद (अधिकतम लोगों की भलाई)",
+    "id": 9
+  },
+  {
+    "word": "Utilitarianism",
+    "english_meaning": "Greatest good for greatest number",
+    "hindi_meaning": "उपयोगितावाद",
+    "id": 273
+  },
+  {
+    "word": "Vacuum",
+    "english_meaning": "A space entirely devoid of matter",
+    "hindi_meaning": "शून्य / निर्वात",
+    "id": 149
+  },
+  {
+    "word": "Valid identity card",
+    "english_meaning": "An officially accepted proof of identity",
+    "hindi_meaning": "मान्य पहचान पत्र",
+    "id": 209
+  },
+  {
+    "word": "Validity",
+    "english_meaning": "The quality of being sound and well-founded",
+    "hindi_meaning": "वैधता",
+    "id": 240
+  },
+  {
+    "word": "Valley floor",
+    "english_meaning": "The lowest flat part of a valley",
+    "hindi_meaning": "घाटी का तल",
+    "id": 200
+  },
+  {
+    "word": "Vendetta",
+    "english_meaning": "A prolonged quarrel or campaign of revenge",
+    "hindi_meaning": "प्रतिशोध / पुश्तैनी दुश्मनी",
+    "id": 198
+  },
+  {
+    "word": "Venue",
+    "english_meaning": "The place where an event is held",
+    "hindi_meaning": "आयोजन स्थल",
+    "id": 242
+  },
+  {
+    "word": "Veracity",
+    "english_meaning": "Conformity to facts; accuracy; truthfulness",
+    "hindi_meaning": "सच्चाई / सत्यवादिता",
+    "id": 225
+  },
+  {
+    "word": "Verisimilitude",
+    "english_meaning": "The appearance of being true or real",
+    "hindi_meaning": "सत्यभास / यथार्थता",
+    "id": 199
+  },
+  {
+    "word": "Vermilion",
+    "english_meaning": "A brilliant red colour",
+    "hindi_meaning": "सिंदूरी / गहरा लाल रंग",
+    "id": 226
+  },
+  {
+    "word": "Vermin",
+    "english_meaning": "Wild animals which are believed to be harmful to crops, farm animals, or game",
+    "hindi_meaning": "हानिकारक जीव (कीड़े या चूहे)",
+    "id": 227
+  },
+  {
+    "word": "Viable substitutes",
+    "english_meaning": "Practical and workable alternatives",
+    "hindi_meaning": "व्यावहारिक विकल्प",
+    "id": 64
+  },
+  {
+    "word": "Vicarious",
+    "english_meaning": "Experienced in the imagination through the feelings or actions of another person",
+    "hindi_meaning": "परोक्ष / प्रतिनिधि",
+    "id": 200
+  },
+  {
+    "word": "Victims",
+    "english_meaning": "People or organizations harmed by an attack",
+    "hindi_meaning": "पीड़ित",
+    "id": 152
+  },
+  {
+    "word": "Viking invasions",
+    "english_meaning": "Attacks and settlements by Scandinavian raiders",
+    "hindi_meaning": "वाइकिंग आक्रमण",
+    "id": 227
+  },
+  {
+    "word": "Visionary",
+    "english_meaning": "Thinking about or planning the future with imagination or wisdom",
+    "hindi_meaning": "दूरदर्शी",
+    "id": 248
+  },
+  {
+    "word": "Vitiate",
+    "english_meaning": "Spoil or impair the quality or efficiency of",
+    "hindi_meaning": "दूषित करना / बिगाड़ना",
+    "id": 224
+  },
+  {
+    "word": "Vocabulary",
+    "english_meaning": "The body of words known and used",
+    "hindi_meaning": "शब्दावली",
+    "id": 220
+  },
+  {
+    "word": "Vociferate",
+    "english_meaning": "Shout, complain, or argue loudly or vehemently",
+    "hindi_meaning": "चिल्लाना / शोर मचाना",
+    "id": 201
+  },
+  {
+    "word": "Wearily",
+    "english_meaning": "With extreme tiredness",
+    "hindi_meaning": "थकान से",
+    "id": 232
+  },
+  {
+    "word": "Wheeled",
+    "english_meaning": "Moved in a circular path",
+    "hindi_meaning": "मंडराया",
+    "id": 194
+  },
+  {
+    "word": "Wider audience",
+    "english_meaning": "A larger group of people",
+    "hindi_meaning": "व्यापक जनसमूह",
+    "id": 171
+  },
+  {
+    "word": "Women's suffrage",
+    "english_meaning": "The right of women to vote",
+    "hindi_meaning": "महिलाओं का मताधिकार",
+    "id": 97
+  },
+  {
+    "word": "Work-scheduling measures",
+    "english_meaning": "Methods of arranging working hours",
+    "hindi_meaning": "कार्य-समय निर्धारण के उपाय",
+    "id": 49
+  },
+  {
+    "word": "Workplace inequalities",
+    "english_meaning": "Unfair differences in treatment at work",
+    "hindi_meaning": "कार्यस्थल असमानताएँ",
+    "id": 99
+  },
+  {
+    "word": "Worst effects",
+    "english_meaning": "Most severe or harmful consequences",
+    "hindi_meaning": "सबसे गंभीर प्रभाव",
+    "id": 5
+  },
+  {
+    "word": "Zealously",
+    "english_meaning": "With great energy or enthusiasm in pursuit of a cause",
+    "hindi_meaning": "उत्साहपूर्वक / तत्परता से",
+    "id": 76
+  },
+  {
+    "word": "Zestful",
+    "english_meaning": "Full of energy and enthusiasm",
+    "hindi_meaning": "जोशपूर्ण / उत्साहपूर्ण",
+    "id": 75
+  },
+  {
+    "word": "Zodiac",
+    "english_meaning": "A belt of the heavens within which are the paths of the sun, moon, and planets",
+    "hindi_meaning": "राशिचक्र",
+    "id": 78
+  },
+  {
+    "word": "Zoologist",
+    "english_meaning": "An expert in or student of the behaviour of animals",
+    "hindi_meaning": "प्राणीविज्ञानी",
+    "id": 77
+  },
+  {
+    "word": "Zoonotic",
+    "english_meaning": "A disease that can be transmitted from animals to humans",
+    "hindi_meaning": "पशुजनित (जानवरों से फैलने वाला)",
+    "id": 37
+  }
+]

@@ -1,0 +1,702 @@
+[
+  {
+    "id": 1,
+    "word": "A lot of / Lots of",
+    "hindi_meaning": "बहुत सारी मात्रा या संख्या में कुछ",
+    "explanation": "A large quantity or number of something.",
+    "usage_sentence": "There were a lot of people at the event."
+  },
+  {
+    "id": 2,
+    "word": "Abide by",
+    "hindi_meaning": "नियमों का पालन करना",
+    "explanation": "To follow or accept a rule, decision, or law.",
+    "usage_sentence": "You must abide by the law."
+  },
+  {
+    "id": 3,
+    "word": "Ability in",
+    "hindi_meaning": "किसी क्षेत्र में योग्यता",
+    "explanation": "Skill or competence in a particular area.",
+    "usage_sentence": "He has great ability in mathematics."
+  },
+  {
+    "id": 4,
+    "word": "Abound in",
+    "hindi_meaning": "बहुतायत में होना।",
+    "explanation": "To exist in large numbers.",
+    "usage_sentence": "The forest abounds in wildlife."
+  },
+  {
+    "id": 5,
+    "word": "Absorbed in",
+    "hindi_meaning": "पूरी तरह डूबा होना",
+    "explanation": "Fully involved or engrossed in something.",
+    "usage_sentence": "He was absorbed in reading."
+  },
+  {
+    "id": 6,
+    "word": "Absorbed in",
+    "hindi_meaning": "में डूबा हुआ।",
+    "explanation": "Deeply involved in something.",
+    "usage_sentence": "He was absorbed in reading."
+  },
+  {
+    "id": 7,
+    "word": "Abstain from",
+    "hindi_meaning": "परहेज करना।",
+    "explanation": "To avoid voluntarily.",
+    "usage_sentence": "He abstains from alcohol."
+  },
+  {
+    "id": 8,
+    "word": "Accede to",
+    "hindi_meaning": "स्वीकृति देना या मान लेना",
+    "explanation": "To agree to a request or proposal.",
+    "usage_sentence": "The government acceded to the demands of the protesters."
+  },
+  {
+    "id": 9,
+    "word": "Accompanied by",
+    "hindi_meaning": "साथ में होना",
+    "explanation": "To be with someone or something.",
+    "usage_sentence": "She was accompanied by her friend."
+  },
+  {
+    "id": 10,
+    "word": "Accustomed to",
+    "hindi_meaning": "आदी होना।",
+    "explanation": "Familiar with something.",
+    "usage_sentence": "She is accustomed to the cold weather."
+  },
+  {
+    "id": 11,
+    "word": "Acquaintance with",
+    "hindi_meaning": "जान-पहचान होना।",
+    "explanation": "Knowledge or familiarity.",
+    "usage_sentence": "He has no acquaintance with her."
+  },
+  {
+    "id": 12,
+    "word": "Acquit someone of something",
+    "hindi_meaning": "किसी को आरोप से बरी करना",
+    "explanation": "To free someone from a criminal charge.",
+    "usage_sentence": "The court acquitted him of all charges."
+  },
+  {
+    "id": 13,
+    "word": "Acquitted of",
+    "hindi_meaning": "बरी कर दिया गया।",
+    "explanation": "Declared not guilty.",
+    "usage_sentence": "He was acquitted of all charges."
+  },
+  {
+    "id": 14,
+    "word": "Act on",
+    "hindi_meaning": "किसी पर कार्रवाई करना / असर डालना।",
+    "explanation": "To take action based on advice or have an effect.",
+    "usage_sentence": "The police acted on the tip-off."
+  },
+  {
+    "id": 15,
+    "word": "Act out",
+    "hindi_meaning": "दिखाकर समझाना / व्यवहार में लाना।",
+    "explanation": "To perform or express through actions.",
+    "usage_sentence": "He acted out the scene perfectly."
+  },
+  {
+    "id": 16,
+    "word": "Act upon",
+    "hindi_meaning": "कार्रवाई करना।",
+    "explanation": "To take action based on.",
+    "usage_sentence": "We acted upon his advice."
+  },
+  {
+    "id": 17,
+    "word": "Adapt to",
+    "hindi_meaning": "किसी स्थिति या वातावरण के अनुसार ढल जाना",
+    "explanation": "To adjust to new conditions or surroundings.",
+    "usage_sentence": "He quickly adapted to the new environment."
+  },
+  {
+    "id": 18,
+    "word": "Addicted to",
+    "hindi_meaning": "आदी होना।",
+    "explanation": "Habitually dependent.",
+    "usage_sentence": "He is addicted to coffee."
+  },
+  {
+    "id": 19,
+    "word": "Adjacent to",
+    "hindi_meaning": "के पास या सटा हुआ",
+    "explanation": "Next to or adjoining something.",
+    "usage_sentence": "The park is adjacent to the school."
+  },
+  {
+    "id": 20,
+    "word": "Affection for",
+    "hindi_meaning": "प्रेम या लगाव।",
+    "explanation": "A gentle feeling of liking.",
+    "usage_sentence": "She has great affection for her dog."
+  },
+  {
+    "id": 21,
+    "word": "Affection for + someone",
+    "hindi_meaning": "किसी के लिए स्नेह होना",
+    "explanation": "A feeling of fondness or love.",
+    "usage_sentence": "She has great affection for her grandparents."
+  },
+  {
+    "id": 22,
+    "word": "Affection for someone",
+    "hindi_meaning": "किसी के लिए स्नेह या प्रेम होना",
+    "explanation": "A feeling of fondness or love towards someone.",
+    "usage_sentence": "He showed deep affection for his dog."
+  },
+  {
+    "id": 23,
+    "word": "Afflicted with",
+    "hindi_meaning": "किसी बीमारी या परेशानी से पीड़ित होना",
+    "explanation": "Suffering from a disease or serious condition.",
+    "usage_sentence": "He is afflicted with asthma."
+  },
+  {
+    "id": 24,
+    "word": "Afflicted with",
+    "hindi_meaning": "पीड़ित होना।",
+    "explanation": "Suffering from something.",
+    "usage_sentence": "He was afflicted with fever."
+  },
+  {
+    "id": 25,
+    "word": "Afraid of",
+    "hindi_meaning": "से डरना",
+    "explanation": "Feeling fear about something.",
+    "usage_sentence": "He is afraid of snakes."
+  },
+  {
+    "id": 26,
+    "word": "Agree to + plan/point/idea",
+    "hindi_meaning": "किसी योजना या बात से सहमत होना",
+    "explanation": "To accept or consent to something.",
+    "usage_sentence": "She agreed to the proposal."
+  },
+  {
+    "id": 27,
+    "word": "Agree with",
+    "hindi_meaning": "सहमत होना",
+    "explanation": "To share the same opinion as someone else.",
+    "usage_sentence": "I agree with your point of view."
+  },
+  {
+    "id": 28,
+    "word": "Agree with + person",
+    "hindi_meaning": "किसी व्यक्ति से सहमत होना",
+    "explanation": "To have the same opinion as a person.",
+    "usage_sentence": "I agree with my teacher."
+  },
+  {
+    "id": 29,
+    "word": "Agree with the facts",
+    "hindi_meaning": "तथ्यों से मेल खाना",
+    "explanation": "To match or correspond with facts.",
+    "usage_sentence": "His statement agrees with the facts."
+  },
+  {
+    "id": 30,
+    "word": "Agree with+person/for health",
+    "hindi_meaning": "किसी व्यक्ति को सूट करना",
+    "explanation": "To suit someone (often in terms of health or comfort).",
+    "usage_sentence": "This weather doesn't agree with me."
+  },
+  {
+    "id": 31,
+    "word": "Aim at",
+    "hindi_meaning": "लक्ष्य बनाना",
+    "explanation": "To direct effort or intention toward something.",
+    "usage_sentence": "The ad is aimed at teenagers."
+  },
+  {
+    "id": 32,
+    "word": "All over",
+    "hindi_meaning": "हर जगह",
+    "explanation": "In or through every part of a space.",
+    "usage_sentence": "There was dust all over the room."
+  },
+  {
+    "id": 33,
+    "word": "Aloof from",
+    "hindi_meaning": "दूरी बनाकर रखना।",
+    "explanation": "Not involved.",
+    "usage_sentence": "She remained aloof from politics."
+  },
+  {
+    "id": 34,
+    "word": "Amuse at/Mock at/Laugh at",
+    "hindi_meaning": "हँसी उड़ाना या मजाक बनाना।",
+    "explanation": "To make fun of someone.",
+    "usage_sentence": "They laughed at his accent."
+  },
+  {
+    "id": 35,
+    "word": "Angry at / with",
+    "hindi_meaning": "गुस्सा होना",
+    "explanation": "Feeling strong displeasure or hostility.",
+    "usage_sentence": "He was angry with his friend."
+  },
+  {
+    "id": 36,
+    "word": "Angry/Indignant/Vex/Irritate with + person",
+    "hindi_meaning": "किसी व्यक्ति से नाराज होना।",
+    "explanation": "To be annoyed or angry at someone.",
+    "usage_sentence": "He was angry with his brother."
+  },
+  {
+    "id": 37,
+    "word": "Annoyed with somebody",
+    "hindi_meaning": "किसी से चिढ़ना",
+    "explanation": "Feeling slightly angry or irritated with someone.",
+    "usage_sentence": "He was annoyed with his friend for being late."
+  },
+  {
+    "id": 38,
+    "word": "Answerable to",
+    "hindi_meaning": "जवाबदेह होना (किसी को)",
+    "explanation": "Accountable to someone.",
+    "usage_sentence": "You are answerable to the manager."
+  },
+  {
+    "id": 39,
+    "word": "Antidote to",
+    "hindi_meaning": "उपाय / इलाज",
+    "explanation": "A remedy for a problem or poison.",
+    "usage_sentence": "Laughter is the best antidote to stress."
+  },
+  {
+    "id": 40,
+    "word": "Apologize for",
+    "hindi_meaning": "किसी कार्य के लिए माफी माँगना",
+    "explanation": "To express regret for something.",
+    "usage_sentence": "He apologized for the mistake."
+  },
+  {
+    "id": 41,
+    "word": "Apologize to + person",
+    "hindi_meaning": "किसी व्यक्ति से माफी माँगना",
+    "explanation": "To express regret to someone.",
+    "usage_sentence": "She apologized to her friend for being late."
+  },
+  {
+    "id": 42,
+    "word": "Appetite for",
+    "hindi_meaning": "इच्छा / भूख / लालसा",
+    "explanation": "A strong desire for something.",
+    "usage_sentence": "He has no appetite for drama."
+  },
+  {
+    "id": 43,
+    "word": "Apply for",
+    "hindi_meaning": "के लिए आवेदन करना।",
+    "explanation": "To make a formal request.",
+    "usage_sentence": "He applied for a visa."
+  },
+  {
+    "id": 44,
+    "word": "Apply to",
+    "hindi_meaning": "किसी संस्था या व्यक्ति पर लागू होना।",
+    "explanation": "To concern or be relevant to.",
+    "usage_sentence": "This rule applies to all employees."
+  },
+  {
+    "id": 45,
+    "word": "Apprised of",
+    "hindi_meaning": "सूचित किया गया",
+    "explanation": "Informed or made aware.",
+    "usage_sentence": "He was apprised of the situation."
+  },
+  {
+    "id": 46,
+    "word": "Approve of",
+    "hindi_meaning": "स्वीकृति देना",
+    "explanation": "To think favorably of something.",
+    "usage_sentence": "Her parents don't approve of her decision."
+  },
+  {
+    "id": 47,
+    "word": "Aptitude for",
+    "hindi_meaning": "रुझान या क्षमता होना।",
+    "explanation": "Natural ability or skill.",
+    "usage_sentence": "She has an aptitude for music."
+  },
+  {
+    "id": 48,
+    "word": "Arrive at",
+    "hindi_meaning": "पहुँचना (स्थान या निष्कर्ष)।",
+    "explanation": "To reach a place or conclusion.",
+    "usage_sentence": "They arrived at the station on time."
+  },
+  {
+    "id": 49,
+    "word": "Arrive in",
+    "hindi_meaning": "पहुँचना (बड़ा शहर या देश)।",
+    "explanation": "To reach a large place.",
+    "usage_sentence": "She arrived in Paris yesterday."
+  },
+  {
+    "id": 50,
+    "word": "Arrive on + platform",
+    "hindi_meaning": "विशिष्ट प्लेटफॉर्म पर पहुँचना",
+    "explanation": "To reach a specific platform at a station.",
+    "usage_sentence": "The train arrived on platform 3."
+  },
+  {
+    "id": 51,
+    "word": "Ashamed of",
+    "hindi_meaning": "शर्मिंदा होना",
+    "explanation": "Feeling guilt or embarrassment.",
+    "usage_sentence": "She felt ashamed of her behavior."
+  },
+  {
+    "id": 52,
+    "word": "Ask out",
+    "hindi_meaning": "डेट पर बुलाना।",
+    "explanation": "To invite on a date.",
+    "usage_sentence": "He asked her out to dinner."
+  },
+  {
+    "id": 53,
+    "word": "Assent to",
+    "hindi_meaning": "स्वीकृति देना।",
+    "explanation": "To agree or approve.",
+    "usage_sentence": "The principal gave his assent to the proposal."
+  },
+  {
+    "id": 54,
+    "word": "Assurance of",
+    "hindi_meaning": "आश्वासन होना।",
+    "explanation": "A promise or guarantee.",
+    "usage_sentence": "He gave assurance of help."
+  },
+  {
+    "id": 55,
+    "word": "Astonished at / Amazed at",
+    "hindi_meaning": "चकित होना",
+    "explanation": "Very surprised.",
+    "usage_sentence": "He was astonished at her honesty."
+  },
+  {
+    "id": 56,
+    "word": "At + point of time",
+    "hindi_meaning": "किसी विशेष समय पर",
+    "explanation": "Used to refer to a specific time.",
+    "usage_sentence": "The train arrives at 5 PM."
+  },
+  {
+    "id": 57,
+    "word": "Atone for",
+    "hindi_meaning": "प्रायश्चित करना",
+    "explanation": "To make amends for a wrongdoing or sin.",
+    "usage_sentence": "He atoned for his sins."
+  },
+  {
+    "id": 58,
+    "word": "Attend to",
+    "hindi_meaning": "ध्यान देना।",
+    "explanation": "To give attention.",
+    "usage_sentence": "Please attend to the guest."
+  },
+  {
+    "id": 59,
+    "word": "Attend upon",
+    "hindi_meaning": "सेवा करना।",
+    "explanation": "To serve or look after.",
+    "usage_sentence": "He attended upon the old man."
+  },
+  {
+    "id": 60,
+    "word": "Avail of",
+    "hindi_meaning": "लाभ उठाना",
+    "explanation": "To make use of something.",
+    "usage_sentence": "Please avail of this opportunity."
+  },
+  {
+    "id": 61,
+    "word": "Averse to",
+    "hindi_meaning": "विरोधी होना",
+    "explanation": "Strongly disliking or opposed to.",
+    "usage_sentence": "He is averse to taking risks."
+  },
+  {
+    "id": 62,
+    "word": "Aware of something",
+    "hindi_meaning": "किसी चीज के बारे में जानकारी होना",
+    "explanation": "Having knowledge or realization about something.",
+    "usage_sentence": "He is aware of the risks involved."
+  },
+  {
+    "id": 63,
+    "word": "Back out",
+    "hindi_meaning": "वापस हटना।",
+    "explanation": "To withdraw from a promise or agreement.",
+    "usage_sentence": "He backed out of the deal at the last minute."
+  },
+  {
+    "id": 64,
+    "word": "Back out of",
+    "hindi_meaning": "पीछे हट जाना।",
+    "explanation": "To withdraw from a promise or deal.",
+    "usage_sentence": "He backed out of the agreement."
+  },
+  {
+    "id": 65,
+    "word": "Backward in",
+    "hindi_meaning": "पीछे होना।",
+    "explanation": "Lagging behind.",
+    "usage_sentence": "She is backward in studies."
+  },
+  {
+    "id": 66,
+    "word": "Bad at something",
+    "hindi_meaning": "किसी चीज में कमजोर होना",
+    "explanation": "To lack skill or ability in something.",
+    "usage_sentence": "He is bad at remembering names."
+  },
+  {
+    "id": 67,
+    "word": "Be answerable for something",
+    "hindi_meaning": "किसी बात की जिम्मेदारी लेना",
+    "explanation": "Responsible for an action or outcome.",
+    "usage_sentence": "He is answerable for this mistake."
+  },
+  {
+    "id": 68,
+    "word": "Be endowed with",
+    "hindi_meaning": "संपन्न होना",
+    "explanation": "To be naturally provided with a quality or talent.",
+    "usage_sentence": "She is endowed with great intelligence."
+  },
+  {
+    "id": 69,
+    "word": "Be known to/Be unknown to",
+    "hindi_meaning": "ज्ञात होना / अज्ञात होना।",
+    "explanation": "To be familiar or unfamiliar.",
+    "usage_sentence": "The fact is known to everyone."
+  },
+  {
+    "id": 70,
+    "word": "Be married to + person",
+    "hindi_meaning": "किसी व्यक्ति से विवाहित होना",
+    "explanation": "To be legally married to someone.",
+    "usage_sentence": "She is married to a doctor."
+  },
+  {
+    "id": 71,
+    "word": "Be reconciled with + person",
+    "hindi_meaning": "किसी से सुलह हो जाना",
+    "explanation": "To restore friendly relations.",
+    "usage_sentence": "He was finally reconciled with his brother."
+  },
+  {
+    "id": 72,
+    "word": "Bear with",
+    "hindi_meaning": "सहन करना।",
+    "explanation": "To be patient or tolerant with.",
+    "usage_sentence": "Please bear with me for a moment."
+  },
+  {
+    "id": 73,
+    "word": "Beg for / Appeal for",
+    "hindi_meaning": "मांगना / याचना करना।",
+    "explanation": "To request earnestly.",
+    "usage_sentence": "He begged for mercy."
+  },
+  {
+    "id": 74,
+    "word": "Beg pardon of",
+    "hindi_meaning": "माफी माँगना।",
+    "explanation": "To ask forgiveness.",
+    "usage_sentence": "He begged pardon of his teacher."
+  },
+  {
+    "id": 75,
+    "word": "Believe in",
+    "hindi_meaning": "किसी चीज के अस्तित्व या सच्चाई में विश्वास करना",
+    "explanation": "To accept the truth or existence of something.",
+    "usage_sentence": "They believe in hard work and honesty."
+  },
+  {
+    "id": 76,
+    "word": "Belong to",
+    "hindi_meaning": "से संबंधित होना",
+    "explanation": "To be the property or member of.",
+    "usage_sentence": "This car belongs to me."
+  },
+  {
+    "id": 77,
+    "word": "Beneficial to",
+    "hindi_meaning": "लाभदायक होना।",
+    "explanation": "Helpful or good for.",
+    "usage_sentence": "Yoga is beneficial to health."
+  },
+  {
+    "id": 78,
+    "word": "Bent on",
+    "hindi_meaning": "दृढ़ निश्चय होना।",
+    "explanation": "Determined to do something.",
+    "usage_sentence": "He is bent on succeeding."
+  },
+  {
+    "id": 79,
+    "word": "Bereft of / Deprived of",
+    "hindi_meaning": "वंचित होना",
+    "explanation": "Lacking or having lost something.",
+    "usage_sentence": "He is bereft of all hope."
+  },
+  {
+    "id": 80,
+    "word": "Beset with",
+    "hindi_meaning": "किसी चीज से घिरा होना",
+    "explanation": "Troubled or surrounded by problems or difficulties.",
+    "usage_sentence": "The village was beset with poverty and illness."
+  },
+  {
+    "id": 81,
+    "word": "Beware of",
+    "hindi_meaning": "सावधान रहना",
+    "explanation": "To be cautious of something.",
+    "usage_sentence": "Beware of pickpockets."
+  },
+  {
+    "id": 82,
+    "word": "Blame for",
+    "hindi_meaning": "दोष देना।",
+    "explanation": "To hold responsible.",
+    "usage_sentence": "Don't blame me for your mistakes."
+  },
+  {
+    "id": 83,
+    "word": "Blessed with",
+    "hindi_meaning": "से नवाजा गया।",
+    "explanation": "Having a special ability or gift.",
+    "usage_sentence": "She is blessed with a beautiful voice."
+  },
+  {
+    "id": 84,
+    "word": "Blind in",
+    "hindi_meaning": "किसी अंग में अंधा।",
+    "explanation": "Lacking sight in a part.",
+    "usage_sentence": "He is blind in one eye."
+  },
+  {
+    "id": 85,
+    "word": "Blind of / in / to",
+    "hindi_meaning": "नेत्रहीन / अनभिज्ञ।",
+    "explanation": "Lacking sight or awareness.",
+    "usage_sentence": "He is blind to her faults."
+  },
+  {
+    "id": 86,
+    "word": "Blind to",
+    "hindi_meaning": "अनजान होना।",
+    "explanation": "Unaware or ignoring.",
+    "usage_sentence": "He is blind to her faults."
+  },
+  {
+    "id": 87,
+    "word": "Blow up",
+    "hindi_meaning": "विस्फोट करना / नाराज हो जाना।",
+    "explanation": "To explode or become angry.",
+    "usage_sentence": "The bomb blew up in the city."
+  },
+  {
+    "id": 88,
+    "word": "Boast of",
+    "hindi_meaning": "घमंड करना।",
+    "explanation": "To talk with pride.",
+    "usage_sentence": "He boasted of his achievements."
+  },
+  {
+    "id": 89,
+    "word": "Books on something",
+    "hindi_meaning": "किसी विषय पर किताबें",
+    "explanation": "Books that are about a particular subject.",
+    "usage_sentence": "He reads books on astronomy."
+  },
+  {
+    "id": 90,
+    "word": "Born in / Born of",
+    "hindi_meaning": "में जन्म लेना / की संतान होना।",
+    "explanation": "To be given birth in a place / by someone.",
+    "usage_sentence": "He was born in London."
+  },
+  {
+    "id": 91,
+    "word": "Bounce back",
+    "hindi_meaning": "जल्दी ठीक हो जाना / संभल जाना।",
+    "explanation": "To recover quickly.",
+    "usage_sentence": "She bounced back from illness quickly."
+  },
+  {
+    "id": 92,
+    "word": "Break down",
+    "hindi_meaning": "खराब हो जाना / टूट जाना।",
+    "explanation": "To stop functioning or collapse.",
+    "usage_sentence": "The car broke down on the highway."
+  },
+  {
+    "id": 93,
+    "word": "Break down",
+    "hindi_meaning": "खराब हो जाना / टूट जाना (भावात्मक रूप से)।",
+    "explanation": "To stop functioning or to collapse emotionally.",
+    "usage_sentence": "Her car broke down on the highway."
+  },
+  {
+    "id": 94,
+    "word": "Break into",
+    "hindi_meaning": "जबरदस्ती घुसना।",
+    "explanation": "To enter by force.",
+    "usage_sentence": "Thieves broke into the house at night."
+  },
+  {
+    "id": 95,
+    "word": "Break into laughter/tears",
+    "hindi_meaning": "अचानक हँस पड़ना / रो पड़ना।",
+    "explanation": "To suddenly start laughing or crying.",
+    "usage_sentence": "She broke into tears at the news."
+  },
+  {
+    "id": 96,
+    "word": "Break out of",
+    "hindi_meaning": "भाग निकलना।",
+    "explanation": "To escape.",
+    "usage_sentence": "They broke out of prison."
+  },
+  {
+    "id": 97,
+    "word": "Bring about",
+    "hindi_meaning": "लाना (परिवर्तन आदि)।",
+    "explanation": "To cause to happen.",
+    "usage_sentence": "The new law brought about major changes."
+  },
+  {
+    "id": 98,
+    "word": "Brush aside",
+    "hindi_meaning": "किसी बात को नजरअंदाज करना या महत्व न देना",
+    "explanation": "To dismiss or ignore something as unimportant.",
+    "usage_sentence": "She brushed aside all the criticism."
+  },
+  {
+    "id": 99,
+    "word": "Brush up on",
+    "hindi_meaning": "दोहराना / सुधारना।",
+    "explanation": "To revise or refresh knowledge.",
+    "usage_sentence": "He brushed up on his French."
+  },
+  {
+    "id": 100,
+    "word": "Busy with",
+    "hindi_meaning": "किसी काम में व्यस्त होना",
+    "explanation": "Occupied with something.",
+    "usage_sentence": "He is busy with his assignments."
+  }
+]

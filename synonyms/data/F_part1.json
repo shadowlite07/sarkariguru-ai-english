@@ -1,0 +1,902 @@
+[
+  {
+    "id": "Q1",
+    "word": "Feeble",
+    "hindi": "कमजोर",
+    "answer": "Weak",
+    "answer_hindi": "कमजोर",
+    "trick": "फीसदेने के काबिल नहीं है क्योंकि बहुत कमजोर है",
+    "sentence": "The old man was toofeeble to walk without a stick."
+  },
+  {
+    "id": "Q2",
+    "word": "Fooling",
+    "hindi": "धोखादेना",
+    "answer": "Deceive",
+    "answer_hindi": "धोखा देना",
+    "trick": "किसी को फूल (Fool)बनाकर उसे धोखा देना",
+    "sentence": "She realized he was only fooling her about thejob."
+  },
+  {
+    "id": "Q3",
+    "word": "Follow",
+    "hindi": "अनुकरणकरना",
+    "answer": "Emulate",
+    "answer_hindi": "नकल करना",
+    "trick": "E-mulate: किसी कोइमली खिलाने वाले का पीछा करना",
+    "sentence": "You should follow the rules of theroad."
+  },
+  {
+    "id": "Q4",
+    "word": "Fierce",
+    "hindi": "भयानक",
+    "answer": "Aggressive",
+    "answer_hindi": "आक्रामक",
+    "trick": "Fiercesounds like Fear: जिससे डर लगे वो भयानक होता है",
+    "sentence": "A fierce wind blewthe roof off thehouse."
+  },
+  {
+    "id": "Q5",
+    "word": "Fragile",
+    "hindi": "नाजुक",
+    "answer": "Delicate",
+    "answer_hindi": "कोमलया नाजुक",
+    "trick": "फ्री जल (Free jal) की बोतल नाजुक होती है",
+    "sentence": "Becareful with that vase; it is veryfragile."
+  },
+  {
+    "id": "Q6",
+    "word": "Flout",
+    "hindi": "उल्लंघनकरना",
+    "answer": "Disobey",
+    "answer_hindi": "आज्ञा न मानना",
+    "trick": "नियमों को आउट(out) करना मतलब उल्लंघन करना",
+    "sentence": "He decided to flout the safetyregulations."
+  },
+  {
+    "id": "Q7",
+    "word": "Frugal",
+    "hindi": "किफायती",
+    "answer": "Economical",
+    "answer_hindi": "कमखर्चीला",
+    "trick": "Fruit + Gal: जो फल भी हिसाब से खाए वो किफायतीहै",
+    "sentence": "She lives a frugal life to save for herwedding."
+  },
+  {
+    "id": "Q8",
+    "word": "Futile",
+    "hindi": "व्यर्थ",
+    "answer": "Fruitless",
+    "answer_hindi": "बेकार",
+    "trick": "फूटी(Phuti) किस्मत वाला काम हमेशा बेकार जाता है",
+    "sentence": "It is futile to arguewith someone who won'tlisten."
+  },
+  {
+    "id": "Q9",
+    "word": "Fluke",
+    "hindi": "इत्तेफाक",
+    "answer": "Chance",
+    "answer_hindi": "संयोग",
+    "trick": "लकी(Lucky) इंसान को फ्लूक से सफलता मिलती है",
+    "sentence": "His first goal was a totalfluke."
+  },
+  {
+    "id": "Q10",
+    "word": "Final",
+    "hindi": "अंतिम",
+    "answer": "Concluding",
+    "answer_hindi": "समापनकरने वाला",
+    "trick": "फ़ाइनल मैच हमेशा आख़िरी होता है",
+    "sentence": "The finalresults will be announcedtomorrow."
+  },
+  {
+    "id": "Q11",
+    "word": "Fury",
+    "hindi": "गुस्सा",
+    "answer": "Anger",
+    "answer_hindi": "क्रोध",
+    "trick": "Furious:बहुत ज्यादा गुस्से में होना",
+    "sentence": "He could not hide his fury at thedecision."
+  },
+  {
+    "id": "Q12",
+    "word": "Fasten",
+    "hindi": "बांधना",
+    "answer": "Affix",
+    "answer_hindi": "चिपकानाया जोड़ना",
+    "trick": "Fasten sounds like Fast: बेल्ट को तेज़बांधो",
+    "sentence": "Please fasten your seatbelts beforetakeoff."
+  },
+  {
+    "id": "Q13",
+    "word": "Fictitious",
+    "hindi": "काल्पनिक",
+    "answer": "Imaginary",
+    "answer_hindi": "खयाली",
+    "trick": "Fiction:कहानियों की दुनिया काल्पनिक होती है",
+    "sentence": "The characters in the book areentirelyfictitious."
+  },
+  {
+    "id": "Q14",
+    "word": "Fruition",
+    "hindi": "उपलब्धि",
+    "answer": "Accomplishment",
+    "answer_hindi": "पूराहोना",
+    "trick": "Fruit: मेहनत का फल मिलना ही फ्रूइशन है",
+    "sentence": "His plansfinally came to fruition after years ofwork."
+  },
+  {
+    "id": "Q15",
+    "word": "Frivolous",
+    "hindi": "तुच्छ",
+    "answer": "Worthless",
+    "answer_hindi": "बेकार",
+    "trick": "Free+ Valueless: जिसकी कोई कीमत न हो वो तुच्छ है",
+    "sentence": "Stop wasting money onfrivolousthings."
+  },
+  {
+    "id": "Q16",
+    "word": "Forgery",
+    "hindi": "जालसाजी",
+    "answer": "Counterfeit",
+    "answer_hindi": "नकली",
+    "trick": "For+ Gerry: किसी और के नाम पर जाली दस्तखत करना",
+    "sentence": "He was arrested for theforgery of bank cheques."
+  },
+  {
+    "id": "Q17",
+    "word": "Flung",
+    "hindi": "फेंकागया",
+    "answer": "Propelled",
+    "answer_hindi": "आगे ढकेलना",
+    "trick": "Fly: किसी चीज़ कोहवा में उड़ाकर फेंकना",
+    "sentence": "He flung the keys onto thetable."
+  },
+  {
+    "id": "Q18",
+    "word": "Frantic",
+    "hindi": "उत्तेजित",
+    "answer": "Agitated",
+    "answer_hindi": "परेशान",
+    "trick": "Fans:जब फैंस टिक (tic) नहीं पाते तो वो उत्तेजित होते हैं",
+    "sentence": "The mother wasfrantic when she couldn't find herchild."
+  },
+  {
+    "id": "Q19",
+    "word": "Fervour",
+    "hindi": "उत्साह",
+    "answer": "Enthusiasm",
+    "answer_hindi": "जोश",
+    "trick": "Fever:उत्साह का बुखार चढ़ना",
+    "sentence": "The fans cheered with great fervour during thematch."
+  },
+  {
+    "id": "Q20",
+    "word": "Fraudulent",
+    "hindi": "जाली",
+    "answer": "Counterfeit",
+    "answer_hindi": "नकली",
+    "trick": "Fraud:धोखाधड़ी करने वाला हमेशा जाली होता है",
+    "sentence": "The company was involved infraudulentactivities."
+  },
+  {
+    "id": "Q21",
+    "word": "Feasibility",
+    "hindi": "संभावना",
+    "answer": "Probability",
+    "answer_hindi": "होनेकी संभावना",
+    "trick": "Feas + Ability: किसी काम को कर पाने कीएबिलिटी",
+    "sentence": "We need to check the feasibility of theproject."
+  },
+  {
+    "id": "Q22",
+    "word": "Ferocious",
+    "hindi": "खूंखार",
+    "answer": "Frightful",
+    "answer_hindi": "डरावना",
+    "trick": "Sher(Lion) हमेशा फेरोशियस होता है",
+    "sentence": "The dog let out a ferociousgrowl."
+  },
+  {
+    "id": "Q23",
+    "word": "Fortitude",
+    "hindi": "साहस",
+    "answer": "Grit",
+    "answer_hindi": "धैर्यऔर साहस",
+    "trick": "Fort: किले (Fort) जैसी मजबूती और साहस",
+    "sentence": "She showedgreat fortitude during herillness."
+  },
+  {
+    "id": "Q24",
+    "word": "Frequent",
+    "hindi": "नियमित",
+    "answer": "Regular",
+    "answer_hindi": "बार-बारहोने वाला",
+    "trick": "Free + Quest: जो काम बार-बार फ्रीली होतारहे",
+    "sentence": "Frequent rain is common in thisregion."
+  },
+  {
+    "id": "Q25",
+    "word": "Faddish",
+    "hindi": "फैशनेबल",
+    "answer": "Fashionable",
+    "answer_hindi": "फैशनवाला",
+    "trick": "Fad: थोड़े समय का फैशन",
+    "sentence": "I don't follow faddish trendsinclothing."
+  },
+  {
+    "id": "Q26",
+    "word": "Famine",
+    "hindi": "अकाल",
+    "answer": "Drought",
+    "answer_hindi": "सूखा",
+    "trick": "Food+ Mine: जहां खाने की माइन (खान) खत्म हो जाए",
+    "sentence": "Millions died duringthe greatfamine."
+  },
+  {
+    "id": "Q27",
+    "word": "Fleck",
+    "hindi": "धब्बा",
+    "answer": "Spot",
+    "answer_hindi": "निशान",
+    "trick": "Black:कपड़ों पर काला धब्बा लग जाना",
+    "sentence": "There was a fleck of dust on hisjacket."
+  },
+  {
+    "id": "Q28",
+    "word": "Forbid",
+    "hindi": "रोकना",
+    "answer": "Prohibit",
+    "answer_hindi": "प्रतिबंधितकरना",
+    "trick": "For + Bid: किसी बोली को लगाने से रोकना",
+    "sentence": "My parentsforbid me from staying outlate."
+  },
+  {
+    "id": "Q29",
+    "word": "Fascination",
+    "hindi": "आकर्षण",
+    "answer": "Appeal",
+    "answer_hindi": "लुभावना",
+    "trick": "Fashion:फैशन हमेशा आकर्षण पैदा करता है",
+    "sentence": "He has a fascination with oldcars."
+  },
+  {
+    "id": "Q30",
+    "word": "Forsake",
+    "hindi": "त्यागना",
+    "answer": "Desert",
+    "answer_hindi": "छोड़देना",
+    "trick": "For + Sake: किसी के वास्ते अपनी खुशी त्यागना",
+    "sentence": "Hedecided to forsake his worldlypossessions."
+  },
+  {
+    "id": "Q31",
+    "word": "Feat",
+    "hindi": "उपलब्धि",
+    "answer": "Accomplishment",
+    "answer_hindi": "कठिनकार्य",
+    "trick": "Feet: अपने पैरों पर खड़ा होना एक बड़ी उपलब्धिहै",
+    "sentence": "Climbing Everest is a remarkablefeat."
+  },
+  {
+    "id": "Q32",
+    "word": "Fall guy",
+    "hindi": "बलि काबकरा",
+    "answer": "Scapegoat",
+    "answer_hindi": "दूसरों की गलती का फल भोगनेवाला",
+    "trick": "Fall: जो दूसरों के लिए गिर जाए (बलि चढ़ जाए)",
+    "sentence": "He wasjust the fall guy for the boss'smistakes."
+  },
+  {
+    "id": "Q33",
+    "word": "Firmly",
+    "hindi": "मजबूतीसे",
+    "answer": "Strongly",
+    "answer_hindi": "दृढ़ता से",
+    "trick": "Firm: एक मजबूत कंपनीकी तरह टिके रहना",
+    "sentence": "Hold the railing firmly while goingdownstairs."
+  },
+  {
+    "id": "Q34",
+    "word": "Fatal",
+    "hindi": "जानलेवा",
+    "answer": "Deadly",
+    "answer_hindi": "घातक",
+    "trick": "Fat:मोटा आदमी ऊँचाई से गिरा तो परिणाम जानलेवा होगा",
+    "sentence": "The car crash wasfatal for thedriver."
+  },
+  {
+    "id": "Q35",
+    "word": "Flagrant",
+    "hindi": "जघन्य",
+    "answer": "Atrocious",
+    "answer_hindi": "घिनौना",
+    "trick": "Flag:झंडे का अपमान करना एक जघन्य अपराध है",
+    "sentence": "It was a flagrant violation ofhumanrights."
+  },
+  {
+    "id": "Q36",
+    "word": "Fright",
+    "hindi": "डर",
+    "answer": "Dread",
+    "answer_hindi": "भय",
+    "trick": "Night+ Fear: रात में लगने वाला डर",
+    "sentence": "The loud bang gave her afright."
+  },
+  {
+    "id": "Q37",
+    "word": "Fluorescent",
+    "hindi": "चमकदार",
+    "answer": "Glowing",
+    "answer_hindi": "चमकताहुआ",
+    "trick": "Flower: जो फूल की तरह चमके",
+    "sentence": "The sign was painted influorescentcolors."
+  },
+  {
+    "id": "Q38",
+    "word": "Fowl",
+    "hindi": "पक्षी",
+    "answer": "Bird",
+    "answer_hindi": "पक्षी",
+    "trick": "Owl:उल्लू भी एक तरह का पक्षी है",
+    "sentence": "They keep various kinds of fowl ontheirfarm."
+  },
+  {
+    "id": "Q39",
+    "word": "Fair",
+    "hindi": "निष्पक्ष",
+    "answer": "Unbiased",
+    "answer_hindi": "बिनाभेदभाव के",
+    "trick": "Fair play: खेल में ईमानदारी और निष्पक्षता",
+    "sentence": "Thejudge gave a fair decision."
+  },
+  {
+    "id": "Q40",
+    "word": "Firewall",
+    "hindi": "सुरक्षाघेरा",
+    "answer": "Bulwark",
+    "answer_hindi": "रक्षा दीवार",
+    "trick": "Fire + Wall: आगको रोकने वाली दीवार",
+    "sentence": "The software acts as a firewall againsthackers."
+  },
+  {
+    "id": "Q41",
+    "word": "Forbore",
+    "hindi": "परहेजकरना",
+    "answer": "Refrain",
+    "answer_hindi": "बचना",
+    "trick": "Bore: किसी बोरिंग चीज़से परहेज करना",
+    "sentence": "He forbore from mentioning theincident."
+  },
+  {
+    "id": "Q42",
+    "word": "Fascinating",
+    "hindi": "दिलचस्प",
+    "answer": "Interesting",
+    "answer_hindi": "रुचिकर",
+    "trick": "Face:जिसका चेहरा देख कर मन लगा रहे",
+    "sentence": "The history of India is trulyfascinating."
+  },
+  {
+    "id": "Q43",
+    "word": "False",
+    "hindi": "गलत",
+    "answer": "Untrue",
+    "answer_hindi": "असत्य",
+    "trick": "Fail:जो गलत होगा वो फेल हो जाएगा",
+    "sentence": "He gave a false name to thepolice."
+  },
+  {
+    "id": "Q44",
+    "word": "Fleeting",
+    "hindi": "क्षणिक",
+    "answer": "Temporary",
+    "answer_hindi": "अस्थायी",
+    "trick": "Fleet:तेज़ चलने वाली चीज़ जो तुरंत निकल जाए",
+    "sentence": "He had a fleeting moment ofhappiness."
+  },
+  {
+    "id": "Q45",
+    "word": "Frantic",
+    "hindi": "हिंसक",
+    "answer": "Violent",
+    "answer_hindi": "उग्र",
+    "trick": "Fanatic:जो बहुत ज्यादा उग्र हो जाए",
+    "sentence": "The frantic crowd tried to push throughthegates."
+  },
+  {
+    "id": "Q46",
+    "word": "Facility",
+    "hindi": "कौशल",
+    "answer": "Skill",
+    "answer_hindi": "दक्षता",
+    "trick": "Easy:जो काम आसानी से कर ले वो कुशल है",
+    "sentence": "She has a great facility forlearninglanguages."
+  },
+  {
+    "id": "Q47",
+    "word": "Faithful",
+    "hindi": "वफादार",
+    "answer": "Loyal",
+    "answer_hindi": "निष्ठावान",
+    "trick": "Faith:जिस पर भरोसा किया जा सके",
+    "sentence": "A dog is a faithfulcompanion."
+  },
+  {
+    "id": "Q48",
+    "word": "Factual",
+    "hindi": "तथ्यात्मक",
+    "answer": "Empirical",
+    "answer_hindi": "प्रमाणित",
+    "trick": "Fact:जो सच और डेटा पर आधारित हो",
+    "sentence": "The report was based on factualevidence."
+  },
+  {
+    "id": "Q49",
+    "word": "Foundation",
+    "hindi": "नींव",
+    "answer": "Base",
+    "answer_hindi": "आधार",
+    "trick": "Found:जिस पर पूरी इमारत पाई जाती है",
+    "sentence": "Respect is the foundation of a goodfriendship."
+  },
+  {
+    "id": "Q50",
+    "word": "Fiction",
+    "hindi": "कल्पना",
+    "answer": "Fantasy",
+    "answer_hindi": "काल्पनिकदुनिया",
+    "trick": "Film: फिल्म की कहानी अक्सर काल्पनिक होती है",
+    "sentence": "Isthis story fact orfiction?"
+  },
+  {
+    "id": "Q51",
+    "word": "Flabbergasted",
+    "hindi": "हैरान",
+    "answer": "Astonished",
+    "answer_hindi": "अचंभित",
+    "trick": "Gastsounds like Ghost: भूत देखकर हैरान रह जाना",
+    "sentence": "I was flabbergasted bythe news of hiswin."
+  },
+  {
+    "id": "Q52",
+    "word": "Fatigue",
+    "hindi": "थकान",
+    "answer": "Weariness",
+    "answer_hindi": "थकावट",
+    "trick": "Fat+ Guy: भारी शरीर होने के कारण जल्दी थकना",
+    "sentence": "He was suffering fromextremefatigue."
+  },
+  {
+    "id": "Q53",
+    "word": "Flourish",
+    "hindi": "फलना-फूलना",
+    "answer": "Thrive",
+    "answer_hindi": "तरक्कीकरना",
+    "trick": "Flower: फूल की तरह खिलना और बढ़ना",
+    "sentence": "The business beganto flourish in the new city."
+  },
+  {
+    "id": "Q54",
+    "word": "Feign",
+    "hindi": "ढोंगकरना",
+    "answer": "Pretend",
+    "answer_hindi": "दिखावा करना",
+    "trick": "Fan: जो केवल फैनहोने का नाटक करे",
+    "sentence": "He feigned illness to stay home fromschool."
+  },
+  {
+    "id": "Q55",
+    "word": "Fastidious",
+    "hindi": "नखरेबाज",
+    "answer": "Careful",
+    "answer_hindi": "सावधान",
+    "trick": "Fast:जो व्रत (Fast) के नियमों में बहुत सावधान रहे",
+    "sentence": "He is very fastidiousabout his personalhygiene."
+  },
+  {
+    "id": "Q56",
+    "word": "Flaw",
+    "hindi": "दोष",
+    "answer": "Defect",
+    "answer_hindi": "कमी",
+    "trick": "Floor:फर्श पर कोई दरार या दोष होना",
+    "sentence": "There is a minor flaw in yourargument."
+  },
+  {
+    "id": "Q57",
+    "word": "Facile",
+    "hindi": "अतिसरल",
+    "answer": "Oversimplified",
+    "answer_hindi": "बहुतआसान",
+    "trick": "Face: जिसका सामना करना बहुत आसान हो",
+    "sentence": "It was a facilesolution to a complexproblem."
+  },
+  {
+    "id": "Q58",
+    "word": "Flagitious",
+    "hindi": "अपराधी",
+    "answer": "Criminal",
+    "answer_hindi": "दुष्ट",
+    "trick": "Flag:झंडे का अपमान करने वाला अपराधी",
+    "sentence": "The king was punished for hisflagitiousacts."
+  },
+  {
+    "id": "Q59",
+    "word": "Forthright",
+    "hindi": "स्पष्टवादी",
+    "answer": "Outspoken",
+    "answer_hindi": "मुँहफट",
+    "trick": "Forth+ Right: सीधे और सही बात कहने वाला",
+    "sentence": "She is known for her forthrightpersonality."
+  },
+  {
+    "id": "Q60",
+    "word": "Fallacy",
+    "hindi": "भ्रम",
+    "answer": "Error",
+    "answer_hindi": "गलती",
+    "trick": "False:जो चीज़ सच नहीं बल्कि एक भ्रम है",
+    "sentence": "It is a fallacy to think thatmoney bringshappiness."
+  },
+  {
+    "id": "Q61",
+    "word": "Fertile",
+    "hindi": "उपजाऊ",
+    "answer": "Productive",
+    "answer_hindi": "उत्पादक",
+    "trick": "Ferti:फर्टीलाइजर से जमीन उपजाऊ बनती है",
+    "sentence": "The valley has very fertile soilforfarming."
+  },
+  {
+    "id": "Q62",
+    "word": "Frivolity",
+    "hindi": "तुच्छता",
+    "answer": "Insignificance",
+    "answer_hindi": "महत्वहीनता",
+    "trick": "Free:जिसकी कोई वैल्यू न हो",
+    "sentence": "The seriousness of the situation left no roomforfrivolity."
+  },
+  {
+    "id": "Q63",
+    "word": "Fast",
+    "hindi": "तेज़",
+    "answer": "Quick",
+    "answer_hindi": "जल्दी",
+    "trick": "Fast:सामान्य शब्द",
+    "sentence": "He is a very fastrunner."
+  },
+  {
+    "id": "Q64",
+    "word": "Fondness",
+    "hindi": "पसंद",
+    "answer": "Liking",
+    "answer_hindi": "लगाव",
+    "trick": "Fond:किसी चीज़ के शौकीन होना",
+    "sentence": "She has a fondness for sweettreats."
+  },
+  {
+    "id": "Q65",
+    "word": "Fusion",
+    "hindi": "मिश्रण",
+    "answer": "Blend",
+    "answer_hindi": "मिलावटया संगम",
+    "trick": "Fuse: दो तारों को एक साथ जोड़ना",
+    "sentence": "The music is afusion of jazz and classicalstyles."
+  },
+  {
+    "id": "Q66",
+    "word": "Fabricate",
+    "hindi": "निर्माणकरना",
+    "answer": "Construct",
+    "answer_hindi": "बनाना",
+    "trick": "Fabric: कपड़े से कुछनया बनाना",
+    "sentence": "The story was fabricated to deceive thepublic."
+  },
+  {
+    "id": "Q67",
+    "word": "Fabulous",
+    "hindi": "शानदार",
+    "answer": "Remarkable",
+    "answer_hindi": "असाधारण",
+    "trick": "Fable:कहानियों जैसा अद्भुत",
+    "sentence": "You look fabulous in thatdress."
+  },
+  {
+    "id": "Q68",
+    "word": "Filthy",
+    "hindi": "गंदा",
+    "answer": "Dirty",
+    "answer_hindi": "मैला",
+    "trick": "Fill+ Thy: जो गंदगी से भरा हो",
+    "sentence": "The kitchen was in a filthycondition."
+  },
+  {
+    "id": "Q69",
+    "word": "Felicity",
+    "hindi": "प्रसन्नता",
+    "answer": "Happiness",
+    "answer_hindi": "खुशी",
+    "trick": "Facility:अच्छी सुविधा मिलने पर प्रसन्नता होती है",
+    "sentence": "I wish you both a lifetimeoffelicity."
+  },
+  {
+    "id": "Q70",
+    "word": "Frisky",
+    "hindi": "चंचल",
+    "answer": "Playful",
+    "answer_hindi": "खेलनेवाला",
+    "trick": "Risk: चंचल बच्चे हमेशा रिस्क लेते हैं",
+    "sentence": "The friskypuppy ran all over the house."
+  },
+  {
+    "id": "Q71",
+    "word": "Foster",
+    "hindi": "पोषणकरना",
+    "answer": "Nourish",
+    "answer_hindi": "पालन-पोषण करना",
+    "trick": "First +Mother: जो माता की तरह पालन करे",
+    "sentence": "The government tries to fostereconomicgrowth."
+  },
+  {
+    "id": "Q72",
+    "word": "Facade",
+    "hindi": "मुखौटा",
+    "answer": "Appearance",
+    "answer_hindi": "बाहरीदिखावा",
+    "trick": "Face + Ade: चेहरे की बाहरी दिखावट",
+    "sentence": "Behind hercheerful facade, she was verysad."
+  },
+  {
+    "id": "Q73",
+    "word": "Feud",
+    "hindi": "कलह",
+    "answer": "Strife",
+    "answer_hindi": "झगड़ा",
+    "trick": "Fuel:झगड़े में तेल (Fuel) डालने जैसा",
+    "sentence": "A long-standing feud existedbetween the twofamilies."
+  },
+  {
+    "id": "Q74",
+    "word": "Fractious",
+    "hindi": "झगड़ालू",
+    "answer": "Contentious",
+    "answer_hindi": "विवादास्पद",
+    "trick": "Fracture:जो बात-बात पर हड्डियां तोड़ने को तैयार रहे",
+    "sentence": "The fractious childrenwere hard to control."
+  },
+  {
+    "id": "Q75",
+    "word": "Floundered",
+    "hindi": "संघर्षकिया",
+    "answer": "Struggle",
+    "answer_hindi": "हाथ-पांव मारना",
+    "trick": "Found +Under: पानी के नीचे संघर्ष करना",
+    "sentence": "The company floundered during theeconomiccrisis."
+  },
+  {
+    "id": "Q76",
+    "word": "Fanatic",
+    "hindi": "कट्टरपंथी",
+    "answer": "Bigot",
+    "answer_hindi": "धर्मांध",
+    "trick": "Fan:किसी चीज़ का अंधा प्रशंसक",
+    "sentence": "He is a religious fanatic who won'tlisten to reason."
+  },
+  {
+    "id": "Q77",
+    "word": "Felicitated",
+    "hindi": "सम्मानितकिया",
+    "answer": "Congratulated",
+    "answer_hindi": "बधाई देना",
+    "trick": "Felicity:किसी की खुशी में उसे बधाई देना",
+    "sentence": "The winner was felicitated by theprincipal."
+  },
+  {
+    "id": "Q78",
+    "word": "Forsaken",
+    "hindi": "त्यागाहुआ",
+    "answer": "Abandoned",
+    "answer_hindi": "छोड़ा हुआ",
+    "trick": "For + Saken: किसीवजह से छोड़ दिया गया",
+    "sentence": "She felt forsaken by her friends in her timeof need."
+  },
+  {
+    "id": "Q79",
+    "word": "Fetch",
+    "hindi": "लेकरआना",
+    "answer": "Bring",
+    "answer_hindi": "लाना",
+    "trick": "Catch: जाकर पकड़ना औरलाना",
+    "sentence": "Could you please fetch me a glass ofwater?"
+  },
+  {
+    "id": "Q80",
+    "word": "Flaunt",
+    "hindi": "दिखावाकरना",
+    "answer": "Display",
+    "answer_hindi": "प्रदर्शन करना",
+    "trick": "Aunt: आंटी अपनीनई साड़ी का दिखावा कर रही हैं",
+    "sentence": "She likes to flaunt herwealth."
+  },
+  {
+    "id": "Q81",
+    "word": "Foreboding",
+    "hindi": "पूर्वाभास",
+    "answer": "Alarm",
+    "answer_hindi": "खतरेकी घंटी",
+    "trick": "Before + Boding: बुरा होने का पहले ही संकेतमिलना",
+    "sentence": "She had a strange foreboding that something waswrong."
+  },
+  {
+    "id": "Q82",
+    "word": "Forego",
+    "hindi": "त्यागना",
+    "answer": "Giveup",
+    "answer_hindi": "छोड़ देना",
+    "trick": "Go + Before: पहले ही जाने देना या छोड़देना",
+    "sentence": "He decided to forego his salary for amonth."
+  },
+  {
+    "id": "Q83",
+    "word": "Fustian",
+    "hindi": "अहंकारी",
+    "answer": "Arrogant",
+    "answer_hindi": "घमंडी",
+    "trick": "Fast+ Ian: जो खुद को बहुत तेज़ समझे",
+    "sentence": "The politician gave a fustianspeech full of empty words."
+  },
+  {
+    "id": "Q84",
+    "word": "Fortify",
+    "hindi": "मजबूतकरना",
+    "answer": "Strengthen",
+    "answer_hindi": "शक्तिशाली बनाना",
+    "trick": "Fort: किलेकी तरह मजबूत बनाना",
+    "sentence": "They added minerals to fortify thecereal."
+  },
+  {
+    "id": "Q85",
+    "word": "Forswear",
+    "hindi": "शपथ पूर्वकत्यागना",
+    "answer": "Renounce",
+    "answer_hindi": "अस्वीकार करना",
+    "trick": "For +Swear: कसम खाकर छोड़ देना",
+    "sentence": "He vowed to forswear all his badhabits."
+  },
+  {
+    "id": "Q86",
+    "word": "Fraternise",
+    "hindi": "मेल-जोलबढ़ाना",
+    "answer": "Associate",
+    "answer_hindi": "साथ देना",
+    "trick": "Fraternity:भाईचारे के साथ रहना",
+    "sentence": "Soldiers were told not to fraternise with theenemy."
+  },
+  {
+    "id": "Q87",
+    "word": "Farcical",
+    "hindi": "हास्यास्पद",
+    "answer": "Absurd",
+    "answer_hindi": "बेतुका",
+    "trick": "Farce:एक मज़ाक या बेतुकी स्थिति",
+    "sentence": "The trial was so poorly run it becamefarcical."
+  },
+  {
+    "id": "Q88",
+    "word": "Fatuous",
+    "hindi": "मूर्खतापूर्ण",
+    "answer": "Pointless",
+    "answer_hindi": "बेमतलब",
+    "trick": "Fat:सिर्फ मोटे दिमाग वाला काम करना",
+    "sentence": "I ignored his fatuousremarks."
+  },
+  {
+    "id": "Q89",
+    "word": "Facilitate",
+    "hindi": "आसानबनाना",
+    "answer": "Assist",
+    "answer_hindi": "सहायता करना",
+    "trick": "Facility: सुविधादेकर काम को आसान बनाना",
+    "sentence": "Good computers facilitate officework."
+  },
+  {
+    "id": "Q90",
+    "word": "Facsimile",
+    "hindi": "प्रतिलिपि",
+    "answer": "Replica",
+    "answer_hindi": "नकल",
+    "trick": "Face+ Similar: बिल्कुल एक जैसा दिखने वाला",
+    "sentence": "A facsimile of the documentwas sent by email."
+  },
+  {
+    "id": "Q91",
+    "word": "Faint",
+    "hindi": "बेहोशहोना",
+    "answer": "Pass out",
+    "answer_hindi": "बेहोश हो जाना",
+    "trick": "Paint: पेंट कीमहक से बेहोश हो जाना",
+    "sentence": "She fainted from theheat."
+  },
+  {
+    "id": "Q92",
+    "word": "Fallible",
+    "hindi": "गलती करनेवाला",
+    "answer": "Erring",
+    "answer_hindi": "चूक करने वाला",
+    "trick": "Fall: जो इंसानगिर सकता है, वो गलती भी कर सकता है",
+    "sentence": "To err is human; we are allfallible."
+  },
+  {
+    "id": "Q93",
+    "word": "Familiar",
+    "hindi": "परिचित",
+    "answer": "Sociable",
+    "answer_hindi": "मिलनसार",
+    "trick": "Family:जो परिवार जैसा परिचित हो",
+    "sentence": "He looks very familiar tome."
+  },
+  {
+    "id": "Q94",
+    "word": "Famished",
+    "hindi": "बहुतभूखा",
+    "answer": "Ravenous",
+    "answer_hindi": "भूख से व्याकुल",
+    "trick": "Famine: अकालमें लोग बहुत भूखे होते हैं",
+    "sentence": "I'm absolutely famished after that longwalk."
+  },
+  {
+    "id": "Q95",
+    "word": "Far-fetched",
+    "hindi": "अविश्वसनीय",
+    "answer": "Impractical",
+    "answer_hindi": "अव्यावहारिक",
+    "trick": "Far:बहुत दूर की कौड़ी लाना (असंभव बात)",
+    "sentence": "Her story about aliens seemed abitfar-fetched."
+  },
+  {
+    "id": "Q96",
+    "word": "Fecund",
+    "hindi": "उपजाऊ",
+    "answer": "Fertile",
+    "answer_hindi": "उत्पादक",
+    "trick": "Fec+ Und: जो फसल को 'कंद' (जड़) दे सके",
+    "sentence": "The author has a very fecundimagination."
+  },
+  {
+    "id": "Q97",
+    "word": "Fervent",
+    "hindi": "जोशीला",
+    "answer": "Passionate",
+    "answer_hindi": "उत्साही",
+    "trick": "Fervour:उत्साह से भरा हुआ",
+    "sentence": "He is a fervent supporter of the local footballteam."
+  },
+  {
+    "id": "Q98",
+    "word": "Festal",
+    "hindi": "आनंदित",
+    "answer": "Jovial",
+    "answer_hindi": "खुशमिजाज",
+    "trick": "Festival:त्योहार के समय सब आनंदित होते हैं",
+    "sentence": "The room was decorated in afestalmanner."
+  },
+  {
+    "id": "Q99",
+    "word": "Fidelity",
+    "hindi": "वफादारी",
+    "answer": "Allegiance",
+    "answer_hindi": "निष्ठा",
+    "trick": "Fido:कुत्तों का एक आम नाम, जो वफादार होते हैं",
+    "sentence": "The company rewarded himfor hisfidelity."
+  },
+  {
+    "id": "Q100",
+    "word": "Fiend",
+    "hindi": "दुष्ट",
+    "answer": "Scoundrel",
+    "answer_hindi": "बदमाश",
+    "trick": "Friend+ End: जो दोस्त बनकर अंत कर दे, वो दुष्ट है",
+    "sentence": "He was a fiend whotreated everyonebadly."
+  }
+]

@@ -1,0 +1,578 @@
+[
+  {
+    "id": 97,
+    "idiom": "At the drop of a hat",
+    "english_meaning": "willingness to do something instantly",
+    "hindi_meaning": "तुरंत कुछ करने को तैयार होना"
+  },
+  {
+    "id": 98,
+    "idiom": "At the eleventh hour",
+    "english_meaning": "At the last moment",
+    "hindi_meaning": "आखिरी समय पर (ऐन वक्त पर)"
+  },
+  {
+    "id": 99,
+    "idiom": "At the eleventh hour",
+    "english_meaning": "at the last moment",
+    "hindi_meaning": "आखिरी समय पर (ऐन वक्त पर)"
+  },
+  {
+    "id": 100,
+    "idiom": "At the end of the line",
+    "english_meaning": "The final step of something",
+    "hindi_meaning": "अंतिम चरण"
+  },
+  {
+    "id": 101,
+    "idiom": "At the top of one’s lungs",
+    "english_meaning": "Extremely loudly",
+    "hindi_meaning": "बहुत ज़ोर से"
+  },
+  {
+    "id": 102,
+    "idiom": "At top of lungs",
+    "english_meaning": "very loudly",
+    "hindi_meaning": "ज़ोर से"
+  },
+  {
+    "id": 103,
+    "idiom": "At your beck and call",
+    "english_meaning": "To be completely under someone's control and ready to obey",
+    "hindi_meaning": "किसी के आदेश पर हमेशा तत्पर रहना"
+  },
+  {
+    "id": 104,
+    "idiom": "Back against the wall",
+    "english_meaning": "Be in a difficult situation from where escape is difficult",
+    "hindi_meaning": "कठिन परिस्थिति में फँसा होना"
+  },
+  {
+    "id": 105,
+    "idiom": "Back in the saddle",
+    "english_meaning": "Returning to work or activity after a break",
+    "hindi_meaning": "विराम के बाद फिर से काम या गतिविधि में लौटना"
+  },
+  {
+    "id": 106,
+    "idiom": "Back out",
+    "english_meaning": "withdraw from an agreement",
+    "hindi_meaning": "पीछे हट जाना"
+  },
+  {
+    "id": 107,
+    "idiom": "Back to the drawing board",
+    "english_meaning": "start again",
+    "hindi_meaning": "फिर से शुरुआत करना (नई योजना बनाना)"
+  },
+  {
+    "id": 108,
+    "idiom": "Back to the drawing board",
+    "english_meaning": "To start planning again because the previous plan has failed",
+    "hindi_meaning": "पिछली योजना असफल होने पर फिर से योजना बनाना"
+  },
+  {
+    "id": 109,
+    "idiom": "Back-to-back",
+    "english_meaning": "one after another",
+    "hindi_meaning": "लगातार (एक के बाद एक)"
+  },
+  {
+    "id": 110,
+    "idiom": "Back-to-back",
+    "english_meaning": "To happen one after another without interruption",
+    "hindi_meaning": "एक के बाद एक लगातार होना"
+  },
+  {
+    "id": 111,
+    "idiom": "Backseat driver",
+    "english_meaning": "person giving unwanted advice",
+    "hindi_meaning": "बेवजह सलाह देने वाला"
+  },
+  {
+    "id": 112,
+    "idiom": "Bag and baggage",
+    "english_meaning": "With all goods",
+    "hindi_meaning": "पूरे सामान के साथ"
+  },
+  {
+    "id": 113,
+    "idiom": "Baker's Dozen",
+    "english_meaning": "one unit extra when one dozen",
+    "hindi_meaning": "एक दर्जन से एक ज्यादा यानी 13"
+  },
+  {
+    "id": 114,
+    "idiom": "Banana republic",
+    "english_meaning": "A small poor country with weak government",
+    "hindi_meaning": "कमजोर सरकार वाला छोटा गरीब देश"
+  },
+  {
+    "id": 115,
+    "idiom": "Bang for the buck",
+    "english_meaning": "More value for money",
+    "hindi_meaning": "पैसे का अधिक मूल्य मिलना"
+  },
+  {
+    "id": 116,
+    "idiom": "Bang the drum",
+    "english_meaning": "To voice one's support",
+    "hindi_meaning": "समर्थन करना"
+  },
+  {
+    "id": 117,
+    "idiom": "Barking up the wrong tree",
+    "english_meaning": "To ask the wrong person or follow the wrong course",
+    "hindi_meaning": "गलत व्यक्ति से पूछना या गलत रास्ता अपनाना"
+  },
+  {
+    "id": 118,
+    "idiom": "Be a law upto yourself",
+    "english_meaning": "act independently",
+    "hindi_meaning": "मनमानी करना (अपने नियम से चलना)"
+  },
+  {
+    "id": 119,
+    "idiom": "Be as sharp as a tack",
+    "english_meaning": "a clever person",
+    "hindi_meaning": "बहुत बुद्धिमान व्यक्ति"
+  },
+  {
+    "id": 120,
+    "idiom": "Be bad news",
+    "english_meaning": "undesirable person",
+    "hindi_meaning": "अवांछनीय व्यक्ति (मुसीबत पैदा करने वाला)"
+  },
+  {
+    "id": 121,
+    "idiom": "Be in eclipse",
+    "english_meaning": "To become less important or successful",
+    "hindi_meaning": "कम महत्वपूर्ण या कम सफल हो जाना"
+  },
+  {
+    "id": 122,
+    "idiom": "Be in seventh heaven",
+    "english_meaning": "to be extremely happy",
+    "hindi_meaning": "बहुत ज्यादा खुश होना"
+  },
+  {
+    "id": 123,
+    "idiom": "Be in the dark",
+    "english_meaning": "To be uninformed or unaware",
+    "hindi_meaning": "अनजान या बेखबर होना"
+  },
+  {
+    "id": 124,
+    "idiom": "Be in the pink",
+    "english_meaning": "to be very healthy",
+    "hindi_meaning": "बहुत स्वस्थ होना"
+  },
+  {
+    "id": 125,
+    "idiom": "Be in the red",
+    "english_meaning": "to to owe money",
+    "hindi_meaning": "कर्ज में होना"
+  },
+  {
+    "id": 126,
+    "idiom": "Be in the running",
+    "english_meaning": "in a good position to win",
+    "hindi_meaning": "जीतने की अच्छी स्थिति में होना"
+  },
+  {
+    "id": 127,
+    "idiom": "Be in the soup (जूस)",
+    "english_meaning": "Be in trouble",
+    "hindi_meaning": "मुसीबत में होना (परेशान होना)"
+  },
+  {
+    "id": 128,
+    "idiom": "Be my guest",
+    "english_meaning": "go ahead",
+    "hindi_meaning": "अवश्य कीजिए"
+  },
+  {
+    "id": 129,
+    "idiom": "Be off",
+    "english_meaning": "To leave a place",
+    "hindi_meaning": "चले जाना"
+  },
+  {
+    "id": 130,
+    "idiom": "Be out of action",
+    "english_meaning": "become dysfunctional",
+    "hindi_meaning": "काम न करना (निष्क्रिय होना)"
+  },
+  {
+    "id": 131,
+    "idiom": "Be past the point of no return",
+    "english_meaning": "Too late to change",
+    "hindi_meaning": "वापसी का रास्ता न होना (बहुत देर हो जाना)"
+  },
+  {
+    "id": 132,
+    "idiom": "Be up to the minute",
+    "english_meaning": "Fully updated",
+    "hindi_meaning": "पूरी तरह अपडेट (नवीनतम)"
+  },
+  {
+    "id": 133,
+    "idiom": "Be waiting in the wings",
+    "english_meaning": "To be ready and available to help or replace someone",
+    "hindi_meaning": "मदद करने या किसी की जगह लेने के लिए तैयार रहना"
+  },
+  {
+    "id": 134,
+    "idiom": "Bear fruit",
+    "english_meaning": "produce the desired result",
+    "hindi_meaning": "मनचाहा परिणाम देना"
+  },
+  {
+    "id": 135,
+    "idiom": "Bear in mind",
+    "english_meaning": "Remember or keep something in mind",
+    "hindi_meaning": "ध्यान में रखना"
+  },
+  {
+    "id": 136,
+    "idiom": "Bear the palm",
+    "english_meaning": "win the prize",
+    "hindi_meaning": "विजेता होना"
+  },
+  {
+    "id": 137,
+    "idiom": "Bear up",
+    "english_meaning": "To remain cheerful in difficulty",
+    "hindi_meaning": "कठिनाई में भी हिम्मत बनाए रखना"
+  },
+  {
+    "id": 138,
+    "idiom": "Beard the lion in his den",
+    "english_meaning": "Face a powerful person",
+    "hindi_meaning": "ताकतवर का सामना करना (चुनौती देना)"
+  },
+  {
+    "id": 139,
+    "idiom": "Beat around the bush",
+    "english_meaning": "avoid the main point",
+    "hindi_meaning": "गोलमोल बात करना"
+  },
+  {
+    "id": 140,
+    "idiom": "Beef up",
+    "english_meaning": "to strengthen",
+    "hindi_meaning": "मजबूत करना"
+  },
+  {
+    "id": 141,
+    "idiom": "Beggar description",
+    "english_meaning": "To be impossible to describe adequately",
+    "hindi_meaning": "जिसका वर्णन करना संभव न हो"
+  },
+  {
+    "id": 142,
+    "idiom": "Bell the cat",
+    "english_meaning": "put themselves in dangerous situation",
+    "hindi_meaning": "जोखिम उठाना"
+  },
+  {
+    "id": 143,
+    "idiom": "Bells and whistles",
+    "english_meaning": "Extra features",
+    "hindi_meaning": "अतिरिक्त सुविधाएँ (खास फीचर)"
+  },
+  {
+    "id": 144,
+    "idiom": "Belly laugh",
+    "english_meaning": "A loud hearty laugh",
+    "hindi_meaning": "ज़ोरदार ठहाका"
+  },
+  {
+    "id": 145,
+    "idiom": "Bend over backwards",
+    "english_meaning": "Working hard to try to impress",
+    "hindi_meaning": "बहुत प्रयास करना"
+  },
+  {
+    "id": 146,
+    "idiom": "Between a rock and a hard place",
+    "english_meaning": "in a difficult situation",
+    "hindi_meaning": "कठिन परिस्थिति में (दुविधा में)"
+  },
+  {
+    "id": 147,
+    "idiom": "Between Scylla and Charybdis",
+    "english_meaning": "Between two dangers",
+    "hindi_meaning": "दो खतरों के बीच"
+  },
+  {
+    "id": 148,
+    "idiom": "Between the devil and the deep blue sea",
+    "english_meaning": "in a dilemma",
+    "hindi_meaning": "दुविधा में होना (दो मुश्किलों के बीच)"
+  },
+  {
+    "id": 149,
+    "idiom": "Between the devil and the deep blue sea",
+    "english_meaning": "Faced with a choice between two risky courses of action",
+    "hindi_meaning": "दो मुश्किल विकल्पों के बीच फँसा होना"
+  },
+  {
+    "id": 150,
+    "idiom": "Bide time",
+    "english_meaning": "To wait for the right time",
+    "hindi_meaning": "सही समय का इंतज़ार करना"
+  },
+  {
+    "id": 151,
+    "idiom": "Bite off more than you can chew",
+    "english_meaning": "To take on a project that you cannot finish",
+    "hindi_meaning": "अपनी क्षमता से अधिक काम लेना"
+  },
+  {
+    "id": 152,
+    "idiom": "Bite off more than you can chew",
+    "english_meaning": "To take on a project that you cannot finish",
+    "hindi_meaning": "अपनी क्षमता से अधिक काम ले लेना"
+  },
+  {
+    "id": 153,
+    "idiom": "Bite one's lip",
+    "english_meaning": "Control anger or emotion",
+    "hindi_meaning": "गुस्सा या भावनाएँ नियंत्रित करना"
+  },
+  {
+    "id": 154,
+    "idiom": "Bite the bullet",
+    "english_meaning": "To accept something unpleasant and difficult courageously",
+    "hindi_meaning": "कठिन और अप्रिय परिस्थिति को साहसपूर्वक स्वीकार करना"
+  },
+  {
+    "id": 155,
+    "idiom": "Bitter pill to swallow",
+    "english_meaning": "Something painful or hard to accept",
+    "hindi_meaning": "कोई कड़वी या कठिन बात जिसे स्वीकार करना मुश्किल हो"
+  },
+  {
+    "id": 156,
+    "idiom": "Black and white",
+    "english_meaning": "Clearly written",
+    "hindi_meaning": "लिखित रूप में (स्पष्ट)"
+  },
+  {
+    "id": 157,
+    "idiom": "Black ox",
+    "english_meaning": "Bad luck; misfortune",
+    "hindi_meaning": "दुर्भाग्य"
+  },
+  {
+    "id": 158,
+    "idiom": "Black sheep",
+    "english_meaning": "disreputable family member",
+    "hindi_meaning": "कुल का कलंक"
+  },
+  {
+    "id": 159,
+    "idiom": "Blood ran cold",
+    "english_meaning": "He was horrified",
+    "hindi_meaning": "भय से सन्न रह जाना"
+  },
+  {
+    "id": 160,
+    "idiom": "Blow hot and cold",
+    "english_meaning": "change opinions often",
+    "hindi_meaning": "बार-बार राय बदलना (अस्थिर रहना)"
+  },
+  {
+    "id": 161,
+    "idiom": "Blow out",
+    "english_meaning": "To extinguish a flame",
+    "hindi_meaning": "आग या लौ बुझाना"
+  },
+  {
+    "id": 162,
+    "idiom": "Blow over",
+    "english_meaning": "To pass peacefully without consequences",
+    "hindi_meaning": "बिना परिणाम के शांति से समाप्त हो जाना"
+  },
+  {
+    "id": 163,
+    "idiom": "Blow your own trumpet",
+    "english_meaning": "Praise yourself",
+    "hindi_meaning": "अपनी तारीफ करना (डींग मारना)"
+  },
+  {
+    "id": 164,
+    "idiom": "Blow your own trumpet",
+    "english_meaning": "To boast excessively about one's achievements",
+    "hindi_meaning": "अपनी उपलब्धियों का बढ़-चढ़कर बखान करना"
+  },
+  {
+    "id": 165,
+    "idiom": "Blowing smoke",
+    "english_meaning": "To lie to perplex others",
+    "hindi_meaning": "दूसरों को उलझाने के लिए झूठ बोलना"
+  },
+  {
+    "id": 166,
+    "idiom": "Blue blood",
+    "english_meaning": "noble birth",
+    "hindi_meaning": "उच्च कुल का"
+  },
+  {
+    "id": 167,
+    "idiom": "Blue blood",
+    "english_meaning": "To belong to an aristocratic or noble family",
+    "hindi_meaning": "उच्च कुल या राजघराने से संबंधित होना"
+  },
+  {
+    "id": 168,
+    "idiom": "Blue in the face",
+    "english_meaning": "exhausted",
+    "hindi_meaning": "बहुत थका हुआ"
+  },
+  {
+    "id": 169,
+    "idiom": "Bob's your uncle!",
+    "english_meaning": "success is certain",
+    "hindi_meaning": "काम आसान हो जाना"
+  },
+  {
+    "id": 170,
+    "idiom": "Body and soul",
+    "english_meaning": "wholly and entirely",
+    "hindi_meaning": "पूरी तरह"
+  },
+  {
+    "id": 171,
+    "idiom": "Boil down to",
+    "english_meaning": "Ultimately, depends on",
+    "hindi_meaning": "अंततः निर्भर होना"
+  },
+  {
+    "id": 172,
+    "idiom": "Bone to pick",
+    "english_meaning": "To be angry about something and want to discuss it",
+    "hindi_meaning": "किसी बात से नाराज होकर उस पर चर्चा करना"
+  },
+  {
+    "id": 173,
+    "idiom": "Bottle up",
+    "english_meaning": "To hide or suppress emotions",
+    "hindi_meaning": "अपनी भावनाओं को दबाकर रखना"
+  },
+  {
+    "id": 174,
+    "idiom": "Bounce something off someone",
+    "english_meaning": "To discuss ideas with someone to get feedback",
+    "hindi_meaning": "राय लेने के लिए विचार साझा करना"
+  },
+  {
+    "id": 175,
+    "idiom": "Bound for",
+    "english_meaning": "Going to a particular place",
+    "hindi_meaning": "किसी विशेष स्थान की ओर जाना"
+  },
+  {
+    "id": 176,
+    "idiom": "Brain drain",
+    "english_meaning": "movement of professionals to another country for better prospects",
+    "hindi_meaning": "प्रतिभाशाली लोगों का बेहतर अवसरों के लिए विदेश जाना"
+  },
+  {
+    "id": 177,
+    "idiom": "Break a leg",
+    "english_meaning": "good luck",
+    "hindi_meaning": "शुभकामनाएँ"
+  },
+  {
+    "id": 178,
+    "idiom": "Break away",
+    "english_meaning": "To separate from a group",
+    "hindi_meaning": "समूह से अलग हो जाना"
+  },
+  {
+    "id": 179,
+    "idiom": "Break down",
+    "english_meaning": "Stop working",
+    "hindi_meaning": "खराब हो जाना"
+  },
+  {
+    "id": 180,
+    "idiom": "Break one's duck",
+    "english_meaning": "achieve first success after previous failures",
+    "hindi_meaning": "असफलताओं के बाद पहली सफलता पाना"
+  },
+  {
+    "id": 181,
+    "idiom": "Break up",
+    "english_meaning": "To end a relationship",
+    "hindi_meaning": "संबंध समाप्त करना"
+  },
+  {
+    "id": 182,
+    "idiom": "Bring about",
+    "english_meaning": "To cause to happen",
+    "hindi_meaning": "घटित करना"
+  },
+  {
+    "id": 183,
+    "idiom": "Bring down",
+    "english_meaning": "To reduce the level",
+    "hindi_meaning": "स्तर कम करना"
+  },
+  {
+    "id": 184,
+    "idiom": "Bring forth",
+    "english_meaning": "To produce",
+    "hindi_meaning": "उत्पन्न करना"
+  },
+  {
+    "id": 185,
+    "idiom": "Bring in",
+    "english_meaning": "To introduce",
+    "hindi_meaning": "शुरू करना, लागू करना"
+  },
+  {
+    "id": 186,
+    "idiom": "Broth of a boy",
+    "english_meaning": "A lively and energetic young person",
+    "hindi_meaning": "फुर्तीला और जोशीला युवक"
+  },
+  {
+    "id": 187,
+    "idiom": "Brush aside",
+    "english_meaning": "to dismiss",
+    "hindi_meaning": "नजरअंदाज करना"
+  },
+  {
+    "id": 188,
+    "idiom": "Bull in a China shop",
+    "english_meaning": "One who causes damage",
+    "hindi_meaning": "नुकसान करने वाला व्यक्ति"
+  },
+  {
+    "id": 189,
+    "idiom": "Burn your bridges",
+    "english_meaning": "destroy the possibility of return",
+    "hindi_meaning": "वापसी का रास्ता बंद करना"
+  },
+  {
+    "id": 190,
+    "idiom": "Burst the bubble",
+    "english_meaning": "End an illusion/Suddenly end",
+    "hindi_meaning": "भ्रम तोड़ना (हकीकत बताना)"
+  },
+  {
+    "id": 191,
+    "idiom": "Buy a lemon",
+    "english_meaning": "buy a defective item",
+    "hindi_meaning": "खराब वस्तु खरीदना"
+  },
+  {
+    "id": 192,
+    "idiom": "By leaps and bounds",
+    "english_meaning": "very rapidly",
+    "hindi_meaning": "बहुत तेजी से"
+  }
+]

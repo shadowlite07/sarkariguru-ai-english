@@ -1,0 +1,578 @@
+[
+  {
+    "id": 577,
+    "idiom": "On the fence",
+    "english_meaning": "Undecided",
+    "hindi_meaning": "निर्णय न ले पाना; असमंजस में होना"
+  },
+  {
+    "id": 578,
+    "idiom": "On the rocks",
+    "english_meaning": "Financially ruined",
+    "hindi_meaning": "आर्थिक रूप से बर्बाद"
+  },
+  {
+    "id": 579,
+    "idiom": "On the same page",
+    "english_meaning": "Think in a similar way",
+    "hindi_meaning": "एक जैसा सोचना या सहमत होना"
+  },
+  {
+    "id": 580,
+    "idiom": "On the square",
+    "english_meaning": "Act and speak honestly",
+    "hindi_meaning": "ईमानदारी से व्यवहार करना और बोलना"
+  },
+  {
+    "id": 581,
+    "idiom": "On the up and up",
+    "english_meaning": "honest and improving",
+    "hindi_meaning": "ईमानदार और प्रगति पर"
+  },
+  {
+    "id": 582,
+    "idiom": "On the wane",
+    "english_meaning": "On the decline",
+    "hindi_meaning": "घटते हुए"
+  },
+  {
+    "id": 583,
+    "idiom": "On the warpath",
+    "english_meaning": "Very angry",
+    "hindi_meaning": "बहुत गुस्से में (क्रोधित)"
+  },
+  {
+    "id": 584,
+    "idiom": "Once-over",
+    "english_meaning": "quick look",
+    "hindi_meaning": "जल्दी से देखना (संक्षिप्त निरीक्षण)"
+  },
+  {
+    "id": 585,
+    "idiom": "Open a can of worms",
+    "english_meaning": "Create many problems",
+    "hindi_meaning": "कई समस्याएँ खड़ी करना (मुसीबत बढ़ाना)"
+  },
+  {
+    "id": 586,
+    "idiom": "Open a pandora's box",
+    "english_meaning": "create many problems",
+    "hindi_meaning": "मुसीबतों का पिटारा खोलना (नई समस्याएँ पैदा करना)"
+  },
+  {
+    "id": 587,
+    "idiom": "Out at the elbows",
+    "english_meaning": "To be very poor",
+    "hindi_meaning": "बहुत गरीब होना"
+  },
+  {
+    "id": 588,
+    "idiom": "Out of hand",
+    "english_meaning": "uncontrollable",
+    "hindi_meaning": "नियंत्रण से बाहर (बेकाबू)"
+  },
+  {
+    "id": 589,
+    "idiom": "Out of order",
+    "english_meaning": "Not working properly",
+    "hindi_meaning": "ठीक से काम न करना"
+  },
+  {
+    "id": 590,
+    "idiom": "Out of sorts",
+    "english_meaning": "Slightly ill or unhappy",
+    "hindi_meaning": "थोड़ा बीमार या उदास"
+  },
+  {
+    "id": 591,
+    "idiom": "Out of spirits",
+    "english_meaning": "gloomy",
+    "hindi_meaning": "उदास"
+  },
+  {
+    "id": 592,
+    "idiom": "Out of the frying pan and into the fire",
+    "english_meaning": "Things going from bad to worse",
+    "hindi_meaning": "एक मुसीबत से दूसरी बड़ी मुसीबत में पड़ना"
+  },
+  {
+    "id": 593,
+    "idiom": "Over and above",
+    "english_meaning": "in addition to",
+    "hindi_meaning": "के अलावा (अतिरिक्त रूप से)"
+  },
+  {
+    "id": 594,
+    "idiom": "Over-egg the pudding",
+    "english_meaning": "Add unnecessary details and spoil something",
+    "hindi_meaning": "जरूरत से ज्यादा करके बिगाड़ देना"
+  },
+  {
+    "id": 595,
+    "idiom": "Overstep the mark",
+    "english_meaning": "go too far",
+    "hindi_meaning": "हद पार करना (सीमा लांघना)"
+  },
+  {
+    "id": 596,
+    "idiom": "Pain in the neck",
+    "english_meaning": "An annoying or irritating person or thing",
+    "hindi_meaning": "सिरदर्द जैसा परेशान करने वाला व्यक्ति"
+  },
+  {
+    "id": 597,
+    "idiom": "Paint the town red",
+    "english_meaning": "Celebrate wildly",
+    "hindi_meaning": "खूब धूमधाम से जश्न मनाना"
+  },
+  {
+    "id": 598,
+    "idiom": "Palsy-walsy friends",
+    "english_meaning": "good friends",
+    "hindi_meaning": "घनिष्ठ मित्र (पक्के दोस्त)"
+  },
+  {
+    "id": 599,
+    "idiom": "Part and parcel",
+    "english_meaning": "An integral part",
+    "hindi_meaning": "अभिन्न अंग"
+  },
+  {
+    "id": 600,
+    "idiom": "Pass away",
+    "english_meaning": "To die",
+    "hindi_meaning": "मर जाना"
+  },
+  {
+    "id": 601,
+    "idiom": "Pass the baton",
+    "english_meaning": "To shift responsibility to others",
+    "hindi_meaning": "जिम्मेदारी दूसरे को सौंपना"
+  },
+  {
+    "id": 602,
+    "idiom": "Pay off all scores",
+    "english_meaning": "to have one's revenge",
+    "hindi_meaning": "बदला लेना"
+  },
+  {
+    "id": 603,
+    "idiom": "Pay over the odds",
+    "english_meaning": "To pay more than something is worth",
+    "hindi_meaning": "किसी वस्तु के लिए उसकी कीमत से अधिक भुगतान करना"
+  },
+  {
+    "id": 604,
+    "idiom": "Penny wise and pound foolish",
+    "english_meaning": "save small, lose big",
+    "hindi_meaning": "छोटी बचत में बड़ा नुकसान करना"
+  },
+  {
+    "id": 605,
+    "idiom": "Pick up",
+    "english_meaning": "To learn or improve something",
+    "hindi_meaning": "कुछ सीखना या सुधारना"
+  },
+  {
+    "id": 606,
+    "idiom": "Pig in a poke",
+    "english_meaning": "buy without checking",
+    "hindi_meaning": "बिना देखे खरीदना (अंधाधुंध सौदा)"
+  },
+  {
+    "id": 607,
+    "idiom": "Pin back your ears",
+    "english_meaning": "listen carefully",
+    "hindi_meaning": "ध्यान से सुनना (गौर करना)"
+  },
+  {
+    "id": 608,
+    "idiom": "Pin money",
+    "english_meaning": "Extra money for personal use",
+    "hindi_meaning": "व्यक्तिगत खर्च के लिए अतिरिक्त धन"
+  },
+  {
+    "id": 609,
+    "idiom": "Piss off",
+    "english_meaning": "To irritate or annoy someone",
+    "hindi_meaning": "किसी को चिढ़ाना या परेशान करना"
+  },
+  {
+    "id": 610,
+    "idiom": "Pitch and toss",
+    "english_meaning": "Random chance",
+    "hindi_meaning": "भाग्य के भरोसे (संयोग)"
+  },
+  {
+    "id": 611,
+    "idiom": "Play devil's advocate",
+    "english_meaning": "pretend to be against an idea to discuss it carefully",
+    "hindi_meaning": "चर्चा के लिए विरोधी पक्ष लेना"
+  },
+  {
+    "id": 612,
+    "idiom": "Play gooseberry",
+    "english_meaning": "be an unwanted third person with a courting couple",
+    "hindi_meaning": "प्रेमी जोड़े के बीच अनचाहा तीसरा व्यक्ति बनना"
+  },
+  {
+    "id": 613,
+    "idiom": "Play it by ear",
+    "english_meaning": "Act as situation develops",
+    "hindi_meaning": "परिस्थिति के अनुसार चलना (जैसा समय आए)"
+  },
+  {
+    "id": 614,
+    "idiom": "Play possum",
+    "english_meaning": "To pretend to be dead or inactive",
+    "hindi_meaning": "मरा हुआ या निष्क्रिय होने का दिखावा करना"
+  },
+  {
+    "id": 615,
+    "idiom": "Play the fool",
+    "english_meaning": "Behave foolishly",
+    "hindi_meaning": "मूर्खतापूर्ण व्यवहार करना"
+  },
+  {
+    "id": 616,
+    "idiom": "Play to the gallery",
+    "english_meaning": "To say or do things to gain people's admiration",
+    "hindi_meaning": "लोगों की प्रशंसा पाने के लिए बातें या कार्य करना"
+  },
+  {
+    "id": 617,
+    "idiom": "Play your ace",
+    "english_meaning": "Use best option",
+    "hindi_meaning": "अपना सबसे अच्छा दांव चलना (तुरुप का पत्ता)"
+  },
+  {
+    "id": 618,
+    "idiom": "Plunge in/into",
+    "english_meaning": "To start enthusiastically",
+    "hindi_meaning": "उत्साहपूर्वक शुरू करना"
+  },
+  {
+    "id": 619,
+    "idiom": "Pressed into service",
+    "english_meaning": "Forced to work",
+    "hindi_meaning": "जबरन काम में लगाना (मजबूर करना)"
+  },
+  {
+    "id": 620,
+    "idiom": "Pull a fast one",
+    "english_meaning": "To deceive someone",
+    "hindi_meaning": "किसी को धोखा देना"
+  },
+  {
+    "id": 621,
+    "idiom": "Pull down",
+    "english_meaning": "To demolish a building",
+    "hindi_meaning": "इमारत गिराना"
+  },
+  {
+    "id": 622,
+    "idiom": "Pull in",
+    "english_meaning": "To attract or earn something",
+    "hindi_meaning": "किसी चीज़ को आकर्षित करना या प्राप्त करना"
+  },
+  {
+    "id": 623,
+    "idiom": "Pull off",
+    "english_meaning": "To succeed in doing something",
+    "hindi_meaning": "किसी काम में सफल होना"
+  },
+  {
+    "id": 624,
+    "idiom": "Pull out",
+    "english_meaning": "To withdraw from something",
+    "hindi_meaning": "किसी कार्य या स्थिति से पीछे हटना"
+  },
+  {
+    "id": 625,
+    "idiom": "Pull over",
+    "english_meaning": "To move vehicle to roadside",
+    "hindi_meaning": "वाहन को सड़क के किनारे रोकना"
+  },
+  {
+    "id": 626,
+    "idiom": "Pull someone's leg",
+    "english_meaning": "to tease or joke with someone",
+    "hindi_meaning": "किसी से मजाक करना"
+  },
+  {
+    "id": 627,
+    "idiom": "Pull the screws on",
+    "english_meaning": "forcing someone to do what you want",
+    "hindi_meaning": "किसी पर दबाव डालना"
+  },
+  {
+    "id": 628,
+    "idiom": "Pull your socks up",
+    "english_meaning": "improve yourself",
+    "hindi_meaning": "सुधार करना (मेहनत बढ़ाना)"
+  },
+  {
+    "id": 629,
+    "idiom": "Pulled a long face",
+    "english_meaning": "To look saddened",
+    "hindi_meaning": "उदास दिखना"
+  },
+  {
+    "id": 630,
+    "idiom": "Pulled the rug out",
+    "english_meaning": "suddenly took away important support",
+    "hindi_meaning": "अचानक सहारा छीन लेना"
+  },
+  {
+    "id": 631,
+    "idiom": "Put down",
+    "english_meaning": "To suppress a revolt",
+    "hindi_meaning": "विद्रोह को दबाना"
+  },
+  {
+    "id": 632,
+    "idiom": "Put in mind",
+    "english_meaning": "To remind",
+    "hindi_meaning": "याद दिलाना"
+  },
+  {
+    "id": 633,
+    "idiom": "Put out (बाहर रखो) to pasture (चरागाह)",
+    "english_meaning": "Force into retirement",
+    "hindi_meaning": "रिटायर कर देना (सेवा से हटाना)"
+  },
+  {
+    "id": 634,
+    "idiom": "Put somebody off",
+    "english_meaning": "To postpone something or discourage someone",
+    "hindi_meaning": "किसी चीज़ को टालना या किसी को हतोत्साहित करना"
+  },
+  {
+    "id": 635,
+    "idiom": "Put up at",
+    "english_meaning": "To stay at a place",
+    "hindi_meaning": "किसी स्थान पर ठहरना"
+  },
+  {
+    "id": 636,
+    "idiom": "Put up with",
+    "english_meaning": "To tolerate",
+    "hindi_meaning": "सहन करना"
+  },
+  {
+    "id": 637,
+    "idiom": "Queer (विचित्र) pitch",
+    "english_meaning": "Difficult situation/Spoil somebody's chance of doing something",
+    "hindi_meaning": "कठिन स्थिति (मुसीबत)"
+  },
+  {
+    "id": 638,
+    "idiom": "Raise one's hackles",
+    "english_meaning": "To greatly irritate",
+    "hindi_meaning": "बहुत अधिक चिढ़ाना या गुस्सा दिलाना"
+  },
+  {
+    "id": 639,
+    "idiom": "Raise some hackles",
+    "english_meaning": "annoy someone",
+    "hindi_meaning": "नाराज़ करना (चिढ़ाना)"
+  },
+  {
+    "id": 640,
+    "idiom": "Raising eyebrows",
+    "english_meaning": "to show surprise",
+    "hindi_meaning": "आश्चर्य प्रकट करना"
+  },
+  {
+    "id": 641,
+    "idiom": "Rank and file",
+    "english_meaning": "ordinary members",
+    "hindi_meaning": "सामान्य सदस्य"
+  },
+  {
+    "id": 642,
+    "idiom": "Read between the lines",
+    "english_meaning": "To look for the implied meaning",
+    "hindi_meaning": "छिपे हुए या अप्रत्यक्ष अर्थ को समझना"
+  },
+  {
+    "id": 643,
+    "idiom": "Red tape (फीता)",
+    "english_meaning": "Too many rules",
+    "hindi_meaning": "सरकारी देरी (कागजी कार्यवाही)"
+  },
+  {
+    "id": 644,
+    "idiom": "Rein in",
+    "english_meaning": "To control or restrain something",
+    "hindi_meaning": "किसी चीज़ को नियंत्रित करना"
+  },
+  {
+    "id": 645,
+    "idiom": "Replete with",
+    "english_meaning": "Full of something",
+    "hindi_meaning": "किसी चीज़ से भरपूर होना"
+  },
+  {
+    "id": 646,
+    "idiom": "Rest on one’s laurels",
+    "english_meaning": "To be satisfied too early",
+    "hindi_meaning": "जल्दी संतुष्ट होकर मेहनत रोक देना"
+  },
+  {
+    "id": 647,
+    "idiom": "Right as rain",
+    "english_meaning": "in good mental and physical state",
+    "hindi_meaning": "पूरी तरह स्वस्थ और ठीक"
+  },
+  {
+    "id": 648,
+    "idiom": "Rock the boat",
+    "english_meaning": "Upset the balance",
+    "hindi_meaning": "स्थिति को बिगाड़ना या असंतुलन पैदा करना"
+  },
+  {
+    "id": 649,
+    "idiom": "Run errands",
+    "english_meaning": "do small tasks",
+    "hindi_meaning": "छोटे-मोटे काम करना (काम से जाना)"
+  },
+  {
+    "id": 650,
+    "idiom": "Run wild",
+    "english_meaning": "grow without control",
+    "hindi_meaning": "बेकाबू होना (नियंत्रण से बाहर बढ़ना)"
+  },
+  {
+    "id": 651,
+    "idiom": "Rustle something up",
+    "english_meaning": "To get or make something quickly",
+    "hindi_meaning": "जल्दी से व्यवस्था करना"
+  },
+  {
+    "id": 652,
+    "idiom": "Sacred cow",
+    "english_meaning": "something beyond criticism",
+    "hindi_meaning": "आलोचना से परे चीज़"
+  },
+  {
+    "id": 653,
+    "idiom": "Sail close to the wind",
+    "english_meaning": "operate at the edge of legality or propriety",
+    "hindi_meaning": "नियमों की सीमा पर जोखिम लेकर काम करना"
+  },
+  {
+    "id": 654,
+    "idiom": "Save your breath",
+    "english_meaning": "don't waste your effort speaking",
+    "hindi_meaning": "अपनी बात व्यर्थ न करो"
+  },
+  {
+    "id": 655,
+    "idiom": "Say your piece",
+    "english_meaning": "express your opinion",
+    "hindi_meaning": "अपनी राय व्यक्त करना"
+  },
+  {
+    "id": 656,
+    "idiom": "Scrape the barrel",
+    "english_meaning": "To be forced to use one's last and weakest resource",
+    "hindi_meaning": "अंतिम और सबसे कमजोर साधन का प्रयोग करना"
+  },
+  {
+    "id": 657,
+    "idiom": "Second wind",
+    "english_meaning": "Got a burst of energy",
+    "hindi_meaning": "अचानक नई ऊर्जा मिलना"
+  },
+  {
+    "id": 658,
+    "idiom": "See eye to eye",
+    "english_meaning": "agree completely",
+    "hindi_meaning": "सहमत होना (एक मत होना)"
+  },
+  {
+    "id": 659,
+    "idiom": "Sell like hot cakes",
+    "english_meaning": "Selling very fast",
+    "hindi_meaning": "बहुत तेज़ी से बिकना"
+  },
+  {
+    "id": 660,
+    "idiom": "Set forth",
+    "english_meaning": "To present or explain something",
+    "hindi_meaning": "किसी बात को प्रस्तुत या स्पष्ट करना"
+  },
+  {
+    "id": 661,
+    "idiom": "Set on",
+    "english_meaning": "To attack someone",
+    "hindi_meaning": "किसी पर हमला करना"
+  },
+  {
+    "id": 662,
+    "idiom": "Show the white feather",
+    "english_meaning": "Show fear",
+    "hindi_meaning": "डर दिखाना (कायरता)"
+  },
+  {
+    "id": 663,
+    "idiom": "Show your hand",
+    "english_meaning": "reveal your plans",
+    "hindi_meaning": "अपनी योजना बताना (राज खोलना)"
+  },
+  {
+    "id": 664,
+    "idiom": "Shy away from",
+    "english_meaning": "To avoid or hesitate to do something",
+    "hindi_meaning": "किसी काम से बचना या हिचकिचाना"
+  },
+  {
+    "id": 665,
+    "idiom": "Silver will",
+    "english_meaning": "strong determination",
+    "hindi_meaning": "दृढ़ इच्छाशक्ति"
+  },
+  {
+    "id": 666,
+    "idiom": "Siphon off",
+    "english_meaning": "To embezzle or steal funds",
+    "hindi_meaning": "धन का गबन करना या चुराना"
+  },
+  {
+    "id": 667,
+    "idiom": "Skating/Walking on thin ice",
+    "english_meaning": "taking a risk",
+    "hindi_meaning": "जोखिम उठाना"
+  },
+  {
+    "id": 668,
+    "idiom": "Slack off",
+    "english_meaning": "ease pressure",
+    "hindi_meaning": "ढील देना (धीमा पड़ना)"
+  },
+  {
+    "id": 669,
+    "idiom": "Slip your mind",
+    "english_meaning": "To forget about something",
+    "hindi_meaning": "किसी बात को भूल जाना"
+  },
+  {
+    "id": 670,
+    "idiom": "Smell blood",
+    "english_meaning": "To sense a weakness in your opponent",
+    "hindi_meaning": "विरोधी की कमजोरी भाँप लेना"
+  },
+  {
+    "id": 671,
+    "idiom": "Smile on",
+    "english_meaning": "To favour someone",
+    "hindi_meaning": "किसी पर कृपा करना"
+  },
+  {
+    "id": 672,
+    "idiom": "Someone's ears are flapping",
+    "english_meaning": "To be desperate to eavesdrop",
+    "hindi_meaning": "चोरी-छिपे बात सुनने के लिए बेचैन होना"
+  }
+]

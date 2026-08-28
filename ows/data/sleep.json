@@ -1,0 +1,60 @@
+[
+  {
+    "id": 1,
+    "word": "Catnap",
+    "english_meaning": "A short and light sleep during the day",
+    "hindi_meaning": "दिन में ली जाने वाली थोड़ी देर की हल्की नींद",
+    "trick": "Nap like a cat — very short"
+  },
+  {
+    "id": 2,
+    "word": "Doze",
+    "english_meaning": "A short light sleep",
+    "hindi_meaning": "हल्की झपकी",
+    "trick": "Dozing off unintentionally"
+  },
+  {
+    "id": 3,
+    "word": "Siesta",
+    "english_meaning": "A short sleep after lunch",
+    "hindi_meaning": "दोपहर के भोजन के बाद की नींद",
+    "trick": "Siesta = Noon sleep"
+  },
+  {
+    "id": 4,
+    "word": "Slumber",
+    "english_meaning": "Sleep",
+    "hindi_meaning": "नींद",
+    "trick": "Deep, peaceful sleep"
+  },
+  {
+    "id": 5,
+    "word": "Hibernation",
+    "english_meaning": "A deep, long state of sleep or inactivity during winter",
+    "hindi_meaning": "शीतनिद्रा"
+  },
+  {
+    "id": 6,
+    "word": "Insomnia",
+    "english_meaning": "The condition of being unable to sleep",
+    "hindi_meaning": "अनिद्रा"
+  },
+  {
+    "id": 7,
+    "word": "Lullaby",
+    "english_meaning": "A soft gentle song sung to make a child go to sleep",
+    "hindi_meaning": "लोरी"
+  },
+  {
+    "id": 8,
+    "word": "Narcotic",
+    "english_meaning": "A drug that induces sleep and relieves pain",
+    "hindi_meaning": "नशीला पदार्थ"
+  },
+  {
+    "id": 9,
+    "word": "Soporific",
+    "english_meaning": "Tending to induce drowsiness or sleep",
+    "hindi_meaning": "नींद लाने वाला"
+  }
+]

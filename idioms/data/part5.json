@@ -1,0 +1,578 @@
+[
+  {
+    "id": 385,
+    "idiom": "Have a bee in your bonnet",
+    "english_meaning": "Be obsessed with an idea",
+    "hindi_meaning": "किसी बात की धुन होना (सनक)"
+  },
+  {
+    "id": 386,
+    "idiom": "Have a change of heart",
+    "english_meaning": "change one's opinion",
+    "hindi_meaning": "विचार बदलना"
+  },
+  {
+    "id": 387,
+    "idiom": "Have a whale of a time",
+    "english_meaning": "To enjoy oneself very much",
+    "hindi_meaning": "खूब आनंद लेना"
+  },
+  {
+    "id": 388,
+    "idiom": "Have an axe to grind",
+    "english_meaning": "To have a selfish aim or motive",
+    "hindi_meaning": "स्वार्थी उद्देश्य होना"
+  },
+  {
+    "id": 389,
+    "idiom": "Have egg on your face",
+    "english_meaning": "To be made to look foolish or embarrassed",
+    "hindi_meaning": "शर्मिंदा होना; मूर्ख दिखना"
+  },
+  {
+    "id": 390,
+    "idiom": "Have lost his support",
+    "english_meaning": "lose favour",
+    "hindi_meaning": "समर्थन खो देना (नापसंद हो जाना)"
+  },
+  {
+    "id": 391,
+    "idiom": "Have people rolling in the aisles",
+    "english_meaning": "make people laugh a lot",
+    "hindi_meaning": "बहुत हँसाना"
+  },
+  {
+    "id": 392,
+    "idiom": "Head and shoulders",
+    "english_meaning": "far superior",
+    "hindi_meaning": "बहुत श्रेष्ठ"
+  },
+  {
+    "id": 393,
+    "idiom": "Head for",
+    "english_meaning": "To move towards a place",
+    "hindi_meaning": "किसी स्थान की ओर जाना"
+  },
+  {
+    "id": 394,
+    "idiom": "Head in the clouds",
+    "english_meaning": "being impractical",
+    "hindi_meaning": "अव्यावहारिक होना"
+  },
+  {
+    "id": 395,
+    "idiom": "Hear someone out",
+    "english_meaning": "Let someone complete what they are saying",
+    "hindi_meaning": "किसी की बात पूरी सुनना"
+  },
+  {
+    "id": 396,
+    "idiom": "Heart and soul",
+    "english_meaning": "with complete devotion",
+    "hindi_meaning": "पूरे मन से"
+  },
+  {
+    "id": 397,
+    "idiom": "Heave a sigh of relief",
+    "english_meaning": "To feel relaxed after worry ends",
+    "hindi_meaning": "चिंता खत्म होने के बाद राहत महसूस करना"
+  },
+  {
+    "id": 398,
+    "idiom": "Hell in a handbasket",
+    "english_meaning": "rapidly deteriorating",
+    "hindi_meaning": "तेजी से बिगड़ता हुआ"
+  },
+  {
+    "id": 399,
+    "idiom": "High and dry",
+    "english_meaning": "Left helpless",
+    "hindi_meaning": "बेसहारा छोड़ देना (मुसीबत में छोड़ना)"
+  },
+  {
+    "id": 400,
+    "idiom": "Hit the ground running",
+    "english_meaning": "Start quickly",
+    "hindi_meaning": "तेजी से शुरुआत करना (फौरन शुरू करना)"
+  },
+  {
+    "id": 401,
+    "idiom": "Hit the road",
+    "english_meaning": "To start a journey",
+    "hindi_meaning": "यात्रा शुरू करना"
+  },
+  {
+    "id": 402,
+    "idiom": "Hit the roof",
+    "english_meaning": "To become very angry",
+    "hindi_meaning": "बहुत गुस्सा हो जाना"
+  },
+  {
+    "id": 403,
+    "idiom": "Hit the sack",
+    "english_meaning": "To go to sleep",
+    "hindi_meaning": "सोने जाना"
+  },
+  {
+    "id": 404,
+    "idiom": "Hit upon",
+    "english_meaning": "Chanced upon",
+    "hindi_meaning": "अचानक मिल जाना, सूझ जाना"
+  },
+  {
+    "id": 405,
+    "idiom": "Hoist (फहराना) with one's own petard (पटाखों)",
+    "english_meaning": "Harmed by own plan",
+    "hindi_meaning": "अपनी चाल में फँसना (खुद नुकसान उठाना)"
+  },
+  {
+    "id": 406,
+    "idiom": "Hold one's ground",
+    "english_meaning": "To stand firm; not give in",
+    "hindi_meaning": "अपनी बात पर डटे रहना; पीछे न हटना"
+  },
+  {
+    "id": 407,
+    "idiom": "Hold out",
+    "english_meaning": "To resist or refuse to surrender",
+    "hindi_meaning": "विरोध करना या आत्मसमर्पण न करना"
+  },
+  {
+    "id": 408,
+    "idiom": "Hold someone's feet to the fire",
+    "english_meaning": "insist that someone fulfil promises or duties",
+    "hindi_meaning": "किसी से वादा या जिम्मेदारी पूरी करवाना"
+  },
+  {
+    "id": 409,
+    "idiom": "Hold the fort",
+    "english_meaning": "Take charge temporarily",
+    "hindi_meaning": "अस्थायी जिम्मेदारी संभालना (कार्यभार संभालना)"
+  },
+  {
+    "id": 410,
+    "idiom": "Hold the fort",
+    "english_meaning": "Be responsible on behalf of someone who is absent",
+    "hindi_meaning": "अनुपस्थित व्यक्ति की जगह जिम्मेदारी संभालना"
+  },
+  {
+    "id": 411,
+    "idiom": "Hold the key",
+    "english_meaning": "be the solution",
+    "hindi_meaning": "समाधान होना"
+  },
+  {
+    "id": 412,
+    "idiom": "Hold up",
+    "english_meaning": "To delay",
+    "hindi_meaning": "देरी करना"
+  },
+  {
+    "id": 413,
+    "idiom": "Hole and corner",
+    "english_meaning": "Secretly; avoiding public notice",
+    "hindi_meaning": "छिपकर; गुप्त रूप से"
+  },
+  {
+    "id": 414,
+    "idiom": "Hornet's nest",
+    "english_meaning": "Source of trouble",
+    "hindi_meaning": "मुसीबत का अड्डा (परेशानी)"
+  },
+  {
+    "id": 415,
+    "idiom": "Hue and Cry",
+    "english_meaning": "Protest",
+    "hindi_meaning": "शोर-शराबा या विरोध"
+  },
+  {
+    "id": 416,
+    "idiom": "Hustle and bustle",
+    "english_meaning": "Busy and excited activity",
+    "hindi_meaning": "भाग-दौड़ और चहल-पहल"
+  },
+  {
+    "id": 417,
+    "idiom": "I don't buy it",
+    "english_meaning": "I don't believe it",
+    "hindi_meaning": "मुझे इस पर विश्वास नहीं है"
+  },
+  {
+    "id": 418,
+    "idiom": "Idle hands are the devil's tools",
+    "english_meaning": "You are more likely to get in trouble if you have nothing to do",
+    "hindi_meaning": "खाली बैठने से परेशानी या गलत काम में पड़ने की संभावना बढ़ जाती है"
+  },
+  {
+    "id": 419,
+    "idiom": "In a brown study",
+    "english_meaning": "Absent-minded",
+    "hindi_meaning": "खोया हुआ या विचारों में डूबा हुआ"
+  },
+  {
+    "id": 420,
+    "idiom": "In a fix",
+    "english_meaning": "in a difficult situation",
+    "hindi_meaning": "कठिन स्थिति में होना"
+  },
+  {
+    "id": 421,
+    "idiom": "In a flutter",
+    "english_meaning": "To be nervous",
+    "hindi_meaning": "घबराया हुआ होना"
+  },
+  {
+    "id": 422,
+    "idiom": "In a jiffy",
+    "english_meaning": "very soon or very quickly",
+    "hindi_meaning": "बहुत जल्दी"
+  },
+  {
+    "id": 423,
+    "idiom": "In a jiffy",
+    "english_meaning": "Very quickly",
+    "hindi_meaning": "बहुत जल्दी"
+  },
+  {
+    "id": 424,
+    "idiom": "In a nutshell",
+    "english_meaning": "in a brief manner",
+    "hindi_meaning": "संक्षेप में"
+  },
+  {
+    "id": 425,
+    "idiom": "In a nutshell",
+    "english_meaning": "To express something in a brief manner",
+    "hindi_meaning": "संक्षेप में बताना"
+  },
+  {
+    "id": 426,
+    "idiom": "In a tight corner",
+    "english_meaning": "in difficulty",
+    "hindi_meaning": "कठिन परिस्थिति में"
+  },
+  {
+    "id": 427,
+    "idiom": "In a tight corner",
+    "english_meaning": "To be in a difficult situation",
+    "hindi_meaning": "कठिन परिस्थिति में होना"
+  },
+  {
+    "id": 428,
+    "idiom": "In bad taste",
+    "english_meaning": "Offensive or unsuitable",
+    "hindi_meaning": "आपत्तिजनक या अनुचित"
+  },
+  {
+    "id": 429,
+    "idiom": "In clover",
+    "english_meaning": "living in comfort and luxury",
+    "hindi_meaning": "आराम और ऐश्वर्य में रहना"
+  },
+  {
+    "id": 430,
+    "idiom": "In cold blood",
+    "english_meaning": "Deliberately",
+    "hindi_meaning": "जान-बूझकर; निर्दयतापूर्वक"
+  },
+  {
+    "id": 431,
+    "idiom": "In deep water",
+    "english_meaning": "In serious trouble",
+    "hindi_meaning": "बड़ी मुसीबत में (परेशान)"
+  },
+  {
+    "id": 432,
+    "idiom": "In dire straits",
+    "english_meaning": "in a very bad or difficult situation",
+    "hindi_meaning": "बहुत कठिन स्थिति में"
+  },
+  {
+    "id": 433,
+    "idiom": "In dire straits",
+    "english_meaning": "In a very bad or difficult situation",
+    "hindi_meaning": "बहुत बुरी या कठिन स्थिति में"
+  },
+  {
+    "id": 434,
+    "idiom": "In dribs and drabs",
+    "english_meaning": "In small amounts",
+    "hindi_meaning": "थोड़ा-थोड़ा करके (धीरे-धीरे)"
+  },
+  {
+    "id": 435,
+    "idiom": "In for",
+    "english_meaning": "Likely to face something unpleasant",
+    "hindi_meaning": "किसी अप्रिय स्थिति का सामना करने वाला होना"
+  },
+  {
+    "id": 436,
+    "idiom": "In high spirits",
+    "english_meaning": "Cheerful",
+    "hindi_meaning": "बहुत खुश"
+  },
+  {
+    "id": 437,
+    "idiom": "In one's and two's",
+    "english_meaning": "in small numbers",
+    "hindi_meaning": "छोटी संख्या में"
+  },
+  {
+    "id": 438,
+    "idiom": "In raptures",
+    "english_meaning": "filled with great joy or delight",
+    "hindi_meaning": "अत्यधिक आनंदित होना"
+  },
+  {
+    "id": 439,
+    "idiom": "In the bud (कली)",
+    "english_meaning": "At an early stage",
+    "hindi_meaning": "शुरुआती अवस्था में (शुरुआत में)"
+  },
+  {
+    "id": 440,
+    "idiom": "In the doldrums",
+    "english_meaning": "depressed or inactive",
+    "hindi_meaning": "उदास होना (निष्क्रिय रहना)"
+  },
+  {
+    "id": 441,
+    "idiom": "In the driver's seat",
+    "english_meaning": "in control or in charge of a situation",
+    "hindi_meaning": "नियंत्रण में होना"
+  },
+  {
+    "id": 442,
+    "idiom": "In the fast lane",
+    "english_meaning": "living an exciting and risky life",
+    "hindi_meaning": "रोमांचक और जोखिम भरा जीवन जीना"
+  },
+  {
+    "id": 443,
+    "idiom": "In the flesh",
+    "english_meaning": "In person",
+    "hindi_meaning": "स्वयं उपस्थित (सामने)"
+  },
+  {
+    "id": 444,
+    "idiom": "In the groove",
+    "english_meaning": "performing very well",
+    "hindi_meaning": "बहुत अच्छा प्रदर्शन करना"
+  },
+  {
+    "id": 445,
+    "idiom": "In the heat of the moment",
+    "english_meaning": "To act suddenly without thinking",
+    "hindi_meaning": "आवेश में आकर बिना सोचे-समझे कार्य करना"
+  },
+  {
+    "id": 446,
+    "idiom": "In the limelight",
+    "english_meaning": "at the centre of attention",
+    "hindi_meaning": "चर्चा या ध्यान के केंद्र में"
+  },
+  {
+    "id": 447,
+    "idiom": "In the nick of time",
+    "english_meaning": "Just in time",
+    "hindi_meaning": "ठीक समय पर (ऐन वक्त पर)"
+  },
+  {
+    "id": 448,
+    "idiom": "In the offing",
+    "english_meaning": "Likely to happen",
+    "hindi_meaning": "जल्द होने वाला; संभावित"
+  },
+  {
+    "id": 449,
+    "idiom": "In the same breath",
+    "english_meaning": "saying two contradictory things at the same time",
+    "hindi_meaning": "एक साथ विरोधाभासी बातें कहना"
+  },
+  {
+    "id": 450,
+    "idiom": "In vain",
+    "english_meaning": "without success",
+    "hindi_meaning": "व्यर्थ या असफल रूप से"
+  },
+  {
+    "id": 451,
+    "idiom": "In vogue",
+    "english_meaning": "popular or in fashion",
+    "hindi_meaning": "प्रचलन में होना"
+  },
+  {
+    "id": 452,
+    "idiom": "Inch by inch",
+    "english_meaning": "Slowly and carefully",
+    "hindi_meaning": "धीरे-धीरे और सावधानी से"
+  },
+  {
+    "id": 453,
+    "idiom": "Ins and outs",
+    "english_meaning": "The details of anything",
+    "hindi_meaning": "किसी चीज़ की पूरी जानकारी या बारीकियाँ"
+  },
+  {
+    "id": 454,
+    "idiom": "Iron hand",
+    "english_meaning": "strict and harsh control",
+    "hindi_meaning": "कठोर नियंत्रण"
+  },
+  {
+    "id": 455,
+    "idiom": "It's a small world",
+    "english_meaning": "used to express surprise at a coincidence",
+    "hindi_meaning": "संयोग पर आश्चर्य जताना"
+  },
+  {
+    "id": 456,
+    "idiom": "It's raining cats and dogs",
+    "english_meaning": "raining heavily",
+    "hindi_meaning": "मूसलाधार बारिश होना"
+  },
+  {
+    "id": 457,
+    "idiom": "Itchy palm",
+    "english_meaning": "greedy for bribe",
+    "hindi_meaning": "रिश्वत का लालची"
+  },
+  {
+    "id": 458,
+    "idiom": "Itchy palm",
+    "english_meaning": "Greedy for bribe or illegal money",
+    "hindi_meaning": "रिश्वत या अवैध धन का लालची होना"
+  },
+  {
+    "id": 459,
+    "idiom": "Ivory tower",
+    "english_meaning": "A state of being disconnected from practical realities",
+    "hindi_meaning": "वास्तविक जीवन की समस्याओं से दूर रहना"
+  },
+  {
+    "id": 460,
+    "idiom": "Jaundiced eye",
+    "english_meaning": "To look at something with resentment or prejudice",
+    "hindi_meaning": "द्वेष या पूर्वाग्रह की दृष्टि से देखना"
+  },
+  {
+    "id": 461,
+    "idiom": "Jog someone's memory",
+    "english_meaning": "To help someone remember something",
+    "hindi_meaning": "किसी को कुछ याद दिलाना"
+  },
+  {
+    "id": 462,
+    "idiom": "Jump at",
+    "english_meaning": "To eagerly accept an opportunity",
+    "hindi_meaning": "अवसर को तुरंत उत्साहपूर्वक स्वीकार करना"
+  },
+  {
+    "id": 463,
+    "idiom": "Jump the gun",
+    "english_meaning": "Start something too soon or act hastily",
+    "hindi_meaning": "जल्दबाजी में काम शुरू करना"
+  },
+  {
+    "id": 464,
+    "idiom": "Jump to",
+    "english_meaning": "To reach a conclusion",
+    "hindi_meaning": "किसी निष्कर्ष पर पहुँचना"
+  },
+  {
+    "id": 465,
+    "idiom": "Keep a civil tongue",
+    "english_meaning": "To speak politely and respectfully",
+    "hindi_meaning": "विनम्रता और सम्मान से बोलना"
+  },
+  {
+    "id": 466,
+    "idiom": "Keep a level head",
+    "english_meaning": "remain calm",
+    "hindi_meaning": "शांत रहना"
+  },
+  {
+    "id": 467,
+    "idiom": "Keep at bay",
+    "english_meaning": "keep away",
+    "hindi_meaning": "दूर रखना (पास न आने देना)"
+  },
+  {
+    "id": 468,
+    "idiom": "Keep one on a tight leash (पट्टा)",
+    "english_meaning": "Control strictly",
+    "hindi_meaning": "कड़ी निगरानी रखना (सख्त नियंत्रण)"
+  },
+  {
+    "id": 469,
+    "idiom": "Keep one's cards close to one's chest",
+    "english_meaning": "To keep plans and thoughts hidden",
+    "hindi_meaning": "अपनी योजनाएँ और विचार गुप्त रखना"
+  },
+  {
+    "id": 470,
+    "idiom": "Keep one's word",
+    "english_meaning": "To fulfil a promise",
+    "hindi_meaning": "अपना वादा निभाना"
+  },
+  {
+    "id": 471,
+    "idiom": "Keep one’s head",
+    "english_meaning": "To remain calm in a difficult situation",
+    "hindi_meaning": "कठिन परिस्थिति में शांत रहना"
+  },
+  {
+    "id": 472,
+    "idiom": "Keep someone posted",
+    "english_meaning": "To keep someone informed about the latest updates",
+    "hindi_meaning": "किसी को नई जानकारी देते रहना"
+  },
+  {
+    "id": 473,
+    "idiom": "Keep the wolf from the door",
+    "english_meaning": "To avoid starvation",
+    "hindi_meaning": "भुखमरी से बचना"
+  },
+  {
+    "id": 474,
+    "idiom": "Keep up with",
+    "english_meaning": "To stay at the same level",
+    "hindi_meaning": "बराबरी बनाए रखना"
+  },
+  {
+    "id": 475,
+    "idiom": "Keep your ear to the ground",
+    "english_meaning": "To stay alert and informed about what is happening",
+    "hindi_meaning": "सतर्क रहना और जानकारी रखना"
+  },
+  {
+    "id": 476,
+    "idiom": "Keep your pants on",
+    "english_meaning": "be patient",
+    "hindi_meaning": "धैर्य रखो"
+  },
+  {
+    "id": 477,
+    "idiom": "Keeping his chin up",
+    "english_meaning": "remain cheerful in difficulty",
+    "hindi_meaning": "हिम्मत बनाए रखना"
+  },
+  {
+    "id": 478,
+    "idiom": "Keeps a good table",
+    "english_meaning": "serve good food",
+    "hindi_meaning": "अच्छा भोजन कराना (मेहमाननवाज़ होना)"
+  },
+  {
+    "id": 479,
+    "idiom": "Keeps the pot boiling",
+    "english_meaning": "Makes sure that the family is not starving",
+    "hindi_meaning": "परिवार का गुजारा चलाते रहना"
+  },
+  {
+    "id": 480,
+    "idiom": "Kill two birds with one stone",
+    "english_meaning": "To achieve two things with a single effort",
+    "hindi_meaning": "एक ही प्रयास से दो काम कर लेना"
+  }
+]

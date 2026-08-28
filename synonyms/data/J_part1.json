@@ -1,0 +1,479 @@
+[
+  {
+    "id": "Q1",
+    "word": "Jargon",
+    "hindi": "विशिष्ट शब्दावली",
+    "answer": "Slang",
+    "answer_hindi": "आम बोलचाल",
+    "trick": "JAR + GON = जार मेंभरी अजीब आवाजों जैसी भाषा",
+    "sentence": "I could not understand the legal jargonused in the document."
+  },
+  {
+    "id": "Q2",
+    "word": "Juvenile",
+    "hindi": "बचकाना",
+    "answer": "Childish",
+    "answer_hindi": "बचकाना",
+    "trick": "JEEVAN की शुरुआत मेंसब बचकाने होते हैं",
+    "sentence": "The judge decided the case in a juvenilecourt."
+  },
+  {
+    "id": "Q3",
+    "word": "Judicious",
+    "hindi": "समझदार",
+    "answer": "Thoughtful",
+    "answer_hindi": "विचारशील",
+    "trick": "JUDGE + IOUS = जज की तरह सहीफैसला लेने वाला",
+    "sentence": "We should make a judicious use of our limitedresources."
+  },
+  {
+    "id": "Q4",
+    "word": "Jarred",
+    "hindi": "झगड़ा करना",
+    "answer": "Altercated",
+    "answer_hindi": "तकरार करना",
+    "trick": "JAR आपस में टकराकर आवाज़करते हैं",
+    "sentence": "Their opinions jarred with each other during themeeting."
+  },
+  {
+    "id": "Q5",
+    "word": "Jape",
+    "hindi": "मज़ाक",
+    "answer": "Jest",
+    "answer_hindi": "हंसी मज़ाक",
+    "trick": "JOKE + APE = बंदर जैसी मज़ाकिया हरकत",
+    "sentence": "It was just a friendly jape to lighten the mood."
+  },
+  {
+    "id": "Q6",
+    "word": "Jejune",
+    "hindi": "फीका या नीरस",
+    "answer": "Drab",
+    "answer_hindi": "बेरंग",
+    "trick": "JE-JUNE = जून की गर्मी में सब नीरस लगता है",
+    "sentence": "Thelecturer gave a long and jejune speech."
+  },
+  {
+    "id": "Q7",
+    "word": "Jeopardy",
+    "hindi": "खतरा",
+    "answer": "Peril",
+    "answer_hindi": "जोखिम",
+    "trick": "LEOPARDY= तेंदुए के सामने होना मतलब खतरा",
+    "sentence": "The health of the public is ingreat jeopardy."
+  },
+  {
+    "id": "Q8",
+    "word": "Jaded",
+    "hindi": "थका हुआ",
+    "answer": "Fatigued",
+    "answer_hindi": "थका हुआ",
+    "trick": "JE-DEAD = इतना थकना कि मुर्देजैसा महसूस हो",
+    "sentence": "He felt jaded after working for ten hoursstraight."
+  },
+  {
+    "id": "Q9",
+    "word": "Judge",
+    "hindi": "निर्णय लेना",
+    "answer": "Decide",
+    "answer_hindi": "तय करना",
+    "trick": "JUDGE = कोर्ट में फैसला सुनानेवाला",
+    "sentence": "Don't judge a book by its cover."
+  },
+  {
+    "id": "Q10",
+    "word": "Just",
+    "hindi": "उचित",
+    "answer": "Fair",
+    "answer_hindi": "निष्पक्ष",
+    "trick": "JUSTICE = न्याय हमेशा उचित होना चाहिए",
+    "sentence": "The punishment was justand deserved."
+  },
+  {
+    "id": "Q11",
+    "word": "Jubilant",
+    "hindi": "बहुत खुश",
+    "answer": "Overjoyed",
+    "answer_hindi": "अत्यधिक प्रसन्न",
+    "trick": "JUBILEE =सिल्वर जुबली पर सब खुश होते हैं",
+    "sentence": "The fans were jubilant aftertheir team won the match."
+  },
+  {
+    "id": "Q12",
+    "word": "Jealous",
+    "hindi": "ईर्ष्यालु",
+    "answer": "Envious",
+    "answer_hindi": "जलन रखने वाला",
+    "trick": "JALAN = जो दूसरों की तरक्की से जले",
+    "sentence": "She felt jealous of herfriend's new car."
+  },
+  {
+    "id": "Q13",
+    "word": "Jurisdiction",
+    "hindi": "अधिकारक्षेत्र",
+    "answer": "Governance",
+    "answer_hindi": "शासन या नियंत्रण",
+    "trick": "JURY + DICTION = जहाँ जज की बात चलती हो",
+    "sentence": "The matter does not fallunder our jurisdiction."
+  },
+  {
+    "id": "Q14",
+    "word": "Jovial",
+    "hindi": "हंसमुख",
+    "answer": "Mirthful",
+    "answer_hindi": "आनंदित",
+    "trick": "JOY + VIAL = खुशियोंसे भरा हुआ",
+    "sentence": "He is a jovial man who loves telling jokes."
+  },
+  {
+    "id": "Q15",
+    "word": "Juxtapose",
+    "hindi": "साथ-साथ रखना",
+    "answer": "Collocate",
+    "answer_hindi": "क्रम में रखना",
+    "trick": "JUST + NEXT + POSE = अगले पोज़ के लिएपास खड़े होना",
+    "sentence": "The exhibition juxtaposes old and new paintings."
+  },
+  {
+    "id": "Q16",
+    "word": "Jabber",
+    "hindi": "बड़बड़ाना",
+    "answer": "Chatter",
+    "answer_hindi": "बक-बक करना",
+    "trick": "JAB-JAB = जो हर समय बोलता रहे",
+    "sentence": "Stop your constant jabber and listen to me."
+  },
+  {
+    "id": "Q17",
+    "word": "Jangle",
+    "hindi": "कलह या शोर",
+    "answer": "Discord",
+    "answer_hindi": "मतभेद",
+    "trick": "JUNGLE = जंगल का शोर और अशांति",
+    "sentence": "The noise ofthe bells began to jangle my nerves."
+  },
+  {
+    "id": "Q18",
+    "word": "Jest",
+    "hindi": "मज़ाक",
+    "answer": "Frivolity",
+    "answer_hindi": "छिछोरापन",
+    "trick": "JESTsounds like GUEST = मेहमान के साथ मज़ाक करना",
+    "sentence": "I said it only injest, not to hurt you."
+  },
+  {
+    "id": "Q19",
+    "word": "Jaunty",
+    "hindi": "उत्साही",
+    "answer": "Cheerful",
+    "answer_hindi": "प्रफुल्लित",
+    "trick": "JAUNTS = जोसैर-सपाटे पर खुशी से जाए",
+    "sentence": "He walked with a jaunty step."
+  },
+  {
+    "id": "Q20",
+    "word": "Jettison",
+    "hindi": "त्याग देना",
+    "answer": "Discard",
+    "answer_hindi": "फेंक देना",
+    "trick": "JET + SON = जेट से फालतू सामान बाहरफेंकना",
+    "sentence": "The pilot had to jettison the fuel to land safely."
+  },
+  {
+    "id": "Q21",
+    "word": "Jitters",
+    "hindi": "घबराहट",
+    "answer": "Nervousness",
+    "answer_hindi": "बेचैनी",
+    "trick": "BITTERS = घबराहट में कड़वा स्वाद आना",
+    "sentence": "I always get the jitters before an interview."
+  },
+  {
+    "id": "Q22",
+    "word": "Junk",
+    "hindi": "कूड़ा",
+    "answer": "Trash",
+    "answer_hindi": "कचरा",
+    "trick": "JUNK FOOD = बेकार खाना",
+    "sentence": "Clear all the junk from thegarage."
+  },
+  {
+    "id": "Q23",
+    "word": "Jiffy",
+    "hindi": "पल भर में",
+    "answer": "Haste",
+    "answer_hindi": "जल्दबाज़ी",
+    "trick": "JIFFY = एक चुटकी बजाते ही",
+    "sentence": "I will be back in a jiffy."
+  },
+  {
+    "id": "Q24",
+    "word": "Jeer",
+    "hindi": "चिढ़ाना",
+    "answer": "Mock",
+    "answer_hindi": "मज़ाक उड़ाना",
+    "trick": "CHEER का उल्टा = हूटिंग करना",
+    "sentence": "The crowd began to jeer at thespeaker."
+  },
+  {
+    "id": "Q25",
+    "word": "Jingoism",
+    "hindi": "अंध-देशभक्ति",
+    "answer": "Patriotism",
+    "answer_hindi": "देशभक्ति",
+    "trick": "JANG (War) = युद्ध के लिएउग्र देशभक्ति",
+    "sentence": "His jingoism makes him support every war."
+  },
+  {
+    "id": "Q26",
+    "word": "Jocund",
+    "hindi": "प्रसन्न",
+    "answer": "Cheerful",
+    "answer_hindi": "हंसमुख",
+    "trick": "JOKE + AND = चुटकुला सुनकर खुश होना",
+    "sentence": "We spent a jocund evening with old friends."
+  },
+  {
+    "id": "Q27",
+    "word": "Jubilation",
+    "hindi": "उत्सव",
+    "answer": "Joy",
+    "answer_hindi": "हर्ष",
+    "trick": "CELEBRATION = जीत की खुशी मनाना",
+    "sentence": "There was greatjubilation when the results came out."
+  },
+  {
+    "id": "Q28",
+    "word": "Juicy",
+    "hindi": "रसीला",
+    "answer": "Succulent",
+    "answer_hindi": "गुदेदार",
+    "trick": "JUICE = जूससे भरा हुआ फल",
+    "sentence": "The mangoes are very sweet and juicy."
+  },
+  {
+    "id": "Q29",
+    "word": "Justifiable",
+    "hindi": "उचित ठहराने योग्य",
+    "answer": "Defensible",
+    "answer_hindi": "बचाव योग्य",
+    "trick": "JUSTIFY = जिसे सही साबितकिया जा सके",
+    "sentence": "Is such high spending justifiable?"
+  },
+  {
+    "id": "Q30",
+    "word": "Jinx",
+    "hindi": "अपशकुन",
+    "answer": "Curse",
+    "answer_hindi": "अभिशाप",
+    "trick": "JINX sounds like Pinks = बिल्ली का रास्ता काटना",
+    "sentence": "I don'twant to jinx our chances of winning."
+  },
+  {
+    "id": "Q31",
+    "word": "Jubilate",
+    "hindi": "खुशी मनाना",
+    "answer": "Rejoice",
+    "answer_hindi": "आनंद मनाना",
+    "trick": "JUBILEE = खुशी में झूमना",
+    "sentence": "The winners started tojubilate on the field."
+  },
+  {
+    "id": "Q32",
+    "word": "Jostle",
+    "hindi": "धक्का-मुक्की",
+    "answer": "Push roughly",
+    "answer_hindi": "धकेलना",
+    "trick": "JUST + STALL = स्टॉल पर धक्का-मुक्की करना",
+    "sentence": "People had to jostleto get a better view."
+  },
+  {
+    "id": "Q33",
+    "word": "Jerk",
+    "hindi": "झटका",
+    "answer": "Sudden pull",
+    "answer_hindi": "अचानक खिंचाव",
+    "trick": "JERK = झटकालगना",
+    "sentence": "The bus started with a sudden jerk."
+  },
+  {
+    "id": "Q34",
+    "word": "Juggle",
+    "hindi": "हेरफेर करना",
+    "answer": "Catch",
+    "answer_hindi": "पकड़ना",
+    "trick": "JUGGLER = मदारी जो बॉल्स को हवा में घुमाता है",
+    "sentence": "She hasto juggle her work and family life."
+  },
+  {
+    "id": "Q35",
+    "word": "Jocular",
+    "hindi": "मज़ाकिया",
+    "answer": "Humorous",
+    "answer_hindi": "हास्यपूर्ण",
+    "trick": "JOKE +CULAR = चुटकुलों वाला इंसान",
+    "sentence": "He made a jocular comment to ease thetension."
+  },
+  {
+    "id": "Q36",
+    "word": "Jumble",
+    "hindi": "गड़बड़ करना",
+    "answer": "Mix",
+    "answer_hindi": "मिलाना",
+    "trick": "UMBLE = सब कुछ उल्टा-पुल्टा कर देना",
+    "sentence": "The words in the sentence were all in a jumble."
+  },
+  {
+    "id": "Q37",
+    "word": "Jab",
+    "hindi": "चुभाना",
+    "answer": "Poke",
+    "answer_hindi": "कुरेदना",
+    "trick": "JOB = इंजेक्शन लगाना",
+    "sentence": "He gave me a quick jab in theribs."
+  },
+  {
+    "id": "Q38",
+    "word": "Jurisprudence",
+    "hindi": "विधि शास्त्र",
+    "answer": "Law",
+    "answer_hindi": "कानून",
+    "trick": "JURIS + PRUDENCE = कानून कीसमझदारी",
+    "sentence": "He is an expert in Islamic jurisprudence."
+  },
+  {
+    "id": "Q39",
+    "word": "Judiciary",
+    "hindi": "न्यायपालिका",
+    "answer": "Court",
+    "answer_hindi": "अदालत",
+    "trick": "JUDGE + ARY = जहाँ जज बैठते हैं",
+    "sentence": "The judiciary must remain independent of politics."
+  },
+  {
+    "id": "Q40",
+    "word": "Justice",
+    "hindi": "न्याय",
+    "answer": "Fairness",
+    "answer_hindi": "निष्पक्षता",
+    "trick": "JUDGE = सही इंसाफ करना",
+    "sentence": "We seek justice for thevictims."
+  },
+  {
+    "id": "Q41",
+    "word": "Judgment",
+    "hindi": "फैसला",
+    "answer": "Decision",
+    "answer_hindi": "निर्णय",
+    "trick": "JUDGE + MENT = कोर्ट का अंतिमनिर्णय",
+    "sentence": "The supreme court will give its judgment today."
+  },
+  {
+    "id": "Q42",
+    "word": "Justifiable",
+    "hindi": "तर्कसंगत",
+    "answer": "Reasonable",
+    "answer_hindi": "उचित",
+    "trick": "JUST = जो सच में सही हो",
+    "sentence": "The useof force was justifiable in self-defense."
+  },
+  {
+    "id": "Q43",
+    "word": "Jailbird",
+    "hindi": "अपराधी",
+    "answer": "Prisoner",
+    "answer_hindi": "कैदी",
+    "trick": "JAIL+ BIRD = जेल में रहने वाला पंछी",
+    "sentence": "He is an old jailbird who hasbeen in and out of prison."
+  },
+  {
+    "id": "Q44",
+    "word": "Jadedness",
+    "hindi": "थकावट",
+    "answer": "Tiredness",
+    "answer_hindi": "थकान",
+    "trick": "DEAD + NESS =मुर्दे जैसी थकान होना",
+    "sentence": "His jadedness was clear from his paleface."
+  },
+  {
+    "id": "Q45",
+    "word": "Jealousy",
+    "hindi": "ईर्ष्या",
+    "answer": "Envy",
+    "answer_hindi": "जलन",
+    "trick": "JEALOUS = दूसरों की चीज़ों से जलना",
+    "sentence": "Jealousy can ruin even the best relationships."
+  },
+  {
+    "id": "Q46",
+    "word": "Jocund",
+    "hindi": "प्रफुल्लित",
+    "answer": "Cheerful",
+    "answer_hindi": "खुशमिज़ाज",
+    "trick": "JOY = खुशी से भरा हुआ",
+    "sentence": "The jocund musicmade everyone dance."
+  },
+  {
+    "id": "Q47",
+    "word": "Jostling",
+    "hindi": "भीड़-भाड़",
+    "answer": "Pushing",
+    "answer_hindi": "धक्का देना",
+    "trick": "JUST + SING = भीड़में धक्का देते हुए गाना",
+    "sentence": "The shoppers were jostling each other inthe market."
+  },
+  {
+    "id": "Q48",
+    "word": "Jocose",
+    "hindi": "हंसमुख",
+    "answer": "Playful",
+    "answer_hindi": "चंचल",
+    "trick": "JOKE + OSE = मज़ाक पसंद करने वाला",
+    "sentence": "He was in a jocose mood at the party."
+  },
+  {
+    "id": "Q49",
+    "word": "Jittery",
+    "hindi": "बेचैन",
+    "answer": "Nervous",
+    "answer_hindi": "घबराया हुआ",
+    "trick": "BITTER = घबराहट में कड़वाहट महसूस होना",
+    "sentence": "I felt jitterybefore my first public speech."
+  },
+  {
+    "id": "Q50",
+    "word": "Jaundice",
+    "hindi": "द्वेष",
+    "answer": "Bitterness",
+    "answer_hindi": "कड़वाहट",
+    "trick": "पीलियाहोने पर सब पीला (गलत) दिखता है",
+    "sentence": "He looked at the new rules with ajaundiced eye."
+  },
+  {
+    "id": "Q51",
+    "word": "Jubilance",
+    "hindi": "हर्ष",
+    "answer": "Joy",
+    "answer_hindi": "प्रसन्नता",
+    "trick": "JUBILEE = बड़ी जीत का जश्न",
+    "sentence": "The country was filled with jubilance after the victory."
+  },
+  {
+    "id": "Q52",
+    "word": "Jibe",
+    "hindi": "सहमत होना",
+    "answer": "Agree",
+    "answer_hindi": "सहमति",
+    "trick": "JIBE sounds like VIBE = जब वाइब मैच करे तो सहमति होती है",
+    "sentence": "His story doesn't jibe with the facts."
+  },
+  {
+    "id": "Q53",
+    "word": "Jollity",
+    "hindi": "आमोद-प्रमोद",
+    "answer": "Gaiety",
+    "answer_hindi": "प्रसन्नता",
+    "trick": "JOLLY = हमेशा खुश रहने वाला गुण",
+    "sentence": "Thefestival was a time of great jollity."
+  }
+]

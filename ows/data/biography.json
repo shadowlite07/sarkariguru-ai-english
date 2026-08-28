@@ -1,0 +1,228 @@
+[
+  {
+    "id": 1,
+    "word": "Album",
+    "english_meaning": "A book for photos or stamps",
+    "hindi_meaning": "फोटो या टिकट रखने की पुस्तक",
+    "trick": "Photo album"
+  },
+  {
+    "id": 2,
+    "word": "Annotation",
+    "english_meaning": "A note added for explanation",
+    "hindi_meaning": "समझाने के लिए जोड़ी गई टिप्पणी",
+    "trick": "A + Note — adding comments"
+  },
+  {
+    "id": 3,
+    "word": "Anthology",
+    "english_meaning": "A collection of writings",
+    "hindi_meaning": "रचनाओं का संग्रह",
+    "trick": "Collection of poems or stories"
+  },
+  {
+    "id": 4,
+    "word": "Autobiography",
+    "english_meaning": "A personal life history written by oneself",
+    "hindi_meaning": "आत्मकथा",
+    "trick": "AUTO = Self + BIO = Life + GRAPHY = Writing — khud ki kahaani"
+  },
+  {
+    "id": 5,
+    "word": "Bibliography",
+    "english_meaning": "A structured list of books used as reference sources in a text",
+    "hindi_meaning": "ग्रंथ-सूची",
+    "trick": "BIBLIO = Book (Bible) + GRAPHY — books ki list"
+  },
+  {
+    "id": 6,
+    "word": "Biography",
+    "english_meaning": "Life history of a person written by someone else",
+    "hindi_meaning": "जीवनी",
+    "trick": "BIO = Life + GRAPHY = Writing — doosre ne likhi zindagi"
+  },
+  {
+    "id": 7,
+    "word": "Calligraphy",
+    "english_meaning": "The art of beautiful handwriting",
+    "hindi_meaning": "सुलेख",
+    "trick": ""
+  },
+  {
+    "id": 8,
+    "word": "Caption",
+    "english_meaning": "Text below a picture",
+    "hindi_meaning": "चित्र के नीचे लिखा विवरण",
+    "trick": "Heading for image"
+  },
+  {
+    "id": 9,
+    "word": "Catalogue",
+    "english_meaning": "A systematic list of library books or items for sale",
+    "hindi_meaning": "पुस्तक-सूची/कैटलॉग",
+    "trick": "CATA = Down + LOGOS = Word — sabhi cheezein niche list mein"
+  },
+  {
+    "id": 10,
+    "word": "Directory",
+    "english_meaning": "A list of names, addresses, telephone numbers, or other details",
+    "hindi_meaning": "नाम, पते, फोन नंबर या अन्य विवरणों की सूची",
+    "trick": "Phone directory / Contact list"
+  },
+  {
+    "id": 11,
+    "word": "Epitaph",
+    "english_meaning": "Words written on a tombstone or grave monument",
+    "hindi_meaning": "समाधि-लेख",
+    "trick": "EPI = Upon + TAPH = Grave — kabar ke upar likha"
+  },
+  {
+    "id": 12,
+    "word": "Footnote",
+    "english_meaning": "A note at the page bottom",
+    "hindi_meaning": "पेज के नीचे दी गई टिप्पणी",
+    "trick": "Note at the 'Foot' (Bottom)"
+  },
+  {
+    "id": 13,
+    "word": "Glossary",
+    "english_meaning": "An explanatory list of unusual or technical words placed at a book's end",
+    "hindi_meaning": "शब्दावली/शब्द-सूची",
+    "trick": "GLOSS = Language/Tongue — meanings ki list at the end"
+  },
+  {
+    "id": 14,
+    "word": "Itinerary",
+    "english_meaning": "A detailed plan or outline of a journey including routes and places",
+    "hindi_meaning": "यात्रा-कार्यक्रम",
+    "trick": "ITINER = Journey (itinerant = ghoomne wala) — safar ka plan"
+  },
+  {
+    "id": 15,
+    "word": "Obituary",
+    "english_meaning": "A brief published notice of a person's recent death",
+    "hindi_meaning": "शोक-संदेश/निधन-सूचना",
+    "trick": "OBIT = Death (Latin) — maut ki khabar akhabar mein"
+  },
+  {
+    "id": 16,
+    "word": "Typography",
+    "english_meaning": "The art of arranging printed text",
+    "hindi_meaning": "मुद्रण कला",
+    "trick": ""
+  },
+  {
+    "id": 17,
+    "word": "Abridge",
+    "english_meaning": "To shorten a piece of writing without losing the sense",
+    "hindi_meaning": "संक्षिप्त करना"
+  },
+  {
+    "id": 18,
+    "word": "Balderdash",
+    "english_meaning": "Senseless or foolish talk or writing",
+    "hindi_meaning": "बकवास"
+  },
+  {
+    "id": 19,
+    "word": "Cerography",
+    "english_meaning": "The art of designing or writing on wax",
+    "hindi_meaning": "मोम पर नक्काशी"
+  },
+  {
+    "id": 20,
+    "word": "Cipher",
+    "english_meaning": "A secret or disguised way of writing",
+    "hindi_meaning": "बीजलेख, शून्य"
+  },
+  {
+    "id": 21,
+    "word": "Cryptography",
+    "english_meaning": "The study or practice of writing and decoding secret messages",
+    "hindi_meaning": "कूटलेखन"
+  },
+  {
+    "id": 22,
+    "word": "Dictionary",
+    "english_meaning": "A book listing words of a language with their meanings",
+    "hindi_meaning": "शब्दकोश"
+  },
+  {
+    "id": 23,
+    "word": "Eloquent",
+    "english_meaning": "Fluent or persuasive in speaking or writing",
+    "hindi_meaning": "सुवक्ता"
+  },
+  {
+    "id": 24,
+    "word": "Encomium",
+    "english_meaning": "A speech or piece of writing that praises someone highly",
+    "hindi_meaning": "प्रशंसा गीत"
+  },
+  {
+    "id": 25,
+    "word": "Encyclopedia",
+    "english_meaning": "A book or set of books giving information about all areas of knowledge",
+    "hindi_meaning": "विश्वकोश"
+  },
+  {
+    "id": 26,
+    "word": "Erase",
+    "english_meaning": "To rub out writing",
+    "hindi_meaning": "मिटाना"
+  },
+  {
+    "id": 27,
+    "word": "Erratum",
+    "english_meaning": "An error in a printed book or document",
+    "hindi_meaning": "शुद्धिपत्र"
+  },
+  {
+    "id": 28,
+    "word": "Eulogise",
+    "english_meaning": "To praise highly in speech or writing",
+    "hindi_meaning": "प्रशंसा करना"
+  },
+  {
+    "id": 29,
+    "word": "Expurgate",
+    "english_meaning": "To remove objectionable parts from a book",
+    "hindi_meaning": "काट-छाँट करना"
+  },
+  {
+    "id": 30,
+    "word": "Foreword",
+    "english_meaning": "An introductory section of a book",
+    "hindi_meaning": "प्रस्तावना"
+  },
+  {
+    "id": 31,
+    "word": "Journalism",
+    "english_meaning": "The profession of collecting and writing news",
+    "hindi_meaning": "पत्रकारिता"
+  },
+  {
+    "id": 32,
+    "word": "Lexicography",
+    "english_meaning": "The practice of writing and compiling dictionaries",
+    "hindi_meaning": "कोश विज्ञान"
+  },
+  {
+    "id": 33,
+    "word": "Manuscript",
+    "english_meaning": "A document or book written by hand before being printed",
+    "hindi_meaning": "हस्तलिपि"
+  },
+  {
+    "id": 34,
+    "word": "Preface",
+    "english_meaning": "An introduction to a book",
+    "hindi_meaning": "प्रस्तावना"
+  },
+  {
+    "id": 35,
+    "word": "Statement",
+    "english_meaning": "A definite or clear expression of something in speech or writing",
+    "hindi_meaning": "कथन, विवरण"
+  }
+]

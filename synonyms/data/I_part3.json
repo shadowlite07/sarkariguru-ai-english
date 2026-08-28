@@ -1,0 +1,137 @@
+[
+  {
+    "id": "Q1",
+    "word": "Indict",
+    "hindi": "दोषीठहराना",
+    "answer": "Accuse",
+    "answer_hindi": "आरोप लगाना",
+    "trick": "IN + DICT (say) =कोर्ट में किसी के खिलाफ बोलना",
+    "sentence": "The grand jury decided to indict thesuspect formurder."
+  },
+  {
+    "id": "Q2",
+    "word": "Indignant",
+    "hindi": "क्रोधित",
+    "answer": "Angry",
+    "answer_hindi": "गुस्सेमें",
+    "trick": "INDIA + GENT = देश के अपमान पर जेंट्स (पुरुष) गुस्साहैं",
+    "sentence": "She wrote an indignant letter to theeditor."
+  },
+  {
+    "id": "Q3",
+    "word": "Inebriated",
+    "hindi": "नशे मेंधुत्त",
+    "answer": "Drunk",
+    "answer_hindi": "मदहोश",
+    "trick": "IN + BEER = बीयर पीकरनशे में होना",
+    "sentence": "He was so inebriated that he couldn't walkstraight."
+  },
+  {
+    "id": "Q4",
+    "word": "Infirmity",
+    "hindi": "कमज़ोरी यारोग",
+    "answer": "Illness",
+    "answer_hindi": "बीमारी",
+    "trick": "IN (not) + FIRM (मज़बूत)= शरीर का मज़बूत न रहना",
+    "sentence": "Old age often brings various physicalinfirmities."
+  },
+  {
+    "id": "Q5",
+    "word": "Infructuous",
+    "hindi": "निस्फल",
+    "answer": "Useless",
+    "answer_hindi": "बेकार",
+    "trick": "IN(not) + FRUIT = जिसमें मेहनत का कोई फल (Fruit) न मिले",
+    "sentence": "The longmeeting turned out to beinfructuous."
+  },
+  {
+    "id": "Q6",
+    "word": "Ingratiate",
+    "hindi": "खुशकरना",
+    "answer": "Charm",
+    "answer_hindi": "इशारा या मोहना",
+    "trick": "IN + GRATITUDE =किसी की कृपा पाने के लिए उसे खुश करना",
+    "sentence": "He tried to ingratiatehimself with the newboss."
+  },
+  {
+    "id": "Q7",
+    "word": "Instinctive",
+    "hindi": "स्वाभाविक",
+    "answer": "Innate",
+    "answer_hindi": "जन्मजात",
+    "trick": "INSTINCT= जो अंदर से अपने आप निकले",
+    "sentence": "Her reaction to the danger wasinstinctive."
+  },
+  {
+    "id": "Q8",
+    "word": "Integrity",
+    "hindi": "ईमानदारी",
+    "answer": "Honesty",
+    "answer_hindi": "सत्यनिष्ठा",
+    "trick": "INTEGRATE= पूरा और मज़बूत चरित्र वाला इंसान",
+    "sentence": "She is a woman of great personalintegrity."
+  },
+  {
+    "id": "Q9",
+    "word": "Irascible",
+    "hindi": "क्रोधी",
+    "answer": "Angry",
+    "answer_hindi": "गुस्सैल",
+    "trick": "IRATE+ ABLE = जो बहुत जल्दी गुस्से (Irate) में आ जाए",
+    "sentence": "He has an irascibletemper that scares people."
+  },
+  {
+    "id": "Q10",
+    "word": "Implement",
+    "hindi": "लागूकरना",
+    "answer": "Execute",
+    "answer_hindi": "अमल में लाना",
+    "trick": "IMPLE (tool) +MENT = औज़ारों का इस्तेमाल कर काम पूरा करना",
+    "sentence": "The company willimplement the new policy nextweek."
+  },
+  {
+    "id": "Q11",
+    "word": "Infidelity",
+    "hindi": "बेवफाई",
+    "answer": "Treachery",
+    "answer_hindi": "धोखा",
+    "trick": "IN(not) + FIDELITY (वफादारी) = वफादार न होना",
+    "sentence": "The marriage endedbecause of his infidelity."
+  },
+  {
+    "id": "Q12",
+    "word": "Inkling",
+    "hindi": "आभास यासंकेत",
+    "answer": "Hint",
+    "answer_hindi": "इशारा",
+    "trick": "INK + LING = कागज़ परस्याही (Ink) का छोटा सा निशान (इशारा)",
+    "sentence": "I had no inkling that she wasplanning toquit."
+  },
+  {
+    "id": "Q13",
+    "word": "Insurgent",
+    "hindi": "विद्रोही",
+    "answer": "Rebellious",
+    "answer_hindi": "बाग़ी",
+    "trick": "IN+ SURGE (उभार) = सरकार के खिलाफ उठ खड़े होने वाले",
+    "sentence": "The army attackedthe insurgenthideout."
+  },
+  {
+    "id": "Q14",
+    "word": "Interim",
+    "hindi": "अस्थायी",
+    "answer": "Provisional",
+    "answer_hindi": "अल्पकालिक",
+    "trick": "INTER(between) = दो मुख्य समय के बीच का छोटा समय",
+    "sentence": "He was appointed as theinterim director of theschool."
+  },
+  {
+    "id": "Q15",
+    "word": "Intriguing",
+    "hindi": "लुभावना यादिलचस्प",
+    "answer": "Alluring",
+    "answer_hindi": "मोहक",
+    "trick": "IN + TRIG (trigger)= जो मन में आकर्षण पैदा कर दे",
+    "sentence": "The history of the ancient city istruly intriguing."
+  }
+]

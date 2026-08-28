@@ -1,0 +1,902 @@
+[
+  {
+    "id": "Q1",
+    "word": "Agile",
+    "hindi": "फुर्तीला / चुस्त",
+    "answer": "Nimble",
+    "answer_hindi": "चुस्त / फुर्तीला",
+    "trick": "AGILE = AGI + LE = agility वाला — nimble/फुर्तीला",
+    "sentence": "The agile gymnast performed a flawless routine on the balance beam."
+  },
+  {
+    "id": "Q2",
+    "word": "Appeal",
+    "hindi": "आकर्षण / अपील",
+    "answer": "Charm",
+    "answer_hindi": "आकर्षण / जादू",
+    "trick": "APPEAL = AP + PEAL = bell बजाना (ध्यान खींचना) — charm/आकर्षण",
+    "sentence": "Her warm smile and confident walk had great appeal."
+  },
+  {
+    "id": "Q3",
+    "word": "Abide",
+    "hindi": "पालन करना / मानना",
+    "answer": "Comply",
+    "answer_hindi": "अनुपालन करना",
+    "trick": "ABIDE = A + BIDE = bide (ठहरना, नियम मानना) — comply/पालन करना",
+    "sentence": "Students are expected to abide by the school rules at all times."
+  },
+  {
+    "id": "Q4",
+    "word": "Absolve",
+    "hindi": "क्षमा करना / मुक्त करना",
+    "answer": "Pardon",
+    "answer_hindi": "माफ करना",
+    "trick": "AB + SOLVE = problem solve कर दी — pardon/माफ करना",
+    "sentence": "The judge decided to absolve the man of all charges."
+  },
+  {
+    "id": "Q5",
+    "word": "Anticipate",
+    "hindi": "पहले से सोचना / अनुमान लगाना",
+    "answer": "Predicted",
+    "answer_hindi": "पूर्वानुमान लगाना",
+    "trick": "ANTI + CIPATE = पहले (anti) से सोचना — predicted/अनुमान",
+    "sentence": "She could not anticipate how difficult the exam would be."
+  },
+  {
+    "id": "Q6",
+    "word": "Accumulate",
+    "hindi": "जमा करना / संचित करना",
+    "answer": "Store",
+    "answer_hindi": "संग्रह करना",
+    "trick": "AC + CUMULATE = cumulus (बादल) जैसा जमा — store/संचित करना",
+    "sentence": "He accumulates stamps from different countries as a hobby."
+  },
+  {
+    "id": "Q7",
+    "word": "Appropriate",
+    "hindi": "उचित / उपयुक्त",
+    "answer": "Suitable",
+    "answer_hindi": "उपयुक्त",
+    "trick": "APPRO + PRIATE = approve किया गया — suitable/उचित",
+    "sentence": "She wore appropriate clothes for the formal interview."
+  },
+  {
+    "id": "Q8",
+    "word": "Arraign",
+    "hindi": "अभियोग चलाना",
+    "answer": "Prosecute",
+    "answer_hindi": "मुकदमा चलाना",
+    "trick": "AR + RAIGN = reign में रोकना (कानूनी) — prosecute/अभियोग",
+    "sentence": "The court decided to arraign the suspect the following morning."
+  },
+  {
+    "id": "Q9",
+    "word": "Artful",
+    "hindi": "चालाक / धूर्त",
+    "answer": "Crafty",
+    "answer_hindi": "चालाक / कपटी",
+    "trick": "ART + FUL = art (कला) से चालाकी — crafty/धूर्त",
+    "sentence": "The artful politician always found a way to avoid criticism."
+  },
+  {
+    "id": "Q10",
+    "word": "Assassinate",
+    "hindi": "हत्या करना",
+    "answer": "Murder",
+    "answer_hindi": "हत्या",
+    "trick": "ASSASS + INATE = ass-ass-in = हत्यारा — murder/हत्या",
+    "sentence": "The enemy tried to assassinate the president during his speech."
+  },
+  {
+    "id": "Q11",
+    "word": "Assent",
+    "hindi": "सहमति देना",
+    "answer": "Agree",
+    "answer_hindi": "सहमत होना",
+    "trick": "AS + SENT = संदेश भेजा (agreed) — agree/सहमति",
+    "sentence": "After a long debate, both sides finally gave their assent."
+  },
+  {
+    "id": "Q12",
+    "word": "Aroma",
+    "hindi": "सुगंध / खुशबू",
+    "answer": "Scent",
+    "answer_hindi": "सुगंध",
+    "trick": "AROMA = A + ROMA = रोम की खुशबू — scent/सुगंध",
+    "sentence": "The aroma of freshly baked bread filled the entire street."
+  },
+  {
+    "id": "Q13",
+    "word": "Attributed",
+    "hindi": "आरोपित / जिम्मेदार ठहराया",
+    "answer": "Ascribed",
+    "answer_hindi": "किसी को जिम्मेदार ठहराना",
+    "trick": "ATTRI + BUTED = tribute (श्रेय) दिया — ascribed/आरोपित",
+    "sentence": "The success of the project was attributed to the whole team."
+  },
+  {
+    "id": "Q14",
+    "word": "Abhor",
+    "hindi": "घृणा करना",
+    "answer": "Detest",
+    "answer_hindi": "नफरत करना",
+    "trick": "AB + HORROR = horror से भरा — detest/घृणा करना",
+    "sentence": "He abhor dishonesty and always speaks the truth."
+  },
+  {
+    "id": "Q15",
+    "word": "Abortive",
+    "hindi": "असफल / निष्फल",
+    "answer": "Unsuccessful",
+    "answer_hindi": "असफल",
+    "trick": "ABORT + IVE = जो abort हो गया — unsuccessful/असफल",
+    "sentence": "Their first attempt to climb the peak was abortive."
+  },
+  {
+    "id": "Q16",
+    "word": "Abash",
+    "hindi": "शर्मिंदा करना",
+    "answer": "Embarrass",
+    "answer_hindi": "शर्मसार करना",
+    "trick": "A + BASH = bash (मारना) = embarrass करना — शर्मिंदा करना",
+    "sentence": "The rude remark from the teacher abashed the young student."
+  },
+  {
+    "id": "Q17",
+    "word": "Acrid",
+    "hindi": "कटु / तीखा",
+    "answer": "Harsh",
+    "answer_hindi": "कठोर / कड़वा",
+    "trick": "ACRID = ACID + R = acid जैसा तीखा — harsh/कड़वा",
+    "sentence": "The acrid smell of smoke filled the burning building."
+  },
+  {
+    "id": "Q18",
+    "word": "Admonish",
+    "hindi": "चेतावनी देना / फटकारना",
+    "answer": "To Warn",
+    "answer_hindi": "चेतावनी देना",
+    "trick": "AD + MONISH = monitor करके warning — to warn/चेतावनी",
+    "sentence": "The teacher admonished students who did not complete homework."
+  },
+  {
+    "id": "Q19",
+    "word": "Adulation",
+    "hindi": "चाटुकारिता / खुशामद",
+    "answer": "Flattery",
+    "answer_hindi": "चापलूसी",
+    "trick": "ADUL + ATION = adult को खुश करना — flattery/चाटुकारिता",
+    "sentence": "The fans showered the film star with adulation at the airport."
+  },
+  {
+    "id": "Q20",
+    "word": "Ambience",
+    "hindi": "वातावरण / माहौल",
+    "answer": "Atmosphere",
+    "answer_hindi": "वातावरण",
+    "trick": "AMBI + ENCE = ambient (चारों तरफ) — atmosphere/वातावरण",
+    "sentence": "The restaurant had a cosy ambience that attracted many visitors."
+  },
+  {
+    "id": "Q21",
+    "word": "Alloy",
+    "hindi": "मिश्र धातु / मिश्रण",
+    "answer": "Combination",
+    "answer_hindi": "मिश्रण / संयोजन",
+    "trick": "ALL + OY = सब मिलाओ — combination/मिश्रण (gold alloy = मिश्रित)",
+    "sentence": "Bronze is an alloy of copper and tin."
+  },
+  {
+    "id": "Q22",
+    "word": "Adage",
+    "hindi": "कहावत / सूक्ति",
+    "answer": "Proverb",
+    "answer_hindi": "कहावत",
+    "trick": "ADAGE = AD + AGE = पुराने age की बात — proverb/कहावत",
+    "sentence": "The old adage 'practice makes perfect' still holds true today."
+  },
+  {
+    "id": "Q23",
+    "word": "Abstruse",
+    "hindi": "गूढ़ / दुर्बोध",
+    "answer": "Recondite",
+    "answer_hindi": "गहन / गूढ़",
+    "trick": "AB + STRUSE = abstract से भी मुश्किल — recondite/दुर्बोध",
+    "sentence": "The professor's lecture was so abstruse that no one understood it."
+  },
+  {
+    "id": "Q24",
+    "word": "Affectation",
+    "hindi": "बनावट / दिखावा",
+    "answer": "Unnatural",
+    "answer_hindi": "अप्राकृतिक / दिखावटी",
+    "trick": "AFFECT + ATION = affect करने का नाटक — unnatural/बनावटी",
+    "sentence": "Her affectation of a foreign accent irritated her classmates."
+  },
+  {
+    "id": "Q25",
+    "word": "Axiom",
+    "hindi": "स्वयंसिद्ध सत्य / स्वयंसिद्ध",
+    "answer": "Truth",
+    "answer_hindi": "सत्य",
+    "trick": "AXIOM = AXI + OM = OM जैसा universal truth — truth/सत्य",
+    "sentence": "It is an axiom that two plus two equals four."
+  },
+  {
+    "id": "Q26",
+    "word": "Avarice",
+    "hindi": "लालच / कंजूसी",
+    "answer": "Greed",
+    "answer_hindi": "लालच",
+    "trick": "AVARICE = AVA + RICE = चावल के लिए लालच — greed/लालच",
+    "sentence": "His avarice led him to cheat his own business partner."
+  },
+  {
+    "id": "Q27",
+    "word": "Auspicious",
+    "hindi": "शुभ / अनुकूल",
+    "answer": "Favorable",
+    "answer_hindi": "अनुकूल / शुभ",
+    "trick": "AUS + PICIOUS = Australia picks — favorable/अनुकूल परिस्थिति",
+    "sentence": "They chose an auspicious occasion to launch the new product."
+  },
+  {
+    "id": "Q28",
+    "word": "Augment",
+    "hindi": "बढ़ाना / वृद्धि करना",
+    "answer": "Increase",
+    "answer_hindi": "बढ़ाना",
+    "trick": "AUG + MENT = August में बढ़ोतरी — increase/बढ़ाना",
+    "sentence": "The principal decided to augment the library's book collection."
+  },
+  {
+    "id": "Q29",
+    "word": "Appreciate",
+    "hindi": "सराहना करना / बढ़ना",
+    "answer": "Increase",
+    "answer_hindi": "बढ़ना / वृद्धि",
+    "trick": "APPRE + CIATE = precious (मूल्यवान) बनाना — increase in value",
+    "sentence": "The value of gold tends to appreciate over time."
+  },
+  {
+    "id": "Q30",
+    "word": "Apocryphal",
+    "hindi": "संदिग्ध / काल्पनिक",
+    "answer": "Fictitious",
+    "answer_hindi": "काल्पनिक / झूठा",
+    "trick": "APO + CRYPHAL = crypto जैसा छिपा — fictitious/काल्पनिक",
+    "sentence": "The story turned out to be apocryphal and had no truth in it."
+  },
+  {
+    "id": "Q31",
+    "word": "Aptitude",
+    "hindi": "योग्यता / क्षमता",
+    "answer": "Ability",
+    "answer_hindi": "क्षमता / सामर्थ्य",
+    "trick": "APT + ITUDE = apt (सही) होने की ability — ability/योग्यता",
+    "sentence": "His natural aptitude for music was clear from childhood."
+  },
+  {
+    "id": "Q32",
+    "word": "Arbiter",
+    "hindi": "मध्यस्थ / निर्णायक",
+    "answer": "Judge",
+    "answer_hindi": "न्यायाधीश / निर्णायक",
+    "trick": "ARBITER = ARBIT + ER = arbitrary decision maker — judge/मध्यस्थ",
+    "sentence": "The arbiter gave a fair judgement accepted by both parties."
+  },
+  {
+    "id": "Q33",
+    "word": "Assuage",
+    "hindi": "शांत करना / कम करना",
+    "answer": "Pacify",
+    "answer_hindi": "शांत करना",
+    "trick": "AS + SUAGE = sweet (मीठा) करके शांत — pacify/शांत करना",
+    "sentence": "The kind words of his friends helped assuage his grief."
+  },
+  {
+    "id": "Q34",
+    "word": "Attrition",
+    "hindi": "घिसाव / क्षरण",
+    "answer": "Weakening",
+    "answer_hindi": "कमज़ोर करना / क्षरण",
+    "trick": "ATTRI + TION = attrition = घिसते-घिसते — weakening/कमज़ोर होना",
+    "sentence": "Years of conflict led to the attrition of the army's strength."
+  },
+  {
+    "id": "Q35",
+    "word": "Ascetic",
+    "hindi": "तपस्वी / संन्यासी",
+    "answer": "Saint",
+    "answer_hindi": "संत / साधु",
+    "trick": "ASCETIC = A + SECT + IC = संत जो sect (पंथ) छोड़ दे — saint/तपस्वी",
+    "sentence": "The ascetic lived alone in the mountains with no possessions."
+  },
+  {
+    "id": "Q36",
+    "word": "Apocalypse",
+    "hindi": "प्रलय / महाविनाश",
+    "answer": "Devastation",
+    "answer_hindi": "विनाश / तबाही",
+    "trick": "APOC + ALYPSE = apocalypse movie याद करो — devastation/प्रलय",
+    "sentence": "The movie depicted an apocalypse caused by a deadly virus."
+  },
+  {
+    "id": "Q37",
+    "word": "Antithesis",
+    "hindi": "विलोम / विपरीत",
+    "answer": "Opposite",
+    "answer_hindi": "विपरीत",
+    "trick": "ANTI + THESIS = thesis के against — opposite/विपरीत",
+    "sentence": "Kindness and cruelty are antithesis of each other."
+  },
+  {
+    "id": "Q38",
+    "word": "Anger",
+    "hindi": "क्रोध / गुस्सा",
+    "answer": "Fury",
+    "answer_hindi": "क्रोध / आवेश",
+    "trick": "ANGER = ANG + ER = angry से बड़ा — fury/तीव्र क्रोध",
+    "sentence": "He felt deep anger when he discovered he had been cheated."
+  },
+  {
+    "id": "Q39",
+    "word": "Amusement",
+    "hindi": "मनोरंजन / आनंद",
+    "answer": "Pleasure",
+    "answer_hindi": "आनंद / खुशी",
+    "trick": "AMUSE + MENT = muse (सोचना) में खुशी — pleasure/आनंद",
+    "sentence": "The children found great amusement in the new theme park."
+  },
+  {
+    "id": "Q40",
+    "word": "Accurately",
+    "hindi": "सटीक रूप से",
+    "answer": "Correctly",
+    "answer_hindi": "सही तरीके से",
+    "trick": "ACCURATE = AC + CURE + ATE = बिल्कुल सही — correctly/सटीक",
+    "sentence": "She accurately described the suspect's appearance to the police."
+  },
+  {
+    "id": "Q41",
+    "word": "Affront",
+    "hindi": "अपमान करना",
+    "answer": "Insult",
+    "answer_hindi": "अपमान",
+    "trick": "AF + FRONT = सामने (front) से अपमान — insult/अपमान",
+    "sentence": "The public protest was an affront to the government's dignity."
+  },
+  {
+    "id": "Q42",
+    "word": "Allay",
+    "hindi": "शांत करना / कम करना",
+    "answer": "Relieve",
+    "answer_hindi": "राहत देना / कम करना",
+    "trick": "AL + LAY = lay down (लेटा देना) — relieve/राहत देना",
+    "sentence": "A warm cup of tea helped allay her nervousness before the exam."
+  },
+  {
+    "id": "Q43",
+    "word": "Advent",
+    "hindi": "आगमन / शुरुआत",
+    "answer": "Arrival",
+    "answer_hindi": "आगमन",
+    "trick": "AD + VENT = venture में आना — arrival/आगमन",
+    "sentence": "The advent of smartphones changed the way people communicate."
+  },
+  {
+    "id": "Q44",
+    "word": "Abominable",
+    "hindi": "घिनौना / अत्यंत बुरा",
+    "answer": "Obnoxious",
+    "answer_hindi": "अप्रिय / घृणित",
+    "trick": "ABOMI + NABLE = abomination = घृणा — obnoxious/घिनौना",
+    "sentence": "The condition of the stray animals was abominable."
+  },
+  {
+    "id": "Q45",
+    "word": "Astute",
+    "hindi": "चतुर / होशियार",
+    "answer": "Shrewd",
+    "answer_hindi": "चालाक / चतुर",
+    "trick": "ASTUTE = AS + TUTE = tutor की तरह smart — shrewd/चतुर",
+    "sentence": "The astute businesswoman quickly identified the flaw in the plan."
+  },
+  {
+    "id": "Q46",
+    "word": "Anxiety",
+    "hindi": "चिंता / घबराहट",
+    "answer": "Worry",
+    "answer_hindi": "चिंता",
+    "trick": "ANXIETY = ANXI + ETY = anxious feeling — worry/चिंता",
+    "sentence": "His anxiety before the interview kept him awake all night."
+  },
+  {
+    "id": "Q47",
+    "word": "Alarm",
+    "hindi": "घबराहट / भय",
+    "answer": "Panic",
+    "answer_hindi": "घबराहट / भगदड़",
+    "trick": "ALARM = AL + ARM = arm (हाथ) उठाओ — panic/घबराहट",
+    "sentence": "The sudden loud noise created alarm among the students."
+  },
+  {
+    "id": "Q48",
+    "word": "Agony",
+    "hindi": "पीड़ा / यातना",
+    "answer": "Pain",
+    "answer_hindi": "दर्द / पीड़ा",
+    "trick": "AGONY = A + GONY = gone (चला गया) कुछ — pain/पीड़ा",
+    "sentence": "The patient was in great agony after the accident."
+  },
+  {
+    "id": "Q49",
+    "word": "Allude",
+    "hindi": "संकेत करना / इशारा करना",
+    "answer": "Refer",
+    "answer_hindi": "संदर्भ देना",
+    "trick": "AL + LUDE =lude (खेल) में संकेत — refer/इशारा करना",
+    "sentence": "The speaker alluded to last year's failed policy without naming it."
+  },
+  {
+    "id": "Q50",
+    "word": "Afflicted",
+    "hindi": "पीड़ित / दुखी",
+    "answer": "Distressed",
+    "answer_hindi": "व्यथित / परेशान",
+    "trick": "AF + FLICT + ED = afflict = दुख देना — distressed/पीड़ित",
+    "sentence": "She was deeply afflicted by the loss of her childhood friend."
+  },
+  {
+    "id": "Q51",
+    "word": "Abound",
+    "hindi": "प्रचुर होना / भरपूर होना",
+    "answer": "Flourish",
+    "answer_hindi": "फलना-फूलना",
+    "trick": "A + BOUND = bound (सीमा) से बाहर जाना — flourish/भरपूर होना",
+    "sentence": "Wild animals abound in the forests of Rajasthan."
+  },
+  {
+    "id": "Q52",
+    "word": "Absorbed",
+    "hindi": "तल्लीन / व्यस्त",
+    "answer": "Preoccupied",
+    "answer_hindi": "पहले से व्यस्त / तल्लीन",
+    "trick": "AB + SORBED = sponge की तरह absorb — preoccupied/तल्लीन",
+    "sentence": "He was completely absorbed in reading the thriller novel."
+  },
+  {
+    "id": "Q53",
+    "word": "Acknowledgement",
+    "hindi": "स्वीकृति / पुष्टि",
+    "answer": "Confirmation",
+    "answer_hindi": "पुष्टि / स्वीकृति",
+    "trick": "ACKNOWLEDGE = know + ledge = जानकारी confirm — confirmation",
+    "sentence": "She received an acknowledgement from the company for her complaint."
+  },
+  {
+    "id": "Q54",
+    "word": "Assuagement",
+    "hindi": "शांति / राहत",
+    "answer": "Mollification",
+    "answer_hindi": "शांत करना / नरम करना",
+    "trick": "ASSUAGE + MENT = mollify (नरम करना) — mollification/शांति",
+    "sentence": "The warm hug provided great assuagement to the crying child."
+  },
+  {
+    "id": "Q55",
+    "word": "Ambitious",
+    "hindi": "महत्त्वाकांक्षी",
+    "answer": "Aspires",
+    "answer_hindi": "आकांक्षा रखना",
+    "trick": "AMBIT + IOUS = ambit (सीमा) से बाहर जाना — aspires/महत्त्वाकांक्षी",
+    "sentence": "She is ambitious and wants to become an IAS officer."
+  },
+  {
+    "id": "Q56",
+    "word": "Apologetic",
+    "hindi": "क्षमाप्रार्थी",
+    "answer": "Contrite",
+    "answer_hindi": "पछताने वाला / खेदित",
+    "trick": "APOLO + GETIC = apology करना = contrite/पछताने वाला",
+    "sentence": "He was apologetic after accidentally breaking his friend's phone."
+  },
+  {
+    "id": "Q57",
+    "word": "Amble",
+    "hindi": "टहलना / घूमना",
+    "answer": "Wander",
+    "answer_hindi": "घूमना-फिरना",
+    "trick": "AMBLE = AMBU + LE = ambulatory (चलने वाला) — wander/टहलना",
+    "sentence": "The couple ambled hand in hand along the riverside path."
+  },
+  {
+    "id": "Q58",
+    "word": "Apathetic",
+    "hindi": "उदासीन / निष्क्रिय",
+    "answer": "Indifferent",
+    "answer_hindi": "बेपरवाह / उदासीन",
+    "trick": "A + PATHETIC = no pathos (भावना) — indifferent/उदासीन",
+    "sentence": "She seemed apathetic about the team's victory celebration."
+  },
+  {
+    "id": "Q59",
+    "word": "Appalling",
+    "hindi": "भयावह / भयंकर",
+    "answer": "Shocking",
+    "answer_hindi": "हैरान करने वाला",
+    "trick": "APPALL = A + PALL (ढकना) — सब ढक जाए इतना shocking",
+    "sentence": "The news of the building collapse was appalling to everyone."
+  },
+  {
+    "id": "Q60",
+    "word": "Ancient",
+    "hindi": "प्राचीन / पुराना",
+    "answer": "Antique",
+    "answer_hindi": "पुरातन / प्राचीन वस्तु",
+    "trick": "ANCIENT = old — antique shop में पुरानी चीज़ें — antique/प्राचीन",
+    "sentence": "The ancient temple had antique sculptures carved in stone."
+  },
+  {
+    "id": "Q61",
+    "word": "Attack",
+    "hindi": "हमला करना",
+    "answer": "Assault",
+    "answer_hindi": "आक्रमण / हमला",
+    "trick": "ATTACK = AT + TACK = tack (कील) से मारना — assault/हमला",
+    "sentence": "The army decided to attack the enemy camp at dawn."
+  },
+  {
+    "id": "Q62",
+    "word": "Appeased",
+    "hindi": "संतुष्ट / शांत किया गया",
+    "answer": "Pacified",
+    "answer_hindi": "शांत किया गया",
+    "trick": "APPEASE = AP + PEACE = peace दिलाना — pacified/शांत",
+    "sentence": "The angry crowd was appeased after the minister made a statement."
+  },
+  {
+    "id": "Q63",
+    "word": "Admonition",
+    "hindi": "चेतावनी / परामर्श",
+    "answer": "Counsel",
+    "answer_hindi": "सलाह / परामर्श",
+    "trick": "ADMON + ITION = monitor की warning = counsel/परामर्श",
+    "sentence": "The teacher gave wise admonition to the mischievous student."
+  },
+  {
+    "id": "Q64",
+    "word": "Acquired",
+    "hindi": "प्राप्त किया",
+    "answer": "Obtained",
+    "answer_hindi": "हासिल किया",
+    "trick": "ACQUIRE = AC + QUIRE = query पूरी — obtained/प्राप्त",
+    "sentence": "She acquired new skills during the online training programme."
+  },
+  {
+    "id": "Q65",
+    "word": "Admitted",
+    "hindi": "स्वीकार किया / माना",
+    "answer": "Acknowledged",
+    "answer_hindi": "स्वीकार किया",
+    "trick": "ADMIT = AD + MIT = mittens (दस्ताने) उतारकर मानना — acknowledged",
+    "sentence": "He finally admitted that he had made a mistake."
+  },
+  {
+    "id": "Q66",
+    "word": "Affliction",
+    "hindi": "पीड़ा / कष्ट",
+    "answer": "Bane",
+    "answer_hindi": "अभिशाप / कष्ट",
+    "trick": "AFFLICT = AF + FLICT = inflict जैसा — bane/अभिशाप",
+    "sentence": "Poverty was a great affliction in the drought-affected village."
+  },
+  {
+    "id": "Q67",
+    "word": "Annoyance",
+    "hindi": "झुंझलाहट / परेशानी",
+    "answer": "Anger",
+    "answer_hindi": "गुस्सा / क्रोध",
+    "trick": "ANNOY + ANCE = annoy करने से anger — anger/गुस्सा",
+    "sentence": "His constant late arrivals caused annoyance among his colleagues."
+  },
+  {
+    "id": "Q68",
+    "word": "Attacked",
+    "hindi": "पर हमला किया",
+    "answer": "Assaulted",
+    "answer_hindi": "पर आक्रमण किया",
+    "trick": "ATTACKED = past of attack — assaulted/हमला किया",
+    "sentence": "The protesters were attacked by unknown persons last night."
+  },
+  {
+    "id": "Q69",
+    "word": "Antagonist",
+    "hindi": "विरोधी / प्रतिपक्षी",
+    "answer": "Adversary",
+    "answer_hindi": "शत्रु / विरोधी",
+    "trick": "ANTAG + ONIST = against + protagonist — adversary/विरोधी",
+    "sentence": "Every story has a protagonist and an antagonist."
+  },
+  {
+    "id": "Q70",
+    "word": "Accomplish",
+    "hindi": "सफलतापूर्वक करना / हासिल करना",
+    "answer": "Achieve",
+    "answer_hindi": "प्राप्त करना",
+    "trick": "AC + COMPLISH = complete करना — achieve/हासिल करना",
+    "sentence": "She worked hard to accomplish her goal of becoming a doctor."
+  },
+  {
+    "id": "Q71",
+    "word": "Absolutely",
+    "hindi": "बिल्कुल / निश्चित रूप से",
+    "answer": "Definitely",
+    "answer_hindi": "निश्चित रूप से",
+    "trick": "ABSOLUTE + LY = पूरी तरह — definitely/बिल्कुल",
+    "sentence": "He was absolutely sure that he had locked the door."
+  },
+  {
+    "id": "Q72",
+    "word": "Application",
+    "hindi": "प्रयोग / लागू करना",
+    "answer": "Implementation",
+    "answer_hindi": "क्रियान्वयन / लागू करना",
+    "trick": "APPLIC + ATION = apply करना — implementation/क्रियान्वयन",
+    "sentence": "The new software found wide application in the banking sector."
+  },
+  {
+    "id": "Q73",
+    "word": "Accredit",
+    "hindi": "मान्यता देना / प्रमाणित करना",
+    "answer": "Certify",
+    "answer_hindi": "प्रमाणित करना",
+    "trick": "AC + CREDIT = credit (विश्वास) देना — certify/मान्यता देना",
+    "sentence": "The university accredited the new engineering programme."
+  },
+  {
+    "id": "Q74",
+    "word": "Applause",
+    "hindi": "तालियाँ / स्वीकृति",
+    "answer": "Approval",
+    "answer_hindi": "अनुमोदन / स्वीकृति",
+    "trick": "APPLAUSE = APPL + AUSE = apple पसंद आया — approval/स्वीकृति",
+    "sentence": "The audience gave warm applause at the end of the concert."
+  },
+  {
+    "id": "Q75",
+    "word": "Acquisitive",
+    "hindi": "संग्रही / लालची",
+    "answer": "Eager",
+    "answer_hindi": "उत्सुक / लालायित",
+    "trick": "ACQUIS + ITIVE = acquire करने को eager — eager/उत्सुक",
+    "sentence": "The acquisitive collector bought every rare stamp he found."
+  },
+  {
+    "id": "Q76",
+    "word": "Anguish",
+    "hindi": "तीव्र पीड़ा / व्यथा",
+    "answer": "Pain",
+    "answer_hindi": "दर्द / पीड़ा",
+    "trick": "ANGUISH = ANG + UISH = anguish = extreme pain",
+    "sentence": "She felt deep anguish when she heard about the accident."
+  },
+  {
+    "id": "Q77",
+    "word": "Aplomb",
+    "hindi": "आत्मविश्वास / संयम",
+    "answer": "Self-assurance",
+    "answer_hindi": "आत्मविश्वास",
+    "trick": "A + PLOMB = plumb (सीधा) — एकदम सीधे खड़े — self-assurance",
+    "sentence": "The experienced speaker handled tough questions with great aplomb."
+  },
+  {
+    "id": "Q78",
+    "word": "Astonish",
+    "hindi": "चकित करना / हैरान करना",
+    "answer": "Surprise",
+    "answer_hindi": "आश्चर्यचकित करना",
+    "trick": "A + STONE + ISH = पत्थर की तरह stunned — surprise/हैरान",
+    "sentence": "The entire crowd was astonished by the child's brilliant speech."
+  },
+  {
+    "id": "Q79",
+    "word": "Altruistic",
+    "hindi": "परोपकारी / निस्वार्थ",
+    "answer": "Philanthropic",
+    "answer_hindi": "मानव-प्रेमी / परोपकारी",
+    "trick": "ALTRU = other (Latin: alter) — philanthropic/परोपकारी",
+    "sentence": "She is known for her altruistic efforts to help the poor."
+  },
+  {
+    "id": "Q80",
+    "word": "Ambition",
+    "hindi": "महत्त्वाकांक्षा / इच्छा",
+    "answer": "Eagerness",
+    "answer_hindi": "उत्सुकता / लगन",
+    "trick": "AMBIT + ION = ambit (दायरा) बढ़ाने की eagerness",
+    "sentence": "His ambition to become a pilot drove him to study hard."
+  },
+  {
+    "id": "Q81",
+    "word": "Advanced",
+    "hindi": "आधुनिक / उन्नत",
+    "answer": "Modern",
+    "answer_hindi": "आधुनिक",
+    "trick": "ADVANCE = आगे बढ़ना — modern/आधुनिक",
+    "sentence": "The advanced technology in the new phone impressed everyone."
+  },
+  {
+    "id": "Q82",
+    "word": "Appalled",
+    "hindi": "स्तब्ध / घृणित",
+    "answer": "Disgusted",
+    "answer_hindi": "घृणित / क्षुब्ध",
+    "trick": "APPALLED = AP + PALLED = pall (घबराहट) — disgusted/स्तब्ध",
+    "sentence": "She was appalled by the poor hygiene in the hospital ward."
+  },
+  {
+    "id": "Q83",
+    "word": "Ablaze",
+    "hindi": "जलता हुआ / प्रज्वलित",
+    "answer": "Burning",
+    "answer_hindi": "जलना / दहकना",
+    "trick": "A + BLAZE = blaze (लपट) — burning/जलता हुआ",
+    "sentence": "The whole building was ablaze when the fire brigade arrived."
+  },
+  {
+    "id": "Q84",
+    "word": "Agreed",
+    "hindi": "सहमत हुआ",
+    "answer": "Supported",
+    "answer_hindi": "समर्थित / सहमत",
+    "trick": "AGREE + D = agree करना = supported/समर्थन किया",
+    "sentence": "Both sides agreed to the peace treaty after long negotiations."
+  },
+  {
+    "id": "Q85",
+    "word": "Averted",
+    "hindi": "टाला / बचाया",
+    "answer": "Avoided",
+    "answer_hindi": "बचाया / टाला",
+    "trick": "AVERT = A + VERT = divert करना — avoided/टाला",
+    "sentence": "He averted his gaze when the doctor announced the bad news."
+  },
+  {
+    "id": "Q86",
+    "word": "Astonished",
+    "hindi": "आश्चर्यचकित",
+    "answer": "Stunned",
+    "answer_hindi": "सन्न / स्तब्ध",
+    "trick": "ASTONISH + ED = stone जैसे खड़े — stunned/स्तब्ध",
+    "sentence": "She was astonished to see her old friend at the airport."
+  },
+  {
+    "id": "Q87",
+    "word": "Anchorites",
+    "hindi": "एकांतवासी / संन्यासी",
+    "answer": "Hermits",
+    "answer_hindi": "एकांतवासी साधु",
+    "trick": "ANCHOR + ITES = anchor जैसे एक जगह टिके — hermits/एकांतवासी",
+    "sentence": "The anchorites lived in isolated caves far from the city."
+  },
+  {
+    "id": "Q88",
+    "word": "Awry",
+    "hindi": "टेढ़ा / गलत",
+    "answer": "Askew",
+    "answer_hindi": "तिरछा / बेढंगा",
+    "trick": "AWRY = A + WRY = wrangle जैसा टेढ़ा — askew/तिरछा",
+    "sentence": "Everything went awry on the day of the final presentation."
+  },
+  {
+    "id": "Q89",
+    "word": "Asperity",
+    "hindi": "कठोरता / रूखापन",
+    "answer": "Harshness",
+    "answer_hindi": "कठोरता",
+    "trick": "ASPER + ITY = asper (rough, Latin) — harshness/कठोरता",
+    "sentence": "He spoke with great asperity when scolding the careless worker."
+  },
+  {
+    "id": "Q90",
+    "word": "Anachronistic",
+    "hindi": "कालबाह्य / पुराना",
+    "answer": "Outdated",
+    "answer_hindi": "पुराना / अप्रचलित",
+    "trick": "ANA + CHRONOS = time के खिलाफ — outdated/कालबाह्य",
+    "sentence": "Using a typewriter in 2025 seems anachronistic."
+  },
+  {
+    "id": "Q91",
+    "word": "Adversely",
+    "hindi": "प्रतिकूल रूप से",
+    "answer": "Detrimentally",
+    "answer_hindi": "हानिकारक रूप से",
+    "trick": "ADVERSE + LY = adverse (बुरा) तरीके से — detrimentally",
+    "sentence": "The factory's waste adversely affected the nearby river."
+  },
+  {
+    "id": "Q92",
+    "word": "Acquiesce",
+    "hindi": "मान लेना / सहमत होना",
+    "answer": "Concur",
+    "answer_hindi": "सहमत होना",
+    "trick": "AC + QUIESCE = quiet हो जाना (मान लेना) — concur/सहमत",
+    "sentence": "After much debate, the committee acquiesced to the new proposal."
+  },
+  {
+    "id": "Q93",
+    "word": "Adoration",
+    "hindi": "पूजा / आराधना",
+    "answer": "Admiration",
+    "answer_hindi": "प्रशंसा / आदर",
+    "trick": "ADOR + ATION = adore करना — admiration/आराधना",
+    "sentence": "The devotees showed great adoration for their spiritual leader."
+  },
+  {
+    "id": "Q94",
+    "word": "Abhorrent",
+    "hindi": "घृणित / अत्यंत अप्रिय",
+    "answer": "Hateful",
+    "answer_hindi": "नफरत करने योग्य",
+    "trick": "ABHOR + RENT = abhor (घृणा) — hateful/घृणित",
+    "sentence": "Cruelty to animals is abhorrent and must be punished."
+  },
+  {
+    "id": "Q95",
+    "word": "Abode",
+    "hindi": "निवास / घर",
+    "answer": "Dwelling",
+    "answer_hindi": "रहने की जगह",
+    "trick": "ABODE = A + BODE = बोध (ठहरने की जगह) — dwelling/निवास",
+    "sentence": "The family shifted to a new abode in the heart of the city."
+  },
+  {
+    "id": "Q96",
+    "word": "Aversion",
+    "hindi": "घृणा / नापसंदगी",
+    "answer": "Hostility",
+    "answer_hindi": "शत्रुता / विरोध",
+    "trick": "AVERSE + ION = averse (विरुद्ध) — hostility/शत्रुता",
+    "sentence": "She had a strong aversion to speaking in public."
+  },
+  {
+    "id": "Q97",
+    "word": "Amorphous",
+    "hindi": "अनिश्चित आकार का / अस्पष्ट",
+    "answer": "Nebulous",
+    "answer_hindi": "धुंधला / अस्पष्ट",
+    "trick": "A + MORPH + OUS = no shape (morph) — nebulous/अस्पष्ट",
+    "sentence": "His amorphous plan had no clear goals or direction."
+  },
+  {
+    "id": "Q98",
+    "word": "Acumen",
+    "hindi": "कुशाग्रता / तीक्ष्ण बुद्धि",
+    "answer": "Ingenuity",
+    "answer_hindi": "चतुराई / कुशलता",
+    "trick": "ACUMEN = ACUTE + MEN = acute (तीक्ष्ण) mind — ingenuity/बुद्धिमानी",
+    "sentence": "Her sharp acumen helped the company survive the financial crisis."
+  },
+  {
+    "id": "Q99",
+    "word": "Ascertained",
+    "hindi": "निश्चित किया / पता लगाया",
+    "answer": "Determined",
+    "answer_hindi": "निर्धारित किया",
+    "trick": "ASCERTAIN = AS + CERTAIN — certain बनाना — determined/निश्चित",
+    "sentence": "The police ascertained the cause of the accident after investigation."
+  },
+  {
+    "id": "Q100",
+    "word": "Admit",
+    "hindi": "स्वीकार करना / मानना",
+    "answer": "Accept",
+    "answer_hindi": "स्वीकार करना",
+    "trick": "ADMIT = AD + MIT = mittens उतारो, truth accept करो",
+    "sentence": "He finally decided to admit his mistake in front of the class."
+  }
+]

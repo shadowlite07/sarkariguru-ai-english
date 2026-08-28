@@ -1,0 +1,938 @@
+[
+  {
+    "id": "Q1",
+    "word": "Obligatory",
+    "hindi": "अनिवार्य",
+    "answer": "Compulsory",
+    "answer_hindi": "आवश्यक",
+    "trick": "Ab-le-ja-tory(अब लेना ही पड़ेगा)",
+    "sentence": "Attendance is obligatory for allstudents."
+  },
+  {
+    "id": "Q2",
+    "word": "Old",
+    "hindi": "पुराना",
+    "answer": "Aged",
+    "answer_hindi": "वृद्ध",
+    "trick": "Oldsounds like Gold (जो पुराना है)",
+    "sentence": "He is an old mannow."
+  },
+  {
+    "id": "Q3",
+    "word": "Ostentatious",
+    "hindi": "दिखावटी",
+    "answer": "Showy",
+    "answer_hindi": "तड़क-भड़कवाला",
+    "trick": "Stunt (स्टंट) दिखाकर दिखावा करना",
+    "sentence": "She led anostentatious lifestyle with expensivecars."
+  },
+  {
+    "id": "Q4",
+    "word": "Obstruct",
+    "hindi": "रोकना",
+    "answer": "Block",
+    "answer_hindi": "बंदकरना",
+    "trick": "Structure के बीच में आना",
+    "sentence": "High walls obstruct theview of thelake."
+  },
+  {
+    "id": "Q5",
+    "word": "Ovation",
+    "hindi": "वाहवाही",
+    "answer": "Applause",
+    "answer_hindi": "तालियाँ",
+    "trick": "Oh!बोलकर खड़े होकर ताली बजाना",
+    "sentence": "The singer received a standing ovationfrom thecrowd."
+  },
+  {
+    "id": "Q6",
+    "word": "Onerous",
+    "hindi": "भारी",
+    "answer": "Arduous",
+    "answer_hindi": "कठिन",
+    "trick": "On-us(हम पर) भारी बोझ",
+    "sentence": "Cleaning the whole house alone is an oneroustask."
+  },
+  {
+    "id": "Q7",
+    "word": "Objection",
+    "hindi": "आपत्ति",
+    "answer": "Protest",
+    "answer_hindi": "विरोध",
+    "trick": "Object(चीज़) को बीच में लाना",
+    "sentence": "He raised an objection to the newrule."
+  },
+  {
+    "id": "Q8",
+    "word": "Oblivious",
+    "hindi": "बेखबर",
+    "answer": "Ignorant",
+    "answer_hindi": "अनजान",
+    "trick": "Oblivi(भूल) जाना सब कुछ",
+    "sentence": "She was oblivious to the danger aroundher."
+  },
+  {
+    "id": "Q9",
+    "word": "Opaque",
+    "hindi": "अपारदर्शी",
+    "answer": "Cloudy",
+    "answer_hindi": "धुंधला",
+    "trick": "Packहै तो कुछ दिखेगा नहीं",
+    "sentence": "The windows were opaque withdust."
+  },
+  {
+    "id": "Q10",
+    "word": "Obliquity",
+    "hindi": "अस्पष्टता",
+    "answer": "Opacity",
+    "answer_hindi": "धुंधलापन",
+    "trick": "Oblique(टेढ़ा) होना",
+    "sentence": "The obliquity of his answer confused thejudge."
+  },
+  {
+    "id": "Q11",
+    "word": "Obligation",
+    "hindi": "कर्तव्य",
+    "answer": "Imperative",
+    "answer_hindi": "अनिवार्यकार्य",
+    "trick": "Ab-Lena-Gation (ज़िम्मेदारी लेना)",
+    "sentence": "It is your legalobligation to paytaxes."
+  },
+  {
+    "id": "Q12",
+    "word": "Oblate",
+    "hindi": "चपटा",
+    "answer": "Compressed",
+    "answer_hindi": "दबाहुआ",
+    "trick": "Plate (प्लेट) जैसा चपटा",
+    "sentence": "The Earth is an oblatespheroid."
+  },
+  {
+    "id": "Q13",
+    "word": "Opulence",
+    "hindi": "अमीरी",
+    "answer": "Prosperity",
+    "answer_hindi": "समृद्धि",
+    "trick": "Apple(एपुल) खरीदने की अमीरी",
+    "sentence": "The palace was decorated with greatopulence."
+  },
+  {
+    "id": "Q14",
+    "word": "Overture",
+    "hindi": "प्रस्तावना",
+    "answer": "Preamble",
+    "answer_hindi": "भूमिका",
+    "trick": "Over-the-start(शुरुआत की बात)",
+    "sentence": "The company made a peace overture to itsrival."
+  },
+  {
+    "id": "Q15",
+    "word": "Obsession",
+    "hindi": "जुनून",
+    "answer": "Fascination",
+    "answer_hindi": "गहराआकर्षण",
+    "trick": "दिमाग में एक ही Session चलना",
+    "sentence": "He has an obsessionwithcleanliness."
+  },
+  {
+    "id": "Q16",
+    "word": "Obvious",
+    "hindi": "स्पष्ट",
+    "answer": "Clear",
+    "answer_hindi": "साफ",
+    "trick": "जोView में बिलकुल सामने हो",
+    "sentence": "It was an obviouslie."
+  },
+  {
+    "id": "Q17",
+    "word": "Opposite",
+    "hindi": "विरोधी",
+    "answer": "Antagonistic",
+    "answer_hindi": "शत्रुतापूर्ण",
+    "trick": "जोआपके Oppose में खड़ा हो",
+    "sentence": "They held opposite views on thematter."
+  },
+  {
+    "id": "Q18",
+    "word": "Occlude",
+    "hindi": "बंदकरना",
+    "answer": "Obstruct",
+    "answer_hindi": "रोकना",
+    "trick": "Exclude करने जैसारोकना",
+    "sentence": "Dark clouds occlude thesun."
+  },
+  {
+    "id": "Q19",
+    "word": "Obtrusive",
+    "hindi": "स्पष्ट",
+    "answer": "Prominent",
+    "answer_hindi": "उभरताहुआ",
+    "trick": "Trude (घुसना) जो बीच में आए",
+    "sentence": "The logo on the shirt wastooobtrusive."
+  },
+  {
+    "id": "Q20",
+    "word": "Outraged",
+    "hindi": "नाराज",
+    "answer": "Angry",
+    "answer_hindi": "गुस्सेमें",
+    "trick": "गुस्से का मीटर Out होना",
+    "sentence": "People were outraged by thehighprices."
+  },
+  {
+    "id": "Q21",
+    "word": "Obstruction",
+    "hindi": "रुकावट",
+    "answer": "Hindrance",
+    "answer_hindi": "बाधा",
+    "trick": "Obstruct+ ion (रास्ते की बाधा)",
+    "sentence": "The fallen tree is an obstruction totraffic."
+  },
+  {
+    "id": "Q22",
+    "word": "Ominous",
+    "hindi": "अशुभ",
+    "answer": "Threatening",
+    "answer_hindi": "खतरनाक",
+    "trick": "Oh-minus(कुछ बुरा होने वाला)",
+    "sentence": "There were ominous dark clouds in thesky."
+  },
+  {
+    "id": "Q23",
+    "word": "Omnipresent",
+    "hindi": "सर्वव्यापी",
+    "answer": "Universal",
+    "answer_hindi": "सबजगह मौजूद",
+    "trick": "Omni (सब) + Present (हाजिर)",
+    "sentence": "God is believed tobe omnipresent."
+  },
+  {
+    "id": "Q24",
+    "word": "Obliterate",
+    "hindi": "मिटादेना",
+    "answer": "Destroy",
+    "answer_hindi": "नष्ट करना",
+    "trick": "Ab-Liter (लिखा हुआ)मिटाना",
+    "sentence": "The tsunami obliterated the smallvillage."
+  },
+  {
+    "id": "Q25",
+    "word": "Objective",
+    "hindi": "लक्ष्य",
+    "answer": "Purpose",
+    "answer_hindi": "उद्देश्य",
+    "trick": "क्याObject पाना चाहते हो",
+    "sentence": "My main objective is to pass theexam."
+  },
+  {
+    "id": "Q26",
+    "word": "Opinion",
+    "hindi": "विचार",
+    "answer": "Idea",
+    "answer_hindi": "राय",
+    "trick": "अपनीOpen सोच बताना",
+    "sentence": "Everyone has a right to their ownopinion."
+  },
+  {
+    "id": "Q27",
+    "word": "Obsolete",
+    "hindi": "पुराना",
+    "answer": "Oldfashioned",
+    "answer_hindi": "अप्रचलित",
+    "trick": "अब सो लेट (Ab-so-late) होगया",
+    "sentence": "Typewriters are nowobsolete."
+  },
+  {
+    "id": "Q28",
+    "word": "Offend",
+    "hindi": "नाराजकरना",
+    "answer": "Annoy",
+    "answer_hindi": "तंग करना",
+    "trick": "किसी का मूड Off करदेना",
+    "sentence": "I didn't mean to offendyou."
+  },
+  {
+    "id": "Q29",
+    "word": "Organise",
+    "hindi": "व्यवस्थितकरना",
+    "answer": "Arrange",
+    "answer_hindi": "सजाना",
+    "trick": "चीजों को सही आर्डर मेंरखना",
+    "sentence": "We need to organise ameeting."
+  },
+  {
+    "id": "Q30",
+    "word": "Overstrung",
+    "hindi": "घबरायाहुआ",
+    "answer": "Nervous",
+    "answer_hindi": "बेचैन",
+    "trick": "Over + Strung (तार काज्यादा खिंचना)",
+    "sentence": "She was overstrung before herperformance."
+  },
+  {
+    "id": "Q31",
+    "word": "Obstinate",
+    "hindi": "जिद्दी",
+    "answer": "Stubborn",
+    "answer_hindi": "हठी",
+    "trick": "Ab-se-Tin(टिन जैसा कठोर)",
+    "sentence": "He is too obstinate to listen toadvice."
+  },
+  {
+    "id": "Q32",
+    "word": "Obdurate",
+    "hindi": "हठी",
+    "answer": "Obstinate",
+    "answer_hindi": "जिद्दी",
+    "trick": "Durate(Durable) अपनी बात पर टिका",
+    "sentence": "The president remained obdurate on hisdecision."
+  },
+  {
+    "id": "Q33",
+    "word": "Ordinary",
+    "hindi": "साधारण",
+    "answer": "Usual",
+    "answer_hindi": "सामान्य",
+    "trick": "ऑर्डरके अनुसार आम बात",
+    "sentence": "It was just an ordinary day atwork."
+  },
+  {
+    "id": "Q34",
+    "word": "Operational",
+    "hindi": "चालू",
+    "answer": "Working",
+    "answer_hindi": "सक्रिय",
+    "trick": "Operationमें होना यानी काम करना",
+    "sentence": "The new machine is now fullyoperational."
+  },
+  {
+    "id": "Q35",
+    "word": "Odious",
+    "hindi": "घृणित",
+    "answer": "Hateful",
+    "answer_hindi": "नफरतके लायक",
+    "trick": "Odie (गंदी) बदबू से नफरत",
+    "sentence": "He committed an odiouscrime."
+  },
+  {
+    "id": "Q36",
+    "word": "Obtuse",
+    "hindi": "मंदबुद्धि",
+    "answer": "Dull",
+    "answer_hindi": "सुस्त",
+    "trick": "90डिग्री से बड़ा और सुस्त कोण",
+    "sentence": "Are you being intentionallyobtuse?"
+  },
+  {
+    "id": "Q37",
+    "word": "Obeisance",
+    "hindi": "प्रणाम",
+    "answer": "Homage",
+    "answer_hindi": "सम्मान",
+    "trick": "Obeyकरने के लिए झुकना",
+    "sentence": "They paid obeisance to theking."
+  },
+  {
+    "id": "Q38",
+    "word": "Organic",
+    "hindi": "प्राकृतिक",
+    "answer": "Natural",
+    "answer_hindi": "कुदरती",
+    "trick": "बिनाकेमिकल के उगाया हुआ",
+    "sentence": "We should eat organic food forhealth."
+  },
+  {
+    "id": "Q39",
+    "word": "Oratory",
+    "hindi": "भाषणकला",
+    "answer": "Eloquence",
+    "answer_hindi": "वाकपटुता",
+    "trick": "Oral (बोलने) कीशानदार कला",
+    "sentence": "He is famous for his great oratoryskills."
+  },
+  {
+    "id": "Q40",
+    "word": "Optimistic",
+    "hindi": "आशावादी",
+    "answer": "Hopeful",
+    "answer_hindi": "उम्मीदसे भरा",
+    "trick": "हमेशा अच्छा Option (Opti) देखना",
+    "sentence": "I am optimisticabout thefuture."
+  },
+  {
+    "id": "Q41",
+    "word": "Opportune",
+    "hindi": "उचित",
+    "answer": "Timely",
+    "answer_hindi": "समयपर",
+    "trick": "Opportunity का सही समय",
+    "sentence": "This is an opportune moment tostart."
+  },
+  {
+    "id": "Q42",
+    "word": "Obscure",
+    "hindi": "अस्पष्ट",
+    "answer": "Uncertain",
+    "answer_hindi": "अनिश्चित",
+    "trick": "जोCure (साफ) न हो",
+    "sentence": "The meaning of the poem wasobscure."
+  },
+  {
+    "id": "Q43",
+    "word": "Obfuscate",
+    "hindi": "उलझाना",
+    "answer": "Confuse",
+    "answer_hindi": "भ्रमितकरना",
+    "trick": "Ob + Fuse (दिमाग का फ्यूज उड़ाना)",
+    "sentence": "Don't try toobfuscate the facts withlies."
+  },
+  {
+    "id": "Q44",
+    "word": "Obsolete",
+    "hindi": "पुराना",
+    "answer": "Old",
+    "answer_hindi": "बेकार",
+    "trick": "Ab-so-late(अब बहुत देर हो गई)",
+    "sentence": "Typewriters are obsoletenow."
+  },
+  {
+    "id": "Q45",
+    "word": "Omnipotent",
+    "hindi": "सर्वशक्तिमान",
+    "answer": "Powerful",
+    "answer_hindi": "ताकतवर",
+    "trick": "Omni(सब) + Potent (शक्ति)",
+    "sentence": "Ancient people believed in omnipotentgods."
+  },
+  {
+    "id": "Q46",
+    "word": "Onus",
+    "hindi": "ज़िम्मेदारी",
+    "answer": "Burden",
+    "answer_hindi": "बोझ",
+    "trick": "On-us(बोझ हमारे ऊपर है)",
+    "sentence": "The onus is on you to proveit."
+  },
+  {
+    "id": "Q47",
+    "word": "Obsequious",
+    "hindi": "चापलूस",
+    "answer": "Servile",
+    "answer_hindi": "गुलामजैसा",
+    "trick": "Ab-se-Queue (लाइन में जी-हुजूरी)",
+    "sentence": "He is served byobsequiouswaiters."
+  },
+  {
+    "id": "Q48",
+    "word": "Orthodox",
+    "hindi": "रूढ़िवादी",
+    "answer": "Traditional",
+    "answer_hindi": "पारंपरिक",
+    "trick": "पुरानीलकीर का फ़कीर होना",
+    "sentence": "My parents have very orthodoxviews."
+  },
+  {
+    "id": "Q49",
+    "word": "Oscillate",
+    "hindi": "झूलना",
+    "answer": "Swing",
+    "answer_hindi": "डोलना",
+    "trick": "पेंडुलमकी तरह हिलना",
+    "sentence": "His mood tends to oscillate between joy andsadness."
+  },
+  {
+    "id": "Q50",
+    "word": "Outlandish",
+    "hindi": "अजीबोगरीब",
+    "answer": "Strange",
+    "answer_hindi": "विचित्र",
+    "trick": "Out+ Land (इस दुनिया से बाहर का)",
+    "sentence": "He wore an outlandish costume to theparty."
+  },
+  {
+    "id": "Q51",
+    "word": "Outrageous",
+    "hindi": "अपमानजनक",
+    "answer": "Shocking",
+    "answer_hindi": "चौंकानेवाला",
+    "trick": "गुस्से (Rage) की सीमा के बाहर",
+    "sentence": "The prices at thisshop are outrageous."
+  },
+  {
+    "id": "Q52",
+    "word": "Overwhelmed",
+    "hindi": "दबाहुआ",
+    "answer": "Overloaded",
+    "answer_hindi": "भावविभोर",
+    "trick": "भावनाओं से ऊपर तकभर जाना",
+    "sentence": "I was overwhelmed by all thekindness."
+  },
+  {
+    "id": "Q53",
+    "word": "Obliged",
+    "hindi": "आभारी",
+    "answer": "Thankful",
+    "answer_hindi": "कृतज्ञ",
+    "trick": "किसीका अहसान मानना",
+    "sentence": "I am much obliged to you for yourhelp."
+  },
+  {
+    "id": "Q54",
+    "word": "Overseas",
+    "hindi": "विदेश",
+    "answer": "Abroad",
+    "answer_hindi": "परदेस",
+    "trick": "Over+ Seas (समुद्र पार का)",
+    "sentence": "He is planning to studyoverseas."
+  },
+  {
+    "id": "Q55",
+    "word": "Overcome",
+    "hindi": "जीतना",
+    "answer": "Defeat",
+    "answer_hindi": "हराना",
+    "trick": "समस्याके ऊपर (Over) आ जाना",
+    "sentence": "You must overcome your fear ofspiders."
+  },
+  {
+    "id": "Q56",
+    "word": "Obviate",
+    "hindi": "टालना",
+    "answer": "Prevent",
+    "answer_hindi": "रोकना",
+    "trick": "मुसीबतको Avoid कर देना",
+    "sentence": "A peaceful settlement would obviate the need forwar."
+  },
+  {
+    "id": "Q57",
+    "word": "Officious",
+    "hindi": "दखल देनेवाला",
+    "answer": "Interfering",
+    "answer_hindi": "टांग अड़ाने वाला",
+    "trick": "ऑफिस मेंजबरदस्ती घुसने वाला",
+    "sentence": "An officious guard stopped us at thegate."
+  },
+  {
+    "id": "Q58",
+    "word": "Ogle",
+    "hindi": "घूरना",
+    "answer": "Stare",
+    "answer_hindi": "टकटकीलगाना",
+    "trick": "Google की तरह सब ताकना",
+    "sentence": "He sat there ogling all thewomen."
+  },
+  {
+    "id": "Q59",
+    "word": "Omit",
+    "hindi": "छोड़देना",
+    "answer": "Skip",
+    "answer_hindi": "हटाना",
+    "trick": "Out-it (उसे बाहर करदो)",
+    "sentence": "You can omit the last chapter of thebook."
+  },
+  {
+    "id": "Q60",
+    "word": "Ordeal",
+    "hindi": "कठिनपरीक्षा",
+    "answer": "Test",
+    "answer_hindi": "अग्नि परीक्षा",
+    "trick": "Hard-deal (कठिनअनुभव)",
+    "sentence": "The long flight was a real ordeal forher."
+  },
+  {
+    "id": "Q61",
+    "word": "Ordain",
+    "hindi": "आदेशदेना",
+    "answer": "Decide",
+    "answer_hindi": "निर्धारित करना",
+    "trick": "Order (आदेश)देना",
+    "sentence": "Fate ordained that they should never meetagain."
+  },
+  {
+    "id": "Q62",
+    "word": "Ornate",
+    "hindi": "सजाहुआ",
+    "answer": "Decorate",
+    "answer_hindi": "अलंकृत",
+    "trick": "Ornament (गहना) से बनाOrnate",
+    "sentence": "The ceiling was covered in ornatecarvings."
+  },
+  {
+    "id": "Q63",
+    "word": "Ossify",
+    "hindi": "कठोरहोना",
+    "answer": "Harden",
+    "answer_hindi": "सख्त होना",
+    "trick": "Ost (Bone) जैसा सख्तहोना",
+    "sentence": "His ideas began to ossify withage."
+  },
+  {
+    "id": "Q64",
+    "word": "Outbreak",
+    "hindi": "प्रकोप",
+    "answer": "Eruption",
+    "answer_hindi": "अचानकफैलना",
+    "trick": "जेल तोड़कर (Break) बाहर आना",
+    "sentence": "There was a suddenoutbreak of fever."
+  },
+  {
+    "id": "Q65",
+    "word": "Overhaul",
+    "hindi": "मरम्मतकरना",
+    "answer": "Repair",
+    "answer_hindi": "ठीक करना",
+    "trick": "पूरी तरह खोलकर (Haul)सुधारना",
+    "sentence": "The engine needs a completeoverhaul."
+  },
+  {
+    "id": "Q66",
+    "word": "Overturn",
+    "hindi": "उलटदेना",
+    "answer": "Reverse",
+    "answer_hindi": "पलटना",
+    "trick": "Over + Turn (पलटदेना)",
+    "sentence": "The crowd tried to overturn thebus."
+  },
+  {
+    "id": "Q67",
+    "word": "Overt",
+    "hindi": "प्रत्यक्ष",
+    "answer": "Open",
+    "answer_hindi": "खुला",
+    "trick": "जोOver (ऊपर) हो, साफ दिखे",
+    "sentence": "There was no overt hostility betweenthem."
+  },
+  {
+    "id": "Q68",
+    "word": "Overwrought",
+    "hindi": "अतिउत्तेजित",
+    "answer": "Detailed",
+    "answer_hindi": "बहुत बेचैन",
+    "trick": "Over +Wrought (बहुत तनाव)",
+    "sentence": "She was over-wrought withgrief."
+  },
+  {
+    "id": "Q69",
+    "word": "Opulent",
+    "hindi": "कीमती",
+    "answer": "Rich",
+    "answer_hindi": "धनी",
+    "trick": "Pull(पैसा) खींचने वाला अमीर",
+    "sentence": "He lives in an opulentmansion."
+  },
+  {
+    "id": "Q70",
+    "word": "Ostentatious",
+    "hindi": "दिखावटी",
+    "answer": "Showy",
+    "answer_hindi": "भड़कीला",
+    "trick": "स्टंटदिखाकर दिखावा करना",
+    "sentence": "His ostentatious display of wealth wasannoying."
+  },
+  {
+    "id": "Q71",
+    "word": "Osteoporosis",
+    "hindi": "हड्डी कारोग",
+    "answer": "Weak bones",
+    "answer_hindi": "कमजोर हड्डियाँ",
+    "trick": "Osteo (Bone)+ Pores (छेद)",
+    "sentence": "Calcium helps prevent osteoporosis in oldage."
+  },
+  {
+    "id": "Q72",
+    "word": "Oppress",
+    "hindi": "सताना",
+    "answer": "Dominate",
+    "answer_hindi": "दमनकरना",
+    "trick": "Press करके किसी को दबाना",
+    "sentence": "Dictators often oppresstheirpeople."
+  },
+  {
+    "id": "Q73",
+    "word": "Opprobrium",
+    "hindi": "तिरस्कार",
+    "answer": "Shame",
+    "answer_hindi": "कलंक",
+    "trick": "Ab-Problem(बदनामी की समस्या)",
+    "sentence": "He faced public opprobrium for hisactions."
+  },
+  {
+    "id": "Q74",
+    "word": "Obstreperous",
+    "hindi": "बेकाबू",
+    "answer": "Noisy",
+    "answer_hindi": "शोरमचाने वाला",
+    "trick": "Street पर शोर (Ob-stre) मचाना",
+    "sentence": "The class wasfull of obstreperousstudents."
+  },
+  {
+    "id": "Q75",
+    "word": "Obsequious",
+    "hindi": "चापलूस",
+    "answer": "Servile",
+    "answer_hindi": "जी-हुज़ूरीकरना",
+    "trick": "Ab-se-Queue (लाइन में चापलूसी)",
+    "sentence": "The manager loved hisobsequious assistant."
+  },
+  {
+    "id": "Q76",
+    "word": "Obtrude",
+    "hindi": "जबरदस्तीघुसना",
+    "answer": "Intrude",
+    "answer_hindi": "दखल देना",
+    "trick": "Ob + Trude (बीच मेंघुसना)",
+    "sentence": "Do not obtrude your opinions onothers."
+  },
+  {
+    "id": "Q77",
+    "word": "Occult",
+    "hindi": "गुप्त",
+    "answer": "Hidden",
+    "answer_hindi": "रहस्यमयी",
+    "trick": "जोCult (समूह) का राज़ हो",
+    "sentence": "He is interested in the occultsciences."
+  },
+  {
+    "id": "Q78",
+    "word": "Offense",
+    "hindi": "अपराध",
+    "answer": "Crime",
+    "answer_hindi": "जुर्म",
+    "trick": "नियमतोड़कर Offend करना",
+    "sentence": "Stealing is a serious criminaloffense."
+  },
+  {
+    "id": "Q79",
+    "word": "Optimum",
+    "hindi": "सर्वोत्तम",
+    "answer": "Best",
+    "answer_hindi": "सबसेअच्छा",
+    "trick": "Top (टॉप) वाला लेवल",
+    "sentence": "The machine is running atoptimumspeed."
+  },
+  {
+    "id": "Q80",
+    "word": "Oppressive",
+    "hindi": "दमनकारी",
+    "answer": "Harsh",
+    "answer_hindi": "कठोर",
+    "trick": "Oppress(दबाने) वाला व्यवहार",
+    "sentence": "The weather was humid andoppressive."
+  },
+  {
+    "id": "Q81",
+    "word": "Outcast",
+    "hindi": "निकालाहुआ",
+    "answer": "Exile",
+    "answer_hindi": "देश निकाला",
+    "trick": "Out + Cast (जाति सेबाहर)",
+    "sentence": "He felt like an outcast in his ownhome."
+  },
+  {
+    "id": "Q82",
+    "word": "Oblation",
+    "hindi": "आहुति",
+    "answer": "Offering",
+    "answer_hindi": "चढ़ावा",
+    "trick": "भगवानको Offer करना",
+    "sentence": "The priest performed an oblation to thesun."
+  },
+  {
+    "id": "Q83",
+    "word": "Oblivion",
+    "hindi": "विस्मृति",
+    "answer": "Forgetfulness",
+    "answer_hindi": "भूलजाना",
+    "trick": "सब कुछ Ob-Live से मिट जाना",
+    "sentence": "His name faded intooblivion after hisdeath."
+  },
+  {
+    "id": "Q84",
+    "word": "Onslaught",
+    "hindi": "हमला",
+    "answer": "Attack",
+    "answer_hindi": "धावा",
+    "trick": "Slaughter(कत्लेआम) वाला हमला",
+    "sentence": "The army began a massiveonslaught."
+  },
+  {
+    "id": "Q85",
+    "word": "Opprobrious",
+    "hindi": "अपमानजनक",
+    "answer": "Shameful",
+    "answer_hindi": "शर्मनाक",
+    "trick": "Opprobrium(बदनामी) से भरा",
+    "sentence": "He used opprobrious language during thefight."
+  },
+  {
+    "id": "Q86",
+    "word": "Opt",
+    "hindi": "चुनना",
+    "answer": "Choose",
+    "answer_hindi": "चुनावकरना",
+    "trick": "Optional (चुनने लायक)",
+    "sentence": "Students can opt for French orGerman."
+  },
+  {
+    "id": "Q87",
+    "word": "Optimal",
+    "hindi": "सर्वश्रेष्ठ",
+    "answer": "Best",
+    "answer_hindi": "उत्तम",
+    "trick": "टॉपलेवल का सबसे सही",
+    "sentence": "This is the optimal time to plantseeds."
+  },
+  {
+    "id": "Q88",
+    "word": "Outcry",
+    "hindi": "विरोध",
+    "answer": "Protest",
+    "answer_hindi": "कड़ाविरोध",
+    "trick": "Out + Cry (बाहर चिल्लाकर विरोध)",
+    "sentence": "There was a publicoutcry against thetax."
+  },
+  {
+    "id": "Q89",
+    "word": "Oblique",
+    "hindi": "तिरछा",
+    "answer": "Indirect",
+    "answer_hindi": "टेढ़ा",
+    "trick": "जोDirect न हो",
+    "sentence": "He made an oblique reference to hisboss."
+  },
+  {
+    "id": "Q90",
+    "word": "Occidental",
+    "hindi": "पश्चिमी",
+    "answer": "Western",
+    "answer_hindi": "पश्चिमका",
+    "trick": "Accident पश्चिम में ज्यादा होते हैं",
+    "sentence": "He studiesOccidentalphilosophy."
+  },
+  {
+    "id": "Q91",
+    "word": "Oracular",
+    "hindi": "रहस्यमयी",
+    "answer": "Mysterious",
+    "answer_hindi": "भविष्यवाणीजैसा",
+    "trick": "Oracle (भगवान की आवाज़) जो गुप्त हो",
+    "sentence": "His oracularstatements were hard tounderstand."
+  },
+  {
+    "id": "Q92",
+    "word": "Ordnance",
+    "hindi": "गोला-बारूद",
+    "answer": "Weapons",
+    "answer_hindi": "हथियार",
+    "trick": "Order-for-Guns(हथियार मंगाना)",
+    "sentence": "The soldiers were checking theirordnance."
+  },
+  {
+    "id": "Q93",
+    "word": "Obnoxious",
+    "hindi": "बुरा",
+    "answer": "Annoying",
+    "answer_hindi": "तंगकरने वाला",
+    "trick": "Ab-No (अब नहीं सह सकते)",
+    "sentence": "He was drunk andobnoxious last night."
+  },
+  {
+    "id": "Q94",
+    "word": "Obtain",
+    "hindi": "प्राप्तकरना",
+    "answer": "Acquire",
+    "answer_hindi": "हासिल करना",
+    "trick": "Gain (हासिल)करना",
+    "sentence": "You must obtain permission beforeentering."
+  },
+  {
+    "id": "Q95",
+    "word": "Offset",
+    "hindi": "बराबरकरना",
+    "answer": "Balance",
+    "answer_hindi": "संतुलित करना",
+    "trick": "Off + Set(सेटिंग बराबर करना)",
+    "sentence": "Their gains offset the losses of lastyear."
+  },
+  {
+    "id": "Q96",
+    "word": "Overlook",
+    "hindi": "अनदेखाकरना",
+    "answer": "Ignore",
+    "answer_hindi": "ध्यान न देना",
+    "trick": "ऊपर-ऊपर से देखकरछोड़ना",
+    "sentence": "Do not overlook the small errors in thereport."
+  },
+  {
+    "id": "Q97",
+    "word": "Output",
+    "hindi": "उत्पादन",
+    "answer": "Result",
+    "answer_hindi": "परिणाम",
+    "trick": "Out+ Put (जो काम बाहर आए)",
+    "sentence": "The factory's output hasincreased."
+  },
+  {
+    "id": "Q98",
+    "word": "Oppose",
+    "hindi": "विरोधकरना",
+    "answer": "Resist",
+    "answer_hindi": "रोकना",
+    "trick": "Opposite (खिलाफ)जाना",
+    "sentence": "Many people oppose the newlaw."
+  },
+  {
+    "id": "Q99",
+    "word": "Obscene",
+    "hindi": "अश्लील",
+    "answer": "Vulgar",
+    "answer_hindi": "गंदा",
+    "trick": "गंदादृश्य (Scene)",
+    "sentence": "The book was banned for obscenelanguage."
+  },
+  {
+    "id": "Q100",
+    "word": "Obloquy",
+    "hindi": "बदनामी",
+    "answer": "Derision",
+    "answer_hindi": "अपमान",
+    "trick": "Loquy(बोलना) किसी के बारे में बुरा",
+    "sentence": "He faced obloquy after thescandal."
+  },
+  {
+    "id": "Q101",
+    "word": "Oust",
+    "hindi": "निकालदेना",
+    "answer": "Expel",
+    "answer_hindi": "बाहर करना",
+    "trick": "Out करदेना",
+    "sentence": "The chairman was ousted from hispost."
+  },
+  {
+    "id": "Q102",
+    "word": "Obsession",
+    "hindi": "जुनून",
+    "answer": "Fetish",
+    "answer_hindi": "सनक",
+    "trick": "दिमागपर सवार पागलपन",
+    "sentence": "Her obsession with cats is quitestrange."
+  },
+  {
+    "id": "Q103",
+    "word": "Offensive",
+    "hindi": "अपमानजनक",
+    "answer": "Disgusting",
+    "answer_hindi": "घृणित",
+    "trick": "Offendकरने वाली गंदी बात",
+    "sentence": "The smell from the sewer wasoffensive."
+  },
+  {
+    "id": "Q104",
+    "word": "Ostensible",
+    "hindi": "दिखावटी",
+    "answer": "Apparent",
+    "answer_hindi": "प्रत्यक्ष",
+    "trick": "जोबाहर से Shown (दिखे)",
+    "sentence": "The ostensible reason for his visit wasbusiness."
+  }
+]

@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "word": "Embellish (Verb)",
+    "hindi_meaning": "सजाना, मनभावन बातें जोड़ना",
+    "english_meaning": "To make something more attractive or to enhance (a story or statement) by adding extra details, details that are not true.",
+    "usage": "He embellished his success story with a few made-up details. / The ceiling was embellished with flowers.",
+    "synonyms": [
+      { "word": "Decorate (Verb)", "hindi_meaning": "सजाना", "english_meaning": "To add decorative elements to something", "usage": "She decorated the house with beautiful paintings." },
+      { "word": "Enhance (Verb)", "hindi_meaning": "सुधार, उन्नत करना", "english_meaning": "To improve the quality or attractiveness", "usage": "The new paint color enhanced the beauty of the room." },
+      { "word": "Garnish (Verb)", "hindi_meaning": "सजा-संवारा", "english_meaning": "To decorate or add food or drink with small items", "usage": "The chef garnished the dish with fresh herbs." },
+      { "word": "Amplify (Verb)", "hindi_meaning": "बढ़ाना, विस्तार करना", "english_meaning": "To make something larger, louder, or more detailed", "usage": "He amplified the story with exaggerated details to make it more exciting." },
+      { "word": "Deck (Verb)", "hindi_meaning": "", "english_meaning": "To decorate something, especially for a celebration", "usage": "They decked the hall with balloons for the party." },
+      { "word": "Adorn (Verb)", "hindi_meaning": "अलंकृत करना/श्रृंगार करना", "english_meaning": "To decorate or make something more beautiful", "usage": "The bride was adorned with jewels for her wedding day." },
+      { "word": "Ornament (Noun/Verb)", "hindi_meaning": "अलंकार, आलंकरण", "english_meaning": "To add decorative features", "usage": "The Christmas tree was ornamented with colorful lights." },
+      { "word": "Caparison (Verb)", "hindi_meaning": "सजावट करना", "english_meaning": "To adorn or dress something, especially a horse, in decorative coverings", "usage": "The horse was caparisoned in fine cloth." }
+    ],
+    "antonyms": [
+      { "word": "Deface (Verb)", "hindi_meaning": "बिगाड़ना, नष्ट करना", "english_meaning": "To damage or spoil the appearance of something", "usage": "They defaced the historical monument." },
+      { "word": "Blemish (Verb/Noun)", "hindi_meaning": "दाग लगाना, गुण बिगाड़ना", "english_meaning": "To spoil the appearance or quality of something", "usage": "" }
+    ]
+  }
+]

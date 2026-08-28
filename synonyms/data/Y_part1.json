@@ -1,0 +1,83 @@
+[
+  {
+    "id": "Q1",
+    "word": "Yield",
+    "hindi": "ghutne tekna",
+    "answer": "Succumb",
+    "answer_hindi": "jhuk jana",
+    "trick": "Yield to pressure",
+    "sentence": "They refused to yield to the enemy's demands."
+  },
+  {
+    "id": "Q2",
+    "word": "Yearning",
+    "hindi": "lalasa",
+    "answer": "Desire",
+    "answer_hindi": "ichha",
+    "trick": "Yearning for earning",
+    "sentence": "She has a constantyearning to travel the world."
+  },
+  {
+    "id": "Q3",
+    "word": "Yellow Journalism",
+    "hindi": "sansanikhair khabar",
+    "answer": "Sensational Reporting",
+    "answer_hindi": "sansani failana",
+    "trick": "Yellow paper par mirch-masala",
+    "sentence": "Yellow journalism is common in tabloid magazines."
+  },
+  {
+    "id": "Q4",
+    "word": "Yell",
+    "hindi": "chillana",
+    "answer": "Shout",
+    "answer_hindi": "zor sebolna",
+    "trick": "Yell - Bell ki tarah chillana",
+    "sentence": "Don't yell at mein front of everyone."
+  },
+  {
+    "id": "Q5",
+    "word": "Yearn",
+    "hindi": "tadapna",
+    "answer": "Desire",
+    "answer_hindi": "ichha karna",
+    "trick": "Yearn - Earn karneki tadap",
+    "sentence": "Many people yearn for a peaceful life."
+  },
+  {
+    "id": "Q6",
+    "word": "Yawn",
+    "hindi": "jamahi",
+    "answer": "Gape",
+    "answer_hindi": "muhkholna",
+    "trick": "Jamahi lete waqt gap (gape) banna",
+    "sentence": "He couldn'thelp but yawn during the long speech."
+  },
+  {
+    "id": "Q7",
+    "word": "Yoke",
+    "hindi": "jodna",
+    "answer": "Join",
+    "answer_hindi": "bandhan",
+    "trick": "Yoga se body aursoul ko jodna",
+    "sentence": "Two oxen were yoked together to pull the plow."
+  },
+  {
+    "id": "Q8",
+    "word": "Yardstick",
+    "hindi": "paimana",
+    "answer": "Criterion",
+    "answer_hindi": "manak",
+    "trick": "Yard (gaj) ki stick (napne wali)",
+    "sentence": "Success is not always a yardstick of happiness."
+  },
+  {
+    "id": "Q9",
+    "word": "Yob",
+    "hindi": "gunda",
+    "answer": "Lout",
+    "answer_hindi": "gawar",
+    "trick": "Yob is 'Boy' spelled backwards (bad boy)",
+    "sentence": "The shop wasvandalized by a group of yobs."
+  }
+]

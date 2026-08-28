@@ -1,0 +1,182 @@
+[
+  {
+    "id": "Q1",
+    "word": "Accoutrements",
+    "hindi": "उपकरण / साज़-सामान",
+    "answer": "Implements",
+    "answer_hindi": "औज़ार / उपकरण",
+    "trick": "ACCOUTRE + MENTS = accessories — implements/उपकरण",
+    "sentence": "The soldier carried all his accoutrements on a long march."
+  },
+  {
+    "id": "Q2",
+    "word": "Accretion",
+    "hindi": "वृद्धि / संचय",
+    "answer": "Increase",
+    "answer_hindi": "वृद्धि / बढ़ोतरी",
+    "trick": "ACCRE + TION = accrue (जमा होना) — increase/वृद्धि",
+    "sentence": "The steady accretion of savings helped him buy his first house."
+  },
+  {
+    "id": "Q3",
+    "word": "Alms",
+    "hindi": "दान / भिक्षा",
+    "answer": "Charity",
+    "answer_hindi": "दान / परोपकार",
+    "trick": "ALMS = AL + MS = all MS (मिस-ठहराव में दान) — charity/दान",
+    "sentence": "She distributed alms to the beggars sitting outside the temple."
+  },
+  {
+    "id": "Q4",
+    "word": "Ambulatory",
+    "hindi": "चल-फिर सकने वाला",
+    "answer": "Mobile",
+    "answer_hindi": "चलायमान / गतिशील",
+    "trick": "AMBU + LATORY = ambulance (चलती) — mobile/गतिशील",
+    "sentence": "The ambulatory patient was able to walk within two days of surgery."
+  },
+  {
+    "id": "Q5",
+    "word": "Amenity",
+    "hindi": "सुविधा / आराम",
+    "answer": "Comfort",
+    "answer_hindi": "आराम / सुविधा",
+    "trick": "AMENI + TY = pleasant amenity — comfort/आराम",
+    "sentence": "The new park added great amenity to the neighbourhood."
+  },
+  {
+    "id": "Q6",
+    "word": "Amiss",
+    "hindi": "गलत / दोषपूर्ण",
+    "answer": "Faulty",
+    "answer_hindi": "दोषपूर्ण / खराब",
+    "trick": "A + MISS = miss (चूक) हो गई — faulty/गलत",
+    "sentence": "Something was amiss when she noticed the front door wide open."
+  },
+  {
+    "id": "Q7",
+    "word": "Ancillary",
+    "hindi": "सहायक / गौण",
+    "answer": "Auxiliary",
+    "answer_hindi": "सहायक / अतिरिक्त",
+    "trick": "ANCILL + ARY = ancient helper — auxiliary/सहायक",
+    "sentence": "The security team played an ancillary role in the main operation."
+  },
+  {
+    "id": "Q8",
+    "word": "Angular",
+    "hindi": "कोणीय / नुकीला",
+    "answer": "Jagged",
+    "answer_hindi": "दाँतेदार / नुकीला",
+    "trick": "ANGULAR = ANGLE + AR = angles बहुत — jagged/नुकीला",
+    "sentence": "The angular rocks along the cliff made climbing very dangerous."
+  },
+  {
+    "id": "Q9",
+    "word": "Animate",
+    "hindi": "जीवंत बनाना / उत्साहित करना",
+    "answer": "Energize",
+    "answer_hindi": "ऊर्जा देना / जीवंत करना",
+    "trick": "ANIM + ATE = anima (प्राण) देना — energize/जीवंत करना",
+    "sentence": "Her kind words helped animate the disappointed students."
+  },
+  {
+    "id": "Q10",
+    "word": "Annex",
+    "hindi": "जोड़ना / संलग्न करना",
+    "answer": "Attach",
+    "answer_hindi": "जोड़ना / संलग्न करना",
+    "trick": "AN + NEX = next में जोड़ना — attach/जोड़ना",
+    "sentence": "India decided to annex the border territory after the dispute."
+  },
+  {
+    "id": "Q11",
+    "word": "Annotation",
+    "hindi": "टिप्पणी / व्याख्या",
+    "answer": "Commentary",
+    "answer_hindi": "टिप्पणी / भाष्य",
+    "trick": "ANNOT + ATION = note करना — commentary/टिप्पणी",
+    "sentence": "She added a detailed annotation to every page of her textbook."
+  },
+  {
+    "id": "Q12",
+    "word": "Antagonism",
+    "hindi": "विरोध / शत्रुता",
+    "answer": "Hostility",
+    "answer_hindi": "शत्रुता / विरोध",
+    "trick": "ANTAG + ONISM = against + agonist — hostility/शत्रुता",
+    "sentence": "The antagonism between the two teams was visible on the field."
+  },
+  {
+    "id": "Q13",
+    "word": "Apotheosis",
+    "hindi": "महिमामंडन / शिखर",
+    "answer": "Pinnacle",
+    "answer_hindi": "चरमोत्कर्ष / शिखर",
+    "trick": "APO + THEOSIS = god (theos) बनाना — pinnacle/शिखर",
+    "sentence": "Winning the Nobel Prize was the apotheosis of his scientific career."
+  },
+  {
+    "id": "Q14",
+    "word": "Apparel",
+    "hindi": "वस्त्र / पोशाक",
+    "answer": "Clothing",
+    "answer_hindi": "कपड़े / वस्त्र",
+    "trick": "APPAR + EL = appear करने के लिए — clothing/वस्त्र",
+    "sentence": "She wore traditional apparel to the cultural festival."
+  },
+  {
+    "id": "Q15",
+    "word": "Ardour",
+    "hindi": "जोश / उत्साह",
+    "answer": "Passion",
+    "answer_hindi": "जुनून / जोश",
+    "trick": "ARDOUR = ARD + OUR = ardent (जोशीला) — passion/उत्साह",
+    "sentence": "His ardour for teaching motivated hundreds of students each year."
+  },
+  {
+    "id": "Q16",
+    "word": "Astounded",
+    "hindi": "हतप्रभ / स्तब्ध",
+    "answer": "Amazed",
+    "answer_hindi": "चकित / हैरान",
+    "trick": "ASTOUND + ED = stone जैसे खड़े — amazed/चकित",
+    "sentence": "The audience was astounded by the child prodigy's piano recital."
+  },
+  {
+    "id": "Q17",
+    "word": "Attenuate",
+    "hindi": "कमज़ोर करना / पतला करना",
+    "answer": "Weaken",
+    "answer_hindi": "कमज़ोर करना",
+    "trick": "ATTENUAT + E = thin (पतला) करना — weaken/कमज़ोर करना",
+    "sentence": "The disease began to attenuate after the new medicine was given."
+  },
+  {
+    "id": "Q18",
+    "word": "Align",
+    "hindi": "समायोजित करना / सीध में करना",
+    "answer": "Coordinate",
+    "answer_hindi": "समन्वय करना",
+    "trick": "ALIGN = AL + LINE = line में करना — coordinate/समायोजित",
+    "sentence": "She helped align all the desks before the inspection."
+  },
+  {
+    "id": "Q19",
+    "word": "Alliance",
+    "hindi": "गठबंधन / मैत्री",
+    "answer": "Coalition",
+    "answer_hindi": "गठबंधन / संघ",
+    "trick": "ALLIA + NCE = allies मिलकर — coalition/गठबंधन",
+    "sentence": "The two political parties formed an alliance before the election."
+  },
+  {
+    "id": "Q20",
+    "word": "Arbitrary",
+    "hindi": "मनमाना / स्वेच्छाचारी",
+    "answer": "Unreasonable",
+    "answer_hindi": "अनुचित / अतार्किक",
+    "trick": "ARBITR + ARY = arbiter बिना reason के — unreasonable/मनमाना",
+    "sentence": "The judge said the punishment was arbitrary and lacked proper reason."
+  }
+]

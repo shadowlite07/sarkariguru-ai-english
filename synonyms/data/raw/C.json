@@ -1,0 +1,2540 @@
+[
+  {
+    "id": 1,
+    "word": "Consent",
+    "hindi": "सहमति / अनुमति",
+    "answer": "Assent",
+    "answer_hindi": "सहमति / स्वीकृति",
+    "trick": "CON + SENT = साथ में भेजा (sent) = assent/सहमति",
+    "sentence": "The patient gave his consent before the surgery began."
+  },
+  {
+    "id": 2,
+    "word": "Consequence",
+    "hindi": "परिणाम / नतीजा",
+    "answer": "Outcome",
+    "answer_hindi": "परिणाम / नतीजा",
+    "trick": "CONSEQUENCE = CON + SEQUENCE = घटनाओं की sequence का outcome",
+    "sentence": "Reckless driving can have serious consequences for everyone on the road."
+  },
+  {
+    "id": 3,
+    "word": "Certain",
+    "hindi": "निश्चित / पक्का",
+    "answer": "Definite",
+    "answer_hindi": "निश्चित / स्पष्ट",
+    "trick": "CERTAIN = CER + TAIN = certify करना = definite/निश्चित",
+    "sentence": "She was certain that she had locked the door before leaving."
+  },
+  {
+    "id": 4,
+    "word": "Comprehensive",
+    "hindi": "व्यापक / संपूर्ण",
+    "answer": "Complete",
+    "answer_hindi": "पूर्ण / संपूर्ण",
+    "trick": "COMPREH + ENSIVE = सब कुछ comprehend करे = complete/व्यापक",
+    "sentence": "The teacher gave a comprehensive explanation of the entire chapter."
+  },
+  {
+    "id": 5,
+    "word": "Crooked",
+    "hindi": "टेढ़ा / बेईमान",
+    "answer": "Twisted",
+    "answer_hindi": "मुड़ा हुआ / टेढ़ा",
+    "trick": "CROOKED = CROOK (चोर/टेढ़ी लाठी) + ED = twisted/टेढ़ा",
+    "sentence": "The crooked path through the forest confused the hikers."
+  },
+  {
+    "id": 6,
+    "word": "Chaos",
+    "hindi": "अव्यवस्था / अराजकता",
+    "answer": "Confusion",
+    "answer_hindi": "भ्रम / अव्यवस्था",
+    "trick": "CHAOS = CHA + OS = chaos in OS (operating system) = confusion/अव्यवस्था",
+    "sentence": "There was complete chaos at the railway station after the train was cancelled."
+  },
+  {
+    "id": 7,
+    "word": "Committed",
+    "hindi": "समर्पित / निष्ठावान",
+    "answer": "Dedicated",
+    "answer_hindi": "समर्पित / लगनशील",
+    "trick": "COMMIT + TED = commit करना = dedicated/समर्पित",
+    "sentence": "She was fully committed to finishing the project before the deadline."
+  },
+  {
+    "id": 8,
+    "word": "Credible",
+    "hindi": "विश्वसनीय / भरोसेमंद",
+    "answer": "Dependable",
+    "answer_hindi": "भरोसेमंद / विश्वसनीय",
+    "trick": "CRED = trust (credit = विश्वास) + IBLE = dependable/विश्वसनीय",
+    "sentence": "The witness gave a credible account of what she had seen."
+  },
+  {
+    "id": 9,
+    "word": "Connote",
+    "hindi": "अर्थ व्यक्त करना / संकेत देना",
+    "answer": "Convey",
+    "answer_hindi": "व्यक्त करना / पहुँचाना",
+    "trick": "CON + NOTE = नोट के साथ convey करना = convey/संकेत देना",
+    "sentence": "The red colour in this painting connotes danger and urgency."
+  },
+  {
+    "id": 10,
+    "word": "Cloud Burst",
+    "hindi": "अतिवृष्टि / मूसलाधार बारिश",
+    "answer": "Rainstorm",
+    "answer_hindi": "तूफानी बारिश",
+    "trick": "CLOUD + BURST = बादल फट गया = rainstorm/अतिवृष्टि",
+    "sentence": "The cloud burst caused severe flooding in the low-lying areas."
+  },
+  {
+    "id": 11,
+    "word": "Confusion",
+    "hindi": "भ्रम / उलझन",
+    "answer": "Commotion",
+    "answer_hindi": "हलचल / शोरगुल",
+    "trick": "CONFUS + ION = सब confused = commotion/हलचल",
+    "sentence": "The sudden power cut caused confusion among the students during the exam."
+  },
+  {
+    "id": 12,
+    "word": "Competent",
+    "hindi": "सक्षम / योग्य",
+    "answer": "Capable",
+    "answer_hindi": "सक्षम / काबिल",
+    "trick": "COMPET + ENT = compete करने में able = capable/सक्षम",
+    "sentence": "She is a highly competent engineer with ten years of experience."
+  },
+  {
+    "id": 13,
+    "word": "Consensus",
+    "hindi": "सर्वसम्मति / आम सहमति",
+    "answer": "Agreement",
+    "answer_hindi": "सहमति / करार",
+    "trick": "CON + SENSUS = सब की sense एक साथ = agreement/सर्वसम्मति",
+    "sentence": "The committee reached a consensus after hours of discussion."
+  },
+  {
+    "id": 14,
+    "word": "Conspire",
+    "hindi": "षड्यंत्र रचना",
+    "answer": "Plot",
+    "answer_hindi": "षड्यंत्र / साजिश",
+    "trick": "CON + SPIRE = साथ में spit (बोलना) = plot/षड्यंत्र",
+    "sentence": "The criminals conspired to rob the bank on a holiday."
+  },
+  {
+    "id": 15,
+    "word": "Concise",
+    "hindi": "संक्षिप्त / सटीक",
+    "answer": "Terse",
+    "answer_hindi": "संक्षिप्त / रूखा",
+    "trick": "CONCISE = CON + CISE = cut करना = terse/संक्षिप्त",
+    "sentence": "The professor asked students to write a concise summary of the chapter."
+  },
+  {
+    "id": 16,
+    "word": "Conceal",
+    "hindi": "छिपाना / ढकना",
+    "answer": "Disguise",
+    "answer_hindi": "छद्मवेश / छिपाना",
+    "trick": "CON + CEAL = seal करके छिपाना = disguise/छिपाना",
+    "sentence": "He tried to conceal the truth from his parents for weeks."
+  },
+  {
+    "id": 17,
+    "word": "Calamity",
+    "hindi": "विपत्ति / आपदा",
+    "answer": "Catastrophe",
+    "answer_hindi": "महाविपदा / तबाही",
+    "trick": "CALAM + ITY = calm हो जाना पड़ता है catastrophe में = catastrophe/आपदा",
+    "sentence": "The earthquake was the greatest calamity the region had seen in decades."
+  },
+  {
+    "id": 18,
+    "word": "Chary",
+    "hindi": "सावधान / सतर्क",
+    "answer": "Cautious",
+    "answer_hindi": "सावधान / एहतियाती",
+    "trick": "CHARY = CHAR + Y = char (जलना) से सावधान = cautious/सतर्क",
+    "sentence": "She was chary about sharing personal details with strangers online."
+  },
+  {
+    "id": 19,
+    "word": "Chide",
+    "hindi": "डाँटना / फटकारना",
+    "answer": "Scold",
+    "answer_hindi": "डाँटना / फटकारना",
+    "trick": "CHIDE = CH + IDE = child को scold करना = scold/डाँटना",
+    "sentence": "The teacher chided the student for not completing the homework."
+  },
+  {
+    "id": 20,
+    "word": "Commute",
+    "hindi": "बदलना / यात्रा करना",
+    "answer": "Convert",
+    "answer_hindi": "बदलना / रूपांतरित करना",
+    "trick": "COM + MUTE = mute (बदलना) = convert/रूपांतरित करना",
+    "sentence": "The court decided to commute his death sentence to life imprisonment."
+  },
+  {
+    "id": 21,
+    "word": "Calm",
+    "hindi": "शांत / स्थिर",
+    "answer": "Relaxed",
+    "answer_hindi": "शांत / आरामदेह",
+    "trick": "CALM = CA + LM = calm = relaxed/शांत",
+    "sentence": "She remained calm even when everyone around her was panicking."
+  },
+  {
+    "id": 22,
+    "word": "Cadence",
+    "hindi": "लय / ताल",
+    "answer": "Rhythm",
+    "answer_hindi": "लय / ताल",
+    "trick": "CADENCE = CAD + ENCE = cadets march करते हैं rhythm में = rhythm/लय",
+    "sentence": "The cadence of the folk song put the whole audience at ease."
+  },
+  {
+    "id": 23,
+    "word": "Catastrophic",
+    "hindi": "विनाशकारी / भयावह",
+    "answer": "Disastrous",
+    "answer_hindi": "विनाशकारी / तबाहीपूर्ण",
+    "trick": "CATASTROPH + IC = catastrophe जैसा = disastrous/विनाशकारी",
+    "sentence": "The flood had a catastrophic effect on the crops in the valley."
+  },
+  {
+    "id": 24,
+    "word": "Cordial",
+    "hindi": "मित्रतापूर्ण / उष्ण",
+    "answer": "Warm",
+    "answer_hindi": "गर्मजोशी से भरा",
+    "trick": "CORD + IAL = heart (cord = heart root) से = warm/मित्रतापूर्ण",
+    "sentence": "The host gave a cordial welcome to all the guests at the event."
+  },
+  {
+    "id": 25,
+    "word": "Cogent",
+    "hindi": "ठोस / प्रभावी",
+    "answer": "Convincing",
+    "answer_hindi": "प्रभावी / विश्वसनीय",
+    "trick": "COGENT = COG + ENT = cog (पहिया) की तरह काम करे = convincing/ठोस",
+    "sentence": "She made a cogent argument that changed the committee's decision."
+  },
+  {
+    "id": 26,
+    "word": "Condescending",
+    "hindi": "कृपालु / दबाव डालने वाला",
+    "answer": "Patronising",
+    "answer_hindi": "संरक्षक भाव से व्यवहार करना",
+    "trick": "CONDESCEND = नीचे आना (descend) = patronising/कृपालु",
+    "sentence": "His condescending tone made the junior staff feel disrespected."
+  },
+  {
+    "id": 27,
+    "word": "Compel",
+    "hindi": "मजबूर करना / बाध्य करना",
+    "answer": "Obligate",
+    "answer_hindi": "बाध्य करना",
+    "trick": "COM + PEL = pull करके मजबूर = obligate/बाध्य करना",
+    "sentence": "The heavy rain compelled them to cancel the outdoor event."
+  },
+  {
+    "id": 28,
+    "word": "Capable",
+    "hindi": "सक्षम / योग्य",
+    "answer": "Competent",
+    "answer_hindi": "कुशल / योग्य",
+    "trick": "CAPABLE = CAP + ABLE = cap (टोपी) पहनने में able = competent/सक्षम",
+    "sentence": "She is a capable leader who handles pressure with great ease."
+  },
+  {
+    "id": 29,
+    "word": "Camouflage",
+    "hindi": "छद्मावरण / छिपाना",
+    "answer": "Disguise",
+    "answer_hindi": "वेश बदलना / छिपाना",
+    "trick": "CAMOU + FLAGE = काम छिपाने का flag = disguise/छद्मावरण",
+    "sentence": "The soldiers used camouflage to blend into the jungle."
+  },
+  {
+    "id": 30,
+    "word": "Conspicuous",
+    "hindi": "स्पष्ट / आँखों में पड़ने वाला",
+    "answer": "Obvious",
+    "answer_hindi": "स्पष्ट / साफ़",
+    "trick": "CONSPIC + UOUS = con + spect (देखना) = obvious/स्पष्ट",
+    "sentence": "The bright red car was conspicuous in the parking lot full of white ones."
+  },
+  {
+    "id": 31,
+    "word": "Callous",
+    "hindi": "कठोर / संवेदनहीन",
+    "answer": "Insensitive",
+    "answer_hindi": "असंवेदनशील / निर्दयी",
+    "trick": "CALLOUS = CALLUS (चमड़ी मोटी होना) = insensitive/संवेदनहीन",
+    "sentence": "His callous attitude towards the suffering of others shocked everyone."
+  },
+  {
+    "id": 32,
+    "word": "Challenge",
+    "hindi": "चुनौती देना",
+    "answer": "Dare",
+    "answer_hindi": "चुनौती / साहस करना",
+    "trick": "CHALL + ENGE = चैलेंज करना = dare/चुनौती देना",
+    "sentence": "She challenged the decision of the committee in the court."
+  },
+  {
+    "id": 33,
+    "word": "Comprehend",
+    "hindi": "समझना / ग्रहण करना",
+    "answer": "Assimilate",
+    "answer_hindi": "आत्मसात करना / समझना",
+    "trick": "COMPREH + END = end तक समझना = assimilate/आत्मसात करना",
+    "sentence": "It took time to comprehend the complexity of the new law."
+  },
+  {
+    "id": 34,
+    "word": "Colleague",
+    "hindi": "सहकर्मी / साथी",
+    "answer": "Co-Worker",
+    "answer_hindi": "सहकर्मी",
+    "trick": "COLLEA + GUE = college में साथ = co-worker/सहकर्मी",
+    "sentence": "She introduced her colleague to the new client at the meeting."
+  },
+  {
+    "id": 35,
+    "word": "Conceit",
+    "hindi": "अहंकार / घमंड",
+    "answer": "Egotism",
+    "answer_hindi": "अहंकार / अहं",
+    "trick": "CONCEIT = CON + CEIT = खुद को ceiling पर रखना = egotism/अहंकार",
+    "sentence": "His conceit prevented him from accepting any criticism."
+  },
+  {
+    "id": 36,
+    "word": "Crisis",
+    "hindi": "संकट / आपातकाल",
+    "answer": "Catastrophe",
+    "answer_hindi": "महासंकट / आपदा",
+    "trick": "CRISIS = CRI + SIS = cry करना पड़े = catastrophe/संकट",
+    "sentence": "The country faced a severe economic crisis after the pandemic."
+  },
+  {
+    "id": 37,
+    "word": "Corpulent",
+    "hindi": "मोटा / स्थूल",
+    "answer": "Rotund",
+    "answer_hindi": "गोल-मटोल / मोटा",
+    "trick": "CORPUL + ENT = corpus (body) बड़ा = rotund/स्थूल",
+    "sentence": "The corpulent man struggled to climb the stairs at the station."
+  },
+  {
+    "id": 38,
+    "word": "Calibrate",
+    "hindi": "अंशांकन करना / माप करना",
+    "answer": "Gauge",
+    "answer_hindi": "मापना / परखना",
+    "trick": "CALIBR + ATE = calibre (माप) करना = gauge/मापना",
+    "sentence": "The technician calibrated the machine before starting production."
+  },
+  {
+    "id": 39,
+    "word": "Conscientious",
+    "hindi": "कर्तव्यनिष्ठ / ईमानदार",
+    "answer": "Sedulous",
+    "answer_hindi": "परिश्रमी / लगनशील",
+    "trick": "CONSCIEN + TIOUS = conscience (अंतरात्मा) से काम = sedulous/कर्तव्यनिष्ठ",
+    "sentence": "The conscientious student always double-checked her answers."
+  },
+  {
+    "id": 40,
+    "word": "Cajole",
+    "hindi": "मनाना / खुशामद करना",
+    "answer": "Persuade",
+    "answer_hindi": "राजी करना / मनाना",
+    "trick": "CA + JOLE = जोले (झूला) में बिठाकर मनाना = persuade/मनाना",
+    "sentence": "He tried to cajole his mother into buying him a new phone."
+  },
+  {
+    "id": 41,
+    "word": "Caginess",
+    "hindi": "चालाकी / सतर्कता",
+    "answer": "Guilefulness",
+    "answer_hindi": "धूर्तता / चालाकी",
+    "trick": "CAGE + INESS = cage में रहकर चालाकी = guilefulness/धूर्तता",
+    "sentence": "Her caginess during the interview made the panel suspicious."
+  },
+  {
+    "id": 42,
+    "word": "Craven",
+    "hindi": "कायर / डरपोक",
+    "answer": "Cowardly",
+    "answer_hindi": "कायर / डरपोक",
+    "trick": "CRAVEN = CRAVE + N = डर से cave में घुसना = cowardly/कायर",
+    "sentence": "The craven soldier ran away when the battle began."
+  },
+  {
+    "id": 43,
+    "word": "Corrective",
+    "hindi": "सुधारात्मक / उपचारात्मक",
+    "answer": "Restorative",
+    "answer_hindi": "पुनर्स्थापनात्मक / उपचारात्मक",
+    "trick": "CORRECT + IVE = correct करने वाला = restorative/सुधारात्मक",
+    "sentence": "The doctor prescribed corrective exercises for the patient's back pain."
+  },
+  {
+    "id": 44,
+    "word": "Confront",
+    "hindi": "सामना करना / आमना-सामना",
+    "answer": "Challenge",
+    "answer_hindi": "चुनौती देना / टक्कर लेना",
+    "trick": "CON + FRONT = सामने (front) आना = challenge/सामना करना",
+    "sentence": "She decided to confront her bully instead of staying silent."
+  },
+  {
+    "id": 45,
+    "word": "Chastise",
+    "hindi": "दंड देना / सजा देना",
+    "answer": "Punish",
+    "answer_hindi": "सज़ा देना / दंडित करना",
+    "trick": "CHASTISE = CHASTE + ISE = शुद्ध करने के लिए punish = punish/दंड देना",
+    "sentence": "The coach chastised the player for breaking team rules."
+  },
+  {
+    "id": 46,
+    "word": "Comply",
+    "hindi": "अनुपालन करना / मानना",
+    "answer": "Obey",
+    "answer_hindi": "आज्ञा मानना",
+    "trick": "COM + PLY = ply (सहयोग) करना = obey/अनुपालन करना",
+    "sentence": "All employees must comply with the safety regulations at work."
+  },
+  {
+    "id": 47,
+    "word": "Commence",
+    "hindi": "आरंभ करना / शुरू करना",
+    "answer": "Launch",
+    "answer_hindi": "शुरू करना / प्रारंभ करना",
+    "trick": "COM + MENCE = men (लोग) शुरू करें = launch/आरंभ करना",
+    "sentence": "The ceremony will commence at exactly nine in the morning."
+  },
+  {
+    "id": 48,
+    "word": "Clean",
+    "hindi": "साफ / स्वच्छ",
+    "answer": "Tidy",
+    "answer_hindi": "साफ-सुथरा / व्यवस्थित",
+    "trick": "CLEAN = CLE + AN = clean an area = tidy/साफ-सुथरा",
+    "sentence": "She kept her desk clean and organised at all times."
+  },
+  {
+    "id": 49,
+    "word": "Complicated",
+    "hindi": "जटिल / पेचीदा",
+    "answer": "Complex",
+    "answer_hindi": "जटिल / उलझा हुआ",
+    "trick": "COMPLICATE = COM + PLICATE = plait (गूँथना) = complex/जटिल",
+    "sentence": "The instructions for the new machine were too complicated to follow."
+  },
+  {
+    "id": 50,
+    "word": "Convinced",
+    "hindi": "आश्वस्त / सहमत",
+    "answer": "Accepting",
+    "answer_hindi": "स्वीकार करने वाला / सहमत",
+    "trick": "CONVINCE + D = convince हो गया = accepting/आश्वस्त",
+    "sentence": "After seeing the evidence, the jury was convinced of his guilt."
+  },
+  {
+    "id": 51,
+    "word": "Confirm",
+    "hindi": "पुष्टि करना / सत्यापित करना",
+    "answer": "Corroborate",
+    "answer_hindi": "पुष्टि करना / प्रमाणित करना",
+    "trick": "CON + FIRM = firm (पक्का) करना = corroborate/पुष्टि करना",
+    "sentence": "The second witness helped confirm the details of the incident."
+  },
+  {
+    "id": 52,
+    "word": "Console",
+    "hindi": "दिलासा देना / सांत्वना देना",
+    "answer": "Solace",
+    "answer_hindi": "सांत्वना / दिलासा",
+    "trick": "CONSOLE = CON + SOLE = sole (अकेले) में solace देना = solace/सांत्वना",
+    "sentence": "She tried to console her friend after the loss of his father."
+  },
+  {
+    "id": 53,
+    "word": "Consecutive",
+    "hindi": "लगातार / क्रमागत",
+    "answer": "Successive",
+    "answer_hindi": "क्रमागत / एक के बाद एक",
+    "trick": "CONSECUT + IVE = एक के बाद एक execute = successive/क्रमागत",
+    "sentence": "India won three consecutive gold medals at the championship."
+  },
+  {
+    "id": 54,
+    "word": "Complex",
+    "hindi": "जटिल / पेचीदा",
+    "answer": "Convoluted",
+    "answer_hindi": "उलझा हुआ / जटिल",
+    "trick": "COMPLEX = COM + PLEX = plexus (जाल) = convoluted/जटिल",
+    "sentence": "The plot of the novel was so complex that many readers gave up."
+  },
+  {
+    "id": 55,
+    "word": "Contrite",
+    "hindi": "पछताने वाला / खेदित",
+    "answer": "Remorseful",
+    "answer_hindi": "पश्चातापी / खेदित",
+    "trick": "CONTRITE = CON + TRITE = worn down with guilt = remorseful/पश्चाताप",
+    "sentence": "He was genuinely contrite after realising the harm he had caused."
+  },
+  {
+    "id": 56,
+    "word": "Contradict",
+    "hindi": "खंडन करना / विरोध करना",
+    "answer": "Contravene",
+    "answer_hindi": "उल्लंघन करना / खंडन करना",
+    "trick": "CONTRA + DICT = against + say = contravene/खंडन करना",
+    "sentence": "His actions directly contradicted what he had promised earlier."
+  },
+  {
+    "id": 57,
+    "word": "Continue",
+    "hindi": "जारी रखना / चलते रहना",
+    "answer": "Maintain",
+    "answer_hindi": "जारी रखना / बनाए रखना",
+    "trick": "CONTINUE = CON + TINUE = tune जारी रखना = maintain/जारी रखना",
+    "sentence": "She decided to continue her studies despite financial difficulties."
+  },
+  {
+    "id": 58,
+    "word": "Converge",
+    "hindi": "एक बिंदु पर मिलना",
+    "answer": "Coincide",
+    "answer_hindi": "एक साथ होना / मिलना",
+    "trick": "CON + VERGE = verge पर मिलना = coincide/एक बिंदु पर मिलना",
+    "sentence": "The two rivers converge near the ancient temple."
+  },
+  {
+    "id": 59,
+    "word": "Concede",
+    "hindi": "मान लेना / स्वीकार करना",
+    "answer": "Permit",
+    "answer_hindi": "अनुमति देना / मानना",
+    "trick": "CON + CEDE = cede (सौंपना) = permit/मान लेना",
+    "sentence": "He conceded defeat gracefully after the final count."
+  },
+  {
+    "id": 60,
+    "word": "Culpable",
+    "hindi": "दोषी / अपराधी",
+    "answer": "Guilty",
+    "answer_hindi": "दोषी / अपराधी",
+    "trick": "CULP + ABLE = culprit होने में able = guilty/दोषी",
+    "sentence": "The manager was found culpable for the financial irregularities."
+  },
+  {
+    "id": 61,
+    "word": "Crucial",
+    "hindi": "महत्त्वपूर्ण / अत्यावश्यक",
+    "answer": "Vital",
+    "answer_hindi": "अत्यावश्यक / जरूरी",
+    "trick": "CRUCIAL = CRUC + IAL = cross (crux) = vital/महत्त्वपूर्ण",
+    "sentence": "It is crucial to stay hydrated during summer in Rajasthan."
+  },
+  {
+    "id": 62,
+    "word": "Colloquial",
+    "hindi": "बोलचाल का / अनौपचारिक",
+    "answer": "Conversational",
+    "answer_hindi": "बातचीत का / अनौपचारिक",
+    "trick": "COLLOQUI + AL = colloquium (बातचीत) = conversational/बोलचाल का",
+    "sentence": "The essay was written in a colloquial style that felt very natural."
+  },
+  {
+    "id": 63,
+    "word": "Conviction",
+    "hindi": "दृढ़ विश्वास / सजा",
+    "answer": "Belief",
+    "answer_hindi": "विश्वास / आस्था",
+    "trick": "CONVICT + ION = convict को belief से अलग करो = belief/दृढ़ विश्वास",
+    "sentence": "She spoke with great conviction about the need for education."
+  },
+  {
+    "id": 64,
+    "word": "Compact",
+    "hindi": "घना / सघन",
+    "answer": "Dense",
+    "answer_hindi": "घना / सघन",
+    "trick": "COMPACT = COM + PACT = पैक करके घना = dense/सघन",
+    "sentence": "The compact design of the new phone makes it easy to carry."
+  },
+  {
+    "id": 65,
+    "word": "Conquer",
+    "hindi": "जीतना / विजय पाना",
+    "answer": "Defeat",
+    "answer_hindi": "हराना / परास्त करना",
+    "trick": "CON + QUER = quest पूरी करना = defeat/जीतना",
+    "sentence": "The army managed to conquer the enemy territory within a week."
+  },
+  {
+    "id": 66,
+    "word": "Consistent",
+    "hindi": "सुसंगत / एकरूप",
+    "answer": "Constant",
+    "answer_hindi": "स्थिर / निरंतर",
+    "trick": "CONSISTENT = CON + SIST + ENT = एक जैसा बना रहना = constant/सुसंगत",
+    "sentence": "Her consistent performance helped her get promoted."
+  },
+  {
+    "id": 67,
+    "word": "Cocoon",
+    "hindi": "रेशम का कोया / आवरण",
+    "answer": "Encasement",
+    "answer_hindi": "आवरण / खोल",
+    "trick": "COCOON = CO + COON = खुद को cover करना = encasement/आवरण",
+    "sentence": "The butterfly emerged from its cocoon after two weeks."
+  },
+  {
+    "id": 68,
+    "word": "Contagion",
+    "hindi": "संक्रमण / छूत",
+    "answer": "Transmission",
+    "answer_hindi": "संचरण / फैलाव",
+    "trick": "CONTAGI + ON = contact से on होना = transmission/संक्रमण",
+    "sentence": "Proper hygiene helps prevent the contagion of infectious diseases."
+  },
+  {
+    "id": 69,
+    "word": "Courage",
+    "hindi": "साहस / हिम्मत",
+    "answer": "Valour",
+    "answer_hindi": "वीरता / साहस",
+    "trick": "COURAGE = COUR + AGE = age में courage = valour/वीरता",
+    "sentence": "The soldier was awarded a medal for his courage in battle."
+  },
+  {
+    "id": 70,
+    "word": "Casual",
+    "hindi": "अनौपचारिक / लापरवाह",
+    "answer": "Informal",
+    "answer_hindi": "अनौपचारिक",
+    "trick": "CASUAL = CAS + UAL = case normal = informal/अनौपचारिक",
+    "sentence": "The office has a casual dress code on Fridays."
+  },
+  {
+    "id": 71,
+    "word": "Commerce",
+    "hindi": "व्यापार / वाणिज्य",
+    "answer": "Trade",
+    "answer_hindi": "व्यापार / कारोबार",
+    "trick": "COMMERCE = COM + MERCE = merchant = trade/व्यापार",
+    "sentence": "The city grew rapidly due to its thriving commerce."
+  },
+  {
+    "id": 72,
+    "word": "Curious",
+    "hindi": "जिज्ञासु / उत्सुक",
+    "answer": "Inquisitive",
+    "answer_hindi": "जिज्ञासु / खोजी",
+    "trick": "CURIOUS = CURI + OUS = curious = inquisitive/जिज्ञासु",
+    "sentence": "The curious child asked a hundred questions during the museum visit."
+  },
+  {
+    "id": 73,
+    "word": "Counsel",
+    "hindi": "सलाह / परामर्श",
+    "answer": "Advice",
+    "answer_hindi": "सलाह / परामर्श",
+    "trick": "COUNSEL = COUN + SEL = council की advice = advice/सलाह",
+    "sentence": "The lawyer gave wise counsel to his client before the hearing."
+  },
+  {
+    "id": 74,
+    "word": "Colossal",
+    "hindi": "विशाल / बहुत बड़ा",
+    "answer": "Massive",
+    "answer_hindi": "विशाल / भारी-भरकम",
+    "trick": "COLOSSAL = COLOSS + AL = Colosseum जैसा बड़ा = massive/विशाल",
+    "sentence": "The colossal statue at the entrance impressed every visitor."
+  },
+  {
+    "id": 75,
+    "word": "Cherish",
+    "hindi": "संजोना / प्यार करना",
+    "answer": "Admire",
+    "answer_hindi": "सराहना / प्रशंसा करना",
+    "trick": "CHERISH = CHER + ISH = care + ish = admire/संजोना",
+    "sentence": "She cherished the memories of her childhood in the village."
+  },
+  {
+    "id": 76,
+    "word": "Cheerless",
+    "hindi": "उदास / निराशाजनक",
+    "answer": "Gloomy",
+    "answer_hindi": "उदास / अंधकारमय",
+    "trick": "CHEER + LESS = cheer नहीं है = gloomy/उदास",
+    "sentence": "The cheerless weather matched her sad mood that evening."
+  },
+  {
+    "id": 77,
+    "word": "Confuse",
+    "hindi": "भ्रमित करना / उलझाना",
+    "answer": "Puzzle",
+    "answer_hindi": "उलझाना / चकराना",
+    "trick": "CONFUSE = CON + FUSE = fuse उड़ जाना = puzzle/भ्रमित करना",
+    "sentence": "The two similar road signs confused the driver at the junction."
+  },
+  {
+    "id": 78,
+    "word": "Capitulate",
+    "hindi": "आत्मसमर्पण करना / हार मानना",
+    "answer": "Surrender",
+    "answer_hindi": "समर्पण करना / हार मानना",
+    "trick": "CAPITAL + ATE = capital छोड़ना = surrender/आत्मसमर्पण करना",
+    "sentence": "After weeks of siege, the soldiers finally capitulated."
+  },
+  {
+    "id": 79,
+    "word": "Confined",
+    "hindi": "सीमित / बंद",
+    "answer": "Limited",
+    "answer_hindi": "सीमित / प्रतिबंधित",
+    "trick": "CONFINE + D = fine line में बंद = limited/सीमित",
+    "sentence": "The patient was confined to bed rest for two weeks after surgery."
+  },
+  {
+    "id": 80,
+    "word": "Cruel",
+    "hindi": "क्रूर / निर्दयी",
+    "answer": "Brutal",
+    "answer_hindi": "क्रूर / पाशविक",
+    "trick": "CRUEL = CRU + EL = cruel = brutal/क्रूर",
+    "sentence": "It is cruel to keep wild animals in small cages."
+  },
+  {
+    "id": 81,
+    "word": "Convert",
+    "hindi": "बदलना / रूपांतरित करना",
+    "answer": "Transform",
+    "answer_hindi": "रूपांतरित करना / बदलना",
+    "trick": "CONVERT = CON + VERT = divert करना = transform/रूपांतरित",
+    "sentence": "The old factory was converted into a modern art museum."
+  },
+  {
+    "id": 82,
+    "word": "Choke",
+    "hindi": "रोकना / गला घोंटना",
+    "answer": "Block",
+    "answer_hindi": "अवरुद्ध करना / रोकना",
+    "trick": "CHOKE = CHO + KE = choke = block/अवरुद्ध करना",
+    "sentence": "Fallen leaves choked the drain and caused waterlogging."
+  },
+  {
+    "id": 83,
+    "word": "Compose",
+    "hindi": "रचना करना / शांत करना",
+    "answer": "Collect",
+    "answer_hindi": "एकत्र करना / शांत करना",
+    "trick": "COMPOSE = COM + POSE = pose करके collect करना = collect/शांत करना",
+    "sentence": "She took a deep breath to compose herself before the speech."
+  },
+  {
+    "id": 84,
+    "word": "Crust",
+    "hindi": "ऊपरी परत / पर्पटी",
+    "answer": "Shell",
+    "answer_hindi": "खोल / बाहरी परत",
+    "trick": "CRUST = outer layer = shell/ऊपरी परत",
+    "sentence": "The bread had a thick golden crust on the outside."
+  },
+  {
+    "id": 85,
+    "word": "Choosy",
+    "hindi": "चुनाव में कठिन / नखरेबाज",
+    "answer": "Picky",
+    "answer_hindi": "नखरेबाज / चुनावी",
+    "trick": "CHOOSY = CHOOSE + Y = बहुत choose करना = picky/नखरेबाज",
+    "sentence": "She is very choosy about the food she eats."
+  },
+  {
+    "id": 86,
+    "word": "Common",
+    "hindi": "सामान्य / आम",
+    "answer": "Usual",
+    "answer_hindi": "सामान्य / प्रचलित",
+    "trick": "COMMON = COM + MON = सबके लिए = usual/सामान्य",
+    "sentence": "It is common to see heavy traffic on this road during rush hour."
+  },
+  {
+    "id": 87,
+    "word": "Cute",
+    "hindi": "प्यारा / आकर्षक",
+    "answer": "Charming",
+    "answer_hindi": "आकर्षक / मनमोहक",
+    "trick": "CUTE = CU + TE = cute face = charming/आकर्षक",
+    "sentence": "The cute puppy charmed everyone at the shelter."
+  },
+  {
+    "id": 88,
+    "word": "Coarse",
+    "hindi": "खुरदरा / असभ्य",
+    "answer": "Crude",
+    "answer_hindi": "कच्चा / असभ्य",
+    "trick": "COARSE = CO + ARSE = rough language = crude/असभ्य",
+    "sentence": "His coarse language at the dinner table offended the guests."
+  },
+  {
+    "id": 89,
+    "word": "Captivate",
+    "hindi": "मंत्रमुग्ध करना / आकर्षित करना",
+    "answer": "Allure",
+    "answer_hindi": "आकर्षित करना / लुभाना",
+    "trick": "CAPTIV + ATE = capture करके enchant = allure/आकर्षित करना",
+    "sentence": "The dancer's performance captivated the entire audience."
+  },
+  {
+    "id": 90,
+    "word": "Congestion",
+    "hindi": "जाम / भीड़",
+    "answer": "Gridlock",
+    "answer_hindi": "यातायात जाम",
+    "trick": "CONGESTION = CON + GESTION = सब एक जगह = gridlock/जाम",
+    "sentence": "The congestion on the highway made the commute unbearable."
+  },
+  {
+    "id": 91,
+    "word": "Consciousness",
+    "hindi": "चेतना / जागरूकता",
+    "answer": "Awareness",
+    "answer_hindi": "जागरूकता / सचेतनता",
+    "trick": "CONSCIOUS + NESS = conscious होना = awareness/चेतना",
+    "sentence": "His consciousness of environmental issues inspired his community."
+  },
+  {
+    "id": 92,
+    "word": "Conjure",
+    "hindi": "जादू करना / आह्वान करना",
+    "answer": "Appeal",
+    "answer_hindi": "अपील करना / याचना करना",
+    "trick": "CON + JURE = jury को appeal करना = appeal/आह्वान करना",
+    "sentence": "The speaker conjured vivid images with his powerful words."
+  },
+  {
+    "id": 93,
+    "word": "Cornucopia",
+    "hindi": "प्रचुरता / खजाना",
+    "answer": "Treasure Trove",
+    "answer_hindi": "खजाना / भंडार",
+    "trick": "CORNU = horn + COPIA = plenty = treasure trove/खजाना",
+    "sentence": "The festival was a cornucopia of colours, music, and food."
+  },
+  {
+    "id": 94,
+    "word": "Catastrophe",
+    "hindi": "महाविपदा / तबाही",
+    "answer": "Calamity",
+    "answer_hindi": "विपत्ति / आपदा",
+    "trick": "CATASTRO + PHE = cata (down) + strophe (turn) = calamity/तबाही",
+    "sentence": "The sudden collapse of the bridge was a terrible catastrophe."
+  },
+  {
+    "id": 95,
+    "word": "Coveted",
+    "hindi": "लालसा / अभिलाषित",
+    "answer": "Desired",
+    "answer_hindi": "अभिलाषित / चाहा हुआ",
+    "trick": "COVET + ED = covet (लालसा) करना = desired/अभिलाषित",
+    "sentence": "Winning the coveted award was the dream of every young artist."
+  },
+  {
+    "id": 96,
+    "word": "Chaste",
+    "hindi": "पवित्र / शुद्ध",
+    "answer": "Pure",
+    "answer_hindi": "शुद्ध / पवित्र",
+    "trick": "CHASTE = CHAST + E = pure as paste (साफ) = pure/पवित्र",
+    "sentence": "The saint was known for his chaste and disciplined way of life."
+  },
+  {
+    "id": 97,
+    "word": "Contaminate",
+    "hindi": "दूषित करना / प्रदूषित करना",
+    "answer": "Pollute",
+    "answer_hindi": "प्रदूषित करना",
+    "trick": "CONTAMIN + ATE = taints से ate (खाया) = pollute/दूषित करना",
+    "sentence": "Industrial waste contaminated the river near the factory."
+  },
+  {
+    "id": 98,
+    "word": "Complacent",
+    "hindi": "आत्मसंतुष्ट / लापरवाह",
+    "answer": "Smug",
+    "answer_hindi": "आत्मसंतुष्ट / मगरूर",
+    "trick": "COMPLACENT = COM + PLACENT = place पर चैन से बैठना = smug/आत्मसंतुष्ट",
+    "sentence": "He became complacent after his first success and stopped working hard."
+  },
+  {
+    "id": 99,
+    "word": "Commotion",
+    "hindi": "हलचल / शोरगुल",
+    "answer": "Bustle",
+    "answer_hindi": "हलचल / भागदौड़",
+    "trick": "COMMOTION = COM + MOTION = सब motion में = bustle/हलचल",
+    "sentence": "There was a great commotion outside the station when the VIP arrived."
+  },
+  {
+    "id": 100,
+    "word": "Conventional",
+    "hindi": "परंपरागत / रूढ़िवादी",
+    "answer": "Customary",
+    "answer_hindi": "प्रथागत / परंपरागत",
+    "trick": "CONVENTION + AL = convention (परंपरा) = customary/परंपरागत",
+    "sentence": "She chose a conventional wedding rather than an unusual one."
+  },
+  {
+    "id": 101,
+    "word": "Cumbersome",
+    "hindi": "बोझिल / अनाड़ी",
+    "answer": "Clumsy",
+    "answer_hindi": "अनाड़ी / भारी-भरकम",
+    "trick": "CUMBER + SOME = burden (cumber) + some = clumsy/बोझिल",
+    "sentence": "The cumbersome equipment made fieldwork very difficult."
+  },
+  {
+    "id": 102,
+    "word": "Crude",
+    "hindi": "कच्चा / असंस्कृत",
+    "answer": "Natural",
+    "answer_hindi": "प्राकृतिक / अपरिष्कृत",
+    "trick": "CRUDE = CRU + DE = unprocessed = natural/कच्चा",
+    "sentence": "Crude oil is refined before it is used as fuel."
+  },
+  {
+    "id": 103,
+    "word": "Confess",
+    "hindi": "स्वीकार करना / कबूल करना",
+    "answer": "Acknowledge",
+    "answer_hindi": "स्वीकार करना / मानना",
+    "trick": "CON + FESS = fest (त्योहार) में openly कहना = acknowledge/कबूल करना",
+    "sentence": "He finally confessed to breaking the window accidentally."
+  },
+  {
+    "id": 104,
+    "word": "Compunction",
+    "hindi": "पश्चाताप / अपराध-बोध",
+    "answer": "Remorse",
+    "answer_hindi": "पश्चाताप / पछतावा",
+    "trick": "COM + PUNCTION = puncture (दर्द) = remorse/पश्चाताप",
+    "sentence": "She felt deep compunction for having hurt her friend's feelings."
+  },
+  {
+    "id": 105,
+    "word": "Carnage",
+    "hindi": "नरसंहार / कत्लेआम",
+    "answer": "Slaughter",
+    "answer_hindi": "कत्लेआम / वध",
+    "trick": "CARN = flesh + AGE = मांस का युग = slaughter/नरसंहार",
+    "sentence": "The battle resulted in terrible carnage on both sides."
+  },
+  {
+    "id": 106,
+    "word": "Consult",
+    "hindi": "सलाह लेना / परामर्श करना",
+    "answer": "Discuss",
+    "answer_hindi": "चर्चा करना / विचार-विमर्श",
+    "trick": "CONSULT = CON + SULT = salt जैसा मिलाना = discuss/परामर्श करना",
+    "sentence": "Please consult your doctor before taking any new medicine."
+  },
+  {
+    "id": 107,
+    "word": "Creative",
+    "hindi": "रचनात्मक / सृजनशील",
+    "answer": "Innovative",
+    "answer_hindi": "नवोन्मेषी / सृजनशील",
+    "trick": "CREATE + IVE = नई चीज़ create = innovative/रचनात्मक",
+    "sentence": "Her creative approach to problem-solving impressed the entire team."
+  },
+  {
+    "id": 108,
+    "word": "Celebrate",
+    "hindi": "उत्सव मनाना / जश्न मनाना",
+    "answer": "Rejoice",
+    "answer_hindi": "आनंद मनाना / खुशी मनाना",
+    "trick": "CELEBR + ATE = celebrity के साथ eat = rejoice/उत्सव मनाना",
+    "sentence": "The whole village celebrated the harvest festival with great joy."
+  },
+  {
+    "id": 109,
+    "word": "Consort",
+    "hindi": "साथी / संगी",
+    "answer": "Partner",
+    "answer_hindi": "साझीदार / साथी",
+    "trick": "CONSORT = CON + SORT = एक sort का साथी = partner/साथी",
+    "sentence": "The queen and her royal consort attended the ceremony together."
+  },
+  {
+    "id": 110,
+    "word": "Conflict",
+    "hindi": "संघर्ष / टकराव",
+    "answer": "Crash",
+    "answer_hindi": "टक्कर / संघर्ष",
+    "trick": "CONFLICT = CON + FLICT = flick करके टकराना = crash/टकराव",
+    "sentence": "The conflict between the two groups lasted for several years."
+  },
+  {
+    "id": 111,
+    "word": "Crux",
+    "hindi": "सार / मूल बिंदु",
+    "answer": "Essence",
+    "answer_hindi": "सार / मूल तत्त्व",
+    "trick": "CRUX = CRUC (cross) = cross point = essence/सार",
+    "sentence": "The crux of his argument was that education must be free for all."
+  },
+  {
+    "id": 112,
+    "word": "Convalescing",
+    "hindi": "स्वास्थ्य-लाभ कर रहा",
+    "answer": "Recovering",
+    "answer_hindi": "स्वस्थ हो रहा / ठीक हो रहा",
+    "trick": "CONVALESC + ING = वापस strong होना = recovering/स्वास्थ्य-लाभ",
+    "sentence": "She is convalescing at home after her knee surgery."
+  },
+  {
+    "id": 113,
+    "word": "Condone",
+    "hindi": "माफ करना / अनदेखा करना",
+    "answer": "Pardon",
+    "answer_hindi": "माफ करना / क्षमा करना",
+    "trick": "CON + DONE = done माफ = pardon/माफ करना",
+    "sentence": "A responsible leader cannot condone corruption in any form."
+  },
+  {
+    "id": 114,
+    "word": "Carcass",
+    "hindi": "मृत शरीर / लाश (जानवर)",
+    "answer": "Corpse",
+    "answer_hindi": "शव / लाश",
+    "trick": "CARC + ASS = dead body = corpse/मृत शरीर",
+    "sentence": "Vultures circled above the carcass lying in the open field."
+  },
+  {
+    "id": 115,
+    "word": "Cascade",
+    "hindi": "झरना / प्रपात",
+    "answer": "Waterfall",
+    "answer_hindi": "झरना / जलप्रपात",
+    "trick": "CASCADE = CAS + CADE = water cascades = waterfall/झरना",
+    "sentence": "The water cascaded down the rocks creating a beautiful waterfall."
+  },
+  {
+    "id": 116,
+    "word": "Change",
+    "hindi": "बदलना / परिवर्तन",
+    "answer": "Alter",
+    "answer_hindi": "बदलना / संशोधित करना",
+    "trick": "CHANGE = alter something = alter/बदलना",
+    "sentence": "She decided to change her career path after ten years."
+  },
+  {
+    "id": 117,
+    "word": "Confidential",
+    "hindi": "गोपनीय / रहस्यमय",
+    "answer": "Secret",
+    "answer_hindi": "गुप्त / रहस्य",
+    "trick": "CONFIDEN + TIAL = confide करना = secret/गोपनीय",
+    "sentence": "The details of the agreement were kept strictly confidential."
+  },
+  {
+    "id": 118,
+    "word": "Candid",
+    "hindi": "स्पष्टवादी / ईमानदार",
+    "answer": "Honest",
+    "answer_hindi": "ईमानदार / सच्चा",
+    "trick": "CANDID = CANDI + D = candle जैसा साफ = honest/स्पष्टवादी",
+    "sentence": "She gave a candid interview about the challenges she had faced."
+  },
+  {
+    "id": 119,
+    "word": "Calculating",
+    "hindi": "स्वार्थी / चालाक",
+    "answer": "Manipulative",
+    "answer_hindi": "चालबाज़ / चालाक",
+    "trick": "CALCULAT + ING = हर चाल calculate करना = manipulative/चालाक",
+    "sentence": "His calculating nature made it hard for colleagues to trust him."
+  },
+  {
+    "id": 120,
+    "word": "Careful",
+    "hindi": "सावधान / सतर्क",
+    "answer": "Cautious",
+    "answer_hindi": "एहतियाती / सावधान",
+    "trick": "CAREFUL = CARE + FUL = care से भरा = cautious/सावधान",
+    "sentence": "Be careful when crossing the busy highway near the market."
+  },
+  {
+    "id": 121,
+    "word": "Collapse",
+    "hindi": "गिरना / ढहना",
+    "answer": "Fall",
+    "answer_hindi": "गिरना / पतन",
+    "trick": "COLLAPSE = COL + LAPSE = lapse (गिरना) = fall/ढहना",
+    "sentence": "The old bridge collapsed under the weight of heavy traffic."
+  },
+  {
+    "id": 122,
+    "word": "Conscious",
+    "hindi": "सचेत / जागरूक",
+    "answer": "Beware",
+    "answer_hindi": "सावधान / होशियार",
+    "trick": "CONSCIOUS = CON + SCIOUS = science की तरह aware = beware/सचेत",
+    "sentence": "She was conscious of the risks before starting the experiment."
+  },
+  {
+    "id": 123,
+    "word": "Caprice",
+    "hindi": "सनक / मनमर्जी",
+    "answer": "Impulse",
+    "answer_hindi": "आवेग / सनक",
+    "trick": "CAPRICE = CAP + RICE = rice जैसी सनक = impulse/सनक",
+    "sentence": "She bought the expensive dress on a caprice without thinking."
+  },
+  {
+    "id": 124,
+    "word": "Congenial",
+    "hindi": "अनुकूल / मिलनसार",
+    "answer": "Pleasant",
+    "answer_hindi": "सुखद / अनुकूल",
+    "trick": "CON + GENIAL = genial (मिलनसार) = pleasant/अनुकूल",
+    "sentence": "She found the office atmosphere congenial and easy to work in."
+  },
+  {
+    "id": 125,
+    "word": "Cacophony",
+    "hindi": "कर्कश शोर / अनुचित आवाज़",
+    "answer": "Noise",
+    "answer_hindi": "शोर / हल्ला",
+    "trick": "CACO = bad + PHONY = sound = noise/कर्कश शोर",
+    "sentence": "The construction work outside created a constant cacophony all day."
+  },
+  {
+    "id": 126,
+    "word": "Conundrum",
+    "hindi": "पहेली / कठिन समस्या",
+    "answer": "Problem",
+    "answer_hindi": "समस्या / पहेली",
+    "trick": "CONUNDRUM = CON + UNDRUM = drum की तरह घूमती problem = problem/पहेली",
+    "sentence": "Finding a balance between work and rest is a common conundrum."
+  },
+  {
+    "id": 127,
+    "word": "Condemn",
+    "hindi": "निंदा करना / दोष देना",
+    "answer": "Censure",
+    "answer_hindi": "निंदा / आलोचना",
+    "trick": "CONDEMN = CON + DEMN = damn करना = censure/निंदा करना",
+    "sentence": "The committee condemned the act of cheating in strong terms."
+  },
+  {
+    "id": 128,
+    "word": "Candour",
+    "hindi": "निष्कपटता / सच्चाई",
+    "answer": "Honesty",
+    "answer_hindi": "ईमानदारी / सच्चाई",
+    "trick": "CANDOUR = CAND + OUR = candle जैसी सच्चाई = honesty/निष्कपटता",
+    "sentence": "She appreciated his candour in admitting the mistake openly."
+  },
+  {
+    "id": 129,
+    "word": "Concordant",
+    "hindi": "सुसंगत / एकमत",
+    "answer": "Harmonious",
+    "answer_hindi": "सामंजस्यपूर्ण",
+    "trick": "CONCORD + ANT = accord में = harmonious/सुसंगत",
+    "sentence": "The two parties issued a concordant statement after the talks."
+  },
+  {
+    "id": 130,
+    "word": "Control",
+    "hindi": "नियंत्रण / काबू",
+    "answer": "Grip",
+    "answer_hindi": "पकड़ / नियंत्रण",
+    "trick": "CONTROL = CON + TROL = troll को grip करना = grip/नियंत्रण",
+    "sentence": "The captain maintained strong control over the ship during the storm."
+  },
+  {
+    "id": 131,
+    "word": "Confiscate",
+    "hindi": "जब्त करना / छीनना",
+    "answer": "Seize",
+    "answer_hindi": "ज़ब्त करना / पकड़ना",
+    "trick": "CONFISCATE = CON + FISCAL = fiscal (सरकारी) द्वारा seize = seize/जब्त करना",
+    "sentence": "The customs officer confiscated the undeclared goods at the airport."
+  },
+  {
+    "id": 132,
+    "word": "Cease",
+    "hindi": "बंद करना / रुकना",
+    "answer": "Conclude",
+    "answer_hindi": "समाप्त करना / खत्म करना",
+    "trick": "CEASE = CE + ASE = easy stop = conclude/बंद करना",
+    "sentence": "The factory was ordered to cease operations due to pollution."
+  },
+  {
+    "id": 133,
+    "word": "Contraints",
+    "hindi": "बाधाएँ / प्रतिबंध",
+    "answer": "Restrictions",
+    "answer_hindi": "प्रतिबंध / सीमाएँ",
+    "trick": "CONSTRAIN + TS = constrain = restrictions/प्रतिबंध",
+    "sentence": "Budget constraints prevented the school from buying new equipment."
+  },
+  {
+    "id": 134,
+    "word": "Callow",
+    "hindi": "अनुभवहीन / कच्चा",
+    "answer": "Inexperienced",
+    "answer_hindi": "अनुभवहीन / नौसिखिया",
+    "trick": "CALLOW = CAL + LOW = low experience = inexperienced/अनुभवहीन",
+    "sentence": "The callow recruit made many mistakes during his first week."
+  },
+  {
+    "id": 135,
+    "word": "Complaisant",
+    "hindi": "आज्ञाकारी / सहमत",
+    "answer": "Submissive",
+    "answer_hindi": "आज्ञाकारी / विनम्र",
+    "trick": "COMPLAIS + ANT = complaisant = compliant = submissive/आज्ञाकारी",
+    "sentence": "The complaisant assistant agreed to every request without question."
+  },
+  {
+    "id": 136,
+    "word": "Circumspect",
+    "hindi": "सावधान / एहतियाती",
+    "answer": "Cautious",
+    "answer_hindi": "सावधान / एहतियाती",
+    "trick": "CIRCUM = around + SPECT = look = cautious/सावधान",
+    "sentence": "The doctor was circumspect before recommending any major surgery."
+  },
+  {
+    "id": 137,
+    "word": "Cadaverous",
+    "hindi": "मृतवत / पीला और कमज़ोर",
+    "answer": "Pale",
+    "answer_hindi": "पीला / बेरंग",
+    "trick": "CADAVER = corpse + OUS = corpse जैसा = pale/पीला",
+    "sentence": "He looked cadaverous after weeks of illness and no food."
+  },
+  {
+    "id": 138,
+    "word": "Coruscate",
+    "hindi": "चमकना / झिलमिलाना",
+    "answer": "Sparkle",
+    "answer_hindi": "चमकना / झिलमिलाना",
+    "trick": "CORUSC + ATE = corus (star) = sparkle/चमकना",
+    "sentence": "The diamonds in the necklace coruscated under the bright lights."
+  },
+  {
+    "id": 139,
+    "word": "Chicanery",
+    "hindi": "धोखेबाजी / चालबाजी",
+    "answer": "Deception",
+    "answer_hindi": "धोखा / छल",
+    "trick": "CHICANER + Y = chicane (trick) = deception/धोखेबाजी",
+    "sentence": "The lawyer was disbarred for using chicanery during the trial."
+  },
+  {
+    "id": 140,
+    "word": "Conflagration",
+    "hindi": "भीषण आग / दावानल",
+    "answer": "Fire",
+    "answer_hindi": "आग / अग्निकांड",
+    "trick": "CON + FLAGR + ATION = flagrant fire = fire/भीषण आग",
+    "sentence": "The entire market was destroyed in the devastating conflagration."
+  },
+  {
+    "id": 141,
+    "word": "Cavil",
+    "hindi": "छोटी-छोटी बातों पर आपत्ति करना",
+    "answer": "Quibble",
+    "answer_hindi": "बहानेबाज़ी / छोटी आपत्ति",
+    "trick": "CAVIL = CAV + IL = cave में ill feeling = quibble/आपत्ति करना",
+    "sentence": "He always cavils over minor details instead of focusing on the main issue."
+  },
+  {
+    "id": 142,
+    "word": "Censure",
+    "hindi": "निंदा करना / फटकारना",
+    "answer": "Criticise",
+    "answer_hindi": "आलोचना करना",
+    "trick": "CENSURE = CENSOR + E = censor करके criticise = criticise/निंदा करना",
+    "sentence": "The minister was censured by parliament for his misleading statement."
+  },
+  {
+    "id": 143,
+    "word": "Cloudy",
+    "hindi": "धुंधला / अस्पष्ट",
+    "answer": "Unclear",
+    "answer_hindi": "अस्पष्ट / धुंधला",
+    "trick": "CLOUDY = CLOUD + Y = cloud छाया = unclear/धुंधला",
+    "sentence": "The cloudy weather made it hard to see the mountain clearly."
+  },
+  {
+    "id": 144,
+    "word": "Capricious",
+    "hindi": "मनमौजी / चंचल",
+    "answer": "Unstable",
+    "answer_hindi": "अस्थिर / चंचल",
+    "trick": "CAPRIC + IOUS = caprice (सनक) = unstable/मनमौजी",
+    "sentence": "The capricious manager changed his decisions every other day."
+  },
+  {
+    "id": 145,
+    "word": "Commensurate",
+    "hindi": "समानुपातिक / उचित",
+    "answer": "Proportionate",
+    "answer_hindi": "अनुपातिक / उचित",
+    "trick": "COMMENSUR + ATE = common measure = proportionate/समानुपातिक",
+    "sentence": "Her salary was commensurate with her experience and skills."
+  },
+  {
+    "id": 146,
+    "word": "Churlish",
+    "hindi": "रूखा / असभ्य",
+    "answer": "Sullen",
+    "answer_hindi": "उदास / रूखा",
+    "trick": "CHURL + ISH = churl (गँवार) = sullen/रूखा",
+    "sentence": "His churlish behaviour at the dinner offended all the guests."
+  },
+  {
+    "id": 147,
+    "word": "Closed",
+    "hindi": "बंद / बाधित",
+    "answer": "Shut",
+    "answer_hindi": "बंद",
+    "trick": "CLOSED = CLOSE + D = shut/बंद",
+    "sentence": "The museum was closed on Mondays for maintenance."
+  },
+  {
+    "id": 148,
+    "word": "Conservation",
+    "hindi": "संरक्षण / बचाव",
+    "answer": "Protection",
+    "answer_hindi": "रक्षा / संरक्षण",
+    "trick": "CONSERV + ATION = conserve करना = protection/संरक्षण",
+    "sentence": "Conservation of forests is essential for maintaining biodiversity."
+  },
+  {
+    "id": 149,
+    "word": "Crave",
+    "hindi": "तरसना / लालसा रखना",
+    "answer": "Yearn",
+    "answer_hindi": "तरसना / अभिलाषा करना",
+    "trick": "CRAVE = CR + AVE = cave में yearn करना = yearn/तरसना",
+    "sentence": "She craved the simple joys of her childhood village life."
+  },
+  {
+    "id": 150,
+    "word": "Contagious",
+    "hindi": "संक्रामक / छूत का",
+    "answer": "Transmittable",
+    "answer_hindi": "फैलने वाला / संचरणीय",
+    "trick": "CONTAG + IOUS = contact से spread = transmittable/संक्रामक",
+    "sentence": "Laughter is contagious and spreads happiness instantly."
+  },
+  {
+    "id": 151,
+    "word": "Circumscribed",
+    "hindi": "सीमित / परिबद्ध",
+    "answer": "Limit",
+    "answer_hindi": "सीमा / सीमित करना",
+    "trick": "CIRCUM + SCRIBE = around लिखना = limit/सीमित करना",
+    "sentence": "His authority was circumscribed by the new company policy."
+  },
+  {
+    "id": 152,
+    "word": "Cliched",
+    "hindi": "घिसा-पिटा / पुराना",
+    "answer": "Hackneyed",
+    "answer_hindi": "घिसा-पिटा / रटा-रटाया",
+    "trick": "CLICHE + D = cliché (worn-out phrase) = hackneyed/घिसा-पिटा",
+    "sentence": "The speech was full of clichéd phrases that bored everyone."
+  },
+  {
+    "id": 153,
+    "word": "Cantankerous",
+    "hindi": "झगड़ालू / चिड़चिड़ा",
+    "answer": "Ill-Tempered",
+    "answer_hindi": "बदमिज़ाज / चिड़चिड़ा",
+    "trick": "CANTANK + EROUS = can't tank (सहन नहीं कर सकता) = ill-tempered/झगड़ालू",
+    "sentence": "The cantankerous old man argued with every neighbour on the street."
+  },
+  {
+    "id": 154,
+    "word": "Convulsed",
+    "hindi": "ऐंठन / काँपना",
+    "answer": "Shivered",
+    "answer_hindi": "काँपा / ऐंठन हुई",
+    "trick": "CONVULSE + D = convulsion (कँपकँपी) = shivered/काँपा",
+    "sentence": "The patient convulsed violently before the medicine took effect."
+  },
+  {
+    "id": 155,
+    "word": "Countered",
+    "hindi": "जवाबी कार्रवाई / विरोध किया",
+    "answer": "Oppose",
+    "answer_hindi": "विरोध करना / सामना करना",
+    "trick": "COUNTER + ED = counter attack = oppose/विरोध करना",
+    "sentence": "She countered his argument with strong evidence and facts."
+  },
+  {
+    "id": 156,
+    "word": "Compliment",
+    "hindi": "तारीफ करना / प्रशंसा",
+    "answer": "Praise",
+    "answer_hindi": "प्रशंसा / तारीफ",
+    "trick": "COMPLI + MENT = complement करना = praise/तारीफ करना",
+    "sentence": "He complimented her on the excellent presentation she had prepared."
+  },
+  {
+    "id": 157,
+    "word": "Contention",
+    "hindi": "विवाद / मतभेद",
+    "answer": "Involved in dispute",
+    "answer_hindi": "विवाद में शामिल",
+    "trick": "CONTENT + ION = content नहीं = dispute में involved = involved in dispute",
+    "sentence": "The two parties were in contention over the ownership of the land."
+  },
+  {
+    "id": 158,
+    "word": "Cooperative",
+    "hindi": "सहयोगी / मिलनसार",
+    "answer": "Complaisant",
+    "answer_hindi": "आज्ञाकारी / सहयोगी",
+    "trick": "CO + OPERATIVE = साथ operate करना = complaisant/सहयोगी",
+    "sentence": "The cooperative student helped organise the class event smoothly."
+  },
+  {
+    "id": 159,
+    "word": "Counteract",
+    "hindi": "प्रभाव को रोकना / निष्क्रिय करना",
+    "answer": "Thwart",
+    "answer_hindi": "विफल करना / रोकना",
+    "trick": "COUNTER + ACT = against act = thwart/विफल करना",
+    "sentence": "The new medicine was designed to counteract the effects of the poison."
+  },
+  {
+    "id": 160,
+    "word": "Counterfeit",
+    "hindi": "नकली / जाली",
+    "answer": "Fake",
+    "answer_hindi": "नकली / जाली",
+    "trick": "COUNTER + FEIT = counter पर fake बेचना = fake/नकली",
+    "sentence": "The police seized hundreds of counterfeit notes from the suspect."
+  },
+  {
+    "id": 161,
+    "word": "Cunning",
+    "hindi": "चालाक / धूर्त",
+    "answer": "Intelligent",
+    "answer_hindi": "बुद्धिमान / चतुर",
+    "trick": "CUNNING = CUN + NING = cunning fox = intelligent/चालाक",
+    "sentence": "The cunning fox outsmarted the hunter and escaped the trap."
+  },
+  {
+    "id": 162,
+    "word": "Captious",
+    "hindi": "दोष निकालने वाला",
+    "answer": "Fault-Finding",
+    "answer_hindi": "दोष निकालने वाला",
+    "trick": "CAPTIOUS = CAPT + IOUS = capture faults = fault-finding/दोष निकालना",
+    "sentence": "The captious critic found something negative in every performance."
+  },
+  {
+    "id": 163,
+    "word": "Cautioned",
+    "hindi": "चेतावनी दी / सावधान किया",
+    "answer": "Warned",
+    "answer_hindi": "चेतावनी दी गई",
+    "trick": "CAUTION + ED = caution = warned/चेतावनी दी",
+    "sentence": "The teacher cautioned students about the dangers of exam malpractice."
+  },
+  {
+    "id": 164,
+    "word": "Celestial",
+    "hindi": "स्वर्गिक / दिव्य",
+    "answer": "Heavenly",
+    "answer_hindi": "दिव्य / स्वर्गीय",
+    "trick": "CELEST + IAL = celestial sky = heavenly/स्वर्गिक",
+    "sentence": "The celestial beauty of the starry sky left everyone speechless."
+  },
+  {
+    "id": 165,
+    "word": "Conversant",
+    "hindi": "परिचित / जानकार",
+    "answer": "Familiar",
+    "answer_hindi": "परिचित / जानकार",
+    "trick": "CONVERS + ANT = conversation करने में able = familiar/परिचित",
+    "sentence": "She is conversant with five languages including French and Arabic."
+  },
+  {
+    "id": 166,
+    "word": "Caption",
+    "hindi": "शीर्षक / लेख",
+    "answer": "Title",
+    "answer_hindi": "शीर्षक / नाम",
+    "trick": "CAPTION = CAP + TION = cap (शीर्ष) पर लिखा = title/शीर्षक",
+    "sentence": "The caption below the photograph explained the historical event."
+  },
+  {
+    "id": 167,
+    "word": "Clemency",
+    "hindi": "दया / क्षमा",
+    "answer": "Mercy",
+    "answer_hindi": "दया / कृपा",
+    "trick": "CLEMENT = kind + CY = mercy/दया",
+    "sentence": "The judge showed clemency and gave the young offender a lighter sentence."
+  },
+  {
+    "id": 168,
+    "word": "Confound",
+    "hindi": "भ्रमित करना / उलझाना",
+    "answer": "Confuse",
+    "answer_hindi": "भ्रमित करना",
+    "trick": "CON + FOUND = foundation हिला देना = confuse/भ्रमित करना",
+    "sentence": "The unexpected question confounded the most prepared student."
+  },
+  {
+    "id": 169,
+    "word": "Cache",
+    "hindi": "छिपा हुआ भंडार",
+    "answer": "Storage",
+    "answer_hindi": "भंडारण / संग्रह",
+    "trick": "CACHE = CA + CHE = cache memory = storage/भंडार",
+    "sentence": "Police found a cache of illegal weapons in the abandoned warehouse."
+  },
+  {
+    "id": 170,
+    "word": "Charisma",
+    "hindi": "आकर्षण / व्यक्तित्व",
+    "answer": "Charm",
+    "answer_hindi": "आकर्षण / जादू",
+    "trick": "CHARISM + A = charis (grace in Greek) = charm/आकर्षण",
+    "sentence": "His natural charisma made him popular among students and teachers alike."
+  },
+  {
+    "id": 171,
+    "word": "Castigate",
+    "hindi": "कड़ी फटकार / दंड देना",
+    "answer": "Punish",
+    "answer_hindi": "दंडित करना / सज़ा देना",
+    "trick": "CASTIG + ATE = castigation = punish/दंड देना",
+    "sentence": "The principal castigated the students who had damaged school property."
+  },
+  {
+    "id": 172,
+    "word": "Carping",
+    "hindi": "छोटी-छोटी बातों पर आलोचना",
+    "answer": "Fault-finding",
+    "answer_hindi": "दोष निकालना / आलोचना",
+    "trick": "CARP + ING = carp (मछली) की तरह मुँह चलाना = fault-finding",
+    "sentence": "His carping remarks about the food irritated everyone at the table."
+  },
+  {
+    "id": 173,
+    "word": "Calibre",
+    "hindi": "क्षमता / योग्यता",
+    "answer": "Talent",
+    "answer_hindi": "प्रतिभा / योग्यता",
+    "trick": "CALIBRE = CAL + IBRE = calibrate ability = talent/क्षमता",
+    "sentence": "The job required a person of high calibre and strong leadership."
+  },
+  {
+    "id": 174,
+    "word": "Cede",
+    "hindi": "सौंपना / त्यागना",
+    "answer": "Transfer",
+    "answer_hindi": "हस्तांतरित करना / सौंपना",
+    "trick": "CEDE = CE + DE = cede territory = transfer/सौंपना",
+    "sentence": "The country ceded the disputed territory after the peace talks."
+  },
+  {
+    "id": 175,
+    "word": "Chauvinist",
+    "hindi": "अंधभक्त / कट्टर राष्ट्रवादी",
+    "answer": "Devoted",
+    "answer_hindi": "समर्पित / कट्टर",
+    "trick": "CHAUVIN = French soldier devoted to Napoleon = devoted/अंधभक्त",
+    "sentence": "The chauvinist refused to consider any opinion other than his own."
+  },
+  {
+    "id": 176,
+    "word": "Cognitive",
+    "hindi": "संज्ञानात्मक / मानसिक",
+    "answer": "Mental",
+    "answer_hindi": "मानसिक / बौद्धिक",
+    "trick": "COGN + ITIVE = cognizance (ज्ञान) = mental/मानसिक",
+    "sentence": "Regular reading improves cognitive ability in children."
+  },
+  {
+    "id": 177,
+    "word": "Clandestine",
+    "hindi": "गुप्त / रहस्यमय",
+    "answer": "Secret",
+    "answer_hindi": "गुप्त / छिपा हुआ",
+    "trick": "CLANDES + TINE = clandestine operation = secret/गुप्त",
+    "sentence": "The two spies held a clandestine meeting in the empty library."
+  },
+  {
+    "id": 178,
+    "word": "Covert",
+    "hindi": "गुप्त / छिपा हुआ",
+    "answer": "Hidden",
+    "answer_hindi": "छिपा हुआ / गुप्त",
+    "trick": "COVERT = COVER + T = covered = hidden/गुप्त",
+    "sentence": "The agency ran a covert operation to gather intelligence."
+  },
+  {
+    "id": 179,
+    "word": "Condolence",
+    "hindi": "शोक-संदेश / सहानुभूति",
+    "answer": "Sympathy",
+    "answer_hindi": "सहानुभूति / दया",
+    "trick": "CON + DOLE + NCE = dole (दुख) = sympathy/शोक-संदेश",
+    "sentence": "She expressed her condolences to the bereaved family at the funeral."
+  },
+  {
+    "id": 180,
+    "word": "Connivance",
+    "hindi": "मिलीभगत / सहायता",
+    "answer": "Assistance",
+    "answer_hindi": "सहायता / मदद",
+    "trick": "CONNIV + ANCE = connive (मिलीभगत) = assistance/मिलीभगत",
+    "sentence": "The crime was committed with the connivance of a senior official."
+  },
+  {
+    "id": 181,
+    "word": "Contraband",
+    "hindi": "तस्करी का माल / अवैध",
+    "answer": "Illegal",
+    "answer_hindi": "गैरकानूनी / अवैध",
+    "trick": "CONTRA = against + BAND = illegal band = illegal/अवैध",
+    "sentence": "The customs officers seized a large quantity of contraband goods."
+  },
+  {
+    "id": 182,
+    "word": "Countermand",
+    "hindi": "आदेश रद्द करना",
+    "answer": "Cancel",
+    "answer_hindi": "रद्द करना / वापस लेना",
+    "trick": "COUNTER + MAND = against command = cancel/आदेश रद्द करना",
+    "sentence": "The general countermanded the previous order at the last minute."
+  },
+  {
+    "id": 183,
+    "word": "Compliant",
+    "hindi": "आज्ञाकारी / लचीला",
+    "answer": "Flexible",
+    "answer_hindi": "लचीला / समायोज्य",
+    "trick": "COMPLI + ANT = comply करने में = flexible/आज्ञाकारी",
+    "sentence": "The new system is compliant with international safety standards."
+  },
+  {
+    "id": 184,
+    "word": "Condign",
+    "hindi": "उचित / योग्य (दंड के संदर्भ में)",
+    "answer": "Adequate",
+    "answer_hindi": "पर्याप्त / उचित",
+    "trick": "CON + DIGN = dignified punishment = adequate/उचित",
+    "sentence": "The court gave a condign punishment to the convicted criminal."
+  },
+  {
+    "id": 185,
+    "word": "Congregation",
+    "hindi": "धार्मिक सभा / समूह",
+    "answer": "Crowd",
+    "answer_hindi": "भीड़ / समूह",
+    "trick": "CONGREG + ATION = congregate (इकट्ठा होना) = crowd/सभा",
+    "sentence": "A large congregation gathered at the temple for the morning prayer."
+  },
+  {
+    "id": 186,
+    "word": "Coerce",
+    "hindi": "मजबूर करना / दबाव डालना",
+    "answer": "Force",
+    "answer_hindi": "बल प्रयोग करना / मजबूर करना",
+    "trick": "COERCE = CO + ERCE = force करना = force/मजबूर करना",
+    "sentence": "No one should be coerced into signing a contract against their will."
+  },
+  {
+    "id": 187,
+    "word": "Compatible",
+    "hindi": "अनुकूल / मेलजोल रखने वाला",
+    "answer": "Suitable",
+    "answer_hindi": "उपयुक्त / अनुकूल",
+    "trick": "COMPAT + IBLE = compatible = suitable/अनुकूल",
+    "sentence": "The new software is compatible with all major operating systems."
+  },
+  {
+    "id": 188,
+    "word": "Collusion",
+    "hindi": "मिलीभगत / षड्यंत्र",
+    "answer": "Conspiracy",
+    "answer_hindi": "साजिश / षड्यंत्र",
+    "trick": "COLLUS + ION = collude (मिलकर षड्यंत्र) = conspiracy/मिलीभगत",
+    "sentence": "The two companies were found guilty of collusion to fix prices."
+  },
+  {
+    "id": 189,
+    "word": "Contingency",
+    "hindi": "आकस्मिकता / आपातस्थिति",
+    "answer": "Emergency",
+    "answer_hindi": "आपातकाल / आकस्मिक स्थिति",
+    "trick": "CONTING + ENCY = contingent (conditional) = emergency/आकस्मिकता",
+    "sentence": "The hospital always has a contingency plan for natural disasters."
+  },
+  {
+    "id": 190,
+    "word": "Corroborate",
+    "hindi": "पुष्टि करना / प्रमाणित करना",
+    "answer": "Confirm",
+    "answer_hindi": "पुष्टि करना / सत्यापित करना",
+    "trick": "CORROBOR + ATE = robust proof देना = confirm/पुष्टि करना",
+    "sentence": "The second witness helped corroborate the first witness's account."
+  },
+  {
+    "id": 191,
+    "word": "Crestfallen",
+    "hindi": "निराश / हताश",
+    "answer": "Dejected",
+    "answer_hindi": "हताश / निराश",
+    "trick": "CREST + FALLEN = crest नीचे गिरा = dejected/निराश",
+    "sentence": "She looked crestfallen when she heard she had not been selected."
+  },
+  {
+    "id": 192,
+    "word": "Conclave",
+    "hindi": "गुप्त सभा / बैठक",
+    "answer": "Meeting",
+    "answer_hindi": "बैठक / सभा",
+    "trick": "CON + CLAVE = clue के साथ close meeting = meeting/गुप्त सभा",
+    "sentence": "The party leaders held a conclave to discuss the election strategy."
+  },
+  {
+    "id": 193,
+    "word": "Construe",
+    "hindi": "व्याख्या करना / समझना",
+    "answer": "Interpret",
+    "answer_hindi": "व्याख्या करना / अर्थ लगाना",
+    "trick": "CON + STRUE = structure (बनावट) समझना = interpret/व्याख्या करना",
+    "sentence": "His silence was construed as agreement by the entire committee."
+  },
+  {
+    "id": 194,
+    "word": "Cryptic",
+    "hindi": "रहस्यमय / गूढ़",
+    "answer": "Hidden",
+    "answer_hindi": "छिपा हुआ / रहस्यमय",
+    "trick": "CRYPT + IC = crypt (भूमिगत कक्ष) = hidden/रहस्यमय",
+    "sentence": "The cryptic message left the investigators puzzled for weeks."
+  },
+  {
+    "id": 195,
+    "word": "Commodious",
+    "hindi": "विशाल / आरामदायक",
+    "answer": "Spacious",
+    "answer_hindi": "विशाल / खुला",
+    "trick": "COMMODI + OUS = commodities रखने की space = spacious/विशाल",
+    "sentence": "The family moved into a commodious new apartment near the park."
+  },
+  {
+    "id": 196,
+    "word": "Cavern",
+    "hindi": "गुफा / कंदरा",
+    "answer": "Cave",
+    "answer_hindi": "गुफा / खोह",
+    "trick": "CAVERN = CAVE + RN = cave का बड़ा रूप = cave/गुफा",
+    "sentence": "The explorers discovered a vast cavern inside the mountain."
+  },
+  {
+    "id": 197,
+    "word": "Chagrin",
+    "hindi": "झुंझलाहट / निराशा",
+    "answer": "Disappointment",
+    "answer_hindi": "निराशा / खेद",
+    "trick": "CHAGRIN = CHA + GRIN = grin नहीं — disappointment/झुंझलाहट",
+    "sentence": "Much to her chagrin, she missed the train by just two minutes."
+  },
+  {
+    "id": 198,
+    "word": "Chubby",
+    "hindi": "मोटा-ताजा / गोल-मटोल",
+    "answer": "Plump",
+    "answer_hindi": "गोल-मटोल / भरा हुआ",
+    "trick": "CHUBBY = CHU + BBY = chubby cheeks = plump/मोटा-ताजा",
+    "sentence": "The chubby toddler waddled across the room with a big smile."
+  },
+  {
+    "id": 199,
+    "word": "Choleric",
+    "hindi": "क्रोधी / चिड़चिड़ा",
+    "answer": "Angry",
+    "answer_hindi": "गुस्सैल / क्रोधी",
+    "trick": "CHOL = bile (पित्त) + ERIC = angry from bile = angry/क्रोधी",
+    "sentence": "His choleric temper made it difficult to work with him."
+  },
+  {
+    "id": 200,
+    "word": "Contravene",
+    "hindi": "उल्लंघन करना / विरोध करना",
+    "answer": "Violate",
+    "answer_hindi": "उल्लंघन करना",
+    "trick": "CONTRA + VENE = against convention = violate/उल्लंघन करना",
+    "sentence": "The company was fined for contravening environmental regulations."
+  },
+  {
+    "id": 201,
+    "word": "Catchword",
+    "hindi": "नारा / प्रमुख शब्द",
+    "answer": "Slogan",
+    "answer_hindi": "नारा / आदर्शवाक्य",
+    "trick": "CATCH + WORD = catch करने वाला word = slogan/नारा",
+    "sentence": "The election campaign relied on a simple but powerful catchword."
+  },
+  {
+    "id": 202,
+    "word": "Chimerical",
+    "hindi": "काल्पनिक / असंभव",
+    "answer": "Mythical",
+    "answer_hindi": "पौराणिक / काल्पनिक",
+    "trick": "CHIMERA = mythological creature = mythical/काल्पनिक",
+    "sentence": "His plan to become a billionaire overnight seemed chimerical."
+  },
+  {
+    "id": 203,
+    "word": "Catalysm",
+    "hindi": "उथल-पुथल / महाविपदा",
+    "answer": "Upheaval",
+    "answer_hindi": "उथल-पुथल / भारी बदलाव",
+    "trick": "CATACLY + SM = cataclysm = upheaval/उथल-पुथल",
+    "sentence": "The revolution caused a social catalysm that changed everything."
+  },
+  {
+    "id": 204,
+    "word": "Compassionate",
+    "hindi": "दयालु / करुणाशील",
+    "answer": "Kind",
+    "answer_hindi": "दयालु / सौम्य",
+    "trick": "COMPASSION + ATE = compassion (करुणा) = kind/दयालु",
+    "sentence": "The compassionate nurse stayed with the patient through the night."
+  },
+  {
+    "id": 205,
+    "word": "Conjecture",
+    "hindi": "अनुमान / कयास",
+    "answer": "Guess",
+    "answer_hindi": "अनुमान / अटकल",
+    "trick": "CON + JECTURE = ject (throw) guess करना = guess/अनुमान",
+    "sentence": "Without proper data, any conclusion would just be conjecture."
+  },
+  {
+    "id": 206,
+    "word": "Caveat",
+    "hindi": "चेतावनी / सावधानी",
+    "answer": "Warning",
+    "answer_hindi": "चेतावनी / आगाह करना",
+    "trick": "CAVEAT = CAVE + AT = cave के अंदर जाने से पहले warning = warning/चेतावनी",
+    "sentence": "The doctor prescribed the medicine with a caveat about side effects."
+  },
+  {
+    "id": 207,
+    "word": "Cupidity",
+    "hindi": "लालच / लोभ",
+    "answer": "Greed",
+    "answer_hindi": "लालच / लोभ",
+    "trick": "CUPID + ITY = cupid (desire) + ity = greed/लालच",
+    "sentence": "His cupidity led him to embezzle money from the company."
+  },
+  {
+    "id": 208,
+    "word": "Concoct",
+    "hindi": "बनाना / गढ़ना",
+    "answer": "Prepare",
+    "answer_hindi": "तैयार करना / बनाना",
+    "trick": "CON + COCT = cook करके prepare = prepare/बनाना",
+    "sentence": "She concocted an excuse to avoid attending the boring meeting."
+  },
+  {
+    "id": 209,
+    "word": "Checkmate",
+    "hindi": "पराजित करना / मात देना",
+    "answer": "Defeat",
+    "answer_hindi": "हराना / पराजित करना",
+    "trick": "CHECK + MATE = chess में final defeat = defeat/मात देना",
+    "sentence": "The lawyer's final argument completely checkmated the opposition."
+  },
+  {
+    "id": 210,
+    "word": "Carousal",
+    "hindi": "दावत / उत्सव",
+    "answer": "Feast",
+    "answer_hindi": "दावत / भोज",
+    "trick": "CAROUS + AL = carousel (merry-go-round) = feast/उत्सव",
+    "sentence": "The victorious team celebrated with a grand carousal."
+  },
+  {
+    "id": 211,
+    "word": "Curb",
+    "hindi": "रोकना / नियंत्रित करना",
+    "answer": "Control",
+    "answer_hindi": "नियंत्रण करना / रोकना",
+    "trick": "CURB = horse की लगाम = control/नियंत्रण",
+    "sentence": "The government introduced new measures to curb inflation."
+  },
+  {
+    "id": 212,
+    "word": "Crunch",
+    "hindi": "संकट / दबाव",
+    "answer": "Crisis",
+    "answer_hindi": "संकट / कठिन दौर",
+    "trick": "CRUNCH = CR + UNCH = crunch time = crisis/संकट",
+    "sentence": "The company faced a severe cash crunch during the pandemic."
+  },
+  {
+    "id": 213,
+    "word": "Convivial",
+    "hindi": "मिलनसार / आनंदित",
+    "answer": "Friendly",
+    "answer_hindi": "मित्रवत / मिलनसार",
+    "trick": "CON + VIVIAL = vivid + alive = friendly/मिलनसार",
+    "sentence": "The convivial atmosphere at the party made everyone feel welcome."
+  },
+  {
+    "id": 214,
+    "word": "Curtail",
+    "hindi": "कम करना / काटना",
+    "answer": "Reduce",
+    "answer_hindi": "घटाना / कम करना",
+    "trick": "CURTAIL = CUR + TAIL = tail काटना = reduce/कम करना",
+    "sentence": "The company had to curtail its expansion plans due to rising costs."
+  },
+  {
+    "id": 215,
+    "word": "Complicity",
+    "hindi": "सहापराध / मिलीभगत",
+    "answer": "Involvement",
+    "answer_hindi": "संलिप्तता / भागीदारी",
+    "trick": "COMPLIC + ITY = complice (साथी) = involvement/सहापराध",
+    "sentence": "The officer was suspended for his complicity in the scam."
+  },
+  {
+    "id": 216,
+    "word": "Cursory",
+    "hindi": "सरसरी / ऊपरी",
+    "answer": "Casual",
+    "answer_hindi": "ऊपरी / लापरवाह",
+    "trick": "CURS + ORY = cursor तेज़ी से निकल जाना = casual/सरसरी",
+    "sentence": "He gave a cursory glance at the report and missed the key error."
+  },
+  {
+    "id": 217,
+    "word": "Contiguous",
+    "hindi": "सटा हुआ / निकटवर्ती",
+    "answer": "Adjacent",
+    "answer_hindi": "पड़ोसी / सटा हुआ",
+    "trick": "CONTIGU + OUS = contiguous = adjacent/सटा हुआ",
+    "sentence": "The two contiguous states share a border of 500 kilometres."
+  },
+  {
+    "id": 218,
+    "word": "Canard",
+    "hindi": "अफवाह / झूठी खबर",
+    "answer": "Rumour",
+    "answer_hindi": "अफवाह / झूठी बात",
+    "trick": "CANARD = French for duck = duck story (झूठी कहानी) = rumour/अफवाह",
+    "sentence": "The press dismissed the story as a canard spread by rivals."
+  },
+  {
+    "id": 219,
+    "word": "Circumvent",
+    "hindi": "चकमा देना / बचकर निकलना",
+    "answer": "Outwit",
+    "answer_hindi": "चकमा देना / धोखा देना",
+    "trick": "CIRCUM + VENT = around + vent = outwit/चकमा देना",
+    "sentence": "He circumvented the rules by using a technical loophole."
+  },
+  {
+    "id": 220,
+    "word": "Cessation",
+    "hindi": "समाप्ति / रुकाव",
+    "answer": "Stopping",
+    "answer_hindi": "रुकना / बंद होना",
+    "trick": "CESS + ATION = cease करना = stopping/समाप्ति",
+    "sentence": "The cessation of hostilities was welcomed by both sides."
+  },
+  {
+    "id": 221,
+    "word": "Clairvoyant",
+    "hindi": "दिव्यदृष्टि वाला / भविष्यवक्ता",
+    "answer": "Fortune-teller",
+    "answer_hindi": "भविष्यवक्ता / ज्योतिषी",
+    "trick": "CLAIR = clear + VOYANT = see = one who sees clearly = fortune-teller",
+    "sentence": "The clairvoyant claimed she could predict the future accurately."
+  },
+  {
+    "id": 222,
+    "word": "Cognizance",
+    "hindi": "ज्ञान / जागरूकता",
+    "answer": "Knowledge",
+    "answer_hindi": "ज्ञान / जानकारी",
+    "trick": "COGN + IZANCE = cognizant (जानकार) = knowledge/ज्ञान",
+    "sentence": "The judge took cognizance of the matter and ordered an inquiry."
+  },
+  {
+    "id": 223,
+    "word": "Crazy",
+    "hindi": "पागल / मूर्ख",
+    "answer": "Foolish",
+    "answer_hindi": "मूर्खतापूर्ण / बेवकूफ",
+    "trick": "CRAZY = CR + AZY = hazy mind = foolish/पागल",
+    "sentence": "It would be crazy to invest all your savings in one place."
+  },
+  {
+    "id": 224,
+    "word": "Chivalry",
+    "hindi": "शिष्टता / सज्जनता",
+    "answer": "Courtesy",
+    "answer_hindi": "शिष्टाचार / सौजन्य",
+    "trick": "CHIVALR + Y = chivalrous knight = courtesy/शिष्टाचार",
+    "sentence": "He showed true chivalry by offering his seat to the elderly woman."
+  },
+  {
+    "id": 225,
+    "word": "Charlatan",
+    "hindi": "ढोंगी / नीम-हकीम",
+    "answer": "Fraud",
+    "answer_hindi": "धोखेबाज / ठग",
+    "trick": "CHARLAT + AN = char (जला) + tan = fraud/ढोंगी",
+    "sentence": "The so-called doctor was exposed as a charlatan with no qualifications."
+  },
+  {
+    "id": 226,
+    "word": "Covetous",
+    "hindi": "लालची / लोभी",
+    "answer": "Greedy",
+    "answer_hindi": "लालची / लोभी",
+    "trick": "COVET + OUS = covet (लालसा) करना = greedy/लालची",
+    "sentence": "His covetous nature made him steal from his own colleagues."
+  },
+  {
+    "id": 227,
+    "word": "Coercive",
+    "hindi": "दबावपूर्ण / अनिवार्य",
+    "answer": "Mandatory",
+    "answer_hindi": "अनिवार्य / जरूरी",
+    "trick": "COERCE + IVE = force करना = mandatory/अनिवार्य",
+    "sentence": "The new policy made vaccination coercive for all government workers."
+  },
+  {
+    "id": 228,
+    "word": "Caricature",
+    "hindi": "व्यंग्यचित्र / अतिशयोक्ति",
+    "answer": "Exaggeration",
+    "answer_hindi": "अतिशयोक्ति / बढ़ा-चढ़ाकर कहना",
+    "trick": "CARICATURE = CARIC + ATURE = exaggerated portrait = exaggeration/व्यंग्यचित्र",
+    "sentence": "The political cartoon was a caricature of the minister's policies."
+  },
+  {
+    "id": 229,
+    "word": "Captious",
+    "hindi": "दोष निकालने वाला / आलोचनात्मक",
+    "answer": "Fault-finding",
+    "answer_hindi": "दोष निकालना / आलोचना करना",
+    "trick": "CAPTIOUS = फिर से — fault-finding/दोष निकालना",
+    "sentence": "His captious remarks during the meeting discouraged the team."
+  },
+  {
+    "id": 230,
+    "word": "Cloister",
+    "hindi": "एकांत में रहना / मठ",
+    "answer": "Isolate",
+    "answer_hindi": "अलग करना / एकांत में रखना",
+    "trick": "CLOISTER = CLOI + STER = closed monastery = isolate/एकांत में रखना",
+    "sentence": "She cloistered herself in her room to study for the final exams."
+  },
+  {
+    "id": 231,
+    "word": "Champion",
+    "hindi": "विजेता / समर्थक",
+    "answer": "Winner",
+    "answer_hindi": "विजेता / जेतु",
+    "trick": "CHAMPION = CHAMP + ION = the champ = winner/विजेता",
+    "sentence": "She became the national chess champion at the age of fifteen."
+  },
+  {
+    "id": 232,
+    "word": "Conciliate",
+    "hindi": "मनाना / शांत करना",
+    "answer": "Pacify",
+    "answer_hindi": "शांत करना / मनाना",
+    "trick": "CONCILIATE = CON + CILIATE = council करके pacify = pacify/शांत करना",
+    "sentence": "The manager tried to conciliate the angry customers with a refund."
+  },
+  {
+    "id": 233,
+    "word": "Consummate",
+    "hindi": "पूर्ण / श्रेष्ठ",
+    "answer": "Complete",
+    "answer_hindi": "पूर्ण / संपूर्ण",
+    "trick": "CONSUMM + ATE = consume करके complete = complete/पूर्ण",
+    "sentence": "She was a consummate professional who never missed a deadline."
+  },
+  {
+    "id": 234,
+    "word": "Courtesy",
+    "hindi": "शिष्टाचार / विनम्रता",
+    "answer": "Polite",
+    "answer_hindi": "विनम्र / शिष्ट",
+    "trick": "COURTESY = COURT + ESY = court में polite रहना = polite/शिष्ट",
+    "sentence": "She always treated everyone with courtesy regardless of their position."
+  },
+  {
+    "id": 235,
+    "word": "Chimera",
+    "hindi": "भ्रम / असंभव कल्पना",
+    "answer": "Illusion",
+    "answer_hindi": "भ्रम / काल्पनिक चीज़",
+    "trick": "CHIMERA = mythological creature = illusion/भ्रम",
+    "sentence": "His dream of overnight success was nothing but a chimera."
+  },
+  {
+    "id": 236,
+    "word": "Candescent",
+    "hindi": "चमकीला / प्रदीप्त",
+    "answer": "Luminous",
+    "answer_hindi": "चमकीला / प्रकाशमान",
+    "trick": "CAND + ESCENT = candle जैसा glowing = luminous/प्रकाशमान",
+    "sentence": "The candescent glow of the fireflies lit up the dark forest."
+  },
+  {
+    "id": 237,
+    "word": "Conscript",
+    "hindi": "अनिवार्य सैन्य भर्ती",
+    "answer": "Recruit",
+    "answer_hindi": "भर्ती करना",
+    "trick": "CON + SCRIPT = compulsory script sign करना = recruit/भर्ती करना",
+    "sentence": "During the war, many young men were conscripted into the army."
+  },
+  {
+    "id": 238,
+    "word": "Constrict",
+    "hindi": "संकुचित करना / कसना",
+    "answer": "Tighten",
+    "answer_hindi": "कसना / संकुचित करना",
+    "trick": "CON + STRICT = strict करना = tighten/कसना",
+    "sentence": "The snake began to constrict its prey tightly."
+  },
+  {
+    "id": 239,
+    "word": "Contemplative",
+    "hindi": "विचारशील / ध्यानमग्न",
+    "answer": "Thoughtful",
+    "answer_hindi": "विचारशील / सोचने वाला",
+    "trick": "CONTEMPL + ATIVE = contemplate करने वाला = thoughtful/विचारशील",
+    "sentence": "She sat in a contemplative mood by the river after the long journey."
+  },
+  {
+    "id": 240,
+    "word": "Convoke",
+    "hindi": "बुलाना / आह्वान करना",
+    "answer": "Summon",
+    "answer_hindi": "बुलाना / तलब करना",
+    "trick": "CON + VOKE = voice से बुलाना = summon/बुलाना",
+    "sentence": "The president convoked an emergency session of parliament."
+  },
+  {
+    "id": 241,
+    "word": "Coy",
+    "hindi": "शर्मीला / संकोची",
+    "answer": "Shy",
+    "answer_hindi": "शर्मीला / संकोची",
+    "trick": "COY = CO + Y = coy smile = shy/शर्मीला",
+    "sentence": "She gave a coy smile when asked about her new admirer."
+  },
+  {
+    "id": 242,
+    "word": "Considerable",
+    "hindi": "महत्त्वपूर्ण / काफी",
+    "answer": "Significant",
+    "answer_hindi": "महत्त्वपूर्ण / उल्लेखनीय",
+    "trick": "CONSIDER + ABLE = consider करने योग्य = significant/महत्त्वपूर्ण",
+    "sentence": "There has been considerable improvement in her performance this year."
+  },
+  {
+    "id": 243,
+    "word": "Courageous",
+    "hindi": "साहसी / निडर",
+    "answer": "Bold",
+    "answer_hindi": "साहसी / निडर",
+    "trick": "COURAGE + OUS = courage से भरा = bold/साहसी",
+    "sentence": "The courageous firefighter saved three lives in the burning building."
+  },
+  {
+    "id": 244,
+    "word": "Clever",
+    "hindi": "चतुर / होशियार",
+    "answer": "Intelligent",
+    "answer_hindi": "बुद्धिमान / चतुर",
+    "trick": "CLEVER = CLE + VER = clever = intelligent/चतुर",
+    "sentence": "The clever student solved the puzzle in less than a minute."
+  },
+  {
+    "id": 245,
+    "word": "Cautious",
+    "hindi": "सावधान / एहतियाती",
+    "answer": "Careful",
+    "answer_hindi": "सतर्क / ध्यानपूर्वक",
+    "trick": "CAUTION + OUS = caution से भरा = careful/सावधान",
+    "sentence": "Be cautious while handling sharp instruments in the lab."
+  },
+  {
+    "id": 246,
+    "word": "Circumstantial",
+    "hindi": "परिस्थितिजन्य / विस्तृत",
+    "answer": "Detailed",
+    "answer_hindi": "विस्तृत / विस्तारपूर्वक",
+    "trick": "CIRCUMST + ANTIAL = circumstance = detailed/विस्तृत",
+    "sentence": "The police had only circumstantial evidence against the suspect."
+  },
+  {
+    "id": 247,
+    "word": "Calumniate",
+    "hindi": "बदनाम करना / झूठा आरोप लगाना",
+    "answer": "Defame",
+    "answer_hindi": "बदनाम करना / कलंकित करना",
+    "trick": "CALUMNI + ATE = calumny (झूठा आरोप) = defame/बदनाम करना",
+    "sentence": "He tried to calumniate his rival with false stories in the press."
+  },
+  {
+    "id": 248,
+    "word": "Carnal",
+    "hindi": "भौतिक / कामुक",
+    "answer": "Sensual",
+    "answer_hindi": "इंद्रिय-संबंधी / कामुक",
+    "trick": "CARNAL = CARN (flesh) + AL = sensual/कामुक",
+    "sentence": "The ancient text describes the conflict between spiritual and carnal desires."
+  },
+  {
+    "id": 249,
+    "word": "Carouse",
+    "hindi": "मौज-मस्ती करना / दावत उड़ाना",
+    "answer": "Revel",
+    "answer_hindi": "आनंद मनाना / मस्ती करना",
+    "trick": "CAROUSE = CAR + OUSE = car में revel करना = revel/मौज-मस्ती करना",
+    "sentence": "The team caroused all night after winning the championship."
+  },
+  {
+    "id": 250,
+    "word": "Casanova",
+    "hindi": "प्रेमी / स्त्री-प्रेमी",
+    "answer": "Suitor",
+    "answer_hindi": "प्रेमी / प्रेम-प्रार्थी",
+    "trick": "CASANOVA = Italian lover = suitor/प्रेम-प्रार्थी",
+    "sentence": "He was known as the office Casanova for his many romantic pursuits."
+  },
+  {
+    "id": 251,
+    "word": "Caterwaul",
+    "hindi": "चीखना / तीखी आवाज़ करना",
+    "answer": "Screech",
+    "answer_hindi": "तीखी चीख / चिल्लाहट",
+    "trick": "CATER + WAUL = cat's waul (बिल्ली की आवाज़) = screech/चीखना",
+    "sentence": "The cats began to caterwaul loudly outside the window at midnight."
+  },
+  {
+    "id": 252,
+    "word": "Cauterize",
+    "hindi": "जलाकर बंद करना / शोधन करना",
+    "answer": "Sterilize",
+    "answer_hindi": "निर्जीवाणु बनाना / शोधन करना",
+    "trick": "CAUTER = heat + IZE = heat से sterilize = sterilize/शोधन करना",
+    "sentence": "The doctor used a laser to cauterize the wound to prevent infection."
+  },
+  {
+    "id": 253,
+    "word": "Celerity",
+    "hindi": "तेज़ी / शीघ्रता",
+    "answer": "Swiftness",
+    "answer_hindi": "तेज़ी / फुर्ती",
+    "trick": "CELER = fast (accelerate) + ITY = swiftness/तेज़ी",
+    "sentence": "She completed the task with remarkable celerity."
+  },
+  {
+    "id": 254,
+    "word": "Censorious",
+    "hindi": "आलोचनात्मक / दोष निकालने वाला",
+    "answer": "Critical",
+    "answer_hindi": "आलोचनात्मक / निंदनीय",
+    "trick": "CENSOR + IOUS = censor करने वाला = critical/आलोचनात्मक",
+    "sentence": "The censorious reviewer gave harsh feedback on the novel."
+  },
+  {
+    "id": 255,
+    "word": "Cheeky",
+    "hindi": "ढीठ / बेशर्म",
+    "answer": "Impudent",
+    "answer_hindi": "बेशर्म / ढीठ",
+    "trick": "CHEEKY = CHEEK + Y = cheek (गाल) दिखाना = impudent/बेशर्म",
+    "sentence": "The cheeky student interrupted the teacher with a rude remark."
+  },
+  {
+    "id": 256,
+    "word": "Chivalrous",
+    "hindi": "शिष्ट / वीर",
+    "answer": "Gallant",
+    "answer_hindi": "वीर / शिष्ट",
+    "trick": "CHIVALR + OUS = chivalry = gallant/वीर",
+    "sentence": "The chivalrous knight bowed before the queen with great respect."
+  },
+  {
+    "id": 257,
+    "word": "Chortle",
+    "hindi": "खुशी से हँसना / कुटकुटाना",
+    "answer": "Giggle",
+    "answer_hindi": "खिलखिलाना / हँसना",
+    "trick": "CHORTLE = CHORT + LE = chuckle + chortle = giggle/खिलखिलाना",
+    "sentence": "The children began to chortle when the clown made a funny face."
+  },
+  {
+    "id": 258,
+    "word": "Claptrap",
+    "hindi": "बेकार बातें / बकवास",
+    "answer": "Balderdash",
+    "answer_hindi": "बकवास / बेकार बातें",
+    "trick": "CLAP + TRAP = clap करने के लिए trap = balderdash/बकवास",
+    "sentence": "His speech was full of claptrap that fooled no one."
+  },
+  {
+    "id": 259,
+    "word": "Clout",
+    "hindi": "प्रभाव / दबदबा",
+    "answer": "Influence",
+    "answer_hindi": "प्रभाव / असर",
+    "trick": "CLOUT = CL + OUT = clout (मारना) से influence = influence/प्रभाव",
+    "sentence": "She has great clout in the fashion industry after years of work."
+  },
+  {
+    "id": 260,
+    "word": "Cluster",
+    "hindi": "गुच्छा / समूह",
+    "answer": "Assembly",
+    "answer_hindi": "समूह / सभा",
+    "trick": "CLUSTER = CLUST + ER = cluster of people = assembly/समूह",
+    "sentence": "A cluster of students gathered around the notice board."
+  },
+  {
+    "id": 261,
+    "word": "Coalesce",
+    "hindi": "मिलना / एकत्रित होना",
+    "answer": "Amalgamate",
+    "answer_hindi": "मिलाना / एक होना",
+    "trick": "COALE + SCE = coal pieces जुड़ना = amalgamate/मिलना",
+    "sentence": "The two small parties decided to coalesce before the election."
+  },
+  {
+    "id": 262,
+    "word": "Coax",
+    "hindi": "मनाना / फुसलाना",
+    "answer": "Persuade",
+    "answer_hindi": "राजी करना / मनाना",
+    "trick": "COAX = CO + AX = axe हटाकर मनाना = persuade/फुसलाना",
+    "sentence": "She coaxed the child into eating his vegetables."
+  },
+  {
+    "id": 263,
+    "word": "Coddle",
+    "hindi": "लाड़-प्यार करना / पम्पर करना",
+    "answer": "Pamper",
+    "answer_hindi": "लाड़ करना / दुलारना",
+    "trick": "CODDLE = COD + DLE = cod (मछली) जैसे नरमी से = pamper/लाड-प्यार करना",
+    "sentence": "She tended to coddle her youngest child more than the others."
+  },
+  {
+    "id": 264,
+    "word": "Cognizant",
+    "hindi": "जागरूक / सचेत",
+    "answer": "Aware",
+    "answer_hindi": "जागरूक / सचेत",
+    "trick": "COGNIZ + ANT = cognizance (ज्ञान) = aware/जागरूक",
+    "sentence": "She was fully cognizant of the risks before making the decision."
+  },
+  {
+    "id": 265,
+    "word": "Cognoscente",
+    "hindi": "विशेषज्ञ / पारखी",
+    "answer": "Expert",
+    "answer_hindi": "विशेषज्ञ / माहिर",
+    "trick": "COGNOSC + ENTE = connoisseur type = expert/विशेषज्ञ",
+    "sentence": "Only a true cognoscente could appreciate the subtlety of the painting."
+  },
+  {
+    "id": 266,
+    "word": "Collate",
+    "hindi": "मिलाना / क्रम में लगाना",
+    "answer": "Compare",
+    "answer_hindi": "तुलना करना / मिलाना",
+    "trick": "COLLATE = COL + LATE = collect करके compare = compare/मिलाना",
+    "sentence": "She collated the two reports to find the differences."
+  },
+  {
+    "id": 267,
+    "word": "Comeuppance",
+    "hindi": "उचित दंड / हक़ की सज़ा",
+    "answer": "Punishment",
+    "answer_hindi": "दंड / सज़ा",
+    "trick": "COME + UPPANCE = jo आना था वो आ गया = punishment/उचित दंड",
+    "sentence": "The bully finally got his comeuppance when he was expelled."
+  },
+  {
+    "id": 268,
+    "word": "Commiserate",
+    "hindi": "सहानुभूति देना / दुख बाँटना",
+    "answer": "Sympathize",
+    "answer_hindi": "सहानुभूति व्यक्त करना",
+    "trick": "COMMISER + ATE = misery (दुख) में saath = sympathize/सहानुभूति देना",
+    "sentence": "Her friends came to commiserate with her after she lost the match."
+  },
+  {
+    "id": 269,
+    "word": "Conciliary",
+    "hindi": "सुलह करने वाला / शांति-प्रद",
+    "answer": "Pacifying",
+    "answer_hindi": "शांत करने वाला / समाधानकारी",
+    "trick": "CONCILI + ARY = conciliate = pacifying/शांत करने वाला",
+    "sentence": "The conciliary tone of his letter helped ease the tension."
+  },
+  {
+    "id": 270,
+    "word": "Consignee",
+    "hindi": "प्राप्तकर्ता / माल पाने वाला",
+    "answer": "Recipient",
+    "answer_hindi": "प्राप्तकर्ता / पाने वाला",
+    "trick": "CONSIGN + EE = consignment पाने वाला = recipient/प्राप्तकर्ता",
+    "sentence": "The consignee was informed when the parcel arrived at the warehouse."
+  },
+  {
+    "id": 271,
+    "word": "Constrain",
+    "hindi": "बाधित करना / रोकना",
+    "answer": "Restrict",
+    "answer_hindi": "सीमित करना / रोकना",
+    "trick": "CON + STRAIN = strain करके रोकना = restrict/बाधित करना",
+    "sentence": "Lack of funds constrained the team from expanding its research."
+  },
+  {
+    "id": 272,
+    "word": "Contraption",
+    "hindi": "यंत्र / अजीब मशीन",
+    "answer": "Device",
+    "answer_hindi": "उपकरण / यंत्र",
+    "trick": "CONTRAP + TION = contraption = strange device = device/यंत्र",
+    "sentence": "He invented a bizarre contraption to water his plants automatically."
+  },
+  {
+    "id": 273,
+    "word": "Countervailing",
+    "hindi": "विरोधी / संतुलन करने वाला",
+    "answer": "Opposing",
+    "answer_hindi": "विरोधी / प्रतिकूल",
+    "trick": "COUNTER + VAILING = against + prevailing = opposing/विरोधी",
+    "sentence": "The countervailing forces made it impossible to reach a solution."
+  },
+  {
+    "id": 274,
+    "word": "Crescendo",
+    "hindi": "चरम / उत्कर्ष",
+    "answer": "Climax",
+    "answer_hindi": "चरम बिंदु / उत्कर्ष",
+    "trick": "CRESCENDO = CRESC + ENDO = growing to climax = climax/चरम",
+    "sentence": "The orchestra built to a stunning crescendo at the end of the piece."
+  },
+  {
+    "id": 275,
+    "word": "Crevasse",
+    "hindi": "दरार / गहरी खाई",
+    "answer": "Crack",
+    "answer_hindi": "दरार / टूटन",
+    "trick": "CREVASSE = CREV + ASSE = crevice (दरार) का बड़ा रूप = crack/दरार",
+    "sentence": "The mountaineer nearly fell into a deep crevasse in the glacier."
+  },
+  {
+    "id": 276,
+    "word": "Cruddy",
+    "hindi": "गंदा / घटिया",
+    "answer": "Filthy",
+    "answer_hindi": "गंदा / मैला",
+    "trick": "CRUDDY = CRUD + DY = crude + dirty = filthy/गंदा",
+    "sentence": "The abandoned building was in a cruddy condition inside."
+  },
+  {
+    "id": 277,
+    "word": "Circuitous",
+    "hindi": "घुमावदार / टेढ़ा-मेढ़ा",
+    "answer": "Indirect",
+    "answer_hindi": "अप्रत्यक्ष / घुमावदार",
+    "trick": "CIRCUIT + OUS = circuit जैसा घुमावदार = indirect/घुमावदार",
+    "sentence": "He took a circuitous route to avoid the traffic on the main road."
+  },
+  {
+    "id": 278,
+    "word": "Confer",
+    "hindi": "परामर्श करना / प्रदान करना",
+    "answer": "Consult",
+    "answer_hindi": "सलाह लेना / परामर्श करना",
+    "trick": "CON + FER = conference = consult/परामर्श करना",
+    "sentence": "The principal called a meeting to confer with the senior teachers."
+  },
+  {
+    "id": 279,
+    "word": "Conglomerate",
+    "hindi": "समूह / बड़ी कंपनी",
+    "answer": "Syndicate",
+    "answer_hindi": "संघ / समूह",
+    "trick": "CONGLOMER + ATE = conglomerate = syndicate/समूह",
+    "sentence": "The media conglomerate owns more than fifty television channels."
+  },
+  {
+    "id": 280,
+    "word": "Convenient",
+    "hindi": "सुविधाजनक / उचित",
+    "answer": "Comfortable",
+    "answer_hindi": "आरामदायक / सुविधाजनक",
+    "trick": "CONVENI + ENT = convenience = comfortable/सुविधाजनक",
+    "sentence": "The hotel was conveniently located near the railway station."
+  },
+  {
+    "id": 281,
+    "word": "Convoluted",
+    "hindi": "उलझा हुआ / जटिल",
+    "answer": "Complex",
+    "answer_hindi": "जटिल / पेचीदा",
+    "trick": "CONVOLUT + ED = convolve = complex/जटिल",
+    "sentence": "The convoluted legal language confused even experienced lawyers."
+  },
+  {
+    "id": 282,
+    "word": "Culminate",
+    "hindi": "पराकाष्ठा पर पहुँचना / समाप्त होना",
+    "answer": "Conclude",
+    "answer_hindi": "समाप्त होना / अंत में पहुँचना",
+    "trick": "CULMIN + ATE = peak पर ate = conclude/समाप्त होना",
+    "sentence": "Years of hard work culminated in her winning the national award."
+  }
+]

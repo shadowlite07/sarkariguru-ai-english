@@ -1,0 +1,353 @@
+[
+  {
+    "id": "Q1",
+    "word": "Wavering",
+    "hindi": "asthir",
+    "answer": "Fluctuating",
+    "answer_hindi": "badalta hua",
+    "trick": "Wave ki tarah uparneeche hona",
+    "sentence": "The wavering prices of fuel are a concern for thepublic."
+  },
+  {
+    "id": "Q2",
+    "word": "Weary",
+    "hindi": "thaka hua",
+    "answer": "Exhausted",
+    "answer_hindi": "thaka-manda",
+    "trick": "Weary sounds like VeryTired",
+    "sentence": "After the long trek, the hikers were weary."
+  },
+  {
+    "id": "Q3",
+    "word": "Whimsical",
+    "hindi": "manmauji",
+    "answer": "Funny",
+    "answer_hindi": "mazakiya",
+    "trick": "Whim matlab mann ki mauj",
+    "sentence": "He has a whimsicalsense of humor."
+  },
+  {
+    "id": "Q4",
+    "word": "Wager",
+    "hindi": "shart",
+    "answer": "Bet",
+    "answer_hindi": "daanv",
+    "trick": "Wage (salary) ko bet par lagana",
+    "sentence": "I wouldn't place a wager on that horse."
+  },
+  {
+    "id": "Q5",
+    "word": "Wallow",
+    "hindi": "kichad mein letna",
+    "answer": "Flounder",
+    "answer_hindi": "mushkil se chalna",
+    "trick": "Wall (deewar) ke paas kichad mein wallow karna",
+    "sentence": "Pigs love to wallow in the mud."
+  },
+  {
+    "id": "Q6",
+    "word": "Withdraw",
+    "hindi": "piche hatna",
+    "answer": "Retreat",
+    "answer_hindi": "piche hatna",
+    "trick": "ATM se paise withdraw ya piche hatna",
+    "sentence": "The army wasforced to withdraw from the border."
+  },
+  {
+    "id": "Q7",
+    "word": "Wraith",
+    "hindi": "atma",
+    "answer": "Spirit",
+    "answer_hindi": "rooh",
+    "trick": "Wraith sounds likeRaat (ghost)",
+    "sentence": "The wraith of the lady is said to haunt thecastle."
+  },
+  {
+    "id": "Q8",
+    "word": "Wealthy",
+    "hindi": "ameer",
+    "answer": "Affluent",
+    "answer_hindi": "dhani",
+    "trick": "Well + thy = Well off",
+    "sentence": "She comes from a wealthy family."
+  },
+  {
+    "id": "Q9",
+    "word": "Welter",
+    "hindi": "afra-tafri",
+    "answer": "Turmoil",
+    "answer_hindi": "shorgul",
+    "trick": "Helter-skelter matlab welter",
+    "sentence": "The room was a welter of dirtyclothes and books."
+  },
+  {
+    "id": "Q10",
+    "word": "Wrench",
+    "hindi": "jhatka dena",
+    "answer": "Wrest",
+    "answer_hindi": "chin lena",
+    "trick": "Wrench (paana) setwist karna",
+    "sentence": "He managed to wrench the gun out of the robber'shand."
+  },
+  {
+    "id": "Q11",
+    "word": "Wonderful",
+    "hindi": "adbhut",
+    "answer": "Amazing",
+    "answer_hindi": "shandar",
+    "trick": "Wonder se bhara hua",
+    "sentence": "We had a wonderful time at the party."
+  },
+  {
+    "id": "Q12",
+    "word": "Wholly",
+    "hindi": "poori tarah",
+    "answer": "Entirely",
+    "answer_hindi": "poornroop se",
+    "trick": "Whole matlab saara",
+    "sentence": "The two reports are whollydifferent from each other."
+  },
+  {
+    "id": "Q13",
+    "word": "Weird",
+    "hindi": "ajeeb",
+    "answer": "Unnatural",
+    "answer_hindi": "aprakritik",
+    "trick": "Weird log ajeebhote hain",
+    "sentence": "I heard a weird noise coming from the basement."
+  },
+  {
+    "id": "Q14",
+    "word": "Wrath",
+    "hindi": "gussa",
+    "answer": "Anger",
+    "answer_hindi": "krodh",
+    "trick": "Rath par gusse wala yoddha",
+    "sentence": "Theworkers feared the wrath of the manager."
+  },
+  {
+    "id": "Q15",
+    "word": "Wary",
+    "hindi": "savdhan",
+    "answer": "Gingerly",
+    "answer_hindi": "savdhani se",
+    "trick": "Wary = Beware",
+    "sentence": "Be wary of people who promise quickmoney."
+  },
+  {
+    "id": "Q16",
+    "word": "Wane",
+    "hindi": "ghatna",
+    "answer": "Decline",
+    "answer_hindi": "kam hona",
+    "trick": "Wane sounds like 'Main' (ghatna)",
+    "sentence": "The moon begins to wane after the full moon."
+  },
+  {
+    "id": "Q17",
+    "word": "Waft",
+    "hindi": "behna",
+    "answer": "Drift",
+    "answer_hindi": "hawa meinudna",
+    "trick": "Soft hawa mein waft hona",
+    "sentence": "The smell of perfumewafted through the room."
+  },
+  {
+    "id": "Q18",
+    "word": "Waver",
+    "hindi": "dagmagana",
+    "answer": "Vacillate",
+    "answer_hindi": "hichkichana",
+    "trick": "Wave ki tarahoscillate karna",
+    "sentence": "Do not waver in your determination to succeed."
+  },
+  {
+    "id": "Q19",
+    "word": "Wave",
+    "hindi": "lehar",
+    "answer": "Gesture",
+    "answer_hindi": "ishara",
+    "trick": "Hath se wave (ishara) karna",
+    "sentence": "She gave a friendly wave as she left."
+  },
+  {
+    "id": "Q20",
+    "word": "Waive",
+    "hindi": "chhod dena",
+    "answer": "Relinquish",
+    "answer_hindi": "tyagna",
+    "trick": "Fees waive (maaf) kar dena",
+    "sentence": "The university decided towaive the tuition fees."
+  },
+  {
+    "id": "Q21",
+    "word": "Wanton",
+    "hindi": "laparwah",
+    "answer": "Careless",
+    "answer_hindi": "beparwah",
+    "trick": "Wanton - bad-chalanaur laparwah",
+    "sentence": "It was a wanton destruction of public property."
+  },
+  {
+    "id": "Q22",
+    "word": "Wreck",
+    "hindi": "nuksan pahunchana",
+    "answer": "Damage",
+    "answer_hindi": "vinash",
+    "trick": "Ship wreck (jahaz ka malba)",
+    "sentence": "Acar crash can wreck your life."
+  },
+  {
+    "id": "Q23",
+    "word": "Wont",
+    "hindi": "aadat",
+    "answer": "Habitual",
+    "answer_hindi": "abhyast",
+    "trick": "Wont = Want(habit)",
+    "sentence": "He was wont to go for a walk every morning."
+  },
+  {
+    "id": "Q24",
+    "word": "Wary",
+    "hindi": "chaukanna",
+    "answer": "Cautious",
+    "answer_hindi": "savdhan",
+    "trick": "Beware of danger",
+    "sentence": "The catgave the dog a wary look."
+  },
+  {
+    "id": "Q25",
+    "word": "Wean",
+    "hindi": "chhudana",
+    "answer": "Deprive",
+    "answer_hindi": "vanchit karna",
+    "trick": "Buri aadat sewean (chhudana) karna",
+    "sentence": "It is hard to wean a baby off thebottle."
+  },
+  {
+    "id": "Q26",
+    "word": "Warrant",
+    "hindi": "uchit thehrana",
+    "answer": "Justify",
+    "answer_hindi": "sahi siddh karna",
+    "trick": "Arrest warrant(adhikar)",
+    "sentence": "The situation does not warrant such a harshreaction."
+  },
+  {
+    "id": "Q27",
+    "word": "Wilful",
+    "hindi": "ziddi",
+    "answer": "Stubborn",
+    "answer_hindi": "hathi",
+    "trick": "Will (marzi) chalane wala",
+    "sentence": "The willful child refused to eat his vegetables."
+  },
+  {
+    "id": "Q28",
+    "word": "Wan",
+    "hindi": "kamzor",
+    "answer": "Pale",
+    "answer_hindi": "peela",
+    "trick": "Wan = Weak and pale",
+    "sentence": "She looked wan and tired after thesurgery."
+  },
+  {
+    "id": "Q29",
+    "word": "Wilt",
+    "hindi": "murjhana",
+    "answer": "Fade",
+    "answer_hindi": "dhundhla padna",
+    "trick": "Poudha wilt (murjha) gaya",
+    "sentence": "Cut flowers will wilt if you don't put them in water."
+  },
+  {
+    "id": "Q30",
+    "word": "Whip",
+    "hindi": "chabuk marna",
+    "answer": "Punish",
+    "answer_hindi": "saza dena",
+    "trick": "Whip se saza dena",
+    "sentence": "Therider used a whip to speed up the horse."
+  },
+  {
+    "id": "Q31",
+    "word": "Wangle",
+    "hindi": "jugad karna",
+    "answer": "Manipulate",
+    "answer_hindi": "chalaki sepaana",
+    "trick": "Angle se wangle karna",
+    "sentence": "He tried to wangle aninvitation to the party."
+  },
+  {
+    "id": "Q32",
+    "word": "Wicked",
+    "hindi": "dusht",
+    "answer": "Evil",
+    "answer_hindi": "bura",
+    "trick": "Wicked witch of the West",
+    "sentence": "That was a wicked thing to do to a child."
+  },
+  {
+    "id": "Q33",
+    "word": "Withhold",
+    "hindi": "rok lena",
+    "answer": "Restrain",
+    "answer_hindi": "dabalena",
+    "trick": "With + Hold (pakad kar rakhna)",
+    "sentence": "The bank decidedto withhold the information."
+  },
+  {
+    "id": "Q34",
+    "word": "Wayward",
+    "hindi": "manmauji",
+    "answer": "Capricious",
+    "answer_hindi": "asthir",
+    "trick": "Way(rasta) badalte rehna",
+    "sentence": "The wayward youth was difficult tomanage."
+  },
+  {
+    "id": "Q35",
+    "word": "Wield",
+    "hindi": "istemal karna",
+    "answer": "Use",
+    "answer_hindi": "chalana",
+    "trick": "Wield a sword (talwar chalana)",
+    "sentence": "The king wields great power over his subjects."
+  },
+  {
+    "id": "Q36",
+    "word": "Wanton",
+    "hindi": "dheet",
+    "answer": "Reckless",
+    "answer_hindi": "laparwah",
+    "trick": "Wanton destruction",
+    "sentence": "The wanton disregard forsafety caused the accident."
+  },
+  {
+    "id": "Q37",
+    "word": "Wean",
+    "hindi": "aadatdalna",
+    "answer": "Accustom",
+    "answer_hindi": "abhyast",
+    "trick": "Nayi cheez kaabhyas karana",
+    "sentence": "The teacher tried to wean the students to hardwork."
+  },
+  {
+    "id": "Q38",
+    "word": "Wondrous",
+    "hindi": "adbhut",
+    "answer": "Marvelous",
+    "answer_hindi": "shandar",
+    "trick": "Wonderful ka bhai wondrous",
+    "sentence": "The view from the top was truly wondrous."
+  },
+  {
+    "id": "Q39",
+    "word": "Wretched",
+    "hindi": "bechara",
+    "answer": "Miserable",
+    "answer_hindi": "dukhad",
+    "trick": "Wretched life (buri halat)",
+    "sentence": "The prisoners lived inwretched conditions."
+  }
+]

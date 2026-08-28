@@ -1,0 +1,554 @@
+[
+  {
+    "id": 769,
+    "idiom": "To make bricks without straw",
+    "english_meaning": "Work without resources",
+    "hindi_meaning": "साधन बिना काम करना (बिना सुविधा)"
+  },
+  {
+    "id": 770,
+    "idiom": "To make one's mark",
+    "english_meaning": "become successful or famous",
+    "hindi_meaning": "पहचान बनाना"
+  },
+  {
+    "id": 771,
+    "idiom": "To meet one's waterloo",
+    "english_meaning": "suffer defeat",
+    "hindi_meaning": "करारी हार खाना (पराजित होना)"
+  },
+  {
+    "id": 772,
+    "idiom": "To miss the bus",
+    "english_meaning": "miss an opportunity",
+    "hindi_meaning": "अवसर चूक जाना"
+  },
+  {
+    "id": 773,
+    "idiom": "To oil the hinges of silence",
+    "english_meaning": "Bribe for silence",
+    "hindi_meaning": "चुप रहने के लिए रिश्वत देना (मुंह बंद करना)"
+  },
+  {
+    "id": 774,
+    "idiom": "To pick/take up the gauntlet",
+    "english_meaning": "To accept a challenge",
+    "hindi_meaning": "चुनौती स्वीकार करना"
+  },
+  {
+    "id": 775,
+    "idiom": "To play the second fiddle",
+    "english_meaning": "to support another while accepting inferior status",
+    "hindi_meaning": "दूसरे स्थान की भूमिका निभाना"
+  },
+  {
+    "id": 776,
+    "idiom": "To play with fire",
+    "english_meaning": "take a dangerous risk",
+    "hindi_meaning": "खतरा मोल लेना"
+  },
+  {
+    "id": 777,
+    "idiom": "To pop the question",
+    "english_meaning": "To propose marriage",
+    "hindi_meaning": "शादी का प्रस्ताव देना"
+  },
+  {
+    "id": 778,
+    "idiom": "To pull up",
+    "english_meaning": "check oneself",
+    "hindi_meaning": "खुद को रोकना (संभल जाना)"
+  },
+  {
+    "id": 779,
+    "idiom": "To raise the wind",
+    "english_meaning": "To obtain the necessary funds",
+    "hindi_meaning": "धन की व्यवस्था करना"
+  },
+  {
+    "id": 780,
+    "idiom": "To raise the wind",
+    "english_meaning": "To obtain the necessary funds",
+    "hindi_meaning": "आवश्यक धन की व्यवस्था करना"
+  },
+  {
+    "id": 781,
+    "idiom": "To send to Coventry",
+    "english_meaning": "Ignore completely",
+    "hindi_meaning": "पूरी तरह नजरअंदाज करना (बहिष्कार करना)"
+  },
+  {
+    "id": 782,
+    "idiom": "To shake in one's shoes",
+    "english_meaning": "be afraid",
+    "hindi_meaning": "डर जाना (कांप उठना)"
+  },
+  {
+    "id": 783,
+    "idiom": "To sit at someone's feet",
+    "english_meaning": "To attend upon as someone's disciple",
+    "hindi_meaning": "किसी का शिष्य बनकर सीखना"
+  },
+  {
+    "id": 784,
+    "idiom": "To smell a rat",
+    "english_meaning": "To have reason to suspect",
+    "hindi_meaning": "शक होना"
+  },
+  {
+    "id": 785,
+    "idiom": "To stand one's ground",
+    "english_meaning": "To refuse to change opinion",
+    "hindi_meaning": "अपनी बात पर अड़े रहना"
+  },
+  {
+    "id": 786,
+    "idiom": "To stick one's neck out",
+    "english_meaning": "To take a risk",
+    "hindi_meaning": "जोखिम उठाना"
+  },
+  {
+    "id": 787,
+    "idiom": "To sup(रात का खाना खाना) with the devil",
+    "english_meaning": "Deal with bad people",
+    "hindi_meaning": "बुरे लोगों से संबंध रखना (साथ देना)"
+  },
+  {
+    "id": 788,
+    "idiom": "To take stock of",
+    "english_meaning": "To think carefully",
+    "hindi_meaning": "गहराई से विचार करना"
+  },
+  {
+    "id": 789,
+    "idiom": "To take the veil",
+    "english_meaning": "become a nun",
+    "hindi_meaning": "सन्यासिनी बनना"
+  },
+  {
+    "id": 790,
+    "idiom": "To the manner born",
+    "english_meaning": "naturally suited",
+    "hindi_meaning": "स्वभाव से उपयुक्त"
+  },
+  {
+    "id": 791,
+    "idiom": "To throw dust in one's eyes",
+    "english_meaning": "To mislead someone by tricks",
+    "hindi_meaning": "छल-कपट से किसी को गुमराह करना"
+  },
+  {
+    "id": 792,
+    "idiom": "Toe the line",
+    "english_meaning": "obey rules exactly",
+    "hindi_meaning": "नियमों का पालन करना (आज्ञा मानना)"
+  },
+  {
+    "id": 793,
+    "idiom": "Token strike",
+    "english_meaning": "Symbolic strike",
+    "hindi_meaning": "सांकेतिक हड़ताल (प्रतीकात्मक विरोध)"
+  },
+  {
+    "id": 794,
+    "idiom": "Too many irons in the fire",
+    "english_meaning": "having multiple tasks to complete",
+    "hindi_meaning": "एक साथ बहुत सारे काम होना"
+  },
+  {
+    "id": 795,
+    "idiom": "Took to his heels",
+    "english_meaning": "Ran away quickly",
+    "hindi_meaning": "भाग खड़ा होना"
+  },
+  {
+    "id": 796,
+    "idiom": "Tooth and nail",
+    "english_meaning": "with full force",
+    "hindi_meaning": "पूरी ताकत से (जी-जान लगाकर)"
+  },
+  {
+    "id": 797,
+    "idiom": "Top-notch",
+    "english_meaning": "of highest possible quality",
+    "hindi_meaning": "सर्वोत्तम गुणवत्ता वाला"
+  },
+  {
+    "id": 798,
+    "idiom": "Touch upon",
+    "english_meaning": "To mention briefly",
+    "hindi_meaning": "संक्षेप में उल्लेख करना"
+  },
+  {
+    "id": 799,
+    "idiom": "Tout de suite",
+    "english_meaning": "Immediately",
+    "hindi_meaning": "तुरंत (फौरन)"
+  },
+  {
+    "id": 800,
+    "idiom": "Trip the light fantastic",
+    "english_meaning": "To dance nimbly or with a light, fancy step",
+    "hindi_meaning": "हल्के और फुर्तीले कदमों से नाचना"
+  },
+  {
+    "id": 801,
+    "idiom": "True colours",
+    "english_meaning": "True personality",
+    "hindi_meaning": "असली स्वभाव"
+  },
+  {
+    "id": 802,
+    "idiom": "True-blue",
+    "english_meaning": "Loyal and steadfast",
+    "hindi_meaning": "वफादार और दृढ़"
+  },
+  {
+    "id": 803,
+    "idiom": "Turn a blind eye",
+    "english_meaning": "ignore deliberately",
+    "hindi_meaning": "जानबूझकर अनदेखा करना (नजरअंदाज करना)"
+  },
+  {
+    "id": 804,
+    "idiom": "Turn a deaf ear to",
+    "english_meaning": "To disregard or ignore something",
+    "hindi_meaning": "किसी बात को अनसुना या नजरअंदाज करना"
+  },
+  {
+    "id": 805,
+    "idiom": "Turn down",
+    "english_meaning": "Reject something",
+    "hindi_meaning": "ठुकराना"
+  },
+  {
+    "id": 806,
+    "idiom": "Turn one's coat",
+    "english_meaning": "To change one's opinion, side, or loyalty",
+    "hindi_meaning": "अपना पक्ष या विचार बदल लेना"
+  },
+  {
+    "id": 807,
+    "idiom": "Turn one's stomach",
+    "english_meaning": "Cause disgust",
+    "hindi_meaning": "घृणा पैदा करना (घिन दिलाना)"
+  },
+  {
+    "id": 808,
+    "idiom": "Turn out",
+    "english_meaning": "Prove to be",
+    "hindi_meaning": "साबित होना"
+  },
+  {
+    "id": 809,
+    "idiom": "Turn over a new leaf",
+    "english_meaning": "start afresh",
+    "hindi_meaning": "नई शुरुआत करना"
+  },
+  {
+    "id": 810,
+    "idiom": "Turn the tide",
+    "english_meaning": "Change the situation",
+    "hindi_meaning": "हालात बदल देना (पलट देना)"
+  },
+  {
+    "id": 811,
+    "idiom": "Turn the tide",
+    "english_meaning": "To change or reverse something dramatically",
+    "hindi_meaning": "स्थिति को नाटकीय रूप से बदल देना"
+  },
+  {
+    "id": 812,
+    "idiom": "Turn topsy-turvy",
+    "english_meaning": "change completely",
+    "hindi_meaning": "उलट-पुलट कर देना (पूरी तरह बदलना)"
+  },
+  {
+    "id": 813,
+    "idiom": "Turn up",
+    "english_meaning": "Arrive",
+    "hindi_meaning": "पहुँचना"
+  },
+  {
+    "id": 814,
+    "idiom": "Turncoat",
+    "english_meaning": "Someone who deserts one group to join another",
+    "hindi_meaning": "दल-बदलू व्यक्ति"
+  },
+  {
+    "id": 815,
+    "idiom": "Turned a deaf ear to",
+    "english_meaning": "Disregarded",
+    "hindi_meaning": "अनसुना करना"
+  },
+  {
+    "id": 816,
+    "idiom": "Turned a deaf ear to",
+    "english_meaning": "Disregarded",
+    "hindi_meaning": "अनसुना करना"
+  },
+  {
+    "id": 817,
+    "idiom": "Two peas in a pod",
+    "english_meaning": "Very similar to each other",
+    "hindi_meaning": "एक-दूसरे से बहुत समान"
+  },
+  {
+    "id": 818,
+    "idiom": "Ulterior intentions",
+    "english_meaning": "hidden motives",
+    "hindi_meaning": "छिपा हुआ उद्देश्य"
+  },
+  {
+    "id": 819,
+    "idiom": "Under her belt",
+    "english_meaning": "achieved/experienced",
+    "hindi_meaning": "अनुभव या उपलब्धि प्राप्त होना"
+  },
+  {
+    "id": 820,
+    "idiom": "Under the nose",
+    "english_meaning": "In full view of somebody",
+    "hindi_meaning": "आँखों के सामने"
+  },
+  {
+    "id": 821,
+    "idiom": "Under the table",
+    "english_meaning": "making or receiving payments secretly",
+    "hindi_meaning": "चोरी-छिपे पैसे या रिश्वत देना-लेना"
+  },
+  {
+    "id": 822,
+    "idiom": "Under the weather",
+    "english_meaning": "Slightly unwell or in low spirits",
+    "hindi_meaning": "थोड़ा अस्वस्थ (उदास)"
+  },
+  {
+    "id": 823,
+    "idiom": "Up against the wall",
+    "english_meaning": "failure seems imminent",
+    "hindi_meaning": "असफलता निकट लगना"
+  },
+  {
+    "id": 824,
+    "idiom": "Up the ante",
+    "english_meaning": "increase demands",
+    "hindi_meaning": "मांग बढ़ाना (दांव बढ़ाना)"
+  },
+  {
+    "id": 825,
+    "idiom": "Vote with one's feet",
+    "english_meaning": "To indicate an opinion by being present or absent",
+    "hindi_meaning": "उपस्थित या अनुपस्थित रहकर अपनी राय बताना"
+  },
+  {
+    "id": 826,
+    "idiom": "Walk a tightrope",
+    "english_meaning": "To act carefully in a difficult situation",
+    "hindi_meaning": "कठिन परिस्थिति में सावधानी से काम करना"
+  },
+  {
+    "id": 827,
+    "idiom": "Walking on air",
+    "english_meaning": "To be very happy",
+    "hindi_meaning": "बहुत खुश होना"
+  },
+  {
+    "id": 828,
+    "idiom": "Walking on eggshells",
+    "english_meaning": "careful not to offend or upset others",
+    "hindi_meaning": "किसी को नाराज न करने के लिए बहुत सावधानी से व्यवहार करना"
+  },
+  {
+    "id": 829,
+    "idiom": "Water under the bridge",
+    "english_meaning": "past and forgotten",
+    "hindi_meaning": "बीती बात (पुरानी बात)"
+  },
+  {
+    "id": 830,
+    "idiom": "Waxed and waned",
+    "english_meaning": "Increased and decreased",
+    "hindi_meaning": "घटता-बढ़ता रहना (उतार-चढ़ाव)"
+  },
+  {
+    "id": 831,
+    "idiom": "Weal and woe",
+    "english_meaning": "joy and sorrow",
+    "hindi_meaning": "सुख-दुख"
+  },
+  {
+    "id": 832,
+    "idiom": "Wear out (थकना) one's welcome",
+    "english_meaning": "Stay too long",
+    "hindi_meaning": "जरूरत से ज्यादा रुकना (बोझ बनना)"
+  },
+  {
+    "id": 833,
+    "idiom": "Wear your heart on your sleeve",
+    "english_meaning": "To openly display one's emotions",
+    "hindi_meaning": "अपनी भावनाओं को खुलकर व्यक्त करना"
+  },
+  {
+    "id": 834,
+    "idiom": "Wearing her heart on her sleeve",
+    "english_meaning": "To openly and freely express one's emotions",
+    "hindi_meaning": "भावनाएँ खुलकर व्यक्त करना"
+  },
+  {
+    "id": 835,
+    "idiom": "Weasel words",
+    "english_meaning": "Unclear or misleading words",
+    "hindi_meaning": "अस्पष्ट या भ्रामक शब्द"
+  },
+  {
+    "id": 836,
+    "idiom": "Weigh down",
+    "english_meaning": "To burden someone heavily",
+    "hindi_meaning": "किसी पर भारी बोझ डालना"
+  },
+  {
+    "id": 837,
+    "idiom": "Weigh in on",
+    "english_meaning": "To give an opinion",
+    "hindi_meaning": "अपनी राय देना"
+  },
+  {
+    "id": 838,
+    "idiom": "When pigs fly",
+    "english_meaning": "never happen",
+    "hindi_meaning": "कभी न होना (असंभव)"
+  },
+  {
+    "id": 839,
+    "idiom": "When the crunch comes",
+    "english_meaning": "At the moment of decision or when something important must be decided",
+    "hindi_meaning": "निर्णय के महत्वपूर्ण क्षण पर"
+  },
+  {
+    "id": 840,
+    "idiom": "Whisk away",
+    "english_meaning": "To take away suddenly and quickly",
+    "hindi_meaning": "अचानक जल्दी से ले जाना"
+  },
+  {
+    "id": 841,
+    "idiom": "Whistle in the dark",
+    "english_meaning": "pretend to be brave",
+    "hindi_meaning": "डर छिपाकर बहादुरी दिखाना (हिम्मत दिखाना)"
+  },
+  {
+    "id": 842,
+    "idiom": "Will O' the wisp",
+    "english_meaning": "Elusive or deceptive",
+    "hindi_meaning": "भ्रामक, हाथ न आने वाला"
+  },
+  {
+    "id": 843,
+    "idiom": "Wind down",
+    "english_meaning": "relax",
+    "hindi_meaning": "आराम करना (तनाव कम करना)"
+  },
+  {
+    "id": 844,
+    "idiom": "Wind down",
+    "english_meaning": "To relax after a period of activity",
+    "hindi_meaning": "काम के बाद आराम करना"
+  },
+  {
+    "id": 845,
+    "idiom": "Wind up",
+    "english_meaning": "To close a business",
+    "hindi_meaning": "व्यवसाय बंद करना"
+  },
+  {
+    "id": 846,
+    "idiom": "With a grain of salt",
+    "english_meaning": "with some doubt",
+    "hindi_meaning": "संदेह के साथ"
+  },
+  {
+    "id": 847,
+    "idiom": "With open arms",
+    "english_meaning": "warmly welcome",
+    "hindi_meaning": "खुले दिल से स्वागत करना"
+  },
+  {
+    "id": 848,
+    "idiom": "With tongue in cheek",
+    "english_meaning": "Humorous or joking while appearing serious",
+    "hindi_meaning": "गंभीर दिखते हुए मज़ाकिया ढंग से कहना"
+  },
+  {
+    "id": 849,
+    "idiom": "Won his laurels",
+    "english_meaning": "Acquired distinction",
+    "hindi_meaning": "सम्मान या प्रसिद्धि प्राप्त करना"
+  },
+  {
+    "id": 850,
+    "idiom": "Wonder about",
+    "english_meaning": "To think about curiously",
+    "hindi_meaning": "जिज्ञासा से सोचना"
+  },
+  {
+    "id": 851,
+    "idiom": "Work like a dog",
+    "english_meaning": "Work very hard",
+    "hindi_meaning": "बहुत मेहनत करना (कड़ी मेहनत)"
+  },
+  {
+    "id": 852,
+    "idiom": "Work one's fingers to the bone",
+    "english_meaning": "To work very hard",
+    "hindi_meaning": "बहुत मेहनत करना"
+  },
+  {
+    "id": 853,
+    "idiom": "Working against the clock",
+    "english_meaning": "Working very hard in less time",
+    "hindi_meaning": "कम समय में बहुत मेहनत करना"
+  },
+  {
+    "id": 854,
+    "idiom": "Wrap someone in cotton wool",
+    "english_meaning": "Overprotect someone",
+    "hindi_meaning": "जरूरत से ज्यादा सुरक्षा करना (अधिक बचाव)"
+  },
+  {
+    "id": 855,
+    "idiom": "Wrapping my head around it",
+    "english_meaning": "Understanding something complicated",
+    "hindi_meaning": "किसी जटिल बात को समझना"
+  },
+  {
+    "id": 856,
+    "idiom": "Yellow journalism",
+    "english_meaning": "sensational false reporting",
+    "hindi_meaning": "भ्रामक पत्रकारिता (पीत पत्रकारिता)"
+  },
+  {
+    "id": 857,
+    "idiom": "Yeoman's service",
+    "english_meaning": "excellent service",
+    "hindi_meaning": "उत्कृष्ट सेवा"
+  },
+  {
+    "id": 858,
+    "idiom": "You scratch my back, i'll scratch yours",
+    "english_meaning": "mutual favour",
+    "hindi_meaning": "आपसी मदद (लेन-देन की सहायता)"
+  },
+  {
+    "id": 859,
+    "idiom": "You scratch my back, I'll scratch yours",
+    "english_meaning": "To help each other through mutual favour",
+    "hindi_meaning": "एक-दूसरे की मदद करना (पारस्परिक लाभ)"
+  },
+  {
+    "id": 860,
+    "idiom": "You snooze, you lose",
+    "english_meaning": "don't hesitate or delay",
+    "hindi_meaning": "देरी करोगे तो मौका खो दोगे"
+  }
+]

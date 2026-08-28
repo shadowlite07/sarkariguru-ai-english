@@ -1,0 +1,126 @@
+[
+  {
+    "id": 2,
+    "word": "Euthanasia",
+    "english_meaning": "The practice of intentionally ending a life painlessly to relieve incurable suffering",
+    "hindi_meaning": "इच्छामृत्यु",
+    "trick": "EU = Good + THANATOS = Death — achhi maut (dard se mukti)"
+  },
+  {
+    "id": 3,
+    "word": "Foeticide",
+    "english_meaning": "Killing of an unborn baby",
+    "hindi_meaning": "भ्रूण हत्या",
+    "trick": ""
+  },
+  {
+    "id": 4,
+    "word": "Fratricide",
+    "english_meaning": "The illegal act of murdering one's own brother or sister",
+    "hindi_meaning": "भाई/बहन की हत्या",
+    "trick": "FRATRI = Brother (fraternity = bhai chara) + CIDE = Kill"
+  },
+  {
+    "id": 5,
+    "word": "Genocide",
+    "english_meaning": "The deliberate killing of a large group, especially an ethnic group",
+    "hindi_meaning": "नरसंहार",
+    "trick": "GENO = Race/People (gene = nali) + CIDE — ek poori jati ka khaatma"
+  },
+  {
+    "id": 6,
+    "word": "Homicide",
+    "english_meaning": "The killing of one person by another",
+    "hindi_meaning": "मानव-हत्या",
+    "trick": "HOMO = Human + CIDE — insaan ka insaan ko marna"
+  },
+  {
+    "id": 7,
+    "word": "Infanticide",
+    "english_meaning": "The killing of an infant",
+    "hindi_meaning": "शिशु-हत्या",
+    "trick": "INFANT (baby) + CIDE — bachche ko maarna"
+  },
+  {
+    "id": 8,
+    "word": "Matricide",
+    "english_meaning": "The act of killing one's own mother",
+    "hindi_meaning": "मातृ-हत्या",
+    "trick": "MATRI = Mother (matriarch = maa jaise) + CIDE"
+  },
+  {
+    "id": 9,
+    "word": "Patricide",
+    "english_meaning": "The deliberate criminal act of killing one's own biological father",
+    "hindi_meaning": "पिता-हत्या",
+    "trick": "PATRI = Father (patriarch = pita jaise) + CIDE"
+  },
+  {
+    "id": 10,
+    "word": "Regicide",
+    "english_meaning": "Killing a king",
+    "hindi_meaning": "राजा की हत्या",
+    "trick": "Regi (Royal) + Cide (Kill)"
+  },
+  {
+    "id": 11,
+    "word": "Suicide",
+    "english_meaning": "The act of killing oneself intentionally",
+    "hindi_meaning": "आत्महत्या",
+    "trick": "SUI = Self (Latin) + CIDE — khud ko khatam karna"
+  },
+  {
+    "id": 12,
+    "word": "Algaecide",
+    "english_meaning": "A substance for killing algae",
+    "hindi_meaning": "शैवालनाशक"
+  },
+  {
+    "id": 13,
+    "word": "Avicide",
+    "english_meaning": "The killing of birds",
+    "hindi_meaning": "पक्षियों की हत्या"
+  },
+  {
+    "id": 14,
+    "word": "Capital punishment",
+    "english_meaning": "The legal killing of someone as punishment for a crime",
+    "hindi_meaning": "मृत्युदंड"
+  },
+  {
+    "id": 15,
+    "word": "Carnage",
+    "english_meaning": "The ruthless killing of a large number of people",
+    "hindi_meaning": "नरसंहार"
+  },
+  {
+    "id": 16,
+    "word": "Filicide",
+    "english_meaning": "The killing of one's own child",
+    "hindi_meaning": "संतान हत्या"
+  },
+  {
+    "id": 17,
+    "word": "Parricide",
+    "english_meaning": "The crime of killing a parent or close relative",
+    "hindi_meaning": "स्वजन-हत्या"
+  },
+  {
+    "id": 18,
+    "word": "Pesticide",
+    "english_meaning": "A substance used for killing pests",
+    "hindi_meaning": "कीटनाशक"
+  },
+  {
+    "id": 19,
+    "word": "Sororicide",
+    "english_meaning": "The killing of one's sister",
+    "hindi_meaning": "बहन की हत्या"
+  },
+  {
+    "id": 20,
+    "word": "Vaticide",
+    "english_meaning": "The killing of a prophet",
+    "hindi_meaning": "पैगंबर की हत्या"
+  }
+]

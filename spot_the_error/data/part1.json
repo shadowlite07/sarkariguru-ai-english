@@ -1,0 +1,227 @@
+[
+  {
+    "id": 1,
+    "passage": "Rohan has told his friends that he will discuss the project with his mentor when he will meet him tomorrow.",
+    "segments": {
+      "a": "Rohan has told his friends that",
+      "b": "he will discuss the project",
+      "c": "with his mentor when",
+      "d": "he will meet him tomorrow."
+    },
+    "answer": "d",
+    "error_text": "will meet",
+    "correction": "meets",
+    "explanation": "In conditional clauses or time clauses (introduced by 'when', 'if', 'until', etc.) referring to the future, the Simple Present Tense is used instead of the Future Tense.",
+    "topic": "Conditionals / Tense"
+  },
+  {
+    "id": 2,
+    "passage": "The only disadvantage with teaching is repeating the same curriculum again and again.",
+    "segments": {
+      "a": "The only disadvantage with teaching",
+      "b": "is repeating the same",
+      "c": "curriculum again and again.",
+      "d": "No error"
+    },
+    "answer": "a",
+    "error_text": "disadvantage with",
+    "correction": "disadvantage of",
+    "explanation": "The word 'disadvantage' is followed by the preposition 'of' when indicating a drawback of a specific thing or activity.",
+    "topic": "Fixed Prepositions"
+  },
+  {
+    "id": 3,
+    "passage": "The assignment, which the teacher had instructed should have been completed before the deadline, were finally submitted a day after the due date.",
+    "segments": {
+      "a": "The assignment, which the teacher had instructed",
+      "b": "should have been completed before the deadline,",
+      "c": "were finally submitted",
+      "d": "a day after the due date."
+    },
+    "answer": "c",
+    "error_text": "were",
+    "correction": "was",
+    "explanation": "The subject of the sentence is 'The assignment' (singular), so the verb should be the singular 'was' instead of the plural 'were'.",
+    "topic": "Subject-Verb Agreement"
+  },
+  {
+    "id": 4,
+    "passage": "The HR head made the assistant resubmitting all the documentation after discovering a discrepancy in the date of joining for three contractual employees.",
+    "segments": {
+      "a": "The HR head made the assistant resubmitting",
+      "b": "all the documentation after discovering",
+      "c": "a discrepancy in the date of joining",
+      "d": "for three contractual employees."
+    },
+    "answer": "a",
+    "error_text": "resubmitting",
+    "correction": "resubmit",
+    "explanation": "When the causative verb 'make' is used in the active voice, it is followed by an object and then a 'Bare Infinitive' (V1 without 'to').",
+    "topic": "Causative Verbs"
+  },
+  {
+    "id": 5,
+    "passage": "Never the lonely traveller had witnessed such beauty beneath the fading twilight of the distant hills.",
+    "segments": {
+      "a": "Never",
+      "b": "the lonely traveller had witnessed such beauty",
+      "c": "beneath the fading twilight",
+      "d": "of the distant hills."
+    },
+    "answer": "b",
+    "error_text": "the lonely traveller had witnessed",
+    "correction": "had the lonely traveller witnessed",
+    "explanation": "When a sentence starts with a negative adverb like 'Never', 'Hardly', or 'Seldom', inversion must occur where the helping verb comes before the subject.",
+    "topic": "Inversion"
+  },
+  {
+    "id": 6,
+    "passage": "As geopolitical tensions escalate in the Middle East, the Iranian supreme leader issued a formal statement to the press, speaking as though his regional proxy forces are fully prepared to launch a coordinated retaliation against Israel.",
+    "segments": {
+      "a": "the Iranian supreme leader",
+      "b": "issued a formal statement to the press,",
+      "c": "speaking as though his regional proxy forces are fully prepared to launch a coordinated retaliation against Israel.",
+      "d": "No error"
+    },
+    "answer": "c",
+    "error_text": "are fully prepared",
+    "correction": "were fully prepared",
+    "explanation": "Unreal/hypothetical comparison after 'as though' or 'as if' typically takes the Simple Past Tense (were) to denote an unreal situation or imagination.",
+    "topic": "Subjunctive Mood / Tense"
+  },
+  {
+    "id": 7,
+    "passage": "After the concert was over, they went to restaurant, had dinner together and talked until midnight.",
+    "segments": {
+      "a": "After the concert was over,",
+      "b": "they went to restaurant,",
+      "c": "had dinner together",
+      "d": "and talked until midnight."
+    },
+    "answer": "b",
+    "error_text": "to restaurant",
+    "correction": "to a restaurant",
+    "explanation": "'Restaurant' is a singular countable noun. It requires an article ('a' or 'the') before it when mentioned in a general or specific context.",
+    "topic": "Articles"
+  },
+  {
+    "id": 8,
+    "passage": "The company specialises at designing, crafting and manufacturing exquisite, high-quality furniture of exceptional craftsmanship.",
+    "segments": {
+      "a": "The company specialises at",
+      "b": "designing, crafting and manufacturing",
+      "c": "exquisite, high-quality furniture",
+      "d": "of exceptional craftsmanship."
+    },
+    "answer": "a",
+    "error_text": "specialises at",
+    "correction": "specialises in",
+    "explanation": "The verb 'specialise' takes the fixed preposition 'in', not 'at'.",
+    "topic": "Fixed Prepositions"
+  },
+  {
+    "id": 9,
+    "passage": "When Tom failed in his test, his father was too much painful.",
+    "segments": {
+      "a": "When Tom failed in his test, his father was too much painfully.",
+      "b": "When Tom failed in his test, his father was so painful.",
+      "c": "When Tom failed in his test, his father was too much painful.",
+      "d": "When Tom failed in his test, it was too painful for his father."
+    },
+    "answer": "d",
+    "error_text": "his father was too much painful",
+    "correction": "it was too painful for his father",
+    "explanation": "'Painful' is an adjective. A person cannot be 'painful'; a situation is painful for a person. Also, 'much too' is used with adjectives, while 'too much' is used with nouns.",
+    "topic": "Adjectives / Usage"
+  },
+  {
+    "id": 10,
+    "passage": "It is difficult to live by the societal expectations when one has fewer resources.",
+    "segments": {
+      "a": "It is difficult to live by",
+      "b": "the societal expectations",
+      "c": "when one has",
+      "d": "fewer resources."
+    },
+    "answer": "a",
+    "error_text": "live by",
+    "correction": "live up to",
+    "explanation": "'Live up to' is the correct phrasal verb meaning to fulfill or meet expectations. 'Live by' means to follow a set of principles or manners.",
+    "topic": "Phrasal Verbs"
+  },
+  {
+    "id": 11,
+    "passage": "In response to an alarming spike in fraudulent transactions, the bank introduced mechanism to verify customer identities using two-factor authentication, biometric checks, and behavioural patterns.",
+    "segments": {
+      "a": "In response to an alarming spike in fraudulent transactions,",
+      "b": "the bank introduced mechanism",
+      "c": "to verify customer identities using two-factor authentication,",
+      "d": "biometric checks, and behavioural patterns."
+    },
+    "answer": "b",
+    "error_text": "mechanism",
+    "correction": "a mechanism",
+    "explanation": "'Mechanism' is a singular countable noun and requires an article ('a' or 'the') before it.",
+    "topic": "Articles"
+  },
+  {
+    "id": 12,
+    "passage": "The leader approached to the public directly to clarify his position on the controversial issue.",
+    "segments": {
+      "a": "The leader approached to the public directly",
+      "b": "to clarify his position",
+      "c": "on the controversial issue.",
+      "d": "No error"
+    },
+    "answer": "a",
+    "error_text": "approached to",
+    "correction": "approached",
+    "explanation": "'Approach' is a transitive verb in this context and does not take the preposition 'to' when followed by a direct object.",
+    "topic": "Verbs / Prepositions"
+  },
+  {
+    "id": 13,
+    "passage": "If the central bank will adjust the benchmark interest rate during tomorrow's summit, the sovereign bond yields will experience an immediate contraction, triggering a massive wave of automated high-frequency asset liquidation.",
+    "segments": {
+      "a": "If the central bank will adjust the benchmark interest rate",
+      "b": "during tomorrow's summit, the sovereign bond yields will experience",
+      "c": "an immediate contraction, triggering a massive wave",
+      "d": "of automated high-frequency asset liquidation."
+    },
+    "answer": "a",
+    "error_text": "will adjust",
+    "correction": "adjusts",
+    "explanation": "In a 'First Conditional' sentence, the 'If' clause (condition) uses the Simple Present Tense, while the result clause uses the Future Indefinite.",
+    "topic": "Conditionals"
+  },
+  {
+    "id": 14,
+    "passage": "Having deprived from their homes in the recent earthquake they had no other option but to take shelter in a school.",
+    "segments": {
+      "a": "Having deprived from their",
+      "b": "homes in the recent earthquake they had no other option but",
+      "c": "to take shelter in a school.",
+      "d": "No error"
+    },
+    "answer": "a",
+    "error_text": "deprived from",
+    "correction": "deprived of",
+    "explanation": "The word 'deprive' is followed by the preposition 'of', not 'from'.",
+    "topic": "Fixed Prepositions"
+  },
+  {
+    "id": 15,
+    "passage": "The policy aims to neither penalise first-time offenders nor those who have violated norms due to systemic ambiguity rather than deliberate intent.",
+    "segments": {
+      "a": "The policy aims to neither penalise first-time offenders",
+      "b": "nor those who have violated norms",
+      "c": "due to systemic ambiguity",
+      "d": "rather than deliberate intent."
+    },
+    "answer": "a",
+    "error_text": "to neither penalise first-time offenders",
+    "correction": "to penalise neither first-time offenders",
+    "explanation": "Correlative conjunctions like 'neither...nor' should maintain a parallel structure. 'Neither' should be placed right before the first object ('first-time offenders') because 'nor' is placed before the second object ('those who...').",
+    "topic": "Parallel Structure / Conjunctions"
+  }
+]

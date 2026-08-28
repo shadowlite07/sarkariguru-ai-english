@@ -1,0 +1,16 @@
+[
+  {
+    "id": "part1",
+    "name": "Part 1",
+    "icon": "📝",
+    "count": 10,
+    "tag": "v0"
+  },
+  {
+    "id": "part2",
+    "name": "Part 2",
+    "icon": "📝",
+    "count": 10,
+    "tag": "v0"
+  }
+]

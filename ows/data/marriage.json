@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "word": "Bigamy",
+    "english_meaning": "The act of marrying someone while still legally married to another",
+    "hindi_meaning": "द्विविवाह",
+    "trick": "BI = Two (bicycle = 2 wheels) + GAMY — 2 shaadiyaan ek saath"
+  },
+  {
+    "id": 2,
+    "word": "Monogamy",
+    "english_meaning": "State of being married to one person at a time",
+    "hindi_meaning": "एकपत्नी/एकपति-व्रत",
+    "trick": "MONO = One (monochrome = ek rang) + GAMY — ek se shadi"
+  },
+  {
+    "id": 3,
+    "word": "Polyandry",
+    "english_meaning": "A state where a single woman has multiple husbands simultaneously",
+    "hindi_meaning": "बहुपतित्व",
+    "trick": "POLY = Many + ANDRO = Man (android = man-machine) — ek aurat, kai mard"
+  },
+  {
+    "id": 4,
+    "word": "Polygamy",
+    "english_meaning": "The practice of marriage or relationships with multiple spouses",
+    "hindi_meaning": "बहुविवाह",
+    "trick": "POLY = Many + GAMY = Marriage — kai shaadiyaan"
+  },
+  {
+    "id": 5,
+    "word": "Polygyny",
+    "english_meaning": "A state where a single man has multiple wives simultaneously",
+    "hindi_meaning": "बहुपत्नीत्व",
+    "trick": "POLY = Many + GYNE = Woman (gynaecologist) — ek mard, kai auratein"
+  }
+]

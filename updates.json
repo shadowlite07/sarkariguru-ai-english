@@ -1,0 +1,32 @@
+[
+  {
+    "date": "2026-08-27",
+    "title": "Study tools update",
+    "description": "Added focus mode, one-click scroll to top/bottom, and a Done / Not-done / All filter to every deck. Homepage ad card moved to the end of the deck grid.",
+    "deck": null
+  },
+  {
+    "date": "2026-08-25",
+    "title": "Root Words — alphabetical reorder",
+    "description": "All 25 Root Words groups sorted alphabetically with fresh IDs. Top 200 list reordered too.",
+    "deck": "ows"
+  },
+  {
+    "date": "2026-08-25",
+    "title": "Idioms — reshuffled into 9 equal parts",
+    "description": "860 idioms merged, sorted A–Z, and split into 9 parts of ~96 each.",
+    "deck": "idioms"
+  },
+  {
+    "date": "2026-08-25",
+    "title": "Fixed Prepositions — reshuffled",
+    "description": "500 entries merged, sorted A–Z, and split into 5 equal parts.",
+    "deck": "fixed_prepositions"
+  },
+  {
+    "date": "2026-08-25",
+    "title": "Homepage launched",
+    "description": "New landing page with deck browser, about section, and how-it-works guide.",
+    "deck": null
+  }
+]

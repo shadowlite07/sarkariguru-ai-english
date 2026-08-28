@@ -1,0 +1,80 @@
+[
+  {
+    "id": 1,
+    "word": "Acquit",
+    "english_meaning": "To decide and state officially in court that somebody is not guilty of a crime",
+    "hindi_meaning": "दोषमुक्त किया जाना"
+  },
+  {
+    "id": 2,
+    "word": "Acquittal",
+    "english_meaning": "A judgement that a person is not guilty of the crime they were charged with",
+    "hindi_meaning": "दोषमुक्ति"
+  },
+  {
+    "id": 3,
+    "word": "Affidavit",
+    "english_meaning": "A written statement confirmed by oath, for use as evidence in court",
+    "hindi_meaning": "शपथ पत्र"
+  },
+  {
+    "id": 4,
+    "word": "Delinquency",
+    "english_meaning": "Minor crime or misconduct, especially by young people",
+    "hindi_meaning": "अपराधवृत्ति"
+  },
+  {
+    "id": 5,
+    "word": "Felonious",
+    "english_meaning": "Relating to serious crime",
+    "hindi_meaning": "घोर अपराधपूर्ण"
+  },
+  {
+    "id": 6,
+    "word": "Forensics",
+    "english_meaning": "Scientific techniques used in crime investigation",
+    "hindi_meaning": "न्यायिक विज्ञान"
+  },
+  {
+    "id": 7,
+    "word": "Innocent",
+    "english_meaning": "Not guilty of any wrongdoing",
+    "hindi_meaning": "निर्दोष"
+  },
+  {
+    "id": 8,
+    "word": "Investigation",
+    "english_meaning": "An official examination of the facts about a crime",
+    "hindi_meaning": "जांच"
+  },
+  {
+    "id": 9,
+    "word": "Remand",
+    "english_meaning": "To send back a criminal into custody",
+    "hindi_meaning": "हिरासत में भेजना"
+  },
+  {
+    "id": 10,
+    "word": "Subpoena",
+    "english_meaning": "A writ ordering a person to attend a court",
+    "hindi_meaning": "अदालत का सम्मन"
+  },
+  {
+    "id": 11,
+    "word": "Suit",
+    "english_meaning": "A set of outer clothes made of the same fabric; A proceeding in a law court",
+    "hindi_meaning": "मुकदमा; सूट"
+  },
+  {
+    "id": 12,
+    "word": "Treason",
+    "english_meaning": "The crime of betraying one's country",
+    "hindi_meaning": "राजद्रोह"
+  },
+  {
+    "id": 13,
+    "word": "Verdict",
+    "english_meaning": "A decision on an issue of fact in a civil or criminal case or an inquest",
+    "hindi_meaning": "निर्णय"
+  }
+]

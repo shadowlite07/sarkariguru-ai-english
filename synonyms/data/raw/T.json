@@ -1,0 +1,992 @@
+[
+  {
+    "id": "Q1",
+    "word": "Tedious",
+    "hindi": "थकाऊ",
+    "answer": "Tiresome",
+    "answer_hindi": "थका देने वाला",
+    "trick": "TEDDY bear के साथ पूरा दिन खेलनाtedious (थकाऊ) है।",
+    "sentence": "The long lecture was tedious and boring."
+  },
+  {
+    "id": "Q2",
+    "word": "Treacherous",
+    "hindi": "धोखेबाज",
+    "answer": "Disloyal",
+    "answer_hindi": "बेवफा",
+    "trick": "TREACHERY = जो टीचर को धोखा दे वो treacherousहै।",
+    "sentence": "He was a treacherous friend who leaked the secrets."
+  },
+  {
+    "id": "Q3",
+    "word": "Temerity",
+    "hindi": "दुस्साहस",
+    "answer": "Impudence",
+    "answer_hindi": "गुस्ताखी",
+    "trick": "तेरी MERI बात में दखल देने की तेरीtemerity कैसे हुई?",
+    "sentence": "He had the temerity to argue with the judge."
+  },
+  {
+    "id": "Q4",
+    "word": "Transgression",
+    "hindi": "नियम का उल्लंघन",
+    "answer": "Violation",
+    "answer_hindi": "नियम तोड़ना",
+    "trick": "TRANS + GRESS = रास्ते सेभटकना यानी उल्लंघन करना।",
+    "sentence": "Speeding is a transgression of trafficlaws."
+  },
+  {
+    "id": "Q5",
+    "word": "Transient",
+    "hindi": "अस्थायी",
+    "answer": "Temporary",
+    "answer_hindi": "थोड़े समय के लिए",
+    "trick": "TRANSIT में सामानtransient (अस्थायी) होता है।",
+    "sentence": "The joy of winning was transient."
+  },
+  {
+    "id": "Q6",
+    "word": "Tyranny",
+    "hindi": "तानाशाही",
+    "answer": "Autocracy",
+    "answer_hindi": "एकतंत्र",
+    "trick": "TYRANT (तानाशाह) के शासन को tyranny कहतेहैं।",
+    "sentence": "The people suffered under the tyranny of the dictator."
+  },
+  {
+    "id": "Q7",
+    "word": "Taciturn",
+    "hindi": "कम बोलने वाला",
+    "answer": "Reserved",
+    "answer_hindi": "चुप रहने वाला",
+    "trick": "TAXI के TURN पर ड्राइवर चुप(taciturn) हो गया।",
+    "sentence": "My boss is a taciturn man who rarely speaks."
+  },
+  {
+    "id": "Q8",
+    "word": "Trendy",
+    "hindi": "प्रचलित",
+    "answer": "Popular",
+    "answer_hindi": "लोकप्रिय",
+    "trick": "TREND = जो चीज़ अभी trend में हो वो trendyहै।",
+    "sentence": "She always wears trendy clothes."
+  },
+  {
+    "id": "Q9",
+    "word": "Threshold",
+    "hindi": "चौखट",
+    "answer": "Doorway",
+    "answer_hindi": "प्रवेशद्वार",
+    "trick": "HOLD the door at the threshold (चौखट)।",
+    "sentence": "He stoodat the threshold of the house."
+  },
+  {
+    "id": "Q10",
+    "word": "Triumphant",
+    "hindi": "विजयी",
+    "answer": "Victorious",
+    "answer_hindi": "जीतने वाला",
+    "trick": "TRIUMPH= जीत, TRIUMPHANT = विजेता।",
+    "sentence": "The triumphant team held the trophyhigh."
+  },
+  {
+    "id": "Q11",
+    "word": "Transmit",
+    "hindi": "भेजना",
+    "answer": "Convey",
+    "answer_hindi": "पहुंचाना",
+    "trick": "TRANS (पार) + MIT (भेजना) =संदेश भेजना।",
+    "sentence": "Radio towers transmit signals over long distances."
+  },
+  {
+    "id": "Q12",
+    "word": "Termination",
+    "hindi": "समाप्ति",
+    "answer": "Conclusion",
+    "answer_hindi": "निष्कर्ष या अंत",
+    "trick": "TERMINATOR फिल्म मेंविलेन का termination (अंत) होता है।",
+    "sentence": "The termination of thecontract was sudden."
+  },
+  {
+    "id": "Q13",
+    "word": "Testify",
+    "hindi": "गवाहीदेना",
+    "answer": "Affirm",
+    "answer_hindi": "पुष्टि करना",
+    "trick": "TEST + FY =टेस्ट देकर सच की गवाही देना।",
+    "sentence": "The witness was called to testify incourt."
+  },
+  {
+    "id": "Q14",
+    "word": "Tag",
+    "hindi": "लेबल",
+    "answer": "Label",
+    "answer_hindi": "निशान या पर्ची",
+    "trick": "Price TAG का मतलब कीमत का label होताहै।",
+    "sentence": "Please check the price tag before buying."
+  },
+  {
+    "id": "Q15",
+    "word": "Thrive",
+    "hindi": "फलना-फूलना",
+    "answer": "Flourish",
+    "answer_hindi": "तरक्की करना",
+    "trick": "TRIVE sounds like DRIVE = सफलता की ओर drive करना।",
+    "sentence": "Plants thrive in sunny and warm weather."
+  },
+  {
+    "id": "Q16",
+    "word": "Trivial",
+    "hindi": "तुच्छ",
+    "answer": "Insignificant",
+    "answer_hindi": "महत्वहीन",
+    "trick": "TRI (तीन) + VIAL (वैल्यू) = जिसकी वैल्यू कम हो।",
+    "sentence": "Don't waste time on trivial matters."
+  },
+  {
+    "id": "Q17",
+    "word": "Tranquil",
+    "hindi": "शांत",
+    "answer": "Peaceful",
+    "answer_hindi": "शांतिपूर्ण",
+    "trick": "TRAIN में QUIL (cool) हवा से मन tranquil हो गया।",
+    "sentence": "Thelake was calm and tranquil in the morning."
+  },
+  {
+    "id": "Q18",
+    "word": "Tolerance",
+    "hindi": "सहनशीलता",
+    "answer": "Endurance",
+    "answer_hindi": "धैर्य",
+    "trick": "TOLERATE (सहना) करने की शक्ति tolerance है।",
+    "sentence": "India is known for its religious tolerance."
+  },
+  {
+    "id": "Q19",
+    "word": "Tantalise",
+    "hindi": "ललचाना",
+    "answer": "Tempt",
+    "answer_hindi": "लुभाना",
+    "trick": "TANTALISE sounds like ENTICE (ललचाना)।",
+    "sentence": "The smell offresh bread was used to tantalise the customers."
+  },
+  {
+    "id": "Q20",
+    "word": "Thrifty",
+    "hindi": "किफायती",
+    "answer": "Economical",
+    "answer_hindi": "कम खर्चकरने वाला",
+    "trick": "THREE + FIFTY (350) में पूरा महीना चलाने वाला किफायती।",
+    "sentence": "A thrifty person saves money for the future."
+  },
+  {
+    "id": "Q21",
+    "word": "Travail",
+    "hindi": "कड़ी मेहनत या पीड़ा",
+    "answer": "Pain",
+    "answer_hindi": "दर्द या कष्ट",
+    "trick": "TRAVAIL sounds like TRAVEL = यात्रामें होने वाला कष्ट।",
+    "sentence": "The farmers endured years of travail."
+  },
+  {
+    "id": "Q22",
+    "word": "Trail",
+    "hindi": "रास्ता",
+    "answer": "Path",
+    "answer_hindi": "मार्ग",
+    "trick": "TRAIL = पगडंडी या रास्ता।",
+    "sentence": "Thehikers followed a narrow trail through the forest."
+  },
+  {
+    "id": "Q23",
+    "word": "Trouble",
+    "hindi": "मुसीबत",
+    "answer": "Complications",
+    "answer_hindi": "जटिलताएं",
+    "trick": "मुसीबत हमेशा complication साथ लाती है।",
+    "sentence": "Hegot into trouble for not finishing his work."
+  },
+  {
+    "id": "Q24",
+    "word": "Top",
+    "hindi": "शीर्ष",
+    "answer": "Zenith",
+    "answer_hindi": "शिखर",
+    "trick": "ZENITH =पर्वत की चोटी या सबसे ऊँचा बिंदु।",
+    "sentence": "He is at the top of hiscareer."
+  },
+  {
+    "id": "Q25",
+    "word": "Toddler",
+    "hindi": "छोटा बच्चा",
+    "answer": "Small child",
+    "answer_hindi": "नन्हा बच्चा",
+    "trick": "TODDLER = जो बच्चा अभीठीक से चलना सीख रहा हो।",
+    "sentence": "The toddler was playing with his toys."
+  },
+  {
+    "id": "Q26",
+    "word": "Trust",
+    "hindi": "भरोसा",
+    "answer": "Believe",
+    "answer_hindi": "विश्वास करना",
+    "trick": "TRUST = विश्वास।",
+    "sentence": "Trustis the foundation of any relationship."
+  },
+  {
+    "id": "Q27",
+    "word": "Tenderness",
+    "hindi": "कोमलता",
+    "answer": "Kindness",
+    "answer_hindi": "दयालुता",
+    "trick": "TENDER (कोमल) दिल वाला दयालु होता है।",
+    "sentence": "She treated the injuredbird with tenderness."
+  },
+  {
+    "id": "Q28",
+    "word": "Tidy",
+    "hindi": "साफ-सुथरा",
+    "answer": "Orderly",
+    "answer_hindi": "व्यवस्थित",
+    "trick": "TIDE सर्फ से कपड़ेtidy (साफ) होते हैं।",
+    "sentence": "Please keep your room tidy."
+  },
+  {
+    "id": "Q29",
+    "word": "Tensile",
+    "hindi": "लचीला",
+    "answer": "Stretchable",
+    "answer_hindi": "खींचने योग्य",
+    "trick": "TENSION में तार को खींचना (stretch)पड़ता है।",
+    "sentence": "Steel has high tensile strength."
+  },
+  {
+    "id": "Q30",
+    "word": "Transparent",
+    "hindi": "पारदर्शी",
+    "answer": "Clear",
+    "answer_hindi": "स्पष्ट",
+    "trick": "TRANS + PARENT = जिसके आर-पार साफ दिखे।",
+    "sentence": "Thewater in the pool was transparent."
+  },
+  {
+    "id": "Q31",
+    "word": "Tremendous",
+    "hindi": "विशाल",
+    "answer": "Huge",
+    "answer_hindi": "बहुत बड़ा",
+    "trick": "TREMENDOUS = बहुत ज्यादा या बहुत बड़ा।",
+    "sentence": "The event was atremendous success."
+  },
+  {
+    "id": "Q32",
+    "word": "Timid",
+    "hindi": "डरपोक",
+    "answer": "Fearful",
+    "answer_hindi": "डरा हुआ",
+    "trick": "TIMID sounds like'तेरी मिड' (औकात) नहीं है लड़ने की।",
+    "sentence": "The timid kitten hid underthe sofa."
+  },
+  {
+    "id": "Q33",
+    "word": "Titan",
+    "hindi": "विशालकाय",
+    "answer": "Giant",
+    "answer_hindi": "राक्षस जैसा बड़ा",
+    "trick": "TITANIC जहाज़ बहुत बड़ा(Titan) था।",
+    "sentence": "He is a titan in the world of technology."
+  },
+  {
+    "id": "Q34",
+    "word": "Toying",
+    "hindi": "खेलना",
+    "answer": "Playing",
+    "answer_hindi": "खेलते हुए",
+    "trick": "TOY (खिलौना) के साथ खेलना = toying।",
+    "sentence": "He wastoying with his pen during the meeting."
+  },
+  {
+    "id": "Q35",
+    "word": "Tomb",
+    "hindi": "मकबरा",
+    "answer": "Grave",
+    "answer_hindi": "कब्र",
+    "trick": "TOMB =जहाँ मरे हुए को रखा जाए।",
+    "sentence": "The Taj Mahal is a famous tomb."
+  },
+  {
+    "id": "Q36",
+    "word": "Toil",
+    "hindi": "कड़ी मेहनत",
+    "answer": "Work",
+    "answer_hindi": "काम करना",
+    "trick": "TOIL sounds like OIL = तेल निकल जाए ऐसीमेहनत।",
+    "sentence": "The farmers toil in the fields from dawn to dusk."
+  },
+  {
+    "id": "Q37",
+    "word": "Tumult",
+    "hindi": "कोलाहल",
+    "answer": "Uproar",
+    "answer_hindi": "शोर-शराबा",
+    "trick": "TU + MULTI (बहुत सारे) लोग शोर मचा रहेहैं।",
+    "sentence": "The tumult of the crowd made it hard to hear."
+  },
+  {
+    "id": "Q38",
+    "word": "Tenacity",
+    "hindi": "दृढ़ता",
+    "answer": "Firmness",
+    "answer_hindi": "मजबूती",
+    "trick": "TEN (दस) हाथियों जैसी ताकत और पकड़ =tenacity।",
+    "sentence": "He showed great tenacity in finishing the marathon."
+  },
+  {
+    "id": "Q39",
+    "word": "Tend",
+    "hindi": "देखभाल करना",
+    "answer": "Care",
+    "answer_hindi": "परवाह करना",
+    "trick": "ATTEND (हाजिर होना) से बना tend(देखभाल)।",
+    "sentence": "She stayed home to tend to her sick mother."
+  },
+  {
+    "id": "Q40",
+    "word": "Thwart",
+    "hindi": "बाधा डालना",
+    "answer": "Stop",
+    "answer_hindi": "रोकना",
+    "trick": "THWART sounds like WAR + STOP = युद्ध कोरोकना।",
+    "sentence": "The police managed to thwart the robbery attempt."
+  },
+  {
+    "id": "Q41",
+    "word": "Tousled",
+    "hindi": "बिखरे हुए",
+    "answer": "Messy",
+    "answer_hindi": "गंदा या अस्त-व्यस्त",
+    "trick": "TO + SLEEP = सोने के बाद बालtousled (बिखरे) हो जाते हैं।",
+    "sentence": "He had tousled hair after wakingup."
+  },
+  {
+    "id": "Q42",
+    "word": "Trembling",
+    "hindi": "कांपना",
+    "answer": "Shivering",
+    "answer_hindi": "थथराना",
+    "trick": "TREMOR (भूकंप) में सब कांपते(tremble) हैं।",
+    "sentence": "Her hands were trembling with fear."
+  },
+  {
+    "id": "Q43",
+    "word": "Thankful",
+    "hindi": "कृतज्ञ",
+    "answer": "Obliged",
+    "answer_hindi": "आभारी",
+    "trick": "धन्यवाद (Thank you) कहने वाला obliged होताहै।",
+    "sentence": "I am thankful for your help during the crisis."
+  },
+  {
+    "id": "Q44",
+    "word": "Toxic",
+    "hindi": "जहरीला",
+    "answer": "Poisonous",
+    "answer_hindi": "विषैला",
+    "trick": "TOXIC कचरा सेहत के लिए जहरीला है।",
+    "sentence": "The chemicals released into the river were toxic."
+  },
+  {
+    "id": "Q45",
+    "word": "Tendency",
+    "hindi": "झुकाव",
+    "answer": "Proneness",
+    "answer_hindi": "प्रवृत्ति",
+    "trick": "TEND = झुकना, TENDENCY = झुकाव या आदत।",
+    "sentence": "He has a tendency to forget names."
+  },
+  {
+    "id": "Q46",
+    "word": "Taut",
+    "hindi": "कसा हुआ",
+    "answer": "Tight",
+    "answer_hindi": "तनावपूर्ण",
+    "trick": "TAUT sounds like TIGHT।",
+    "sentence": "Keep the rope taut whileclimbing."
+  },
+  {
+    "id": "Q47",
+    "word": "Tentative",
+    "hindi": "अनिश्चित",
+    "answer": "Provisional",
+    "answer_hindi": "अस्थायी",
+    "trick": "TENT अस्थायी (tentative) घरहोता है।",
+    "sentence": "The dates for the exams are tentative."
+  },
+  {
+    "id": "Q48",
+    "word": "Terse",
+    "hindi": "संक्षिप्त",
+    "answer": "Short",
+    "answer_hindi": "छोटा",
+    "trick": "TERSE sounds like PURSE = छोटा और सटीक।",
+    "sentence": "He gavea terse reply to the question."
+  },
+  {
+    "id": "Q49",
+    "word": "Trenchant",
+    "hindi": "तीखा या प्रभावशाली",
+    "answer": "Incisive",
+    "answer_hindi": "तेज़",
+    "trick": "TRENCH = गहरा असर करने वाला।",
+    "sentence": "The critic wrote a trenchantanalysis of the film."
+  },
+  {
+    "id": "Q50",
+    "word": "Truncated",
+    "hindi": "काटकरछोटा करना",
+    "answer": "Shortened",
+    "answer_hindi": "छोटा किया हुआ",
+    "trick": "TRAIN को बीच से काट दिया (truncated)।",
+    "sentence": "The program was truncateddue to time constraints."
+  },
+  {
+    "id": "Q51",
+    "word": "Turbulent",
+    "hindi": "अशांत",
+    "answer": "Blustery",
+    "answer_hindi": "तूफानी",
+    "trick": "TURBO इंजनमें बहुत हलचल (turbulent) होती है।",
+    "sentence": "The plane flew throughturbulent air."
+  },
+  {
+    "id": "Q52",
+    "word": "Tender",
+    "hindi": "नाजुक",
+    "answer": "Delicate",
+    "answer_hindi": "कोमल",
+    "trick": "TENDER नारियल पानी = जो कोमल औरमीठा हो।",
+    "sentence": "The baby has tender skin."
+  },
+  {
+    "id": "Q53",
+    "word": "Temporal",
+    "hindi": "सांसारिक",
+    "answer": "Worldly",
+    "answer_hindi": "दुनियावी",
+    "trick": "TEMPORARY = जो इस दुनिया का है और मिट जाएगा।",
+    "sentence": "Spiritual leaders focus on eternal rather than temporal matters."
+  },
+  {
+    "id": "Q54",
+    "word": "Tyrant",
+    "hindi": "तानाशाह",
+    "answer": "Autocrat",
+    "answer_hindi": "निरंकुश शासक",
+    "trick": "TYRANT = जो सबको टाई (tie) करके रखे।",
+    "sentence": "The country was ruled by a cruel tyrant."
+  },
+  {
+    "id": "Q55",
+    "word": "Tarnish",
+    "hindi": "कलंकित करना",
+    "answer": "Stain",
+    "answer_hindi": "धब्बालगाना",
+    "trick": "TAR (डामर) लगाने से चीज़ गंदी (tarnish) हो जाती है।",
+    "sentence": "The scandal will tarnish his reputation."
+  },
+  {
+    "id": "Q56",
+    "word": "Tactful",
+    "hindi": "चतुर",
+    "answer": "Diplomatic",
+    "answer_hindi": "कूटनीतिक",
+    "trick": "TACT (तरकीब) लगाने वाला इंसान tactful होता है।",
+    "sentence": "He wastactful enough to avoid an argument."
+  },
+  {
+    "id": "Q57",
+    "word": "Transpire",
+    "hindi": "घटित होना",
+    "answer": "Emerge",
+    "answer_hindi": "निकल कर आना",
+    "trick": "TRANS (पार) + SPIRE (साँस) = बात का बाहर आना।",
+    "sentence": "It latertranspired that she had been lying."
+  },
+  {
+    "id": "Q58",
+    "word": "Tenable",
+    "hindi": "तर्कसंगत",
+    "answer": "Defensible",
+    "answer_hindi": "बचाव करने योग्य",
+    "trick": "TEN (दस) लोग जिसका समर्थन कर सकें = Tenable।",
+    "sentence": "Hisposition in the company is no longer tenable."
+  },
+  {
+    "id": "Q59",
+    "word": "Tandem",
+    "hindi": "मिलकर",
+    "answer": "Together",
+    "answer_hindi": "एक साथ",
+    "trick": "TANDEM cycle पर दो लोग साथ बैठते हैं।",
+    "sentence": "The twodepartments worked in tandem to finish the project."
+  },
+  {
+    "id": "Q60",
+    "word": "Tawdry",
+    "hindi": "भड़कीला और घटिया",
+    "answer": "Cheap",
+    "answer_hindi": "सस्ता",
+    "trick": "TOWEL जैसी सस्ती और भड़कीली चीज़ = Tawdry।",
+    "sentence": "Theroom was decorated with tawdry ornaments."
+  },
+  {
+    "id": "Q61",
+    "word": "Tautological",
+    "hindi": "पुनरावृत्ति वाला",
+    "answer": "Repetitive",
+    "answer_hindi": "बार-बार आने वाला",
+    "trick": "TOTAL + LOGICAL = एक ही बात कोघुमाकर कहना।",
+    "sentence": "'Free gift' is a tautological expression."
+  },
+  {
+    "id": "Q62",
+    "word": "Tamper",
+    "hindi": "छेड़छाड़ करना",
+    "answer": "Interfere",
+    "answer_hindi": "दखल देना",
+    "trick": "TEMP (तापमान) के साथ छेड़छाड़ (tamper) मतकरो।",
+    "sentence": "Do not tamper with the evidence."
+  },
+  {
+    "id": "Q63",
+    "word": "Tardy",
+    "hindi": "देर से आने वाला",
+    "answer": "Late",
+    "answer_hindi": "विलंब",
+    "trick": "TARDY sounds like 'टांय-टांय फुस्स' क्योंकि वो लेट था।",
+    "sentence": "She was fired for being habitually tardy."
+  },
+  {
+    "id": "Q64",
+    "word": "Translucent",
+    "hindi": "अर्धपारदर्शी",
+    "answer": "Semi-transparent",
+    "answer_hindi": "धुंधला दिखने वाला",
+    "trick": "TRANS + LUCENT (Light) = थोड़ीरोशनी पार होना।",
+    "sentence": "The frosted glass was translucent."
+  },
+  {
+    "id": "Q65",
+    "word": "Tangible",
+    "hindi": "वास्तविक",
+    "answer": "Touchable",
+    "answer_hindi": "स्पर्श करने योग्य",
+    "trick": "TANGIBLE sounds like TOUCHABLE।",
+    "sentence": "The results are tangible and can be seen easily."
+  },
+  {
+    "id": "Q66",
+    "word": "Torpid",
+    "hindi": "सुस्त",
+    "answer": "Sluggish",
+    "answer_hindi": "आलसी",
+    "trick": "TOR (तोड़) दिया काम करने का मन = सुस्त।",
+    "sentence": "He wastorpid after the heavy meal."
+  },
+  {
+    "id": "Q67",
+    "word": "Tantrum",
+    "hindi": "गुस्सा दिखाना",
+    "answer": "Outburst",
+    "answer_hindi": "क्रोध का आवेग",
+    "trick": "TANTRUM = छोटे बच्चे का नखरा या गुस्सा।",
+    "sentence": "The child threw atantrum in the store."
+  },
+  {
+    "id": "Q68",
+    "word": "Tendentious",
+    "hindi": "पक्षपाती",
+    "answer": "Biased",
+    "answer_hindi": "भेदभावपूर्ण",
+    "trick": "TEND(झुकाव) रखने वाला पक्षपाती (tendentious) होता है।",
+    "sentence": "The report wascriticized for being tendentious."
+  },
+  {
+    "id": "Q69",
+    "word": "Tenor",
+    "hindi": "मुख्य भाव",
+    "answer": "Mood",
+    "answer_hindi": "मिजाज",
+    "trick": "TENOR = बातचीतका सुर या तरीका।",
+    "sentence": "The general tenor of the meeting was positive."
+  },
+  {
+    "id": "Q70",
+    "word": "Truculent",
+    "hindi": "झगड़ालू",
+    "answer": "Aggressive",
+    "answer_hindi": "आक्रामक",
+    "trick": "TRUCK चलाने वाले अक्सरtruculent (गुस्सैल) होते हैं।",
+    "sentence": "The player was suspended for histruculent behavior."
+  },
+  {
+    "id": "Q71",
+    "word": "Trice",
+    "hindi": "तुरंत",
+    "answer": "Moment",
+    "answer_hindi": "क्षण भर",
+    "trick": "TRICE sounds like TWICE= पलक झपकते ही।",
+    "sentence": "I will be back in a trice."
+  },
+  {
+    "id": "Q72",
+    "word": "Turgid",
+    "hindi": "सूजा हुआ या आडंबरपूर्ण",
+    "answer": "Bombastic",
+    "answer_hindi": "दिखावे वाला",
+    "trick": "TARGET से ज्यादा फूल जाना (सूज जाना)।",
+    "sentence": "He wrote a turgid piece of prose."
+  },
+  {
+    "id": "Q73",
+    "word": "Trove",
+    "hindi": "खजाना",
+    "answer": "Treasure",
+    "answer_hindi": "निधि",
+    "trick": "TREASURE TROVE = खजाने का ढेर।",
+    "sentence": "They found a trove ofold coins in the attic."
+  },
+  {
+    "id": "Q74",
+    "word": "Tussle",
+    "hindi": "हाथापाई",
+    "answer": "Fight",
+    "answer_hindi": "लड़ाई",
+    "trick": "TUSSLE sounds like HUSTLE(धक्का-मुक्की)।",
+    "sentence": "There was a slight tussle for the ball."
+  },
+  {
+    "id": "Q75",
+    "word": "Turbid",
+    "hindi": "मैला",
+    "answer": "Muddy",
+    "answer_hindi": "गंदला",
+    "trick": "TURBID = मिट्टी वाला गंदा पानी।",
+    "sentence": "The river was turbid after the heavy rain."
+  },
+  {
+    "id": "Q76",
+    "word": "Trounce",
+    "hindi": "बुरी तरह हराना",
+    "answer": "Defeat",
+    "answer_hindi": "पराजित करना",
+    "trick": "TROUNCE sounds like BOUNCE = उछाल-उछाल कर हराना।",
+    "sentence": "The home team managed to trounce the visitors."
+  },
+  {
+    "id": "Q77",
+    "word": "Trove",
+    "hindi": "खजाना",
+    "answer": "Treasure",
+    "answer_hindi": "निधि",
+    "trick": "TROVE = खजाना (Treasure)।",
+    "sentence": "The library is a trove ofinformation."
+  },
+  {
+    "id": "Q78",
+    "word": "Turmoil",
+    "hindi": "खलबली",
+    "answer": "Confusion",
+    "answer_hindi": "अव्यवस्था",
+    "trick": "TUR + OIL = उबलते तेल जैसीहलचल।",
+    "sentence": "The country was in political turmoil."
+  },
+  {
+    "id": "Q79",
+    "word": "Turpitude",
+    "hindi": "नीचता",
+    "answer": "Wickedness",
+    "answer_hindi": "दुष्टता",
+    "trick": "TUR + PITY = जिस पर तरस न आए, ऐसी दुष्टता।",
+    "sentence": "He was expelled for moral turpitude."
+  },
+  {
+    "id": "Q80",
+    "word": "Tumult",
+    "hindi": "शोरगुल",
+    "answer": "Uproar",
+    "answer_hindi": "हंगामा",
+    "trick": "TU +MULTI लोग हंगामा कर रहे हैं।",
+    "sentence": "The tumult in the streets wasfrightening."
+  },
+  {
+    "id": "Q81",
+    "word": "Tumble",
+    "hindi": "गिरना",
+    "answer": "Fall",
+    "answer_hindi": "लुढ़कना",
+    "trick": "TUMBLE = फिसल कर गिर जाना।",
+    "sentence": "Stock prices began to tumble."
+  },
+  {
+    "id": "Q82",
+    "word": "Tinsel",
+    "hindi": "चमकीला पर सस्ता",
+    "answer": "Cheap",
+    "answer_hindi": "घटिया",
+    "trick": "TIN (टीन) की तरह चमकने वाला पर सस्ता।",
+    "sentence": "The decorations were justcheap tinsel."
+  },
+  {
+    "id": "Q83",
+    "word": "Topple",
+    "hindi": "गिर पड़ना",
+    "answer": "Overturn",
+    "answer_hindi": "पलट देना",
+    "trick": "TOP से गिरना =Topple।",
+    "sentence": "The tower of blocks began to topple."
+  },
+  {
+    "id": "Q84",
+    "word": "Topsy-Turvy",
+    "hindi": "उलट-पुलट",
+    "answer": "Disorderly",
+    "answer_hindi": "अस्त-व्यस्त",
+    "trick": "TOP को TURVY (नीचे) कर देना = सबगड़बड़।",
+    "sentence": "My life was topsy-turvy after moving."
+  },
+  {
+    "id": "Q85",
+    "word": "Torrid",
+    "hindi": "बहुत गर्म",
+    "answer": "Very hot",
+    "answer_hindi": "भीषण गर्म",
+    "trick": "TORRID sounds like THODI (थोड़ी) धूप नहीं, बहुत ज़्यादागर्मी।",
+    "sentence": "The runners suffered in the torrid heat."
+  },
+  {
+    "id": "Q86",
+    "word": "Treason",
+    "hindi": "देशद्रोह",
+    "answer": "Betrayal",
+    "answer_hindi": "विश्वासघात",
+    "trick": "REASON to go to jail = Treason।",
+    "sentence": "He was accused of high treason."
+  },
+  {
+    "id": "Q87",
+    "word": "Thesaurus",
+    "hindi": "शब्दकोश",
+    "answer": "Dictionary",
+    "answer_hindi": "शब्दकोश",
+    "trick": "DINOSAUR जितना बड़ा शब्दकोश = Thesaurus।",
+    "sentence": "Usea thesaurus to find synonyms."
+  },
+  {
+    "id": "Q88",
+    "word": "Tango",
+    "hindi": "एकप्रकार का नृत्य",
+    "answer": "Dance",
+    "answer_hindi": "नृत्य",
+    "trick": "TANGO =डांस करने का स्टाइल।",
+    "sentence": "They performed a beautiful tango."
+  },
+  {
+    "id": "Q89",
+    "word": "Traverse",
+    "hindi": "पार करना",
+    "answer": "Cross",
+    "answer_hindi": "आर-पार जाना",
+    "trick": "TRAVEL + REVERSE = घूमना या पार करना।",
+    "sentence": "They had to traverse the mountains."
+  },
+  {
+    "id": "Q90",
+    "word": "Termagant",
+    "hindi": "झगड़ालू औरत",
+    "answer": "Quarrelsome",
+    "answer_hindi": "लड़ाकू",
+    "trick": "TERM + AGENT = जो हर बात पर झगड़े।",
+    "sentence": "He ismarried to a termagant woman."
+  },
+  {
+    "id": "Q91",
+    "word": "Tyro",
+    "hindi": "नौसिखिया",
+    "answer": "Beginner",
+    "answer_hindi": "सीखने वाला",
+    "trick": "TYRE(टायर) पंचर ठीक करना सीखने वाला नौसिखिया।",
+    "sentence": "He is a tyro in thefield of music."
+  },
+  {
+    "id": "Q92",
+    "word": "Tumultuous",
+    "hindi": "अशांत",
+    "answer": "Chaotic",
+    "answer_hindi": "अव्यवस्थित",
+    "trick": "TUMULT (शोर) से भराहुआ।",
+    "sentence": "The crowd gave him a tumultuous welcome."
+  },
+  {
+    "id": "Q93",
+    "word": "Trite",
+    "hindi": "घिसा-पिटा",
+    "answer": "Commonplace",
+    "answer_hindi": "साधारण",
+    "trick": "TRIED (आजमाया हुआ) और घिसा-पिटा = Trite।",
+    "sentence": "Hisspeech was full of trite phrases."
+  },
+  {
+    "id": "Q94",
+    "word": "Torture",
+    "hindi": "यातना",
+    "answer": "Pain",
+    "answer_hindi": "पीड़ा",
+    "trick": "TORTURE = किसी कोशारीरिक कष्ट देना।",
+    "sentence": "The prisoner was subjected to torture."
+  },
+  {
+    "id": "Q95",
+    "word": "Throng",
+    "hindi": "भीड़",
+    "answer": "Crowd",
+    "answer_hindi": "जनसमूह",
+    "trick": "STRONG भीड़ = Throng।",
+    "sentence": "A hugethrong gathered to see the star."
+  },
+  {
+    "id": "Q96",
+    "word": "Tenacious",
+    "hindi": "दृढ़",
+    "answer": "Determined",
+    "answer_hindi": "दृढ़निश्चयी",
+    "trick": "TEN (दस) लोगों जैसी पकड़ वाला = Tenacious।",
+    "sentence": "She is a tenaciouslawyer who never gives up."
+  },
+  {
+    "id": "Q97",
+    "word": "Temperate",
+    "hindi": "संयमी या मध्यम",
+    "answer": "Mild",
+    "answer_hindi": "नरम",
+    "trick": "TEMPERATUREजो सही हो = Temperate।",
+    "sentence": "The climate here is temperate."
+  },
+  {
+    "id": "Q98",
+    "word": "Tainted",
+    "hindi": "दूषित",
+    "answer": "Corrupted",
+    "answer_hindi": "भ्रष्ट",
+    "trick": "PAINTED with bad colors = Tainted।",
+    "sentence": "His reputation was tainted by the scandal."
+  },
+  {
+    "id": "Q99",
+    "word": "Taboo",
+    "hindi": "वर्जित",
+    "answer": "Forbidden",
+    "answer_hindi": "मनाकिया गया",
+    "trick": "TABOO = समाज में जो चीज़ मना हो।",
+    "sentence": "Eating beefis a taboo in some cultures."
+  },
+  {
+    "id": "Q100",
+    "word": "Tactical",
+    "hindi": "रणनीतिक",
+    "answer": "Strategic",
+    "answer_hindi": "योजनाबद्ध",
+    "trick": "TACTIC(तरकीब) से जुड़ा हुआ = Tactical।",
+    "sentence": "The general made a tacticalretreat."
+  },
+  {
+    "id": "Q101",
+    "word": "Tie",
+    "hindi": "बांधना",
+    "answer": "Teether",
+    "answer_hindi": "बांधने वाला",
+    "trick": "TIE = गांठ बांधना।",
+    "sentence": "Please tie your shoelaces."
+  },
+  {
+    "id": "Q102",
+    "word": "Taper",
+    "hindi": "क्रमशः कम होना",
+    "answer": "Diminish",
+    "answer_hindi": "घटाना",
+    "trick": "TAPER sounds like PAPER = जो धीरे-धीरे पतला हो।",
+    "sentence": "Thenoise began to taper off."
+  },
+  {
+    "id": "Q103",
+    "word": "Tarry",
+    "hindi": "देरकरना",
+    "answer": "Linger",
+    "answer_hindi": "ठहरना",
+    "trick": "WAIT + TARRY =कहीं रुक कर समय बिताना।",
+    "sentence": "Do not tarry on your way home."
+  },
+  {
+    "id": "Q104",
+    "word": "Telltale",
+    "hindi": "संकेत देने वाला",
+    "answer": "Revealing",
+    "answer_hindi": "उजागर करने वाला",
+    "trick": "TELL + TALE (कहानी) =जो राज खोल दे।",
+    "sentence": "The telltale signs of aging were visible."
+  },
+  {
+    "id": "Q105",
+    "word": "Tepid",
+    "hindi": "गुनगुना",
+    "answer": "Lukewarm",
+    "answer_hindi": "हल्का गरम",
+    "trick": "TEA PEED (चाय पी दी) क्योंकि वो बसगुनगुनी थी।",
+    "sentence": "I washed my face with tepid water."
+  },
+  {
+    "id": "Q106",
+    "word": "Tirade",
+    "hindi": "कड़ी निंदा",
+    "answer": "Outburst",
+    "answer_hindi": "गुस्से वाला भाषण",
+    "trick": "TIRED + ATTACK = थक कर गुस्से मेंचिल्लाना।",
+    "sentence": "The coach went on a tirade against the referee."
+  },
+  {
+    "id": "Q107",
+    "word": "Transcend",
+    "hindi": "श्रेष्ठ होना",
+    "answer": "Surpass",
+    "answer_hindi": "आगे निकलना",
+    "trick": "TRANS (पार) + DESCEND (उतरना) का उल्टा =ऊँचा उठना।",
+    "sentence": "Great art can transcend cultural barriers."
+  },
+  {
+    "id": "Q108",
+    "word": "Transition",
+    "hindi": "परिवर्तन",
+    "answer": "Conversion",
+    "answer_hindi": "बदलाव",
+    "trick": "TRANSITION = एक अवस्था से दूसरी में जाना।",
+    "sentence": "The transition to the new system was smooth."
+  },
+  {
+    "id": "Q109",
+    "word": "Truncation",
+    "hindi": "छँटाई",
+    "answer": "Shortening",
+    "answer_hindi": "छोटा करना",
+    "trick": "TRUNK (तने) को काटकर छोटा करना।",
+    "sentence": "Thetruncation of the report made it easier to read."
+  },
+  {
+    "id": "Q110",
+    "word": "Tremendous",
+    "hindi": "अद्भुत या विशाल",
+    "answer": "Enormous",
+    "answer_hindi": "बहुत बड़ा",
+    "trick": "TREMENDOUS = बहुत शानदार या बहुत बड़ा।",
+    "sentence": "Hehas a tremendous amount of energy."
+  }
+]

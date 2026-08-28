@@ -1,0 +1,198 @@
+[
+  {
+    "id": 1,
+    "word": "Capitalist",
+    "english_meaning": "Supporter of capitalism",
+    "hindi_meaning": "पूंजीवादी",
+    "trick": ""
+  },
+  {
+    "id": 2,
+    "word": "Communist",
+    "english_meaning": "Supporter of communism",
+    "hindi_meaning": "साम्यवादी",
+    "trick": ""
+  },
+  {
+    "id": 3,
+    "word": "Conformist",
+    "english_meaning": "One who follows established norms",
+    "hindi_meaning": "परंपरानुकूल",
+    "trick": ""
+  },
+  {
+    "id": 4,
+    "word": "Conservationist",
+    "english_meaning": "Protector of natural resources",
+    "hindi_meaning": "संरक्षणवादी",
+    "trick": ""
+  },
+  {
+    "id": 5,
+    "word": "Determinist",
+    "english_meaning": "Believer that events are predetermined",
+    "hindi_meaning": "नियतिवादी",
+    "trick": ""
+  },
+  {
+    "id": 6,
+    "word": "Dogmatist",
+    "english_meaning": "One who stubbornly sticks to beliefs",
+    "hindi_meaning": "हठधर्मी",
+    "trick": ""
+  },
+  {
+    "id": 7,
+    "word": "Empiricist",
+    "english_meaning": "One guided by practical experience",
+    "hindi_meaning": "अनुभववादी",
+    "trick": ""
+  },
+  {
+    "id": 8,
+    "word": "Environmentalist",
+    "english_meaning": "Protector of nature",
+    "hindi_meaning": "पर्यावरणवादी",
+    "trick": ""
+  },
+  {
+    "id": 9,
+    "word": "Existentialist",
+    "english_meaning": "Believer in individual existence & free will",
+    "hindi_meaning": "अस्तित्ववादी",
+    "trick": ""
+  },
+  {
+    "id": 10,
+    "word": "Feminist",
+    "english_meaning": "Supporter of women's rights",
+    "hindi_meaning": "नारीवादी",
+    "trick": ""
+  },
+  {
+    "id": 11,
+    "word": "Hedonist",
+    "english_meaning": "Pleasure-seeker",
+    "hindi_meaning": "भोगवादी",
+    "trick": ""
+  },
+  {
+    "id": 12,
+    "word": "Humanist",
+    "english_meaning": "One who values human welfare",
+    "hindi_meaning": "मानवतावादी",
+    "trick": ""
+  },
+  {
+    "id": 13,
+    "word": "Idealist",
+    "english_meaning": "One guided by ideals",
+    "hindi_meaning": "आदर्शवादी",
+    "trick": ""
+  },
+  {
+    "id": 14,
+    "word": "Liberal",
+    "english_meaning": "One who supports reform & freedom",
+    "hindi_meaning": "उदारवादी",
+    "trick": ""
+  },
+  {
+    "id": 15,
+    "word": "Luddite",
+    "english_meaning": "One opposed to new technology",
+    "hindi_meaning": "तकनीक-विरोधी",
+    "trick": ""
+  },
+  {
+    "id": 16,
+    "word": "Militarist",
+    "english_meaning": "One who favors military power",
+    "hindi_meaning": "सैन्यवादी",
+    "trick": ""
+  },
+  {
+    "id": 17,
+    "word": "Moralist",
+    "english_meaning": "One who teaches morality",
+    "hindi_meaning": "नैतिकतावादी",
+    "trick": ""
+  },
+  {
+    "id": 18,
+    "word": "Nationalist",
+    "english_meaning": "One devoted to the nation",
+    "hindi_meaning": "राष्ट्रवादी",
+    "trick": ""
+  },
+  {
+    "id": 19,
+    "word": "Nonconformist",
+    "english_meaning": "One who rejects conventions",
+    "hindi_meaning": "परंपराविरोधी",
+    "trick": ""
+  },
+  {
+    "id": 20,
+    "word": "Pragmatist",
+    "english_meaning": "Practical thinker",
+    "hindi_meaning": "व्यवहारवादी",
+    "trick": ""
+  },
+  {
+    "id": 21,
+    "word": "Puritan",
+    "english_meaning": "One who follows strict moral rules",
+    "hindi_meaning": "कठोर नैतिकतावादी",
+    "trick": ""
+  },
+  {
+    "id": 22,
+    "word": "Radical",
+    "english_meaning": "One who supports extreme change",
+    "hindi_meaning": "उग्र सुधारवादी",
+    "trick": ""
+  },
+  {
+    "id": 23,
+    "word": "Rationalist",
+    "english_meaning": "One guided by reason and logic",
+    "hindi_meaning": "तर्कवादी",
+    "trick": ""
+  },
+  {
+    "id": 24,
+    "word": "Realist",
+    "english_meaning": "One guided by reality",
+    "hindi_meaning": "यथार्थवादी",
+    "trick": ""
+  },
+  {
+    "id": 25,
+    "word": "Relativist",
+    "english_meaning": "Believes truth depends on context",
+    "hindi_meaning": "सापेक्षतावादी",
+    "trick": ""
+  },
+  {
+    "id": 26,
+    "word": "Revolutionary",
+    "english_meaning": "One who seeks radical change",
+    "hindi_meaning": "क्रांतिकारी",
+    "trick": ""
+  },
+  {
+    "id": 27,
+    "word": "Skeptic",
+    "english_meaning": "One who doubts accepted beliefs",
+    "hindi_meaning": "संशयवादी",
+    "trick": ""
+  },
+  {
+    "id": 28,
+    "word": "Socialist",
+    "english_meaning": "Supporter of socialism",
+    "hindi_meaning": "समाजवादी",
+    "trick": ""
+  }
+]

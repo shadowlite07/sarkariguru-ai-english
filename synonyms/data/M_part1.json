@@ -1,0 +1,902 @@
+[
+  {
+    "id": "Q1",
+    "word": "Matching",
+    "hindi": "मिलता-जुलता",
+    "answer": "Resembling",
+    "answer_hindi": "एकजैसा दिखना",
+    "trick": "MATCH मतलब एक जैसा जोड़ बनाना",
+    "sentence": "The two fabricsare a perfect matchingpair."
+  },
+  {
+    "id": "Q2",
+    "word": "Moderate",
+    "hindi": "औसत",
+    "answer": "Reasonable",
+    "answer_hindi": "उचित",
+    "trick": "Moderate:न ज्यादा न कम, एकदम Middle",
+    "sentence": "The hotel offers good rooms at amoderateprice."
+  },
+  {
+    "id": "Q3",
+    "word": "Misanthropic",
+    "hindi": "मानवद्वेषी",
+    "answer": "Antisocial",
+    "answer_hindi": "असामाजिक",
+    "trick": "Mis(hate) + Anthro (human) = मानव से नफरत",
+    "sentence": "His misanthropic naturemakes him livealone."
+  },
+  {
+    "id": "Q4",
+    "word": "Mortal",
+    "hindi": "मरणशील",
+    "answer": "Lethal",
+    "answer_hindi": "जानलेवा",
+    "trick": "Mort(death) + al = जो मर जाए",
+    "sentence": "All human beings aremortal."
+  },
+  {
+    "id": "Q5",
+    "word": "Modest",
+    "hindi": "विनीत",
+    "answer": "Shy",
+    "answer_hindi": "शर्मीला",
+    "trick": "Modestलोग दिखावा नहीं करते",
+    "sentence": "She is very modest about hersuccess."
+  },
+  {
+    "id": "Q6",
+    "word": "Modern",
+    "hindi": "आधुनिक",
+    "answer": "New",
+    "answer_hindi": "नया",
+    "trick": "Modern:आज के ज़माने का नया",
+    "sentence": "We live in a modern world with newtechnology."
+  },
+  {
+    "id": "Q7",
+    "word": "Moral",
+    "hindi": "नैतिक",
+    "answer": "Ethical",
+    "answer_hindi": "नीतिपूर्ण",
+    "trick": "Moralvalues: सही और गलत की पहचान",
+    "sentence": "It is our moral duty to help thepoor."
+  },
+  {
+    "id": "Q8",
+    "word": "Mutate",
+    "hindi": "बदलना",
+    "answer": "Change",
+    "answer_hindi": "परिवर्तन",
+    "trick": "Mutant(X-men) अपनी बॉडी Change करते हैं",
+    "sentence": "The virus has started to mutatequickly."
+  },
+  {
+    "id": "Q9",
+    "word": "Magnify",
+    "hindi": "बड़ाकरना",
+    "answer": "Expand",
+    "answer_hindi": "फैलाना",
+    "trick": "Magnifying glass चीज़ोंको बड़ा करता है",
+    "sentence": "Use a lens to magnify the smalltext."
+  },
+  {
+    "id": "Q10",
+    "word": "Mercy",
+    "hindi": "दया",
+    "answer": "Clemency",
+    "answer_hindi": "क्षमा",
+    "trick": "Mercy:किसी को सजा न देकर दया करना",
+    "sentence": "The prisoner begged the judge formercy."
+  },
+  {
+    "id": "Q11",
+    "word": "Muddy",
+    "hindi": "धुंधला",
+    "answer": "Blurred",
+    "answer_hindi": "अस्पष्ट",
+    "trick": "Mud(कीचड़) वाली चीज़ साफ़ नहीं दिखती",
+    "sentence": "The car had muddy wheels after therain."
+  },
+  {
+    "id": "Q12",
+    "word": "Monotonous",
+    "hindi": "ऊबाऊ",
+    "answer": "Boring",
+    "answer_hindi": "नीरस",
+    "trick": "Mono(single) + Tone = एक ही सुर जो बोर करे",
+    "sentence": "Her daily routine is quitemonotonous."
+  },
+  {
+    "id": "Q13",
+    "word": "Munch",
+    "hindi": "चबाना",
+    "answer": "Chew",
+    "answer_hindi": "चबाना",
+    "trick": "Munch(chocolate) को हम चबाकर खाते हैं",
+    "sentence": "He likes to munch on peanuts whileworking."
+  },
+  {
+    "id": "Q14",
+    "word": "Mercurial",
+    "hindi": "अस्थिर",
+    "answer": "Volatile",
+    "answer_hindi": "बदलनेवाला",
+    "trick": "Mercury thermometer में तेज़ी से बदलता है",
+    "sentence": "Hismercurial mood is hard topredict."
+  },
+  {
+    "id": "Q15",
+    "word": "Motive",
+    "hindi": "मकसद",
+    "answer": "Reason",
+    "answer_hindi": "कारण",
+    "trick": "Motive:कोई काम करने की वजह",
+    "sentence": "Police are looking for the motive of thecrime."
+  },
+  {
+    "id": "Q16",
+    "word": "Magical",
+    "hindi": "जादुई",
+    "answer": "Enchanting",
+    "answer_hindi": "मनमोहक",
+    "trick": "Magicवाली चीज़ Enchanting (प्यारी) होती है",
+    "sentence": "It was a magical night underthe stars."
+  },
+  {
+    "id": "Q17",
+    "word": "Mitigate",
+    "hindi": "कमकरना",
+    "answer": "Lessen",
+    "answer_hindi": "घटाना",
+    "trick": "Mitti (मिट्टी) डालकर आगकम करना",
+    "sentence": "Drainage systems help mitigate the floodrisk."
+  },
+  {
+    "id": "Q18",
+    "word": "Makeshift",
+    "hindi": "अस्थायी",
+    "answer": "Provisional",
+    "answer_hindi": "कामचलाऊ",
+    "trick": "Make+ Shift: काम चलाने के लिए बनाया गया",
+    "sentence": "They lived in a makeshift tentfor aweek."
+  },
+  {
+    "id": "Q19",
+    "word": "Magnanimity",
+    "hindi": "उदारता",
+    "answer": "Generosity",
+    "answer_hindi": "दरियादिली",
+    "trick": "Magna(Big) + Nimity = बड़ा दिल रखना",
+    "sentence": "He showed great magnanimity byforgivingthem."
+  },
+  {
+    "id": "Q20",
+    "word": "Malign",
+    "hindi": "हानिकारक",
+    "answer": "Baleful",
+    "answer_hindi": "घातक",
+    "trick": "Malign:किसी के बारे में बुरा (Bad) बोलना",
+    "sentence": "The gossip was intended to malignherimage."
+  },
+  {
+    "id": "Q21",
+    "word": "Malignant",
+    "hindi": "घातक",
+    "answer": "Vicious",
+    "answer_hindi": "भयंकर",
+    "trick": "Malignanttumor जानलेवा होता है",
+    "sentence": "The biopsy showed that the tumor wasmalignant."
+  },
+  {
+    "id": "Q22",
+    "word": "Mild",
+    "hindi": "हल्का",
+    "answer": "Gentle",
+    "answer_hindi": "सौम्य",
+    "trick": "Mildweather: न ज्यादा गर्मी न सर्दी",
+    "sentence": "He has a mild fevertoday."
+  },
+  {
+    "id": "Q23",
+    "word": "Magnificent",
+    "hindi": "शानदार",
+    "answer": "Glorious",
+    "answer_hindi": "भव्य",
+    "trick": "Magnificent:बहुत ही Grand और शानदार",
+    "sentence": "The view from the mountain top wasmagnificent."
+  },
+  {
+    "id": "Q24",
+    "word": "Manacled",
+    "hindi": "हथकड़ीलगाना",
+    "answer": "Fettered",
+    "answer_hindi": "बेड़ियों में जकड़ा",
+    "trick": "Man +Cuffs = हाथों में कड़ी लगाना",
+    "sentence": "The prisoner was manacled and ledaway."
+  },
+  {
+    "id": "Q25",
+    "word": "Merry",
+    "hindi": "खुश",
+    "answer": "Happy",
+    "answer_hindi": "प्रसन्न",
+    "trick": "MerryChristmas मतलब 'खुशहाल' क्रिसमस",
+    "sentence": "The children were in a merrymood."
+  },
+  {
+    "id": "Q26",
+    "word": "Maestro",
+    "hindi": "कलाकार",
+    "answer": "Genius",
+    "answer_hindi": "प्रतिभाशाली",
+    "trick": "Maestro:संगीत या कला का मास्टर",
+    "sentence": "The maestro played the violinbeautifully."
+  },
+  {
+    "id": "Q27",
+    "word": "Mandate",
+    "hindi": "आदेश",
+    "answer": "Command",
+    "answer_hindi": "हुक्म",
+    "trick": "Mandate:Man + Date (आदेश का पालन करो)",
+    "sentence": "The government has a mandate torule."
+  },
+  {
+    "id": "Q28",
+    "word": "Mimic",
+    "hindi": "नकलकरना",
+    "answer": "Copy",
+    "answer_hindi": "नकल",
+    "trick": "Mimicry: दूसरों की आवाज़ कीकॉपी करना",
+    "sentence": "He can mimic the voices of famousactors."
+  },
+  {
+    "id": "Q29",
+    "word": "Magnanimous",
+    "hindi": "दरियादिल",
+    "answer": "Charitable",
+    "answer_hindi": "परोपकारी",
+    "trick": "Magna(Big) दिल वाला व्यक्ति",
+    "sentence": "He was magnanimous in hisvictory."
+  },
+  {
+    "id": "Q30",
+    "word": "Manifest",
+    "hindi": "प्रकट",
+    "answer": "Apparent",
+    "answer_hindi": "साफदिखने वाला",
+    "trick": "Manifesto: साफ़-साफ़ अपनी बात बताना",
+    "sentence": "Theirdissatisfaction was manifest in theirfaces."
+  },
+  {
+    "id": "Q31",
+    "word": "Mean",
+    "hindi": "स्वार्थी",
+    "answer": "Greedy",
+    "answer_hindi": "लालची",
+    "trick": "Meanperson: जो सिर्फ अपना मतलब सोचे",
+    "sentence": "Don't be so mean to your littlesister."
+  },
+  {
+    "id": "Q32",
+    "word": "Marvellous",
+    "hindi": "अद्भुत",
+    "answer": "Wonderful",
+    "answer_hindi": "शानदार",
+    "trick": "Marvelmovies अद्भुत और शानदार होती हैं",
+    "sentence": "The weather in the hills wasmarvellous."
+  },
+  {
+    "id": "Q33",
+    "word": "Mirth",
+    "hindi": "खुशी",
+    "answer": "Delight",
+    "answer_hindi": "आनंद",
+    "trick": "Mirthsounds like Birth: बच्चे के जन्म पर खुशी",
+    "sentence": "The room was full oflaughter and mirth."
+  },
+  {
+    "id": "Q34",
+    "word": "Maintain",
+    "hindi": "बनाएरखना",
+    "answer": "Care",
+    "answer_hindi": "देखभाल",
+    "trick": "Maintenance: किसी चीज़ काख्याल रखना",
+    "sentence": "You must maintain a healthylifestyle."
+  },
+  {
+    "id": "Q35",
+    "word": "Major",
+    "hindi": "बड़ा",
+    "answer": "Considerable",
+    "answer_hindi": "महत्वपूर्ण",
+    "trick": "Majorproblem: कोई बड़ी या मुख्य समस्या",
+    "sentence": "This is a major change in thepolicy."
+  },
+  {
+    "id": "Q36",
+    "word": "Mirage",
+    "hindi": "मृगतृष्णा",
+    "answer": "Illusion",
+    "answer_hindi": "भ्रम",
+    "trick": "Mirage:रेगिस्तान में पानी का भ्रम होना",
+    "sentence": "The lake we saw was just amirage."
+  },
+  {
+    "id": "Q37",
+    "word": "Meagre",
+    "hindi": "अल्प",
+    "answer": "Scanty",
+    "answer_hindi": "कम",
+    "trick": "Meagre:बहुत कम मात्रा में होना",
+    "sentence": "They survived on a meagresalary."
+  },
+  {
+    "id": "Q38",
+    "word": "Malady",
+    "hindi": "बीमारी",
+    "answer": "Illness",
+    "answer_hindi": "रोग",
+    "trick": "Maladysounds like बीमारी (Illness)",
+    "sentence": "Violence is a social malady in manycities."
+  },
+  {
+    "id": "Q39",
+    "word": "Mysterious",
+    "hindi": "रहस्यमयी",
+    "answer": "Secret",
+    "answer_hindi": "गुप्त",
+    "trick": "Mystery:जिसका राज़ पता न हो",
+    "sentence": "A mysterious light appeared in thesky."
+  },
+  {
+    "id": "Q40",
+    "word": "Maxim",
+    "hindi": "कहावत",
+    "answer": "Proverb",
+    "answer_hindi": "कहावत",
+    "trick": "Maxim:Maximum लोग जो सच मानते हैं",
+    "sentence": "'Honesty is the best policy' is afamousmaxim."
+  },
+  {
+    "id": "Q41",
+    "word": "Mundane",
+    "hindi": "साधारण",
+    "answer": "Ordinary",
+    "answer_hindi": "मामूली",
+    "trick": "Mundane:Monday is always an ordinary day",
+    "sentence": "He was tired of his mundane officejob."
+  },
+  {
+    "id": "Q42",
+    "word": "Melancholic",
+    "hindi": "उदास",
+    "answer": "Gloomy",
+    "answer_hindi": "निराशाजनक",
+    "trick": "Melancholy:मन की उदासी",
+    "sentence": "The rainy weather made him feelmelancholic."
+  },
+  {
+    "id": "Q43",
+    "word": "Miscellaneous",
+    "hindi": "मिश्रित",
+    "answer": "Various",
+    "answer_hindi": "विभिन्न",
+    "trick": "Mis-cell:अलग-अलग चीज़ों का मिश्रण",
+    "sentence": "The box contained miscellaneous householditems."
+  },
+  {
+    "id": "Q44",
+    "word": "Miraculous",
+    "hindi": "चमत्कारी",
+    "answer": "Incredible",
+    "answer_hindi": "अविश्वसनीय",
+    "trick": "Miracle(चमत्कार) से बना Miraculous",
+    "sentence": "He made a miraculous recovery fromillness."
+  },
+  {
+    "id": "Q45",
+    "word": "Mesmerised",
+    "hindi": "मन्त्रमुग्ध",
+    "answer": "Fascinated",
+    "answer_hindi": "आकर्षित",
+    "trick": "Mesmerise:किसी को पूरी तरह लुभा लेना",
+    "sentence": "We were mesmerised by herperformance."
+  },
+  {
+    "id": "Q46",
+    "word": "Misleading",
+    "hindi": "भ्रामक",
+    "answer": "False",
+    "answer_hindi": "झूठा",
+    "trick": "Mis+ Leading: गलत रास्ते पर ले जाना",
+    "sentence": "The advertisement was verymisleading."
+  },
+  {
+    "id": "Q47",
+    "word": "Merit",
+    "hindi": "योग्यता",
+    "answer": "Virtue",
+    "answer_hindi": "गुण",
+    "trick": "Meritlist: जिसमें गुणवान लोगों के नाम हों",
+    "sentence": "She won the scholarship on herownmerit."
+  },
+  {
+    "id": "Q48",
+    "word": "Morbid",
+    "hindi": "अस्वस्थ",
+    "answer": "Gloomy",
+    "answer_hindi": "उदास",
+    "trick": "Morbid:मौत (Mort) से जुड़ा बुरा विचार",
+    "sentence": "He has a morbid interest in ghoststories."
+  },
+  {
+    "id": "Q49",
+    "word": "Munificent",
+    "hindi": "उदार",
+    "answer": "Magnanimous",
+    "answer_hindi": "दानी",
+    "trick": "Muni(मुनि) लोग दानी और उदार होते हैं",
+    "sentence": "The king was known for hismunificentgifts."
+  },
+  {
+    "id": "Q50",
+    "word": "Mellifluous",
+    "hindi": "मधुर",
+    "answer": "Musical",
+    "answer_hindi": "सुरीला",
+    "trick": "Melli(honey) + Flu (flow) = शहद जैसा मीठा",
+    "sentence": "I love his mellifluousvoice."
+  },
+  {
+    "id": "Q51",
+    "word": "Maverick",
+    "hindi": "बागी",
+    "answer": "Rebel",
+    "answer_hindi": "विद्रोही",
+    "trick": "Maverick:जो अपनी अलग राह चले",
+    "sentence": "He is a maverick who hates followingrules."
+  },
+  {
+    "id": "Q52",
+    "word": "Meticulous",
+    "hindi": "अतिसावधान",
+    "answer": "Precise",
+    "answer_hindi": "सटीक",
+    "trick": "Meticulous: मिट्टी केकण जैसी बारीक जांच",
+    "sentence": "He is very meticulous about cleaning hiscar."
+  },
+  {
+    "id": "Q53",
+    "word": "Misdeeds",
+    "hindi": "कुक्रम",
+    "answer": "Transgressions",
+    "answer_hindi": "पाप/गलतकाम",
+    "trick": "Mis + Deeds: गलत काम (deeds)",
+    "sentence": "He had to pay for hispast misdeeds."
+  },
+  {
+    "id": "Q54",
+    "word": "Mourn",
+    "hindi": "शोकमनाना",
+    "answer": "Grieve",
+    "answer_hindi": "दुःख मनाना",
+    "trick": "Mourn: किसी केजाने पर रोना",
+    "sentence": "The nation will mourn the death of theleader."
+  },
+  {
+    "id": "Q55",
+    "word": "Momentous",
+    "hindi": "महत्वपूर्ण",
+    "answer": "Significant",
+    "answer_hindi": "खास",
+    "trick": "Momentous:बड़े पल (moment) से जुड़ा",
+    "sentence": "It was a momentous decision for thecompany."
+  },
+  {
+    "id": "Q56",
+    "word": "Materiel",
+    "hindi": "सामग्री",
+    "answer": "Militarysupplies",
+    "answer_hindi": "सैन्य सामग्री",
+    "trick": "Materiel: सेना का सामान(Material)",
+    "sentence": "The troops were waiting for newmateriel."
+  },
+  {
+    "id": "Q57",
+    "word": "Morale",
+    "hindi": "मनोबल",
+    "answer": "Confidence",
+    "answer_hindi": "आत्मविश्वास",
+    "trick": "Morale:मन का हाल (हालत)",
+    "sentence": "The win boosted the team'smorale."
+  },
+  {
+    "id": "Q58",
+    "word": "Meditate",
+    "hindi": "ध्यानलगाना",
+    "answer": "Contemplate",
+    "answer_hindi": "चिंतन करना",
+    "trick": "Meditation:आँखें बंद कर सोचना",
+    "sentence": "I like to meditate everymorning."
+  },
+  {
+    "id": "Q59",
+    "word": "Mediocre",
+    "hindi": "औसत दर्जेका",
+    "answer": "Average",
+    "answer_hindi": "साधारण",
+    "trick": "Mediocre: न ज्यादाअच्छा, न बुरा",
+    "sentence": "The movie was mediocre and quiteboring."
+  },
+  {
+    "id": "Q60",
+    "word": "Miserable",
+    "hindi": "दयनीय",
+    "answer": "Dejected",
+    "answer_hindi": "उदास",
+    "trick": "Miser(कंजूस) की जिंदगी अक्सर Miserable होती है",
+    "sentence": "She felt miserable afterlosing herjob."
+  },
+  {
+    "id": "Q61",
+    "word": "Melancholy",
+    "hindi": "उदासी",
+    "answer": "Despondency",
+    "answer_hindi": "निराशा",
+    "trick": "Melan-choly:मन को अकेला (alone) महसूस होना",
+    "sentence": "The old house was filled withmelancholy."
+  },
+  {
+    "id": "Q62",
+    "word": "Motley",
+    "hindi": "रंग-बिरंगा",
+    "answer": "Diverse",
+    "answer_hindi": "विविध",
+    "trick": "Motley:अलग-अलग तरह का मिश्रण",
+    "sentence": "The group was a motley collection ofpeople."
+  },
+  {
+    "id": "Q63",
+    "word": "Miseries",
+    "hindi": "कष्ट",
+    "answer": "Sufferings",
+    "answer_hindi": "दुख-तकलीफ",
+    "trick": "Misery:जब बहुत ज्यादा दुःख हो",
+    "sentence": "The war brought great miseries to thepeople."
+  },
+  {
+    "id": "Q64",
+    "word": "Misfortune",
+    "answer": "Adversity",
+    "hindi": "दुर्भाग्य",
+    "answer_hindi": "आपदा/कठिनाई",
+    "trick": "Mis+ Fortune: किस्मत का साथ न देना",
+    "sentence": "He faced his misfortune with greatcourage."
+  },
+  {
+    "id": "Q65",
+    "word": "Morose",
+    "hindi": "चिड़चिड़ा",
+    "answer": "Sullen",
+    "answer_hindi": "उदास",
+    "trick": "Morose:मोर (Peacock) जब उदास हो",
+    "sentence": "He sat in a morose silence allevening."
+  },
+  {
+    "id": "Q66",
+    "word": "Maiden",
+    "hindi": "प्रथम",
+    "answer": "First",
+    "answer_hindi": "पहला",
+    "trick": "Maidenspeech: किसी का पहला भाषण",
+    "sentence": "He scored a century in his maidenmatch."
+  },
+  {
+    "id": "Q67",
+    "word": "Massive",
+    "hindi": "विशाल",
+    "answer": "Enormous",
+    "answer_hindi": "बहुतबड़ा",
+    "trick": "Massive: जिसमें बहुत सारा 'Mass' (वज़न) हो",
+    "sentence": "They arebuilding a massiveskyscraper."
+  },
+  {
+    "id": "Q68",
+    "word": "Minute",
+    "hindi": "सूक्ष्म",
+    "answer": "Tiny",
+    "answer_hindi": "छोटा",
+    "trick": "Minute:बहुत ही बारीक विवरण",
+    "sentence": "He explained the plan in minutedetail."
+  },
+  {
+    "id": "Q69",
+    "word": "Muster",
+    "hindi": "इकट्ठाकरना",
+    "answer": "Gather",
+    "answer_hindi": "जमा करना",
+    "trick": "Muster: हिम्मत जुटाना(Muster courage)",
+    "sentence": "She finally mustered enough courage tospeak."
+  },
+  {
+    "id": "Q70",
+    "word": "Maleficent",
+    "hindi": "हानिकारक",
+    "answer": "Criminal",
+    "answer_hindi": "अपराधी",
+    "trick": "Male(bad) + ficent = बुरा करने वाला",
+    "sentence": "He had a maleficent influence onthekids."
+  },
+  {
+    "id": "Q71",
+    "word": "Mammoth",
+    "hindi": "विशाल",
+    "answer": "Huge",
+    "answer_hindi": "बहुतबड़ा",
+    "trick": "Mammoth: हाथी जैसा बहुत विशाल जीव",
+    "sentence": "Cleaning the housewas a mammoth task."
+  },
+  {
+    "id": "Q72",
+    "word": "Marked down",
+    "hindi": "कीमत कमकरना",
+    "answer": "Reduced in price",
+    "answer_hindi": "सस्ता करना",
+    "trick": "Markeddown: टैग पर कीमत घटाना",
+    "sentence": "The shirts were marked down for thesale."
+  },
+  {
+    "id": "Q73",
+    "word": "Might",
+    "hindi": "शक्ति",
+    "answer": "Strength",
+    "answer_hindi": "ताकत",
+    "trick": "Mighty:बहुत शक्तिशाली",
+    "sentence": "He pushed the door with all hismight."
+  },
+  {
+    "id": "Q74",
+    "word": "Motivation",
+    "hindi": "प्रेरणा",
+    "answer": "Inducement",
+    "answer_hindi": "प्रलोभन/प्रोत्साहन",
+    "trick": "Motivation:काम करने का जज़्बा",
+    "sentence": "Lack of motivation leads to poorresults."
+  },
+  {
+    "id": "Q75",
+    "word": "Menace",
+    "hindi": "खतरा",
+    "answer": "Threat",
+    "answer_hindi": "धमकी",
+    "trick": "Menace:मीना-से (Meena-se) सबको खतरा है",
+    "sentence": "Stray dogs are becoming a menace inthe city."
+  },
+  {
+    "id": "Q76",
+    "word": "Magnate",
+    "hindi": "धनवानव्यक्ति",
+    "answer": "Tycoon",
+    "answer_hindi": "बड़ा उद्योगपति",
+    "trick": "Magnatesounds like Magnet: जो पैसा खींचता हो",
+    "sentence": "He is a wealthy real estatemagnate."
+  },
+  {
+    "id": "Q77",
+    "word": "Menial",
+    "hindi": "छोटाकाम",
+    "answer": "Lowly",
+    "answer_hindi": "नीच/तुच्छ",
+    "trick": "Menial: जो काम सिर्फ'Man' (हाथों) से हो",
+    "sentence": "He is tired of doing menial householdtasks."
+  },
+  {
+    "id": "Q78",
+    "word": "Manifesto",
+    "hindi": "घोषणापत्र",
+    "answer": "Declaration",
+    "answer_hindi": "ऐलान",
+    "trick": "Manifesto:चुनाव से पहले का ऐलान",
+    "sentence": "The party released its electionmanifesto."
+  },
+  {
+    "id": "Q79",
+    "word": "Momentum",
+    "hindi": "गति",
+    "answer": "Impetus",
+    "answer_hindi": "वेग",
+    "trick": "Momentum:तेज़ी से आगे बढ़ना",
+    "sentence": "The campaign is gaining momentumnow."
+  },
+  {
+    "id": "Q80",
+    "word": "Miscreant",
+    "hindi": "बदमाश",
+    "answer": "Criminal",
+    "answer_hindi": "अपराधी",
+    "trick": "Mis+ Creant: गलत काम करने वाला",
+    "sentence": "The miscreant was caught by thepolice."
+  },
+  {
+    "id": "Q81",
+    "word": "Myopic",
+    "hindi": "अदूरदर्शी",
+    "answer": "Short-sighted",
+    "answer_hindi": "कमअक्ल/नज़दीक की सोच",
+    "trick": "My-Opic: सिर्फ 'My' (अपना) सोचनेवाला",
+    "sentence": "The government's myopic policyfailed."
+  },
+  {
+    "id": "Q82",
+    "word": "Mollify",
+    "hindi": "शांतकरना",
+    "answer": "Calm",
+    "answer_hindi": "शांत",
+    "trick": "Mollify: मूली (mooli)खिलाकर शांत करना",
+    "sentence": "I tried to mollify her byapologizing."
+  },
+  {
+    "id": "Q83",
+    "word": "Martinet",
+    "hindi": "कठोरअनुशासक",
+    "answer": "Strict",
+    "answer_hindi": "सख्त",
+    "trick": "Martinet: जो सबको'March' (परेड) कराए",
+    "sentence": "Our gym coach is a realmartinet."
+  },
+  {
+    "id": "Q84",
+    "word": "Mincing",
+    "hindi": "हिचकिचाताहुआ",
+    "answer": "Hesitant",
+    "answer_hindi": "संकोची",
+    "trick": "Mincing: रुक-रुक करछोटे कदम लेना",
+    "sentence": "She took small, mincing steps in her highheels."
+  },
+  {
+    "id": "Q85",
+    "word": "Mettle",
+    "hindi": "साहस",
+    "answer": "Courage",
+    "answer_hindi": "हिम्मत",
+    "trick": "Mettle:Metal जैसा मजबूत इरादा",
+    "sentence": "The test will prove yourmettle."
+  },
+  {
+    "id": "Q86",
+    "word": "Mentor",
+    "hindi": "गुरु",
+    "answer": "Guide",
+    "answer_hindi": "मार्गदर्शक",
+    "trick": "Mentor:जो मन (Men) को राह दिखाए",
+    "sentence": "He is a mentor to youngstudents."
+  },
+  {
+    "id": "Q87",
+    "word": "Macabre",
+    "hindi": "डरावना",
+    "answer": "Horrific",
+    "answer_hindi": "भयानक",
+    "trick": "Macabresounds like Maqbara (tomb), which is scary",
+    "sentence": "It was a macabre tale ofghosts."
+  },
+  {
+    "id": "Q88",
+    "word": "Malevolent",
+    "hindi": "बुरा चाहनेवाला",
+    "answer": "Evil",
+    "answer_hindi": "दुष्ट",
+    "trick": "Male (bad) + volent (wish)= बुरा सोचना",
+    "sentence": "He cast a malevolent look at hisenemy."
+  },
+  {
+    "id": "Q89",
+    "word": "Mandatory",
+    "hindi": "अनिवार्य",
+    "answer": "Compulsory",
+    "answer_hindi": "ज़रूरी",
+    "trick": "Mandatory:Man को करना ही पड़ेगा",
+    "sentence": "Wearing a helmet ismandatory."
+  },
+  {
+    "id": "Q90",
+    "word": "Migratory",
+    "hindi": "प्रवासी",
+    "answer": "Moving",
+    "answer_hindi": "घूमनेवाला",
+    "trick": "Migrate: एक जगह से दूसरी जगह जाना",
+    "sentence": "Birds followmigratory patterns inwinter."
+  },
+  {
+    "id": "Q91",
+    "word": "Mishap",
+    "hindi": "दुर्घटना",
+    "answer": "Accident",
+    "answer_hindi": "हादसा",
+    "trick": "Mis+ Hap: जो गलत घटित (Happen) हो",
+    "sentence": "A minor mishap delayed ourjourney."
+  },
+  {
+    "id": "Q92",
+    "word": "Manifold",
+    "hindi": "विविध",
+    "answer": "Numerous",
+    "answer_hindi": "संख्यामें बहुत",
+    "trick": "Many + Fold: कई गुना ज्यादा",
+    "sentence": "The benefits ofexercise aremanifold."
+  },
+  {
+    "id": "Q93",
+    "word": "Moot",
+    "hindi": "विवादास्पद",
+    "answer": "Debatable",
+    "answer_hindi": "चर्चायोग्य",
+    "trick": "Moot Court में वाद-विवाद होता है",
+    "sentence": "Whether it willwork is a mootpoint."
+  },
+  {
+    "id": "Q94",
+    "word": "Magnitude",
+    "hindi": "आकार",
+    "answer": "Size",
+    "answer_hindi": "माप/विशालता",
+    "trick": "Magnitude:किसी चीज़ की बड़ी मात्रा",
+    "sentence": "We did not realize the magnitude of theproblem."
+  },
+  {
+    "id": "Q95",
+    "word": "Monotony",
+    "hindi": "नीरसता",
+    "answer": "Boredom",
+    "answer_hindi": "ऊब",
+    "trick": "Monotony:एक ही जैसा काम रोज करना",
+    "sentence": "He hated the monotony of factorywork."
+  },
+  {
+    "id": "Q96",
+    "word": "Meddlesome",
+    "hindi": "दखल देनेवाला",
+    "answer": "Interfering",
+    "answer_hindi": "हस्तक्षेप करनेवाला",
+    "trick": "Meddle: बीच (Middle) में टांग अड़ाना",
+    "sentence": "She is ameddlesome neighbor."
+  },
+  {
+    "id": "Q97",
+    "word": "Modicum",
+    "hindi": "थोड़ासा",
+    "answer": "Small",
+    "answer_hindi": "नाममात्र का",
+    "trick": "Modicum sounds likeModerate (कम)",
+    "sentence": "He hasn't even a modicum of commonsense."
+  },
+  {
+    "id": "Q98",
+    "word": "Memento",
+    "hindi": "यादगार",
+    "answer": "Reminder",
+    "answer_hindi": "निशानी",
+    "trick": "Memento:Memory के लिए रखी चीज़",
+    "sentence": "He kept the medal as a memento of therace."
+  },
+  {
+    "id": "Q99",
+    "word": "Myriad",
+    "hindi": "अगणित",
+    "answer": "Countless",
+    "answer_hindi": "बेहिसाब",
+    "trick": "Myriad:मेरी (My) यादें अनगिनत (Countless) हैं",
+    "sentence": "There are myriad stars inthesky."
+  },
+  {
+    "id": "Q100",
+    "word": "Mutual",
+    "hindi": "आपसी",
+    "answer": "Shared",
+    "answer_hindi": "साझा",
+    "trick": "Mutualfund: सबका साझा पैसा",
+    "sentence": "They have a mutual respect for eachother."
+  }
+]

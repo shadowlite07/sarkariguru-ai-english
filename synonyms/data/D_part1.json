@@ -1,0 +1,902 @@
+[
+  {
+    "id": "Q1",
+    "word": "Degradation",
+    "hindi": "गिरावट",
+    "answer": "Degeneration",
+    "answer_hindi": "पतन",
+    "trick": "DE+ GRADE = ग्रेड गिरना = गिरावट",
+    "sentence": "The degradation of soil quality is amajor concern forfarmers."
+  },
+  {
+    "id": "Q2",
+    "word": "Diligent",
+    "hindi": "मेहनती",
+    "answer": "Careful",
+    "answer_hindi": "सावधान",
+    "trick": "DILLI+ GENT = दिल्ली के जेंट्स मेहनती होते हैं",
+    "sentence": "The diligent studenttopped theexam."
+  },
+  {
+    "id": "Q3",
+    "word": "Delight",
+    "hindi": "खुशी",
+    "answer": "Joy",
+    "answer_hindi": "हर्ष",
+    "trick": "DE+ LIGHT = रोशनी देखकर खुशी मिलना",
+    "sentence": "The children danced with delightwhen they saw therain."
+  },
+  {
+    "id": "Q4",
+    "word": "Dangerous",
+    "hindi": "खतरनाक",
+    "answer": "Risky",
+    "answer_hindi": "जोखिमभरा",
+    "trick": "DANGER = खतरा = Risky",
+    "sentence": "It is dangerous to walk on theroad at night."
+  },
+  {
+    "id": "Q5",
+    "word": "Distant",
+    "hindi": "दूरका",
+    "answer": "Faraway",
+    "answer_hindi": "बहुत दूर",
+    "trick": "DISTANCE = दूरी =Faraway",
+    "sentence": "The stars are at a distant location fromus."
+  },
+  {
+    "id": "Q6",
+    "word": "Disrupt",
+    "hindi": "रुकावटडालना",
+    "answer": "Breach",
+    "answer_hindi": "उल्लंघन",
+    "trick": "DIS + RUPT = तोड़ना याबीच में रोकना",
+    "sentence": "The heavy rain disrupted the cricketmatch."
+  },
+  {
+    "id": "Q7",
+    "word": "Dedicated",
+    "hindi": "समर्पित",
+    "answer": "Committed",
+    "answer_hindi": "वचनबद्ध",
+    "trick": "DE+ DICTATED = काम के प्रति समर्पित रहना",
+    "sentence": "He is a dedicated teacherwho loves his students."
+  },
+  {
+    "id": "Q8",
+    "word": "Debilitate",
+    "hindi": "कमजोरबनाना",
+    "answer": "Weaken",
+    "answer_hindi": "कमजोर करना",
+    "trick": "DE + ABILITY =एबिलिटी कम करना = कमजोरी",
+    "sentence": "A high fever can debilitate even a strongperson."
+  },
+  {
+    "id": "Q9",
+    "word": "Deride",
+    "hindi": "मजाकउड़ाना",
+    "answer": "Mock",
+    "answer_hindi": "हंसी उड़ाना",
+    "trick": "DE + RIDE = किसी परहंसते हुए सवारी करना",
+    "sentence": "Do not deride the efforts ofothers."
+  },
+  {
+    "id": "Q10",
+    "word": "Detrimental",
+    "hindi": "हानिकारक",
+    "answer": "Harmful",
+    "answer_hindi": "नुकसानदेह",
+    "trick": "Mentaldamage करने वाला = Harmful",
+    "sentence": "Smoking is detrimental tohealth."
+  },
+  {
+    "id": "Q11",
+    "word": "Drag",
+    "hindi": "खींचना",
+    "answer": "Pull",
+    "answer_hindi": "घसीटना",
+    "trick": "Dragrace में गाड़ी खींची जाती है",
+    "sentence": "Don't drag the chair on thefloor."
+  },
+  {
+    "id": "Q12",
+    "word": "Deficiency",
+    "hindi": "कमी",
+    "answer": "Inadequacy",
+    "answer_hindi": "अपर्याप्तता",
+    "trick": "DE+ FI (fee) की कमी होना",
+    "sentence": "Vitamin deficiency causes manydiseases."
+  },
+  {
+    "id": "Q13",
+    "word": "Disheartened",
+    "hindi": "निराश",
+    "answer": "Depressed",
+    "answer_hindi": "हताश",
+    "trick": "DIS+ HEART = दिल टूट कर निराश होना",
+    "sentence": "He felt disheartened after losingthe game."
+  },
+  {
+    "id": "Q14",
+    "word": "Diminutive",
+    "hindi": "बहुतछोटा",
+    "answer": "Petite",
+    "answer_hindi": "नाटा",
+    "trick": "MINI = छोटा =Diminutive",
+    "sentence": "The diminutive actress looked very young for herage."
+  },
+  {
+    "id": "Q15",
+    "word": "Discreet",
+    "hindi": "सावधान",
+    "answer": "Circumspect",
+    "answer_hindi": "समझदार",
+    "trick": "DIS+ SECRET = जो राज को गुप्त रखे वो सावधान है",
+    "sentence": "A discreet person neverreveals asecret."
+  },
+  {
+    "id": "Q16",
+    "word": "Defunct",
+    "hindi": "बेकार",
+    "answer": "Obsolete",
+    "answer_hindi": "पुराना",
+    "trick": "DE+ FUNCTION = जो अब फंक्शन में नहीं है",
+    "sentence": "The law has become defunctafter the new changes."
+  },
+  {
+    "id": "Q17",
+    "word": "Deteriorated",
+    "hindi": "खराबहोना",
+    "answer": "Dilapidated",
+    "answer_hindi": "टूटा-फूटा",
+    "trick": "DE + TERI +RATE = तेरी रेट गिर रही है",
+    "sentence": "The condition of the old buildingdeterioratedquickly."
+  },
+  {
+    "id": "Q18",
+    "word": "Dignity",
+    "hindi": "सम्मान",
+    "answer": "Grace",
+    "answer_hindi": "मर्यादा",
+    "trick": "DIG+ UNITY = एकता में सम्मान होता है",
+    "sentence": "Every human deserves to live withdignity."
+  },
+  {
+    "id": "Q19",
+    "word": "Decipher",
+    "hindi": "अर्थनिकालना",
+    "answer": "Interpret",
+    "answer_hindi": "व्याख्या करना",
+    "trick": "DE +CIPHER (code) = गुप्त कोड सुलझाना",
+    "sentence": "It was hard to decipher his messyhandwriting."
+  },
+  {
+    "id": "Q20",
+    "word": "Division",
+    "hindi": "बंटवारा",
+    "answer": "Demarcation",
+    "answer_hindi": "सीमांकन",
+    "trick": "DIVIDE= बांटना या अलग करना",
+    "sentence": "The division of property caused a familyfight."
+  },
+  {
+    "id": "Q21",
+    "word": "Detest",
+    "hindi": "घृणाकरना",
+    "answer": "Loathes",
+    "answer_hindi": "नफरत करना",
+    "trick": "DE + TEST = टेस्टदेने से नफरत करना",
+    "sentence": "I detest people who lie for smallthings."
+  },
+  {
+    "id": "Q22",
+    "word": "Dynamic",
+    "hindi": "ऊर्जावान",
+    "answer": "Energetic",
+    "answer_hindi": "सक्रिय",
+    "trick": "DYNAMO= बिजली पैदा करने वाला = ऊर्जावान",
+    "sentence": "Our country needs a dynamicleader likehim."
+  },
+  {
+    "id": "Q23",
+    "word": "Domicile",
+    "hindi": "निवास",
+    "answer": "Home",
+    "answer_hindi": "घर",
+    "trick": "DOMI(Home) + CILE = रहने की जगह",
+    "sentence": "You must provide your domicilecertificate for thejob."
+  },
+  {
+    "id": "Q24",
+    "word": "Decadence",
+    "hindi": "पतन",
+    "answer": "Decline",
+    "answer_hindi": "गिरावट",
+    "trick": "DE+ CADENCE = तालमेल बिगड़ कर पतन होना",
+    "sentence": "The decadence of the empire ledto itsend."
+  },
+  {
+    "id": "Q25",
+    "word": "Dandy",
+    "hindi": "शानदार",
+    "answer": "Beautiful",
+    "answer_hindi": "सुंदर",
+    "trick": "DANDYsounds like CANDY = कैंडी जैसी सुंदर चीज़",
+    "sentence": "He wore a dandy suit fortheparty."
+  },
+  {
+    "id": "Q26",
+    "word": "Dreary",
+    "hindi": "नीरस",
+    "answer": "Dull",
+    "answer_hindi": "सुस्त",
+    "trick": "DREARYsounds like DRY = सूखा और बोरिंग",
+    "sentence": "The rainy weather made for adrearyafternoon."
+  },
+  {
+    "id": "Q27",
+    "word": "Depressed",
+    "hindi": "उदास",
+    "answer": "Doleful",
+    "answer_hindi": "शोकग्रस्त",
+    "trick": "DE+ PRESS = अंदर से दबा हुआ महसूस करना",
+    "sentence": "She felt depressed afterhearing the sad news."
+  },
+  {
+    "id": "Q28",
+    "word": "Decimate",
+    "hindi": "बर्बादकरना",
+    "answer": "Wreck",
+    "answer_hindi": "नष्ट करना",
+    "trick": "DECIMAL = टुकड़ों मेंबांट कर ख़त्म करना",
+    "sentence": "The plague decimated the entire population of thevillage."
+  },
+  {
+    "id": "Q29",
+    "word": "Disseminate",
+    "hindi": "फैलाना",
+    "answer": "Circulate",
+    "answer_hindi": "प्रसारितकरना",
+    "trick": "DIS + SEMINAR = सेमिनार में जानकारी फैलाना",
+    "sentence": "The mediahelps to disseminate informationquickly."
+  },
+  {
+    "id": "Q30",
+    "word": "Devastate",
+    "hindi": "तबाहकरना",
+    "answer": "Destroy",
+    "answer_hindi": "बर्बाद करना",
+    "trick": "DE + WASTE = सबकुछ वेस्ट कर देना",
+    "sentence": "The earthquake devastated the wholecity."
+  },
+  {
+    "id": "Q31",
+    "word": "Deception",
+    "hindi": "धोखा",
+    "answer": "Cunning",
+    "answer_hindi": "चालाकी",
+    "trick": "DECEIVE= धोखा देना",
+    "sentence": "He was caught in his own web ofdeception."
+  },
+  {
+    "id": "Q32",
+    "word": "Destitute",
+    "hindi": "अतिनिर्धन",
+    "answer": "Indigent",
+    "answer_hindi": "गरीब",
+    "trick": "DESI + TOOTH = गरीबआदमी के पास टूथपेस्ट भी नहीं है",
+    "sentence": "The charity helps destitutefamilies withfood."
+  },
+  {
+    "id": "Q33",
+    "word": "Dearth",
+    "hindi": "कमी",
+    "answer": "Shortage",
+    "answer_hindi": "अभाव",
+    "trick": "DEATHof resources = संसाधनों की कमी",
+    "sentence": "There is a dearth of clean drinkingwater in thevillage."
+  },
+  {
+    "id": "Q34",
+    "word": "Delectable",
+    "hindi": "स्वादिष्ट",
+    "answer": "Luscious",
+    "answer_hindi": "रसीला",
+    "trick": "SELECTABLE(जो चुनने लायक हो) = स्वादिष्ट",
+    "sentence": "The chocolate cake was trulydelectable."
+  },
+  {
+    "id": "Q35",
+    "word": "Dilemma",
+    "hindi": "दुविधा",
+    "answer": "Predicament",
+    "answer_hindi": "कठिनस्थिति",
+    "trick": "DIE + LEMMA = दो रास्तों के बीच उलझन",
+    "sentence": "I am in adilemma about which car tobuy."
+  },
+  {
+    "id": "Q36",
+    "word": "Diminish",
+    "hindi": "घटाना",
+    "answer": "Weaken",
+    "answer_hindi": "कमकरना",
+    "trick": "MINI = छोटा करना = घटाना",
+    "sentence": "Your hard work will neverdiminish your respect."
+  },
+  {
+    "id": "Q37",
+    "word": "Design",
+    "hindi": "निर्माणकरना",
+    "answer": "Fabricate",
+    "answer_hindi": "गढ़ना",
+    "trick": "DESIGN = किसी चीज़ काढांचा तैयार करना",
+    "sentence": "The engineer helped to design the newbridge."
+  },
+  {
+    "id": "Q38",
+    "word": "Defeat",
+    "hindi": "हार",
+    "answer": "Setback",
+    "answer_hindi": "नाकामी",
+    "trick": "DE+ FEAT = जीत न पाना = हार",
+    "sentence": "The team's defeat was verydisappointing."
+  },
+  {
+    "id": "Q39",
+    "word": "Distinguished",
+    "hindi": "प्रतिष्ठित",
+    "answer": "Dignified",
+    "answer_hindi": "शानदार",
+    "trick": "DISTINCT= जो सबसे अलग और महान दिखे",
+    "sentence": "He is a distinguished lawyer in thecity."
+  },
+  {
+    "id": "Q40",
+    "word": "Determined",
+    "hindi": "दृढ़निश्चयी",
+    "answer": "Decisive",
+    "answer_hindi": "निर्णायक",
+    "trick": "DE+ TERMINED = पक्का इरादा करना",
+    "sentence": "She is determined to clear the UPSCexam."
+  },
+  {
+    "id": "Q41",
+    "word": "Distraction",
+    "hindi": "भटकाव",
+    "answer": "Confusion",
+    "answer_hindi": "उलझन",
+    "trick": "DIS+ ATTRACTION = ध्यान भटकना",
+    "sentence": "Social media is a major distraction forstudents."
+  },
+  {
+    "id": "Q42",
+    "word": "Deadly",
+    "hindi": "घातक",
+    "answer": "Fatal",
+    "answer_hindi": "जानलेवा",
+    "trick": "DEADLY= जिससे मौत हो जाए",
+    "sentence": "The virus proved to be a deadlydisease."
+  },
+  {
+    "id": "Q43",
+    "word": "Decapitate",
+    "hindi": "सिरकाटना",
+    "answer": "Behead",
+    "answer_hindi": "कलम करना",
+    "trick": "CAP (टोपी) वाली जगह(सिर) को हटाना",
+    "sentence": "In the old days, kings used to decapitateenemies."
+  },
+  {
+    "id": "Q44",
+    "word": "Debased",
+    "hindi": "भ्रष्ट",
+    "answer": "Corrupted",
+    "answer_hindi": "बिगड़ाहुआ",
+    "trick": "DE + BASE = आधार को नीचा करना",
+    "sentence": "The debased currencylost all itsvalue."
+  },
+  {
+    "id": "Q45",
+    "word": "Damage",
+    "hindi": "नुकसान",
+    "answer": "Marred",
+    "answer_hindi": "क्षतिग्रस्त",
+    "trick": "DAMAGE= हानि पहुँचाना",
+    "sentence": "The heavy rain caused severe damage to thecrops."
+  },
+  {
+    "id": "Q46",
+    "word": "Dehydrate",
+    "hindi": "पानीनिकलना",
+    "answer": "Drained",
+    "answer_hindi": "खाली करना",
+    "trick": "DE + HYDRA(water) = पानी की कमी",
+    "sentence": "Exercise in the sun can quickly dehydrateyou."
+  },
+  {
+    "id": "Q47",
+    "word": "Deceive",
+    "hindi": "धोखादेना",
+    "answer": "Betray",
+    "answer_hindi": "विश्वासघात",
+    "trick": "RECEIVE का उल्टाDECEIVE (धोखा प्राप्त करना)",
+    "sentence": "He tried to deceive me with a fakestory."
+  },
+  {
+    "id": "Q48",
+    "word": "Disdain",
+    "hindi": "तिरस्कार",
+    "answer": "Contempt",
+    "answer_hindi": "अपमान",
+    "trick": "DIS+ DAIN (Respect) = अनादर करना",
+    "sentence": "He looked at the beggar with totaldisdain."
+  },
+  {
+    "id": "Q49",
+    "word": "Demolish",
+    "hindi": "ढहादेना",
+    "answer": "Raze",
+    "answer_hindi": "नष्ट करना",
+    "trick": "DE + MOLLY (hammer) =हथौड़े से तोड़ना",
+    "sentence": "The illegal building was demolished by thecity."
+  },
+  {
+    "id": "Q50",
+    "word": "Deficient",
+    "hindi": "अपूर्ण",
+    "answer": "Incomplete",
+    "answer_hindi": "अधूरा",
+    "trick": "DE+ EFFICIENT = क्षमता की कमी होना",
+    "sentence": "Her diet was deficient inessential vitamins."
+  },
+  {
+    "id": "Q51",
+    "word": "Dissolve",
+    "hindi": "घुलना/गायबहोना",
+    "answer": "Fade",
+    "answer_hindi": "धुंधला पड़ना",
+    "trick": "SOLVE = घुलना =Dissolve",
+    "sentence": "Salt will dissolve quickly in hotwater."
+  },
+  {
+    "id": "Q52",
+    "word": "Definite",
+    "hindi": "निश्चित",
+    "answer": "Precise",
+    "answer_hindi": "सटीक",
+    "trick": "DEFINE= जो स्पष्ट रूप से बताया गया हो",
+    "sentence": "I need a definite answer bytomorrowmorning."
+  },
+  {
+    "id": "Q53",
+    "word": "Dapper",
+    "hindi": "सजीला",
+    "answer": "Stylish",
+    "answer_hindi": "फैशनेबल",
+    "trick": "Dappersounds like Rapper = स्टाइलिश",
+    "sentence": "He looked very dapper in his newsuit."
+  },
+  {
+    "id": "Q54",
+    "word": "Delicate",
+    "hindi": "नाजुक",
+    "answer": "Frail",
+    "answer_hindi": "कमजोर",
+    "trick": "DELICATEsounds like DALI (branch) = टहनी जैसी नाजुक",
+    "sentence": "Silk is a very delicatefabric towash."
+  },
+  {
+    "id": "Q55",
+    "word": "Dejected",
+    "hindi": "निराश",
+    "answer": "Depressed",
+    "answer_hindi": "हताश",
+    "trick": "DE+ REJECTED = रिजेक्ट होने के बाद निराशा",
+    "sentence": "He felt dejected after hisproposal was refused."
+  },
+  {
+    "id": "Q56",
+    "word": "Decrease",
+    "hindi": "कमहोना",
+    "answer": "Decline",
+    "answer_hindi": "गिरावट",
+    "trick": "DE (down) + CREASE =घटना",
+    "sentence": "The price of gold may decrease nextmonth."
+  },
+  {
+    "id": "Q57",
+    "word": "Discover",
+    "hindi": "खोजकरना",
+    "answer": "Find",
+    "answer_hindi": "पाना",
+    "trick": "DIS + COVER = कवर हटाकरखोजना",
+    "sentence": "Columbus wanted to discover a new route toIndia."
+  },
+  {
+    "id": "Q58",
+    "word": "Duct",
+    "hindi": "नली",
+    "answer": "Canal",
+    "answer_hindi": "नहर",
+    "trick": "Ductsounds like Duct pipe = पाइप या नली",
+    "sentence": "The air conditioning duct needscleaning."
+  },
+  {
+    "id": "Q59",
+    "word": "Drowsy",
+    "hindi": "नींदमें",
+    "answer": "Sleepy",
+    "answer_hindi": "निद्रालु",
+    "trick": "DROW + SLEEPY = झपकीजैसा महसूस करना",
+    "sentence": "The medicine made me feel verydrowsy."
+  },
+  {
+    "id": "Q60",
+    "word": "Dazzling",
+    "hindi": "चकाचौंध",
+    "answer": "Brilliant",
+    "answer_hindi": "शानदार",
+    "trick": "Dazzlesounds like Diesel = चमकने वाली चीज़",
+    "sentence": "She wore a dazzling diamondnecklace."
+  },
+  {
+    "id": "Q61",
+    "word": "Dodge",
+    "hindi": "बचना/धोखादेना",
+    "answer": "Cheat",
+    "answer_hindi": "ठगना",
+    "trick": "DODGE car = तेज़ी से बचकरनिकलना",
+    "sentence": "He managed to dodge the flyingball."
+  },
+  {
+    "id": "Q62",
+    "word": "Declining",
+    "hindi": "कम होताहुआ",
+    "answer": "Decreasing",
+    "answer_hindi": "घटता हुआ",
+    "trick": "DE + LINE = लाइनका नीचे की ओर गिरना",
+    "sentence": "The population of tigers is declining in thewild."
+  },
+  {
+    "id": "Q63",
+    "word": "Despise",
+    "hindi": "नफरतकरना",
+    "answer": "Dislike",
+    "answer_hindi": "नापसंद",
+    "trick": "DE + SPY = जासूसों सेनफरत करना",
+    "sentence": "I despise people who are cruel toanimals."
+  },
+  {
+    "id": "Q64",
+    "word": "Debonair",
+    "hindi": "खुशमिजाज",
+    "answer": "Charming",
+    "answer_hindi": "आकर्षक",
+    "trick": "DEB+ ON + AIR = हवा में खुश रहने वाला",
+    "sentence": "He was a debonair gentleman whoimpressedeveryone."
+  },
+  {
+    "id": "Q65",
+    "word": "Destroyed",
+    "hindi": "बर्बाद",
+    "answer": "Ruined",
+    "answer_hindi": "नष्ट",
+    "trick": "DESTROY= पूरी तरह खत्म कर देना",
+    "sentence": "The rain destroyed the entireharvest."
+  },
+  {
+    "id": "Q66",
+    "word": "Daunt",
+    "hindi": "डराना",
+    "answer": "Discourage",
+    "answer_hindi": "हतोत्साहित",
+    "trick": "DAUNTsounds like Aunt = आंटी डराती हैं",
+    "sentence": "The size of the task did notdaunthim."
+  },
+  {
+    "id": "Q67",
+    "word": "Doubtful",
+    "hindi": "संदेहपूर्ण",
+    "answer": "Dilemma",
+    "answer_hindi": "उलझन",
+    "trick": "DOUBT= जिस पर शक हो",
+    "sentence": "It is doubtful whether it will raintoday."
+  },
+  {
+    "id": "Q68",
+    "word": "Despair",
+    "hindi": "निराशा",
+    "answer": "Misery",
+    "answer_hindi": "दुख",
+    "trick": "DES+ PAIR = जोड़ी टूटने पर निराशा",
+    "sentence": "Don't give up in despair, keeptrying."
+  },
+  {
+    "id": "Q69",
+    "word": "Decay",
+    "hindi": "सड़न",
+    "answer": "Degeneration",
+    "answer_hindi": "क्षय",
+    "trick": "DE+ CAY (Kaya) = काया (Body) का खराब होना",
+    "sentence": "Sugar can cause tooth decayin children."
+  },
+  {
+    "id": "Q70",
+    "word": "Disclose",
+    "hindi": "खुलासाकरना",
+    "answer": "Reveal",
+    "answer_hindi": "प्रकट करना",
+    "trick": "DIS + CLOSE = बंदको खोल देना",
+    "sentence": "He refused to disclose his officialincome."
+  },
+  {
+    "id": "Q71",
+    "word": "Defy",
+    "hindi": "अवज्ञाकरना",
+    "answer": "Disobey",
+    "answer_hindi": "आज्ञा न मानना",
+    "trick": "DE + FLY = नियमतोड़कर उड़ जाना",
+    "sentence": "Some kids like to defy their parents'rules."
+  },
+  {
+    "id": "Q72",
+    "word": "Defer",
+    "hindi": "टालना",
+    "answer": "Postpone",
+    "answer_hindi": "विलंबितकरना",
+    "trick": "DE + FER (Far) = दूर के लिए टाल देना",
+    "sentence": "The committeedecided to defer thedecision."
+  },
+  {
+    "id": "Q73",
+    "word": "Deliberate",
+    "hindi": "जानबूझकर",
+    "answer": "Planned",
+    "answer_hindi": "योजनाबद्ध",
+    "trick": "DE+ LIBER = आजादी से सोच-समझकर करना",
+    "sentence": "It was a deliberate attempt tohurt his reputation."
+  },
+  {
+    "id": "Q74",
+    "word": "Desert",
+    "hindi": "छोड़देना",
+    "answer": "Abandon",
+    "answer_hindi": "त्यागना",
+    "trick": "DESERT = सुनसान जगहपर छोड़ देना",
+    "sentence": "He will never desert his friends introuble."
+  },
+  {
+    "id": "Q75",
+    "word": "Dense",
+    "hindi": "घना",
+    "answer": "Thick",
+    "answer_hindi": "मोटा",
+    "trick": "DENSEsounds like TENSE = जो बहुत भरा हुआ हो",
+    "sentence": "The forest is too dense towalkthrough."
+  },
+  {
+    "id": "Q76",
+    "word": "Disgust",
+    "hindi": "घृणा",
+    "answer": "Dislike",
+    "answer_hindi": "नापसंद",
+    "trick": "DIS+ GUST = खराब स्वाद या भावना",
+    "sentence": "The smell of the garbage filled himwithdisgust."
+  },
+  {
+    "id": "Q77",
+    "word": "Dreadful",
+    "hindi": "भयानक",
+    "answer": "Terrible",
+    "answer_hindi": "बहुतबुरा",
+    "trick": "DREAD = डर = Dreadful",
+    "sentence": "I had a dreadful nightmarelastnight."
+  },
+  {
+    "id": "Q78",
+    "word": "Diabolical",
+    "hindi": "दुष्ट",
+    "answer": "Malicious",
+    "answer_hindi": "दुर्भावनापूर्ण",
+    "trick": "DIABLO= Devil = शैतान जैसा",
+    "sentence": "The villain had a diabolical plan to ruin thecity."
+  },
+  {
+    "id": "Q79",
+    "word": "Desolate",
+    "hindi": "सुनसान/उदास",
+    "answer": "Sad",
+    "answer_hindi": "दुखी",
+    "trick": "DE+ SOLE = अकेला और उदास",
+    "sentence": "The house looked desolate after they movedout."
+  },
+  {
+    "id": "Q80",
+    "word": "Discern",
+    "hindi": "पहचानना",
+    "answer": "Perceive",
+    "answer_hindi": "समझना",
+    "trick": "DIS+ LEARN = समझकर फर्क करना",
+    "sentence": "It was hard to discern the truth from hisstory."
+  },
+  {
+    "id": "Q81",
+    "word": "Deference",
+    "hindi": "सम्मान",
+    "answer": "Obeisance",
+    "answer_hindi": "श्रद्धा",
+    "trick": "REFER+ RESPECT = किसी को सम्मान देना",
+    "sentence": "He bowed his head in deference totheking."
+  },
+  {
+    "id": "Q82",
+    "word": "Disastrous",
+    "hindi": "विनाशकारी",
+    "answer": "Calamitous",
+    "answer_hindi": "दुर्भाग्यपूर्ण",
+    "trick": "DISASTER= तबाही = Disastrous",
+    "sentence": "The storm had a disastrous effect on thecrops."
+  },
+  {
+    "id": "Q83",
+    "word": "Disgrace",
+    "hindi": "अपमान",
+    "answer": "Dishonor",
+    "answer_hindi": "अनादर",
+    "trick": "DIS+ GRACE = मर्यादा का खत्म होना",
+    "sentence": "His behavior brought disgrace to thefamily."
+  },
+  {
+    "id": "Q84",
+    "word": "Disgruntled",
+    "hindi": "असंतुष्ट",
+    "answer": "Annoyed",
+    "answer_hindi": "नाराज",
+    "trick": "DIS+ GRUNT = नाराजगी में बड़बड़ाना",
+    "sentence": "The disgruntled employees went on astrike."
+  },
+  {
+    "id": "Q85",
+    "word": "Dwindle",
+    "hindi": "कमहोना",
+    "answer": "Reduce",
+    "answer_hindi": "घटाना",
+    "trick": "DWIN + DIE = धीरे-धीरेखत्म होना",
+    "sentence": "Her savings began to dwindle after she lost herjob."
+  },
+  {
+    "id": "Q86",
+    "word": "Dissipated",
+    "hindi": "गायबहोना",
+    "answer": "Disappear",
+    "answer_hindi": "लुप्त होना",
+    "trick": "DIS + SIP =घूंट-घूंट करके खत्म हो जाना",
+    "sentence": "The fog dissipated as the sunrose."
+  },
+  {
+    "id": "Q87",
+    "word": "Delegate",
+    "hindi": "प्रतिनिधि",
+    "answer": "Representative",
+    "answer_hindi": "मुखिया",
+    "trick": "DE+ LEGATE = किसी के बदले भेजा गया व्यक्ति",
+    "sentence": "Each country sent adelegate to the UNmeeting."
+  },
+  {
+    "id": "Q88",
+    "word": "Dubious",
+    "hindi": "संदेहपूर्ण",
+    "answer": "Uncertain",
+    "answer_hindi": "अनिश्चित",
+    "trick": "DOUBT= शक = Dubious",
+    "sentence": "I was dubious about his ability to finish thejob."
+  },
+  {
+    "id": "Q89",
+    "word": "Defect",
+    "hindi": "दोष",
+    "answer": "Flaw",
+    "answer_hindi": "कमी",
+    "trick": "DEFECTIVE= जिसमें खराबी हो",
+    "sentence": "The car had a serious defect in theengine."
+  },
+  {
+    "id": "Q90",
+    "word": "Denial",
+    "hindi": "अस्वीकृति",
+    "answer": "Dismissal",
+    "answer_hindi": "खारिज",
+    "trick": "DENY= मना करना = Denial",
+    "sentence": "His denial of the crime didn't convinceanyone."
+  },
+  {
+    "id": "Q91",
+    "word": "Decency",
+    "hindi": "शिष्टता",
+    "answer": "Courtesy",
+    "answer_hindi": "सौजन्य",
+    "trick": "DECENT= अच्छा व्यवहार",
+    "sentence": "She treated everyone with greatdecency."
+  },
+  {
+    "id": "Q92",
+    "word": "Deplorable",
+    "hindi": "निंदनीय",
+    "answer": "Despicable",
+    "answer_hindi": "घृणित",
+    "trick": "DE+ EXPLORE = बहुत ही बुरी स्थिति",
+    "sentence": "The living conditions in the slumaredeplorable."
+  },
+  {
+    "id": "Q93",
+    "word": "Derogatory",
+    "hindi": "अपमानजनक",
+    "answer": "Insulting",
+    "answer_hindi": "तिरस्कारपूर्ण",
+    "trick": "DE+ ROG (rogue) = आवारा जैसा अपमान करना",
+    "sentence": "He made a derogatory remarkabout my work."
+  },
+  {
+    "id": "Q94",
+    "word": "Discriminate",
+    "hindi": "अंतरकरना",
+    "answer": "Differentiate",
+    "answer_hindi": "भेदभाव",
+    "trick": "DIS + CRIMINATE= भेदभाव करना",
+    "sentence": "It is wrong to discriminate based onreligion."
+  },
+  {
+    "id": "Q95",
+    "word": "Desire",
+    "hindi": "इच्छा",
+    "answer": "Longing",
+    "answer_hindi": "तड़प",
+    "trick": "DESIRE= चाहत = Longing",
+    "sentence": "I have a strong desire to travel theworld."
+  },
+  {
+    "id": "Q96",
+    "word": "Diligence",
+    "hindi": "परिश्रम",
+    "answer": "Effort",
+    "answer_hindi": "प्रयास",
+    "trick": "DILLI+ GENTS = दिल्ली के लोगों की मेहनत",
+    "sentence": "His diligence paid off when hewon the prize."
+  },
+  {
+    "id": "Q97",
+    "word": "Desist",
+    "hindi": "रुकजाना",
+    "answer": "Refrain",
+    "answer_hindi": "बचना",
+    "trick": "DE + RESIST = किसी कामको करने से रोकना",
+    "sentence": "Please desist from smoking in the publicarea."
+  },
+  {
+    "id": "Q98",
+    "word": "Dainty",
+    "hindi": "सुंदर/नाजुक",
+    "answer": "Elegant",
+    "answer_hindi": "सुरुचिपूर्ण",
+    "trick": "DININGtable पर सजी सुंदर चीज़ें",
+    "sentence": "She wore a dainty gold chain around herneck."
+  },
+  {
+    "id": "Q99",
+    "word": "Deprive",
+    "hindi": "वंचितकरना",
+    "answer": "Divested",
+    "answer_hindi": "छीन लेना",
+    "trick": "DE + PRIVATE =प्राइवेट चीज़ें छीन लेना",
+    "sentence": "You should not deprive children of theireducation."
+  },
+  {
+    "id": "Q100",
+    "word": "Divine",
+    "hindi": "दिव्य",
+    "answer": "Celestial",
+    "answer_hindi": "खगोलीय/स्वर्गीय",
+    "trick": "DIVINE= ईश्वर जैसा",
+    "sentence": "The sunrise at the beach was a divinesight."
+  }
+]

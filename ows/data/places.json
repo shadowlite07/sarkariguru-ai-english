@@ -1,0 +1,252 @@
+[
+  {
+    "id": 1,
+    "word": "Apiary",
+    "english_meaning": "A place where bees are kept",
+    "hindi_meaning": "मधुमक्खी-पालन स्थान",
+    "trick": "API = Bee (Latin: apis) — bees ka ghar. API jaisi sting bhi hoti hai!"
+  },
+  {
+    "id": 2,
+    "word": "Aquarium",
+    "english_meaning": "A place where fish or aquatic plants are kept",
+    "hindi_meaning": "जलजीवालय",
+    "trick": "AQUA = Water (aqua = paani, aquatic) — paani ke jaanwaaron ka ghar"
+  },
+  {
+    "id": 3,
+    "word": "Archives",
+    "english_meaning": "A building or place where historical documents and public records are kept",
+    "hindi_meaning": "अभिलेखागार",
+    "trick": "ARCH = Old/Chief — purane records ka ghar"
+  },
+  {
+    "id": 4,
+    "word": "Asylum",
+    "english_meaning": "A secure institution providing shelter and care for mentally ill individuals",
+    "hindi_meaning": "मानसिक चिकित्सालय/आश्रय",
+    "trick": "ASYL = Refuge (Greek: asulon) — panah milti hai yahan"
+  },
+  {
+    "id": 5,
+    "word": "Aviary",
+    "english_meaning": "A place where birds are kept",
+    "hindi_meaning": "पक्षीशाला",
+    "trick": "AVI = Bird (aviation = udna, like birds) — chidiyon ka ghar"
+  },
+  {
+    "id": 6,
+    "word": "Barracks",
+    "english_meaning": "A place where soldiers are stationed",
+    "hindi_meaning": "सैनिकों का आवास",
+    "trick": ""
+  },
+  {
+    "id": 7,
+    "word": "Burrow",
+    "english_meaning": "The underground hole or dwelling place excavated by an animal",
+    "hindi_meaning": "मांद/बिल",
+    "trick": "BURROW = Borrow + Underground — jaise rabbit borrow karke banaati hai apna ghar"
+  },
+  {
+    "id": 8,
+    "word": "Cemetery",
+    "english_meaning": "A dedicated tract of land or graveyard used for burying bodies",
+    "hindi_meaning": "कब्रिस्तान",
+    "trick": "CEMETERY sounds like 'seme-try' — samadhi ki try (last attempt)"
+  },
+  {
+    "id": 9,
+    "word": "Dispensary",
+    "english_meaning": "A place where medicines are prepared and distributed",
+    "hindi_meaning": "वह स्थान जहाँ दवाइयाँ तैयार करके दी जाती हैं",
+    "trick": "Dispense (To give out) — Medicine distribution center"
+  },
+  {
+    "id": 10,
+    "word": "Hangar",
+    "english_meaning": "A building for aircraft",
+    "hindi_meaning": "विमान रखने की इमारत",
+    "trick": "Where you 'Hang' or park a plane"
+  },
+  {
+    "id": 11,
+    "word": "Herbarium",
+    "english_meaning": "A collection of dried and preserved plant specimens",
+    "hindi_meaning": "सूखे और संरक्षित पौधों के नमूनों का संग्रह",
+    "trick": "Herb (Plant) + Area (Place)"
+  },
+  {
+    "id": 12,
+    "word": "Hospital",
+    "english_meaning": "A place for medical treatment",
+    "hindi_meaning": "इलाज का स्थान",
+    "trick": "Place for patients/treatment"
+  },
+  {
+    "id": 13,
+    "word": "Hutch",
+    "english_meaning": "A wooden box or small enclosure used for keeping pet rabbits",
+    "hindi_meaning": "खरगोश का पिंजरा",
+    "trick": "HUTCH = Hut (choti si jagah) — rabbit ka chota ghar"
+  },
+  {
+    "id": 14,
+    "word": "Menagerie",
+    "english_meaning": "A place where wild animals are kept",
+    "hindi_meaning": "चिड़ियाघर",
+    "trick": ""
+  },
+  {
+    "id": 15,
+    "word": "Monastery",
+    "english_meaning": "A place where monks live",
+    "hindi_meaning": "साधुओं के रहने का स्थान",
+    "trick": "Monk + Area"
+  },
+  {
+    "id": 16,
+    "word": "Morgue",
+    "english_meaning": "A place where dead bodies are kept",
+    "hindi_meaning": "शवगृह",
+    "trick": ""
+  },
+  {
+    "id": 17,
+    "word": "Mortuary",
+    "english_meaning": "A cold room or building where dead bodies are temporarily kept before burial",
+    "hindi_meaning": "शवगृह",
+    "trick": "MORT = Death (mortal = marne wala) — mriton ka ghar"
+  },
+  {
+    "id": 18,
+    "word": "Nursery",
+    "english_meaning": "A commercial facility or land where young plants are grown for sale",
+    "hindi_meaning": "नर्सरी/पौधशाला",
+    "trick": "NURSE karta hai plants ko — chote paudhon ki dekhbhaal"
+  },
+  {
+    "id": 19,
+    "word": "Orchard",
+    "english_meaning": "A garden of fruit trees",
+    "hindi_meaning": "फलों का बाग",
+    "trick": "Place with apple/mango trees"
+  },
+  {
+    "id": 20,
+    "word": "Pharmacy",
+    "english_meaning": "A shop where medicines are sold",
+    "hindi_meaning": "दवाइयों की दुकान",
+    "trick": "Pharma (Drugs) — Place to buy meds"
+  },
+  {
+    "id": 21,
+    "word": "Sanctuary",
+    "english_meaning": "A place where wild animals or properties are protected",
+    "hindi_meaning": "अभयारण्य",
+    "trick": "SANCTU = Holy/Safe (sanctify = pavitra karna) — safe haven"
+  },
+  {
+    "id": 22,
+    "word": "Scullery",
+    "english_meaning": "A small room next to a kitchen for washing dishes",
+    "hindi_meaning": "बर्तन मांजने की जगह",
+    "trick": "SCULL sounds like 'skull' — bartan maanjna 'skull-bending' kaam hai!"
+  },
+  {
+    "id": 23,
+    "word": "Bakery",
+    "english_meaning": "A place where bread and cakes are made",
+    "hindi_meaning": "बेकरी"
+  },
+  {
+    "id": 24,
+    "word": "Brewery",
+    "english_meaning": "A place where beer is made",
+    "hindi_meaning": "शराब की भट्टी"
+  },
+  {
+    "id": 25,
+    "word": "Byre",
+    "english_meaning": "A place where cows are sheltered",
+    "hindi_meaning": "गौशाला"
+  },
+  {
+    "id": 26,
+    "word": "Casino",
+    "english_meaning": "A place where gambling games are played",
+    "hindi_meaning": "जुआखाना"
+  },
+  {
+    "id": 27,
+    "word": "Cloakroom",
+    "english_meaning": "A room in a public building where outdoor clothes or luggage may be left",
+    "hindi_meaning": "सामान कक्ष"
+  },
+  {
+    "id": 28,
+    "word": "Confluence",
+    "english_meaning": "A place where two or more rivers meet",
+    "hindi_meaning": "संगम"
+  },
+  {
+    "id": 29,
+    "word": "Convent",
+    "english_meaning": "A place where nuns live and work",
+    "hindi_meaning": "मठ"
+  },
+  {
+    "id": 30,
+    "word": "Crematorium",
+    "english_meaning": "A place where a dead person's body is burnt",
+    "hindi_meaning": "शवदाह गृह"
+  },
+  {
+    "id": 31,
+    "word": "Granary",
+    "english_meaning": "A building where grain is stored",
+    "hindi_meaning": "अन्नागार"
+  },
+  {
+    "id": 32,
+    "word": "Lair",
+    "english_meaning": "A place where wild animals live",
+    "hindi_meaning": "माँद"
+  },
+  {
+    "id": 33,
+    "word": "Laundry",
+    "english_meaning": "A place where clothes are washed and pressed",
+    "hindi_meaning": "धोबीघाट"
+  },
+  {
+    "id": 34,
+    "word": "Library",
+    "english_meaning": "A place where books are kept for reading",
+    "hindi_meaning": "पुस्तकालय"
+  },
+  {
+    "id": 35,
+    "word": "Museum",
+    "english_meaning": "A building where objects of historical interest are kept",
+    "hindi_meaning": "संग्रहालय"
+  },
+  {
+    "id": 36,
+    "word": "Pigsty",
+    "english_meaning": "A place where pigs are kept",
+    "hindi_meaning": "सूअरबाड़ा"
+  },
+  {
+    "id": 37,
+    "word": "Port",
+    "english_meaning": "A place where ships load and unload goods",
+    "hindi_meaning": "बंदरगाह"
+  },
+  {
+    "id": 38,
+    "word": "Serpentarium",
+    "english_meaning": "A place where snakes are kept for display or study",
+    "hindi_meaning": "सर्प-घर"
+  }
+]

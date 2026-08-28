@@ -1,0 +1,702 @@
+[
+  {
+    "id": 301,
+    "word": "Lay out",
+    "hindi_meaning": "व्यवस्थित करना / खर्च करना।",
+    "explanation": "To arrange or spend.",
+    "usage_sentence": "She laid out the documents neatly."
+  },
+  {
+    "id": 302,
+    "word": "Lead to",
+    "hindi_meaning": "किसी परिणाम तक पहुँचना",
+    "explanation": "To result in or cause something.",
+    "usage_sentence": "The argument led to a fight."
+  },
+  {
+    "id": 303,
+    "word": "Lean against",
+    "hindi_meaning": "किसी चीज पर टिकना या सहारा लेना",
+    "explanation": "To rest or press against something for support.",
+    "usage_sentence": "He leaned against the wall."
+  },
+  {
+    "id": 304,
+    "word": "Leisure for",
+    "hindi_meaning": "फुर्सत या समय।",
+    "explanation": "Free time.",
+    "usage_sentence": "He has no leisure for hobbies."
+  },
+  {
+    "id": 305,
+    "word": "Leniency to",
+    "hindi_meaning": "दया या नरमी।",
+    "explanation": "Showing mercy or tolerance.",
+    "usage_sentence": "The judge showed leniency to the offender."
+  },
+  {
+    "id": 306,
+    "word": "Let down",
+    "hindi_meaning": "निराश करना।",
+    "explanation": "To disappoint.",
+    "usage_sentence": "Don't let me down."
+  },
+  {
+    "id": 307,
+    "word": "Let in on",
+    "hindi_meaning": "राज बताना।",
+    "explanation": "To share a secret.",
+    "usage_sentence": "He let me in on the surprise."
+  },
+  {
+    "id": 308,
+    "word": "Let off",
+    "hindi_meaning": "छोड़ देना (सजा से)।",
+    "explanation": "To excuse or release without punishment.",
+    "usage_sentence": "The judge let him off with a warning."
+  },
+  {
+    "id": 309,
+    "word": "Lie between",
+    "hindi_meaning": "दो चीजों के बीच स्थित होना",
+    "explanation": "To be located in the space separating two points.",
+    "usage_sentence": "The village lies between two rivers."
+  },
+  {
+    "id": 310,
+    "word": "Listen to",
+    "hindi_meaning": "ध्यान से सुनना",
+    "explanation": "To pay attention to sound or speech.",
+    "usage_sentence": "She listens to music every day."
+  },
+  {
+    "id": 311,
+    "word": "Live up to",
+    "hindi_meaning": "उम्मीदों पर खरा उतरना।",
+    "explanation": "To meet expectations.",
+    "usage_sentence": "He lived up to his promise."
+  },
+  {
+    "id": 312,
+    "word": "Long for",
+    "hindi_meaning": "लालायित होना।",
+    "explanation": "To desire deeply.",
+    "usage_sentence": "She longed for peace."
+  },
+  {
+    "id": 313,
+    "word": "Look after",
+    "hindi_meaning": "देखभाल करना।",
+    "explanation": "To take care of.",
+    "usage_sentence": "She looks after her younger brother."
+  },
+  {
+    "id": 314,
+    "word": "Look after",
+    "hindi_meaning": "देखभाल करना।",
+    "explanation": "To take care of.",
+    "usage_sentence": "She looks after her younger brother."
+  },
+  {
+    "id": 315,
+    "word": "Look down on",
+    "hindi_meaning": "निचला समझना।",
+    "explanation": "To consider inferior.",
+    "usage_sentence": "He looks down on poor people."
+  },
+  {
+    "id": 316,
+    "word": "Look forward to",
+    "hindi_meaning": "प्रतीक्षा करना।",
+    "explanation": "To await eagerly.",
+    "usage_sentence": "I look forward to meeting you."
+  },
+  {
+    "id": 317,
+    "word": "Look forward to",
+    "hindi_meaning": "उत्सुकता से प्रतीक्षा करना।",
+    "explanation": "To anticipate eagerly.",
+    "usage_sentence": "I look forward to meeting you."
+  },
+  {
+    "id": 318,
+    "word": "Look into",
+    "hindi_meaning": "जाँच करना।",
+    "explanation": "To investigate.",
+    "usage_sentence": "They are looking into the matter."
+  },
+  {
+    "id": 319,
+    "word": "Look into",
+    "hindi_meaning": "जाँच करना।",
+    "explanation": "To investigate.",
+    "usage_sentence": "They are looking into the issue."
+  },
+  {
+    "id": 320,
+    "word": "Look out for",
+    "hindi_meaning": "सावधान रहना / ध्यान रखना।",
+    "explanation": "To be alert or watchful.",
+    "usage_sentence": "Look out for pickpockets."
+  },
+  {
+    "id": 321,
+    "word": "Look out for",
+    "hindi_meaning": "ध्यान रखना / सावधान रहना।",
+    "explanation": "To watch for or protect.",
+    "usage_sentence": "Look out for pickpockets."
+  },
+  {
+    "id": 322,
+    "word": "Look through",
+    "hindi_meaning": "धीरे-धीरे पढ़ना या जाँचना",
+    "explanation": "To examine or read quickly.",
+    "usage_sentence": "He looked through the documents."
+  },
+  {
+    "id": 323,
+    "word": "Look up to",
+    "hindi_meaning": "सम्मान करना।",
+    "explanation": "To admire or respect.",
+    "usage_sentence": "Children look up to their parents."
+  },
+  {
+    "id": 324,
+    "word": "Loyal to",
+    "hindi_meaning": "वफादार होना।",
+    "explanation": "Faithful to someone or something.",
+    "usage_sentence": "He is loyal to his country."
+  },
+  {
+    "id": 325,
+    "word": "Make do with",
+    "hindi_meaning": "काम चला लेना।",
+    "explanation": "To manage with less.",
+    "usage_sentence": "We had to make do with what we had."
+  },
+  {
+    "id": 326,
+    "word": "Make out",
+    "hindi_meaning": "समझना / पहचानना।",
+    "explanation": "To understand or decipher.",
+    "usage_sentence": "I couldn't make out his handwriting."
+  },
+  {
+    "id": 327,
+    "word": "Make out",
+    "hindi_meaning": "समझ पाना / पहचानना।",
+    "explanation": "To understand or discern.",
+    "usage_sentence": "I couldn't make out what he was saying."
+  },
+  {
+    "id": 328,
+    "word": "Make up",
+    "hindi_meaning": "झगड़े के बाद सुलह करना / बनाना।",
+    "explanation": "To reconcile or create.",
+    "usage_sentence": "They made up after the fight."
+  },
+  {
+    "id": 329,
+    "word": "Make up for",
+    "hindi_meaning": "भरपाई करना।",
+    "explanation": "To compensate for something.",
+    "usage_sentence": "He worked hard to make up for the loss."
+  },
+  {
+    "id": 330,
+    "word": "Make up for",
+    "hindi_meaning": "भरपाई करना।",
+    "explanation": "To compensate.",
+    "usage_sentence": "He made up for the lost time."
+  },
+  {
+    "id": 331,
+    "word": "Marry off",
+    "hindi_meaning": "किसी की शादी करवाना",
+    "explanation": "To arrange the marriage of someone, especially a daughter or child.",
+    "usage_sentence": "They married off their daughter last year."
+  },
+  {
+    "id": 332,
+    "word": "Move on",
+    "hindi_meaning": "आगे बढ़ना।",
+    "explanation": "To progress or leave a place.",
+    "usage_sentence": "It's time to move on."
+  },
+  {
+    "id": 333,
+    "word": "Muse about/on",
+    "hindi_meaning": "गहराई से सोचना",
+    "explanation": "To think deeply about something.",
+    "usage_sentence": "She mused on the meaning of life."
+  },
+  {
+    "id": 334,
+    "word": "Need for",
+    "hindi_meaning": "जरूरत",
+    "explanation": "Requirement of something.",
+    "usage_sentence": "There is a need for fresh ideas."
+  },
+  {
+    "id": 335,
+    "word": "Obedient to",
+    "hindi_meaning": "आज्ञाकारी होना",
+    "explanation": "Willing to obey.",
+    "usage_sentence": "He is obedient to his parents."
+  },
+  {
+    "id": 336,
+    "word": "Object to",
+    "hindi_meaning": "आपत्ति करना",
+    "explanation": "To express opposition.",
+    "usage_sentence": "They objected to the new policy."
+  },
+  {
+    "id": 337,
+    "word": "Objection to",
+    "hindi_meaning": "आपत्ति होना।",
+    "explanation": "Disapproval or protest.",
+    "usage_sentence": "They raised an objection to the plan."
+  },
+  {
+    "id": 338,
+    "word": "Obliged to",
+    "hindi_meaning": "कृतज्ञ होना / बाध्य होना",
+    "explanation": "Grateful or legally/morally bound to.",
+    "usage_sentence": "I am obliged to you for your help."
+  },
+  {
+    "id": 339,
+    "word": "Occupied with/Busy with",
+    "hindi_meaning": "व्यस्त होना।",
+    "explanation": "Engaged in some activity.",
+    "usage_sentence": "She is busy with her assignments."
+  },
+  {
+    "id": 340,
+    "word": "Open up",
+    "hindi_meaning": "खुलकर बोलना।",
+    "explanation": "To speak freely.",
+    "usage_sentence": "He finally opened up about his feelings."
+  },
+  {
+    "id": 341,
+    "word": "Order (transitive verb) + object",
+    "hindi_meaning": "किसी को कोई निर्देश देना, मंगवाना",
+    "explanation": "To give a command or to ask for something to be delivered.",
+    "usage_sentence": "She ordered a pizza for dinner."
+  },
+  {
+    "id": 342,
+    "word": "Overwhelmed with",
+    "hindi_meaning": "से अभिभूत होना।",
+    "explanation": "Overcome by emotions or tasks.",
+    "usage_sentence": "He was overwhelmed with joy."
+  },
+  {
+    "id": 343,
+    "word": "Part from",
+    "hindi_meaning": "किसी से जुदा होना",
+    "explanation": "To separate or leave someone or something.",
+    "usage_sentence": "He parted from his friends at the station."
+  },
+  {
+    "id": 344,
+    "word": "Partial to",
+    "hindi_meaning": "झुकाव होना।",
+    "explanation": "Having a liking for.",
+    "usage_sentence": "She is partial to sweets."
+  },
+  {
+    "id": 345,
+    "word": "Pass away",
+    "hindi_meaning": "मृत्यु हो जाना।",
+    "explanation": "To die.",
+    "usage_sentence": "His grandfather passed away peacefully."
+  },
+  {
+    "id": 346,
+    "word": "Pass away",
+    "hindi_meaning": "निधन हो जाना।",
+    "explanation": "To die.",
+    "usage_sentence": "His grandfather passed away last night."
+  },
+  {
+    "id": 347,
+    "word": "Pass off",
+    "hindi_meaning": "घटना या बीत जाना",
+    "explanation": "To happen or be experienced in a certain way.",
+    "usage_sentence": "The event passed off peacefully."
+  },
+  {
+    "id": 348,
+    "word": "Pass out",
+    "hindi_meaning": "बेहोश होना / वितरित करना।",
+    "explanation": "To faint or distribute.",
+    "usage_sentence": "He passed out during the heat."
+  },
+  {
+    "id": 349,
+    "word": "Peculiar to",
+    "hindi_meaning": "विशेष या अद्वितीय।",
+    "explanation": "Unique or specific to.",
+    "usage_sentence": "This custom is peculiar to that tribe."
+  },
+  {
+    "id": 350,
+    "word": "Persist in",
+    "hindi_meaning": "डटे रहना",
+    "explanation": "To continue firmly despite difficulty or opposition.",
+    "usage_sentence": "He persisted in asking the same question."
+  },
+  {
+    "id": 351,
+    "word": "Persist in",
+    "hindi_meaning": "डटे रहना।",
+    "explanation": "To continue firmly.",
+    "usage_sentence": "She persisted in her efforts."
+  },
+  {
+    "id": 352,
+    "word": "Pity for",
+    "hindi_meaning": "दया या सहानुभूति।",
+    "explanation": "Compassion for someone.",
+    "usage_sentence": "She felt pity for the orphaned child."
+  },
+  {
+    "id": 353,
+    "word": "Plot against",
+    "hindi_meaning": "साजिश रचना",
+    "explanation": "To secretly plan to harm someone.",
+    "usage_sentence": "They plotted against the king."
+  },
+  {
+    "id": 354,
+    "word": "Ply between",
+    "hindi_meaning": "आना-जाना",
+    "explanation": "To travel regularly between two places.",
+    "usage_sentence": "This bus plies between Delhi and Agra."
+  },
+  {
+    "id": 355,
+    "word": "Pour into",
+    "hindi_meaning": "तेजी से बड़ी मात्रा में प्रवेश करना या भेजना",
+    "explanation": "To flow or come in large amounts.",
+    "usage_sentence": "Money poured into the project from investors."
+  },
+  {
+    "id": 356,
+    "word": "Prepare for something",
+    "hindi_meaning": "किसी चीज की तैयारी करना",
+    "explanation": "To get ready for something.",
+    "usage_sentence": "She is preparing for the exam."
+  },
+  {
+    "id": 357,
+    "word": "Present at",
+    "hindi_meaning": "उपस्थित होना।",
+    "explanation": "To be physically there.",
+    "usage_sentence": "He was present at the meeting."
+  },
+  {
+    "id": 358,
+    "word": "Present to",
+    "hindi_meaning": "पेश करना।",
+    "explanation": "To introduce or formally give something.",
+    "usage_sentence": "He presented the award to his teacher."
+  },
+  {
+    "id": 359,
+    "word": "Present with",
+    "hindi_meaning": "उपहार देना।",
+    "explanation": "To give someone something.",
+    "usage_sentence": "They presented her with a gift."
+  },
+  {
+    "id": 360,
+    "word": "Prevail on/upon",
+    "hindi_meaning": "किसी को मनाना",
+    "explanation": "To persuade someone to do something.",
+    "usage_sentence": "She prevailed upon him to join the trip."
+  },
+  {
+    "id": 361,
+    "word": "Prevent from",
+    "hindi_meaning": "रोकना",
+    "explanation": "To stop something from happening.",
+    "usage_sentence": "Rain prevented us from going out."
+  },
+  {
+    "id": 362,
+    "word": "Pride in",
+    "hindi_meaning": "गर्व होना।",
+    "explanation": "A feeling of deep satisfaction.",
+    "usage_sentence": "He takes pride in his work."
+  },
+  {
+    "id": 363,
+    "word": "Profit from",
+    "hindi_meaning": "लाभ उठाना",
+    "explanation": "To gain benefit from something.",
+    "usage_sentence": "She profited from the investment."
+  },
+  {
+    "id": 364,
+    "word": "Prohibit from",
+    "hindi_meaning": "रोक लगाना।",
+    "explanation": "To prevent someone from doing something.",
+    "usage_sentence": "He was prohibited from entering the hall."
+  },
+  {
+    "id": 365,
+    "word": "Proud of",
+    "hindi_meaning": "गर्वित होना",
+    "explanation": "Feeling pleased about something.",
+    "usage_sentence": "She is proud of her son's achievement."
+  },
+  {
+    "id": 366,
+    "word": "Provide with",
+    "hindi_meaning": "उपलब्ध कराना।",
+    "explanation": "To give something needed.",
+    "usage_sentence": "They provided the victims with food."
+  },
+  {
+    "id": 367,
+    "word": "Pull out",
+    "hindi_meaning": "हट जाना / निकाल लेना।",
+    "explanation": "To withdraw.",
+    "usage_sentence": "They pulled out of the deal."
+  },
+  {
+    "id": 368,
+    "word": "Pull through",
+    "hindi_meaning": "बच जाना (बीमारी से)।",
+    "explanation": "To recover from illness.",
+    "usage_sentence": "She pulled through after surgery."
+  },
+  {
+    "id": 369,
+    "word": "Pull through",
+    "hindi_meaning": "सफलता से उबरना।",
+    "explanation": "To recover from difficulty or illness.",
+    "usage_sentence": "He pulled through after surgery."
+  },
+  {
+    "id": 370,
+    "word": "Put down",
+    "hindi_meaning": "किसी को नीचा दिखाना।",
+    "explanation": "To insult or criticize.",
+    "usage_sentence": "He always puts others down."
+  },
+  {
+    "id": 371,
+    "word": "Put down",
+    "hindi_meaning": "दबाना / नीचे रखना / अपमान करना।",
+    "explanation": "To place, suppress, or belittle.",
+    "usage_sentence": "She put him down in front of everyone."
+  },
+  {
+    "id": 372,
+    "word": "Put off",
+    "hindi_meaning": "टालना।",
+    "explanation": "To postpone.",
+    "usage_sentence": "They put off the meeting."
+  },
+  {
+    "id": 373,
+    "word": "Put off",
+    "hindi_meaning": "टालना / हतोत्साहित करना।",
+    "explanation": "To postpone or discourage.",
+    "usage_sentence": "Don't put off your homework."
+  },
+  {
+    "id": 374,
+    "word": "Put on",
+    "hindi_meaning": "पहनना / वजन बढ़ाना।",
+    "explanation": "To wear or gain.",
+    "usage_sentence": "He put on a jacket."
+  },
+  {
+    "id": 375,
+    "word": "Put out",
+    "hindi_meaning": "बुझाना या असुविधा देना",
+    "explanation": "To extinguish or cause inconvenience.",
+    "usage_sentence": "The fire was put out quickly."
+  },
+  {
+    "id": 376,
+    "word": "Put up with",
+    "hindi_meaning": "सहन करना",
+    "explanation": "To tolerate something unpleasant.",
+    "usage_sentence": "I can't put up with this noise any longer."
+  },
+  {
+    "id": 377,
+    "word": "Put up with",
+    "hindi_meaning": "सहन करना।",
+    "explanation": "To tolerate.",
+    "usage_sentence": "She put up with a lot of pain."
+  },
+  {
+    "id": 378,
+    "word": "Qualify for",
+    "hindi_meaning": "किसी चीज के लिए योग्य होना",
+    "explanation": "To meet the necessary conditions for something.",
+    "usage_sentence": "She qualified for the finals."
+  },
+  {
+    "id": 379,
+    "word": "Quarrel over + thing",
+    "hindi_meaning": "किसी चीज को लेकर झगड़ना।",
+    "explanation": "To argue about something.",
+    "usage_sentence": "They quarreled over money."
+  },
+  {
+    "id": 380,
+    "word": "Quarrel with + person",
+    "hindi_meaning": "झगड़ा करना।",
+    "explanation": "To argue with someone.",
+    "usage_sentence": "He quarreled with his neighbor."
+  },
+  {
+    "id": 381,
+    "word": "Quick at",
+    "hindi_meaning": "तेज होना।",
+    "explanation": "Fast or efficient at something.",
+    "usage_sentence": "She is quick at calculations."
+  },
+  {
+    "id": 382,
+    "word": "Reconcile to + situation",
+    "hindi_meaning": "स्थिति को स्वीकार कर लेना",
+    "explanation": "To accept a situation, often unwillingly.",
+    "usage_sentence": "She reconciled to her new role."
+  },
+  {
+    "id": 383,
+    "word": "Recover from",
+    "hindi_meaning": "किसी बीमारी या स्थिति से उबरना",
+    "explanation": "To get better after an illness or setback.",
+    "usage_sentence": "She has recovered from the fever."
+  },
+  {
+    "id": 384,
+    "word": "Relevant to",
+    "hindi_meaning": "संबंधित होना।",
+    "explanation": "Closely connected.",
+    "usage_sentence": "This information is relevant to the case."
+  },
+  {
+    "id": 385,
+    "word": "Rely on",
+    "hindi_meaning": "भरोसा करना।",
+    "explanation": "To depend on.",
+    "usage_sentence": "You can rely on me."
+  },
+  {
+    "id": 386,
+    "word": "Remind of",
+    "hindi_meaning": "याद दिलाना।",
+    "explanation": "To cause to remember.",
+    "usage_sentence": "This photo reminds me of my childhood."
+  },
+  {
+    "id": 387,
+    "word": "Remonstrate with someone",
+    "hindi_meaning": "किसी से विरोध जताना या शिकायत करना",
+    "explanation": "To protest or complain to someone about something.",
+    "usage_sentence": "She remonstrated with her boss about the unfair policy."
+  },
+  {
+    "id": 388,
+    "word": "Repentant of",
+    "hindi_meaning": "पछतावा होना।",
+    "explanation": "Feeling remorse.",
+    "usage_sentence": "He is repentant of his mistakes."
+  },
+  {
+    "id": 389,
+    "word": "Resort to",
+    "hindi_meaning": "अंतिम उपाय के रूप में सहारा लेना",
+    "explanation": "To turn to something as a final option.",
+    "usage_sentence": "They resorted to violence."
+  },
+  {
+    "id": 390,
+    "word": "Resort to",
+    "hindi_meaning": "का सहारा लेना।",
+    "explanation": "To turn to something undesirable.",
+    "usage_sentence": "He resorted to violence."
+  },
+  {
+    "id": 391,
+    "word": "Responsible for",
+    "hindi_meaning": "जिम्मेदार होना",
+    "explanation": "Accountable for something.",
+    "usage_sentence": "He is responsible for the mess."
+  },
+  {
+    "id": 392,
+    "word": "Rest with",
+    "hindi_meaning": "निर्भर होना।",
+    "explanation": "To be dependent on.",
+    "usage_sentence": "The final decision rests with the manager."
+  },
+  {
+    "id": 393,
+    "word": "Revenge for / against",
+    "hindi_meaning": "बदला लेना",
+    "explanation": "To retaliate or get back at someone.",
+    "usage_sentence": "He took revenge for the insult."
+  },
+  {
+    "id": 394,
+    "word": "Rule out",
+    "hindi_meaning": "अस्वीकार करना।",
+    "explanation": "To exclude or eliminate.",
+    "usage_sentence": "The doctor ruled out cancer."
+  },
+  {
+    "id": 395,
+    "word": "Rule over",
+    "hindi_meaning": "राज करना।",
+    "explanation": "To govern or have control over.",
+    "usage_sentence": "The king ruled over the country for years."
+  },
+  {
+    "id": 396,
+    "word": "Run into",
+    "hindi_meaning": "अचानक मिल जाना।",
+    "explanation": "To meet unexpectedly.",
+    "usage_sentence": "I ran into an old friend today."
+  },
+  {
+    "id": 397,
+    "word": "Run into",
+    "hindi_meaning": "अचानक मिल जाना / टकरा जाना।",
+    "explanation": "To meet unexpectedly or collide.",
+    "usage_sentence": "I ran into an old friend at the mall."
+  },
+  {
+    "id": 398,
+    "word": "Run out of",
+    "hindi_meaning": "समाप्त होना।",
+    "explanation": "To have no more left.",
+    "usage_sentence": "We ran out of sugar."
+  },
+  {
+    "id": 399,
+    "word": "Run out of",
+    "hindi_meaning": "खत्म हो जाना।",
+    "explanation": "To have no more of something.",
+    "usage_sentence": "We ran out of milk."
+  },
+  {
+    "id": 400,
+    "word": "Run over",
+    "hindi_meaning": "कुचल देना।",
+    "explanation": "To hit with a vehicle.",
+    "usage_sentence": "The car ran over a dog."
+  }
+]

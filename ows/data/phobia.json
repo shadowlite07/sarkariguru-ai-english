@@ -1,0 +1,208 @@
+[
+  {
+    "id": 1,
+    "word": "Acrophobia",
+    "english_meaning": "Fear of heights",
+    "hindi_meaning": "ऊँचाई का डर",
+    "trick": "ACRO (Crow) udta hai height par",
+    "tag": "v0"
+  },
+  {
+    "id": 2,
+    "word": "Agoraphobia",
+    "english_meaning": "Fear of open or crowded places",
+    "hindi_meaning": "खुली/भीड़ वाली जगह का डर",
+    "trick": "AGORA (Agra) ka Taj Mahal — bohot bheed",
+    "tag": "v0"
+  },
+  {
+    "id": 3,
+    "word": "Algophobia",
+    "english_meaning": "Fear of pain",
+    "hindi_meaning": "दर्द का डर",
+    "trick": "ALGO = Alag — dard se alag rehna chahte ho",
+    "tag": "v0"
+  },
+  {
+    "id": 4,
+    "word": "Claustrophobia",
+    "english_meaning": "Fear of enclosed or confined spaces",
+    "hindi_meaning": "बंद जगह का डर",
+    "trick": "CLOSET mein band ho gaye — yahi claustrophobia",
+    "tag": "v0"
+  },
+  {
+    "id": 5,
+    "word": "Clinophobia",
+    "english_meaning": "Fear of going to bed",
+    "hindi_meaning": "बिस्तर का डर",
+    "trick": "CLINIC ki bed pe letne se darr",
+    "tag": "v0"
+  },
+  {
+    "id": 6,
+    "word": "Cynophobia",
+    "english_meaning": "Fear of dogs",
+    "hindi_meaning": "कुत्तों का डर",
+    "trick": "CYNO (Sainik) dog squad se darr",
+    "tag": "v0"
+  },
+  {
+    "id": 7,
+    "word": "Ergophobia",
+    "english_meaning": "Fear of work or employment",
+    "hindi_meaning": "काम का डर",
+    "trick": "ERGO (Energy) lagana padega — yahi darr hai",
+    "tag": "v0"
+  },
+  {
+    "id": 8,
+    "word": "Gamophobia",
+    "english_meaning": "Fear of marriage",
+    "hindi_meaning": "शादी का डर",
+    "trick": "GAME over ho jaata hai shadi ke baad",
+    "tag": "v0"
+  },
+  {
+    "id": 9,
+    "word": "Glossophobia",
+    "english_meaning": "Fear of public speaking",
+    "hindi_meaning": "सार्वजनिक बोलने का डर",
+    "trick": "GLOSSARY yaad karo — phir bolne mein darr nahi",
+    "tag": "v0"
+  },
+  {
+    "id": 10,
+    "word": "Graphophobia",
+    "english_meaning": "Fear of writing",
+    "hindi_meaning": "लिखने से डर",
+    "trick": "Graph (Write) + Phobia",
+    "tag": "v0"
+  },
+  {
+    "id": 11,
+    "word": "Haematophobia",
+    "english_meaning": "Fear of blood",
+    "hindi_meaning": "खून का डर",
+    "trick": "HAEMO = Haemoglobin (Blood) — khoon se darr",
+    "tag": "v0"
+  },
+  {
+    "id": 12,
+    "word": "Hodophobia",
+    "english_meaning": "Fear of traveling",
+    "hindi_meaning": "यात्रा का डर",
+    "trick": "HODO = Road — road pe jaane se darr",
+    "tag": "v0"
+  },
+  {
+    "id": 13,
+    "word": "Hydrophobia",
+    "english_meaning": "Fear of water; also symptom of rabies",
+    "hindi_meaning": "पानी का डर",
+    "trick": "HYDRO (Water) pump — paani se darr",
+    "tag": "v0"
+  },
+  {
+    "id": 14,
+    "word": "Lipophobia",
+    "english_meaning": "Fear of fat",
+    "hindi_meaning": "वसा या चर्बी से डर",
+    "trick": "Lipo (Fat) + Phobia",
+    "tag": "v0"
+  },
+  {
+    "id": 15,
+    "word": "Necrophobia",
+    "english_meaning": "Fear of death or dead bodies",
+    "hindi_meaning": "मृत्यु/मृत शरीर का भय",
+    "trick": "NECRO = Dead — necromancy mein murde uthate hain",
+    "tag": "v0"
+  },
+  {
+    "id": 16,
+    "word": "Nyctophobia",
+    "english_meaning": "Fear of darkness",
+    "hindi_meaning": "अंधेरे से डर",
+    "trick": "Nycto (Night) + Phobia",
+    "tag": "v0"
+  },
+  {
+    "id": 17,
+    "word": "Ophidiophobia",
+    "english_meaning": "Fear of snakes",
+    "hindi_meaning": "साँपों का डर",
+    "trick": "OPHIDIO = Oops! Bhidi (snake in sight!) — run!",
+    "tag": "v0"
+  },
+  {
+    "id": 18,
+    "word": "Pyrophobia",
+    "english_meaning": "Fear of fire or flames",
+    "hindi_meaning": "अग्नि का भय",
+    "trick": "PYRO = Fire — pyrotechnics (aatishbaazi) se darr",
+    "tag": "v0"
+  },
+  {
+    "id": 19,
+    "word": "Xenophobia",
+    "english_meaning": "Fear or hatred of foreigners or strangers",
+    "hindi_meaning": "विदेशियों से घृणा/भय",
+    "trick": "XENO = Alien (xenon = alien gas) — stranger danger",
+    "tag": "v0"
+  },
+  {
+    "id": 20,
+    "word": "Aerophobia",
+    "english_meaning": "An irrational and intense fear of flying",
+    "hindi_meaning": "हवाई यात्रा से डर"
+  },
+  {
+    "id": 21,
+    "word": "Amaxophobia",
+    "english_meaning": "An extreme fear of riding in vehicles",
+    "hindi_meaning": "वाहनों का डर"
+  },
+  {
+    "id": 22,
+    "word": "Aquaphobia",
+    "english_meaning": "An extreme fear of water",
+    "hindi_meaning": "पानी का डर"
+  },
+  {
+    "id": 23,
+    "word": "Arachnophobia",
+    "english_meaning": "An extreme fear of spiders",
+    "hindi_meaning": "मकड़ियों का डर"
+  },
+  {
+    "id": 24,
+    "word": "Cacophobia",
+    "english_meaning": "An extreme fear of ugliness",
+    "hindi_meaning": "कुरूपता का डर"
+  },
+  {
+    "id": 25,
+    "word": "Microphobia",
+    "english_meaning": "An extreme fear of small things",
+    "hindi_meaning": "सूक्ष्म वस्तुओं का डर"
+  },
+  {
+    "id": 26,
+    "word": "Mythophobia",
+    "english_meaning": "An extreme fear of myths or lies",
+    "hindi_meaning": "मिथकों का डर"
+  },
+  {
+    "id": 27,
+    "word": "Phobia",
+    "english_meaning": "An intense and irrational fear of something",
+    "hindi_meaning": "भय, डर"
+  },
+  {
+    "id": 28,
+    "word": "Trypophobia",
+    "english_meaning": "An extreme fear of clusters of small holes",
+    "hindi_meaning": "छोटे छेदों का डर"
+  }
+]

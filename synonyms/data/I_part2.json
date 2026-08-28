@@ -1,0 +1,902 @@
+[
+  {
+    "id": "Q1",
+    "word": "Intrepid",
+    "hindi": "निडर",
+    "answer": "Fearless",
+    "answer_hindi": "बहादुर",
+    "trick": "IN(not) + TRAPPED = जो कभी जाल (Trap) के डर से न रुके",
+    "sentence": "The intrepidexplorer went deep into thejungle."
+  },
+  {
+    "id": "Q2",
+    "word": "Insolvent",
+    "hindi": "दिवालिया",
+    "answer": "Bankrupt",
+    "answer_hindi": "कंगाल",
+    "trick": "IN(not) + SOLVE = जिसकी पैसों की समस्या सुलझ (Solve) न सके",
+    "sentence": "Thecompany went insolvent due to heavylosses."
+  },
+  {
+    "id": "Q3",
+    "word": "Insinuate",
+    "hindi": "इशाराकरना",
+    "answer": "Hint",
+    "answer_hindi": "संकेत",
+    "trick": "IN + SIGN = अंदर ही अंदरकोई इशारा (Sign) देना",
+    "sentence": "Are you trying to insinuate that I amlying?"
+  },
+  {
+    "id": "Q4",
+    "word": "Innocuous",
+    "hindi": "अहानिकारक",
+    "answer": "Harmless",
+    "answer_hindi": "सीधा-साधा",
+    "trick": "IN(not) + NOXIOUS (poison) = जो ज़हरीला या बुरा न हो",
+    "sentence": "It was aninnocuous remark, but he took itbadly."
+  },
+  {
+    "id": "Q5",
+    "word": "Ingenious",
+    "hindi": "प्रतिभाशाली",
+    "answer": "Inventive",
+    "answer_hindi": "खोजकरने वाला",
+    "trick": "IN + GENIUS = जिसमें जीनियस जैसी बुद्धि हो",
+    "sentence": "Hecame up with an ingenious plan to savemoney."
+  },
+  {
+    "id": "Q6",
+    "word": "Indulge",
+    "hindi": "लिप्तहोना",
+    "answer": "Allow",
+    "answer_hindi": "अनुमति देना या मज़ा लेना",
+    "trick": "IN +DULL + GE = सुस्ती में अपनी पसंद का काम करना",
+    "sentence": "I like to indulge in achocolate cake once in awhile."
+  },
+  {
+    "id": "Q7",
+    "word": "Incompetent",
+    "hindi": "अयोग्य",
+    "answer": "Inefficient",
+    "answer_hindi": "नाकाबिल",
+    "trick": "IN(not) + COMPETENT (काबिल) = जो काम के लायक न हो",
+    "sentence": "The project failedbecause of the incompetentmanager."
+  },
+  {
+    "id": "Q8",
+    "word": "Inclination",
+    "hindi": "झुकाव",
+    "answer": "Interest",
+    "answer_hindi": "रुचि",
+    "trick": "IN+ CLINE = किसी एक तरफ झुकना या पसंद करना",
+    "sentence": "I have an inclinationtowards classicalmusic."
+  },
+  {
+    "id": "Q9",
+    "word": "Incentive",
+    "hindi": "प्रोत्साहन",
+    "answer": "Motivation",
+    "answer_hindi": "प्रेरणा",
+    "trick": "IN+ CENT (paisa) = काम के बदले मिलने वाला एक्स्ट्रा पैसा",
+    "sentence": "The companyoffered an incentive for betterperformance."
+  },
+  {
+    "id": "Q10",
+    "word": "Impute",
+    "hindi": "दोषारोपणकरना",
+    "answer": "Ascribe",
+    "answer_hindi": "कारण बताना",
+    "trick": "I'M + PUT = किसीके ऊपर कोई आरोप डालना (Put)",
+    "sentence": "Do not impute bad motives to myactions."
+  },
+  {
+    "id": "Q11",
+    "word": "Impudence",
+    "hindi": "बदतमीजी",
+    "answer": "Arrogance",
+    "answer_hindi": "घमंडया ढिठाई",
+    "trick": "I'M + PRUDENT (not) = जो समझदार नहीं बल्कि बदतमीज़है",
+    "sentence": "The teacher was shocked by the student'simpudence."
+  },
+  {
+    "id": "Q12",
+    "word": "Impetuous",
+    "hindi": "अधैर्य",
+    "answer": "Rash",
+    "answer_hindi": "उतावला",
+    "trick": "I'M+ PET (animal) = जो जानवर की तरह बिना सोचे हमला करे",
+    "sentence": "He made animpetuous decision to quit hisjob."
+  },
+  {
+    "id": "Q13",
+    "word": "Impartial",
+    "hindi": "निष्पक्ष",
+    "answer": "Fair",
+    "answer_hindi": "ईमानदार",
+    "trick": "I'M(not) + PARTIAL = जो किसी एक का पक्ष न ले",
+    "sentence": "A judge must be impartialin hisdecisions."
+  },
+  {
+    "id": "Q14",
+    "word": "Impair",
+    "hindi": "बिगाड़ना",
+    "answer": "Diminish",
+    "answer_hindi": "कमकरना",
+    "trick": "I'M + PAIR (broken) = जो जोड़ी (Pair) को खराब करदे",
+    "sentence": "Alcohol can seriously impair your ability todrive."
+  },
+  {
+    "id": "Q15",
+    "word": "Immunity",
+    "hindi": "सुरक्षा",
+    "answer": "Protection",
+    "answer_hindi": "बचाव",
+    "trick": "I'M+ MUNE = जैसे शरीर बीमारियों से लड़ने के लिए सुरक्षित है",
+    "sentence": "Vaccineshelp in building immunity againstdiseases."
+  },
+  {
+    "id": "Q16",
+    "word": "Immerse",
+    "hindi": "डुबोना",
+    "answer": "Submerge",
+    "answer_hindi": "जलमग्नकरना",
+    "trick": "I'M + MERSE (merge) = पानी के अंदर समा जाना",
+    "sentence": "Immersethe cloth in cold water for tenminutes."
+  },
+  {
+    "id": "Q17",
+    "word": "Imbecile",
+    "hindi": "मूर्ख",
+    "answer": "Unsound",
+    "answer_hindi": "कमज़ोरदिमाग़",
+    "trick": "I'M + BE + SILLY = मैं बहुत नादान या मूर्ख हूँ",
+    "sentence": "Hisimbecile behavior annoyed everyone at theparty."
+  },
+  {
+    "id": "Q18",
+    "word": "Immaculate",
+    "hindi": "साफ-सुथरा",
+    "answer": "Spotless",
+    "answer_hindi": "बेदाग़",
+    "trick": "I'M+ MACULA (no spot) = जिस पर एक भी दाग न हो",
+    "sentence": "The kitchen was kept inan immaculatecondition."
+  },
+  {
+    "id": "Q19",
+    "word": "Imaginary",
+    "hindi": "काल्पनिक",
+    "answer": "Fictional",
+    "answer_hindi": "बनावटी",
+    "trick": "IMAGE= जो केवल दिमाग़ की इमेज (तस्वीर) में हो",
+    "sentence": "The story is set in animaginaryworld."
+  },
+  {
+    "id": "Q20",
+    "word": "Ignorance",
+    "hindi": "अज्ञानता",
+    "answer": "Darkness",
+    "answer_hindi": "अँधेरा(अज्ञान का)",
+    "trick": "IGNORE = ज्ञान को इग्नोर करना यानी अज्ञानीरहना",
+    "sentence": "Ignorance of the law is noexcuse."
+  },
+  {
+    "id": "Q21",
+    "word": "Idle",
+    "hindi": "बेकार यासुस्त",
+    "answer": "Lazy",
+    "answer_hindi": "आलसी",
+    "trick": "IDLI = इडली खाकर सुस्तहोकर सो जाना",
+    "sentence": "Don't let the machine stand idle for toolong."
+  },
+  {
+    "id": "Q22",
+    "word": "Ignite",
+    "hindi": "आगलगाना",
+    "answer": "Burn",
+    "answer_hindi": "जलाना",
+    "trick": "IGNITION = जैसे कार कोचालू करने के लिए चिंगारी देना",
+    "sentence": "A small spark can ignite a massiveforestfire."
+  },
+  {
+    "id": "Q23",
+    "word": "Illusion",
+    "hindi": "भ्रम",
+    "answer": "Mirage",
+    "answer_hindi": "मृगतृष्णा",
+    "trick": "ILL+ VISION = जब नज़रों को कुछ गलत दिखने लगे",
+    "sentence": "The idea of perfecthappiness is just anillusion."
+  },
+  {
+    "id": "Q24",
+    "word": "Implicit",
+    "hindi": "अव्यक्त",
+    "answer": "Hidden",
+    "answer_hindi": "छिपाहुआ",
+    "trick": "IM + PLY = जो अंदर की परतों (Ply) में छिपा हो",
+    "sentence": "I haveimplicit trust in my best friend."
+  },
+  {
+    "id": "Q25",
+    "word": "Imply",
+    "hindi": "इशाराकरना",
+    "answer": "Suggest",
+    "answer_hindi": "सुझाव देना या अर्थ होना",
+    "trick": "I + M+ PLY = अपनी बात को घुमाकर कहना",
+    "sentence": "Does your silence imply that youagree withme?"
+  },
+  {
+    "id": "Q26",
+    "word": "Impose",
+    "hindi": "थोपना",
+    "answer": "Force",
+    "answer_hindi": "ज़बरदस्तीकरना",
+    "trick": "I'M + POSE = अपना रोब (Pose) झाड़कर नियम थोपना",
+    "sentence": "Thegovernment decided to impose a newtax."
+  },
+  {
+    "id": "Q27",
+    "word": "Induce",
+    "hindi": "प्रेरितकरना",
+    "answer": "Persuade",
+    "answer_hindi": "राजी करना",
+    "trick": "IN + DUCE (lead) =किसी को काम करने के लिए मनाना",
+    "sentence": "The doctor gave her a drug to inducesleep."
+  },
+  {
+    "id": "Q28",
+    "word": "Infer",
+    "hindi": "निष्कर्षनिकालना",
+    "answer": "Deduce",
+    "answer_hindi": "अनुमान लगाना",
+    "trick": "IN + FERR(carry) = बातों से अर्थ निकाल कर ले जाना",
+    "sentence": "From your comments, Iinfer that you are not happy."
+  },
+  {
+    "id": "Q29",
+    "word": "Inhabit",
+    "hindi": "निवासकरना",
+    "answer": "Reside",
+    "answer_hindi": "रहना",
+    "trick": "IN + HABITAT = अपने घर(Habitat) के अंदर रहना",
+    "sentence": "Many strange creatures inhabit the deepocean."
+  },
+  {
+    "id": "Q30",
+    "word": "Inherit",
+    "hindi": "विरासत मेंपाना",
+    "answer": "Acquire",
+    "answer_hindi": "प्राप्त करना",
+    "trick": "IN + HEIR =वारिस (Heir) बनकर संपत्ति पाना",
+    "sentence": "He is expected to inherit a fortunefrom his uncle."
+  },
+  {
+    "id": "Q31",
+    "word": "Inspect",
+    "hindi": "निरीक्षणकरना",
+    "answer": "Examine",
+    "answer_hindi": "जांचना",
+    "trick": "IN + SPECT (see) =अंदर घुसकर बारीकी से देखना",
+    "sentence": "Public health officials came to inspectthekitchen."
+  },
+  {
+    "id": "Q32",
+    "word": "Instance",
+    "hindi": "उदाहरण",
+    "answer": "Example",
+    "answer_hindi": "मिसाल",
+    "trick": "IN+ STAND = जो बात अपनी जगह सही साबित हो",
+    "sentence": "This is a clear instance ofcorruption."
+  },
+  {
+    "id": "Q33",
+    "word": "Install",
+    "hindi": "स्थापितकरना",
+    "answer": "Fix",
+    "answer_hindi": "लगाना",
+    "trick": "IN + STALL = दुकान या मशीनको अपनी जगह पर फिट करना",
+    "sentence": "They are here to install the new airconditioner."
+  },
+  {
+    "id": "Q34",
+    "word": "Instinct",
+    "hindi": "प्रवृत्ति",
+    "answer": "Intuition",
+    "answer_hindi": "अंतर्ज्ञान",
+    "trick": "IN+ STICK = जो बात अंदर से चिपकी (Stick) हो",
+    "sentence": "Animals have a naturalinstinct to protect theiryoung."
+  },
+  {
+    "id": "Q35",
+    "word": "Intact",
+    "hindi": "साबुत",
+    "answer": "Undamaged",
+    "answer_hindi": "सही-सलामत",
+    "trick": "IN(not) + TACT (touch) = जिसे छुआ न गया हो, यानी सुरक्षित",
+    "sentence": "The glassremained intact even afterfalling."
+  },
+  {
+    "id": "Q36",
+    "word": "Integral",
+    "hindi": "अनिवार्य",
+    "answer": "Essential",
+    "answer_hindi": "मुख्य",
+    "trick": "INTEGER= जैसे गणित में पूरा नंबर ज़रूरी होता है",
+    "sentence": "Vegetables are an integralpart of a healthydiet."
+  },
+  {
+    "id": "Q37",
+    "word": "Intellectual",
+    "hindi": "बुद्धिजीवी",
+    "answer": "Intelligent",
+    "answer_hindi": "समझदार",
+    "trick": "INTELLIGENCE= जो दिमाग का इस्तेमाल करे",
+    "sentence": "Chess is an intellectualgame."
+  },
+  {
+    "id": "Q38",
+    "word": "Intent",
+    "hindi": "इरादा",
+    "answer": "Purpose",
+    "answer_hindi": "उद्देश्य",
+    "trick": "INTENTION= मन की पक्की इच्छा",
+    "sentence": "It was not my intent to hurt yourfeelings."
+  },
+  {
+    "id": "Q39",
+    "word": "Intrigue",
+    "hindi": "दिलचस्पीजगाना",
+    "answer": "Fascinate",
+    "answer_hindi": "आकर्षित करना",
+    "trick": "IN + TRIG(trigger) = किसी चीज़ का उत्सुकता जगाना",
+    "sentence": "The mystery of the pyramidscontinues to intrigue us."
+  },
+  {
+    "id": "Q40",
+    "word": "Invade",
+    "hindi": "आक्रमणकरना",
+    "answer": "Attack",
+    "answer_hindi": "हमला",
+    "trick": "IN + WADE (water) = किसीके इलाके में घुसकर हमला करना",
+    "sentence": "The army was ready to invade theneighbouring country."
+  },
+  {
+    "id": "Q41",
+    "word": "Invent",
+    "hindi": "आविष्कारकरना",
+    "answer": "Devise",
+    "answer_hindi": "तैयार करना या योजना बनाना",
+    "trick": "IN +VENT (find) = कुछ बिल्कुल नया ढूँढना",
+    "sentence": "He tried to invent a machinethat could fly."
+  },
+  {
+    "id": "Q42",
+    "word": "Isolate",
+    "hindi": "अलगकरना",
+    "answer": "Separate",
+    "answer_hindi": "जुदा करना",
+    "trick": "I + SO + LATE =अकेले होने के कारण बहुत देर हो जाना",
+    "sentence": "Doctors had to isolate thepatient with the virus."
+  },
+  {
+    "id": "Q43",
+    "word": "Idiosyncrasy",
+    "hindi": "अजीबआदत",
+    "answer": "Peculiarity",
+    "answer_hindi": "विशेषता या विचित्रता",
+    "trick": "IDIO(idiot) + SYNC = किसी की अपनी ही अजीब तालमेल वाली आदत",
+    "sentence": "One of hisidiosyncrasies is that he always wears redsocks."
+  },
+  {
+    "id": "Q44",
+    "word": "Ignoble",
+    "hindi": "नीच याअधम",
+    "answer": "Dishonourable",
+    "answer_hindi": "अपमानजनक",
+    "trick": "IG (not) +NOBLE = जो नेक या महान न हो",
+    "sentence": "He was remembered for his ignobleactions during thewar."
+  },
+  {
+    "id": "Q45",
+    "word": "Illustrious",
+    "hindi": "प्रसिद्ध",
+    "answer": "Eminent",
+    "answer_hindi": "विख्यात",
+    "trick": "ILLUSTRATE= जो इतना महान हो कि उसकी मिसाल दी जाए",
+    "sentence": "The ceremony was attended bymany illustriousguests."
+  },
+  {
+    "id": "Q46",
+    "word": "Imbroglio",
+    "hindi": "उलझन",
+    "answer": "Confusion",
+    "answer_hindi": "गड़बड़झाला",
+    "trick": "I'M+ BRO + GLO (low) = भाई के साथ उलझन में फंसना",
+    "sentence": "The country wascaught in a politicalimbroglio."
+  },
+  {
+    "id": "Q47",
+    "word": "Immutable",
+    "hindi": "अपरिवर्तनीय",
+    "answer": "Fixed",
+    "answer_hindi": "स्थिर",
+    "trick": "IM(not) + MUTABLE (change) = जो बदल न सके",
+    "sentence": "The laws of physics areimmutable."
+  },
+  {
+    "id": "Q48",
+    "word": "Implacable",
+    "hindi": "कठोर यानिर्दयी",
+    "answer": "Unforgiving",
+    "answer_hindi": "जो माफ़ न करे",
+    "trick": "IM (not)+ PLACATE (शांत करना) = जिसे शांत न किया जा सके",
+    "sentence": "The two familieswere implacable enemies."
+  },
+  {
+    "id": "Q49",
+    "word": "Implausible",
+    "hindi": "असंभवसा",
+    "answer": "Doubtful",
+    "answer_hindi": "संदेहपूर्ण",
+    "trick": "IM (not) +PLAUSIBLE (सच) = जिस पर यकीन न हो",
+    "sentence": "The whole story sounds highlyimplausible to me."
+  },
+  {
+    "id": "Q50",
+    "word": "Importunate",
+    "hindi": "हठी याआग्रहपूर्ण",
+    "answer": "Demand",
+    "answer_hindi": "माँग करना",
+    "trick": "IMPORT + TUNE= बार-बार एक ही सुर (Tune) में मांग करना",
+    "sentence": "The importunate salesmanwould not leave ourhouse."
+  },
+  {
+    "id": "Q51",
+    "word": "Impostor",
+    "hindi": "बहरूपिया",
+    "answer": "Fraud",
+    "answer_hindi": "धोखेबाज़",
+    "trick": "I'M+ POSTER = जो पोस्टर पर किसी और का चेहरा लगाए",
+    "sentence": "The man claiming tobe a doctor was animpostor."
+  },
+  {
+    "id": "Q52",
+    "word": "Imprecation",
+    "hindi": "शाप",
+    "answer": "Curse",
+    "answer_hindi": "बददुआ",
+    "trick": "I'M+ PREY = शिकार बनते समय किसी को बददुआ देना",
+    "sentence": "The old man shouted animprecation as they droveaway."
+  },
+  {
+    "id": "Q53",
+    "word": "Improvident",
+    "hindi": "अदूरदर्शी",
+    "answer": "Careless",
+    "answer_hindi": "लापरवाह",
+    "trick": "IM(not) + PROVIDE (future) = जो भविष्य के लिए बचत न करे",
+    "sentence": "Hisimprovident lifestyle left him with nomoney."
+  },
+  {
+    "id": "Q54",
+    "word": "Improvident",
+    "hindi": "फिज़ूलखर्च",
+    "answer": "Wasteful",
+    "answer_hindi": "अपव्ययी",
+    "trick": "IM+ PROVIDE (not) = कल की चिंता किए बिना पैसा बहाना",
+    "sentence": "The improvidentyouth spent his entireinheritance."
+  },
+  {
+    "id": "Q55",
+    "word": "Impunity",
+    "hindi": "दंड सेमुक्ति",
+    "answer": "Exemption",
+    "answer_hindi": "छूट",
+    "trick": "I'M + PUNITIVE (not)= जिसे कोई सज़ा न मिले",
+    "sentence": "In some countries, criminals act with totalimpunity."
+  },
+  {
+    "id": "Q56",
+    "word": "Inane",
+    "hindi": "मूर्खतापूर्ण",
+    "answer": "Absurd",
+    "answer_hindi": "बेतुका",
+    "trick": "I'M+ NANE (nani) = नानी की कहानियों जैसी बेतुकी बातें",
+    "sentence": "Stop asking suchinane questions and beserious."
+  },
+  {
+    "id": "Q57",
+    "word": "Intermittent",
+    "hindi": "रुक-रुककर",
+    "answer": "Occasional",
+    "answer_hindi": "यदा-कदा",
+    "trick": "INTER (between) +MIT (send) = बीच-बीच में रुकना",
+    "sentence": "We had intermittent rain throughouttheafternoon."
+  },
+  {
+    "id": "Q58",
+    "word": "Inchoate",
+    "hindi": "अपूर्ण",
+    "answer": "Rudimentary",
+    "answer_hindi": "शुरुआती",
+    "trick": "IN+ CHO + ATE (just started) = जो अभी पूरी तरह बना न हो",
+    "sentence": "The projectis still in an inchoate stage."
+  },
+  {
+    "id": "Q59",
+    "word": "Incisive",
+    "hindi": "तीक्ष्णया प्रभावशाली",
+    "answer": "Sharp",
+    "answer_hindi": "तेज़",
+    "trick": "INCISION = जैसेडॉक्टर का चीरा (Sharp) जो सीधा काम करे",
+    "sentence": "Her incisive analysis of theproblem impressedeveryone."
+  },
+  {
+    "id": "Q60",
+    "word": "Indefatigable",
+    "hindi": "अथक",
+    "answer": "Energetic",
+    "answer_hindi": "जोथके नहीं",
+    "trick": "IN (not) + FATIGUE (थकान) + ABLE = जो थक नसके",
+    "sentence": "The social worker was indefatigable in herefforts."
+  },
+  {
+    "id": "Q61",
+    "word": "Inert",
+    "hindi": "निष्क्रिय",
+    "answer": "Sluggish",
+    "answer_hindi": "सुस्त",
+    "trick": "IN+ EARTH = जो ज़मीन के अंदर पत्थर की तरह पड़ा रहे",
+    "sentence": "The chemical becomesinert whencooled."
+  },
+  {
+    "id": "Q62",
+    "word": "Inept",
+    "hindi": "अकुशल",
+    "answer": "Incompetent",
+    "answer_hindi": "नाकाबिल",
+    "trick": "IN(not) + ADAPT = जो काम को अपना न सके",
+    "sentence": "He is completely inept atdealing with people."
+  },
+  {
+    "id": "Q63",
+    "word": "Influx",
+    "hindi": "भीतर काप्रवाह",
+    "answer": "Arrival",
+    "answer_hindi": "आगमन",
+    "trick": "IN + FLOW = बहुत सारीचीज़ों का अंदर बहकर आना",
+    "sentence": "The city saw a sudden influx of tourists insummer."
+  },
+  {
+    "id": "Q64",
+    "word": "Iniquitous",
+    "hindi": "अन्यायपूर्ण",
+    "answer": "Immoral",
+    "answer_hindi": "अनैतिक",
+    "trick": "IN+ EQUITY (not) = जहाँ समानता या इंसाफ न हो",
+    "sentence": "The workers protestedagainst the iniquitousconditions."
+  },
+  {
+    "id": "Q65",
+    "word": "Inscrutable",
+    "hindi": "गूढ़",
+    "answer": "Mysterious",
+    "answer_hindi": "रहस्यमयी",
+    "trick": "IN+ SCRUTINY (no) = जिसकी जांच या समझ मुश्किल हो",
+    "sentence": "He had aninscrutable expression on hisface."
+  },
+  {
+    "id": "Q66",
+    "word": "Intangible",
+    "hindi": "अमूर्त",
+    "answer": "Abstract",
+    "answer_hindi": "जिसेछू न सकें",
+    "trick": "IN (not) + TANGIBLE (छूना) = जिसे महसूस किया जाए पर छुआ नजाए",
+    "sentence": "Goodwill is an intangible asset for acompany."
+  },
+  {
+    "id": "Q67",
+    "word": "Inveterate",
+    "hindi": "पक्का याआदती",
+    "answer": "Habitual",
+    "answer_hindi": "आदतन",
+    "trick": "IN + VETERAN = जो अपनेकाम में बहुत पुराना और आदती हो",
+    "sentence": "He is an inveterate liar; neverbelievehim."
+  },
+  {
+    "id": "Q68",
+    "word": "Irascible",
+    "hindi": "चिड़चिड़ा",
+    "answer": "Irritable",
+    "answer_hindi": "जल्दीगुस्सा होने वाला",
+    "trick": "IRATE (angry) + ABLE = जो बहुत जल्दी गुस्सा होजाए",
+    "sentence": "The irascible old man shouted at the playingkids."
+  },
+  {
+    "id": "Q69",
+    "word": "Itinerant",
+    "hindi": "घुमक्कड़",
+    "answer": "Travelling",
+    "answer_hindi": "भ्रमणकारी",
+    "trick": "ITINERARY= यात्रा का प्लान बनाने वाला या घूमने वाला",
+    "sentence": "The itinerant musicianmoved from city tocity."
+  },
+  {
+    "id": "Q70",
+    "word": "Impassable",
+    "hindi": "दुर्गम",
+    "answer": "Blocked",
+    "answer_hindi": "बंद",
+    "trick": "I'M(not) + PASSABLE = जहाँ से गुज़रा न जा सके",
+    "sentence": "The mountain roads wereimpassable due tosnow."
+  },
+  {
+    "id": "Q71",
+    "word": "Inordinate",
+    "hindi": "अत्यधिक",
+    "answer": "Excessive",
+    "answer_hindi": "बहुतज़्यादा",
+    "trick": "IN (not) + ORDINARY = जो साधारण से बहुत ज़्यादाहो",
+    "sentence": "He spent an inordinate amount of time on socialmedia."
+  },
+  {
+    "id": "Q72",
+    "word": "Inveigle",
+    "hindi": "लुभाना याफुसलाना",
+    "answer": "Persuade",
+    "answer_hindi": "राजी करना",
+    "trick": "IN + WEIGEL(wiggle) = किसी को बातों में फंसाकर काम कराना",
+    "sentence": "He managed toinveigle his way into the privateclub."
+  },
+  {
+    "id": "Q73",
+    "word": "Indomitable",
+    "hindi": "अजेय",
+    "answer": "Unbeatable",
+    "answer_hindi": "जिसेदबाया न जा सके",
+    "trick": "IN (not) + DOMINATE = जिसे कोई दबा नसके",
+    "sentence": "The team showed an indomitable spirit during thegame."
+  },
+  {
+    "id": "Q74",
+    "word": "Inveigh",
+    "hindi": "कड़ी निंदाकरना",
+    "answer": "Protest",
+    "answer_hindi": "विरोध करना",
+    "trick": "IN + WEIGH = किसीके खिलाफ भारी (Weighty) शब्द बोलना",
+    "sentence": "The workers began to inveighagainst the newrules."
+  },
+  {
+    "id": "Q75",
+    "word": "Infamous",
+    "hindi": "कुख्यात",
+    "answer": "Notorious",
+    "answer_hindi": "बदनाम",
+    "trick": "IN(not) + FAMOUS = जो बुरे काम के लिए मशहूर हो",
+    "sentence": "The area is infamousfor its high crimerate."
+  },
+  {
+    "id": "Q76",
+    "word": "Instigate",
+    "hindi": "भड़काना",
+    "answer": "Provoke",
+    "answer_hindi": "उकसाना",
+    "trick": "IN+ STICK (gate) = डंडा लेकर किसी को लड़ने के लिए उकसाना",
+    "sentence": "They wereaccused of trying to instigate ariot."
+  },
+  {
+    "id": "Q77",
+    "word": "Inscribed",
+    "hindi": "उत्कीर्ण",
+    "answer": "Engraved",
+    "answer_hindi": "खोदाहुआ",
+    "trick": "IN + SCRIB (write) = पत्थर या धातु के अंदर लिखना",
+    "sentence": "Hername was inscribed on the silvertrophy."
+  },
+  {
+    "id": "Q78",
+    "word": "Immanent",
+    "hindi": "सर्वव्यापी",
+    "answer": "Omnipresent",
+    "answer_hindi": "हरजगह मौजूद",
+    "trick": "I'M + MAIN (inside) = जो हर चीज़ के अंदर समायाहो",
+    "sentence": "They believe that God is immanent in allnature."
+  },
+  {
+    "id": "Q79",
+    "word": "Impertinent",
+    "hindi": "गुस्ताख",
+    "answer": "Insolent",
+    "answer_hindi": "बदतमीज़",
+    "trick": "I'M(not) + PERTINENT = जो उचित न हो बल्कि बदतमीज़ी भरा हो",
+    "sentence": "The teacherpunished him for his impertinentremark."
+  },
+  {
+    "id": "Q80",
+    "word": "Indisposition",
+    "hindi": "अस्वस्थता",
+    "answer": "Illness",
+    "answer_hindi": "बीमारी",
+    "trick": "IN(not) + POSITION (well) = जब शरीर सही स्थिति में न हो",
+    "sentence": "She missedthe party due to a slightindisposition."
+  },
+  {
+    "id": "Q81",
+    "word": "Intrinsic",
+    "hindi": "आंतरिक यास्वाभाविक",
+    "answer": "Inherent",
+    "answer_hindi": "अन्तर्निहित",
+    "trick": "IN + TRIN(internal) = जो चीज़ अंदर से ही हो",
+    "sentence": "Flexibility is an intrinsicquality ofrubber."
+  },
+  {
+    "id": "Q82",
+    "word": "Ignominious",
+    "hindi": "अपमानजनक",
+    "answer": "Shameful",
+    "answer_hindi": "शर्मनाक",
+    "trick": "IG(not) + NOMIN (name) = जिससे नाम खराब हो जाए",
+    "sentence": "The team suffered anignominiousdefeat."
+  },
+  {
+    "id": "Q83",
+    "word": "Imperturbable",
+    "hindi": "शांत",
+    "answer": "Calm",
+    "answer_hindi": "स्थिर",
+    "trick": "IM(not) + DISTURB + ABLE = जिसे परेशान न किया जा सके",
+    "sentence": "She remainedimperturbable even in thecrisis."
+  },
+  {
+    "id": "Q84",
+    "word": "Indubitable",
+    "hindi": "निःसंदेह",
+    "answer": "Certain",
+    "answer_hindi": "पक्का",
+    "trick": "IN(not) + DOUBT + ABLE = जिस पर शक न किया जा सके",
+    "sentence": "The evidence againsthim wasindubitable."
+  },
+  {
+    "id": "Q85",
+    "word": "Infallible",
+    "hindi": "अचूक",
+    "answer": "Faultless",
+    "answer_hindi": "जोगलती न करे",
+    "trick": "IN (not) + FALL (fail) + ABLE = जो कभी फेल नहो",
+    "sentence": "No human being is completelyinfallible."
+  },
+  {
+    "id": "Q86",
+    "word": "Invigorate",
+    "hindi": "ऊर्जावानबनाना",
+    "answer": "Encourage",
+    "answer_hindi": "जोश दिलाना",
+    "trick": "IN + VIGOUR(शक्ति) = शक्ति और जोश से भर देना",
+    "sentence": "A cold shower in the morning willinvigorateyou."
+  },
+  {
+    "id": "Q87",
+    "word": "Irreproachable",
+    "hindi": "बेदाग़",
+    "answer": "Blameless",
+    "answer_hindi": "दोषरहित",
+    "trick": "IR(not) + REPROACH (blame) = जिस पर इल्ज़ाम न लगे",
+    "sentence": "Her conductthroughout the trial wasirreproachable."
+  },
+  {
+    "id": "Q88",
+    "word": "Intractable",
+    "hindi": "बेकाबू",
+    "answer": "Unmanageable",
+    "answer_hindi": "कठोरया हठी",
+    "trick": "IN (not) + TRACTABLE (easy) = जिसे संभालना आसान नहो",
+    "sentence": "The country faces an intractable economicproblem."
+  },
+  {
+    "id": "Q89",
+    "word": "Intriguing",
+    "hindi": "दिलचस्प",
+    "answer": "Fascinating",
+    "answer_hindi": "लुभावना",
+    "trick": "IN+ TRIG (trigger) = जो मन में उत्सुकता जगा दे",
+    "sentence": "The scientist made anintriguing discovery."
+  },
+  {
+    "id": "Q90",
+    "word": "Incumbrance",
+    "hindi": "बोझ याबाधा",
+    "answer": "Burden",
+    "answer_hindi": "भार",
+    "trick": "IN + CUMBER (heavy) = जोकाम को भारी बना दे",
+    "sentence": "Too much luggage can be an incumbrance on atrip."
+  },
+  {
+    "id": "Q91",
+    "word": "Induction",
+    "hindi": "शुरुआत याप्रवेश",
+    "answer": "Beginning",
+    "answer_hindi": "आरंभ",
+    "trick": "IN + DUCT (lead) =किसी को अंदर ले जाने की प्रक्रिया",
+    "sentence": "The induction ceremony for newstudents istomorrow."
+  },
+  {
+    "id": "Q92",
+    "word": "Imperious",
+    "hindi": "अभिमानी",
+    "answer": "Arrogant",
+    "answer_hindi": "घमंडी",
+    "trick": "EMPEROR= सम्राट की तरह हुक्म चलाने वाला",
+    "sentence": "She has an imperious way oftalking to her staff."
+  },
+  {
+    "id": "Q93",
+    "word": "Imponderable",
+    "hindi": "अकथनीय याअनिश्चित",
+    "answer": "Unpredictable",
+    "answer_hindi": "जिसका अंदाज़ा नलगे",
+    "trick": "IM (not) + PONDER (सोचना) = जिसके बारे में सोचा न जासके",
+    "sentence": "There are too many imponderable factors in thiscase."
+  },
+  {
+    "id": "Q94",
+    "word": "Importune",
+    "hindi": "परेशान करना यागिड़गिड़ाना",
+    "answer": "Harass",
+    "answer_hindi": "तंग करना",
+    "trick": "IMPORT + TUNE =बार-बार एक ही सुर में पीछे पड़ना",
+    "sentence": "Beggars often importune touristsformoney."
+  },
+  {
+    "id": "Q95",
+    "word": "Imprudent",
+    "hindi": "लापरवाह",
+    "answer": "Careless",
+    "answer_hindi": "नासमझ",
+    "trick": "I'M(not) + PRUDENT (समझदार) = जो समझदारी से काम न ले",
+    "sentence": "It would beimprudent to invest all your money in onestock."
+  },
+  {
+    "id": "Q96",
+    "word": "Inadvertent",
+    "hindi": "अनजानेमें",
+    "answer": "Accidental",
+    "answer_hindi": "आकस्मिक",
+    "trick": "IN (not) + ADVERT(ध्यान) = बिना ध्यान दिए की गई गलती",
+    "sentence": "I made an inadvertent error inthe report."
+  },
+  {
+    "id": "Q97",
+    "word": "Incarcerate",
+    "hindi": "जेल मेंडालना",
+    "answer": "Imprison",
+    "answer_hindi": "कैद करना",
+    "trick": "IN + CAR + CRATE =कार के बक्से (Crate) में बंद कर देना",
+    "sentence": "The government decided toincarcerate therebels."
+  },
+  {
+    "id": "Q98",
+    "word": "Incise",
+    "hindi": "काटना",
+    "answer": "Slice",
+    "answer_hindi": "चीरालगाना",
+    "trick": "IN + SIZE = काट कर साइज़ छोटा करना",
+    "sentence": "The surgeon hadto incise the skin to reach thebone."
+  },
+  {
+    "id": "Q99",
+    "word": "Incinerate",
+    "hindi": "जलाकर राखकरना",
+    "answer": "Burn",
+    "answer_hindi": "भस्म करना",
+    "trick": "IN + CINDER (राख) =किसी चीज़ को राख में बदल देना",
+    "sentence": "The waste is taken to the plant to beincinerated."
+  },
+  {
+    "id": "Q100",
+    "word": "Indemnify",
+    "hindi": "हरजानादेना",
+    "answer": "Compensate",
+    "answer_hindi": "मुआवज़ा देना",
+    "trick": "I'M + DAMN +FY = नुकसान होने पर भरपाई करना",
+    "sentence": "The insurance company will indemnifyyou against loss."
+  }
+]

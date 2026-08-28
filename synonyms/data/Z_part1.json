@@ -1,0 +1,56 @@
+[
+  {
+    "id": "Q1",
+    "word": "Zealous",
+    "hindi": "utsahi",
+    "answer": "Enthusiastic",
+    "answer_hindi": "joshila",
+    "trick": "Zeal(josh) se bhara",
+    "sentence": "He is a zealous supporter of the local footballteam."
+  },
+  {
+    "id": "Q2",
+    "word": "Zeal",
+    "hindi": "josh",
+    "answer": "Passion",
+    "answer_hindi": "junoon",
+    "trick": "Zeal - Seal of energy",
+    "sentence": "Sheperformed her duties with great zeal."
+  },
+  {
+    "id": "Q3",
+    "word": "Zealot",
+    "hindi": "kattar",
+    "answer": "Fanatic",
+    "answer_hindi": "junooni",
+    "trick": "Zeal + Lot(bohot zyada zeal)",
+    "sentence": "Religious zealots can sometimes bedangerous."
+  },
+  {
+    "id": "Q4",
+    "word": "Zigzag",
+    "hindi": "teda-meda",
+    "answer": "Winding",
+    "answer_hindi": "ghumavdar",
+    "trick": "Zig-Zag rasta",
+    "sentence": "The mountain road had a zigzag pattern."
+  },
+  {
+    "id": "Q5",
+    "word": "Zenith",
+    "hindi": "shikhar",
+    "answer": "Peak",
+    "answer_hindi": "choti",
+    "trick": "Zenith- N-th (highest) point",
+    "sentence": "The sun reached its zenith at noon."
+  },
+  {
+    "id": "Q6",
+    "word": "Zany",
+    "hindi": "mazakiya",
+    "answer": "Comical",
+    "answer_hindi": "hasya-purna",
+    "trick": "Zany - Funny",
+    "sentence": "The clownperformed many zany tricks to entertain the kids."
+  }
+]

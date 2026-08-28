@@ -1,0 +1,533 @@
+[
+  {
+    "id": "Q1",
+    "word": "Nexus",
+    "hindi": "गठजोड़",
+    "answer": "Link",
+    "answer_hindi": "संपर्क",
+    "trick": "Next-Usके बीच का संबंध/लिंक",
+    "sentence": "There is a nexus between politics andcrime."
+  },
+  {
+    "id": "Q2",
+    "word": "Numerous",
+    "hindi": "अनेक",
+    "answer": "Several",
+    "answer_hindi": "कई",
+    "trick": "Number(संख्या) में बहुत ज्यादा",
+    "sentence": "He has numerous books in hislibrary."
+  },
+  {
+    "id": "Q3",
+    "word": "Nark",
+    "hindi": "चिढ़ाना",
+    "answer": "Irritate",
+    "answer_hindi": "परेशानकरना",
+    "trick": "Nark sounds like नर्क (hell) जो चिढ़ाता है",
+    "sentence": "His loudmusic really narks theneighbors."
+  },
+  {
+    "id": "Q4",
+    "word": "Nascence",
+    "hindi": "उत्पत्ति",
+    "answer": "Incipience",
+    "answer_hindi": "शुरुआत",
+    "trick": "Nascencesounds like New birth",
+    "sentence": "The nascence of the project wasslow."
+  },
+  {
+    "id": "Q5",
+    "word": "Nacreous",
+    "hindi": "मोतीजैसा",
+    "answer": "Shiny",
+    "answer_hindi": "चमकदार",
+    "trick": "Nacreous: नेक-सा(Nek-sa) चमकता हुआ",
+    "sentence": "The clouds had a nacreousglow."
+  },
+  {
+    "id": "Q6",
+    "word": "Nadir",
+    "hindi": "निम्नतमस्तर",
+    "answer": "Base",
+    "answer_hindi": "आधार",
+    "trick": "Nadir sounds like 'Neeche'(नीचे)",
+    "sentence": "The company hit its nadir lastyear."
+  },
+  {
+    "id": "Q7",
+    "word": "Nihilistic",
+    "hindi": "अभाववादी",
+    "answer": "Cynical",
+    "answer_hindi": "निराशावादी",
+    "trick": "Nihil(nothing) - जो कुछ नहीं मानता",
+    "sentence": "He has a very nihilistic view oflife."
+  },
+  {
+    "id": "Q8",
+    "word": "Negative",
+    "hindi": "नकारात्मक",
+    "answer": "Adverse",
+    "answer_hindi": "प्रतिकूल",
+    "trick": "Negative:जो पक्ष में न हो",
+    "sentence": "The medicine has some negativeeffects."
+  },
+  {
+    "id": "Q9",
+    "word": "Nasty",
+    "hindi": "गंदा",
+    "answer": "Despicable",
+    "answer_hindi": "घिनौना",
+    "trick": "Nasty:बहुत ही बुरा या गंदा",
+    "sentence": "He has a nasty habit of bitingnails."
+  },
+  {
+    "id": "Q10",
+    "word": "Nepotism",
+    "hindi": "भाई-भतीजावाद",
+    "answer": "Favouritism",
+    "answer_hindi": "पक्षपात",
+    "trick": "Nephew(भतीजे) को नौकरी देना",
+    "sentence": "The actor was accused ofnepotism."
+  },
+  {
+    "id": "Q11",
+    "word": "Noble",
+    "hindi": "नेक",
+    "answer": "Dignified",
+    "answer_hindi": "शानदार",
+    "trick": "Nobleman: अच्छे दिल वाला नेक आदमी",
+    "sentence": "It was a noble gesture to helpthem."
+  },
+  {
+    "id": "Q12",
+    "word": "Nominal",
+    "hindi": "नाममात्रका",
+    "answer": "Limited",
+    "answer_hindi": "सीमित",
+    "trick": "Nominal fee: नाम के लिएछोटी सी फीस",
+    "sentence": "They charge a nominal fee for theentry."
+  },
+  {
+    "id": "Q13",
+    "word": "Nimble",
+    "hindi": "फुर्तीला",
+    "answer": "Agile",
+    "answer_hindi": "तेज़",
+    "trick": "Nimble:नीम्बू पीकर फुर्ती आ गई",
+    "sentence": "He is very nimble on the footballfield."
+  },
+  {
+    "id": "Q14",
+    "word": "Naughty",
+    "hindi": "शरारती",
+    "answer": "Impish",
+    "answer_hindi": "नटखट",
+    "trick": "Naughty:शरारत करने वाला बच्चा",
+    "sentence": "The naughty puppy chewed theshoes."
+  },
+  {
+    "id": "Q15",
+    "word": "Necessary",
+    "hindi": "ज़रूरी",
+    "answer": "Essential",
+    "answer_hindi": "अनिवार्य",
+    "trick": "Necessityis the mother of invention",
+    "sentence": "Food is necessary forlife."
+  },
+  {
+    "id": "Q16",
+    "word": "Novice",
+    "hindi": "नौसिखिया",
+    "answer": "Amateur",
+    "answer_hindi": "अपरिपक्व",
+    "trick": "No+ Vice: जो नया-नया आया हो",
+    "sentence": "He is a novice in the world ofcomputer."
+  },
+  {
+    "id": "Q17",
+    "word": "Narrowest",
+    "hindi": "सबसेसंकीर्ण",
+    "answer": "Smallest",
+    "answer_hindi": "सबसे छोटा",
+    "trick": "Narrow (पतला)का सबसे छोटा रूप",
+    "sentence": "This is the narrowest street in thetown."
+  },
+  {
+    "id": "Q18",
+    "word": "Nugatory",
+    "hindi": "व्यर्थ",
+    "answer": "Ineffectual",
+    "answer_hindi": "बेअसर",
+    "trick": "Nugatory:जिसका कोई 'Value' न हो",
+    "sentence": "His efforts were nugatory and a waste oftime."
+  },
+  {
+    "id": "Q19",
+    "word": "Nostalgia",
+    "hindi": "पुरानीयादें",
+    "answer": "Longing",
+    "answer_hindi": "तड़प/याद",
+    "trick": "Nostalgia: पुरानेदिनों की मीठी यादें",
+    "sentence": "Hearing the song filled him withnostalgia."
+  },
+  {
+    "id": "Q20",
+    "word": "Nonchalant",
+    "hindi": "बेपरवाह",
+    "answer": "Carefree",
+    "answer_hindi": "निश्चिंत",
+    "trick": "Non+ Chalan: जो दुनिया के चलन की परवाह न करे",
+    "sentence": "She gave a nonchalantshrug of hershoulders."
+  },
+  {
+    "id": "Q21",
+    "word": "Nebulous",
+    "hindi": "अस्पष्ट",
+    "answer": "Vague",
+    "answer_hindi": "धुंधला",
+    "trick": "Nebula(बादल) की तरह जो साफ़ न हो",
+    "sentence": "The plan is still a bitnebulous."
+  },
+  {
+    "id": "Q22",
+    "word": "Negligent",
+    "hindi": "लापरवाह",
+    "answer": "Careless",
+    "answer_hindi": "सावधानन होना",
+    "trick": "Neglect (अनदेखा) करने वाला व्यक्ति",
+    "sentence": "The driver wasnegligent and caused the crash."
+  },
+  {
+    "id": "Q23",
+    "word": "Negotiate",
+    "hindi": "सौदाकरना",
+    "answer": "Discuss",
+    "answer_hindi": "चर्चा करना",
+    "trick": "Negotiation:मिल-बैठकर बात करना",
+    "sentence": "They are trying to negotiate a peacedeal."
+  },
+  {
+    "id": "Q24",
+    "word": "Nibble",
+    "hindi": "कुतरना",
+    "answer": "Bite",
+    "answer_hindi": "छोटाटुकड़ा खाना",
+    "trick": "Nibble: चूहे की तरह कुतरना",
+    "sentence": "The mouse began tonibble thecheese."
+  },
+  {
+    "id": "Q25",
+    "word": "Notorious",
+    "hindi": "कुख्यात",
+    "answer": "Infamous",
+    "answer_hindi": "बदनाम",
+    "trick": "Notorious:जो अपनी बुराई के लिए फेमस हो",
+    "sentence": "He is a notoriouscriminal."
+  },
+  {
+    "id": "Q26",
+    "word": "Nuisance",
+    "hindi": "बाधा",
+    "answer": "Annoyance",
+    "answer_hindi": "परेशानी",
+    "trick": "Nuisance:जो नाक (Nose) में दम कर दे",
+    "sentence": "Stray dogs are a nuisance in thisarea."
+  },
+  {
+    "id": "Q27",
+    "word": "Native",
+    "hindi": "देशज",
+    "answer": "Local",
+    "answer_hindi": "स्थानीय",
+    "trick": "Native:जहाँ आपका जन्म हुआ हो",
+    "sentence": "Hindi is his nativelanguage."
+  },
+  {
+    "id": "Q28",
+    "word": "Need",
+    "hindi": "ज़रूरत",
+    "answer": "Want",
+    "answer_hindi": "चाहत/आवश्यकता",
+    "trick": "Need:जिसकी बहुत कमी महसूस हो",
+    "sentence": "Plants need water togrow."
+  },
+  {
+    "id": "Q29",
+    "word": "Neon",
+    "hindi": "एकगैस",
+    "answer": "Gas",
+    "answer_hindi": "गैस",
+    "trick": "Neon lights में गैस भरी होतीहै",
+    "sentence": "The neon signs were bright atnight."
+  },
+  {
+    "id": "Q30",
+    "word": "Notion",
+    "hindi": "विचार",
+    "answer": "Idea",
+    "answer_hindi": "धारणा",
+    "trick": "Notion:दिमाग में आई कोई बात",
+    "sentence": "I have a notion that he islying."
+  },
+  {
+    "id": "Q31",
+    "word": "Notwithstanding",
+    "hindi": "केबावजूद",
+    "answer": "Despite",
+    "answer_hindi": "के होते हुएभी",
+    "trick": "Notwithstanding: किसी चीज़ को रोक नपाना",
+    "sentence": "Notwithstanding the rain, we wentout."
+  },
+  {
+    "id": "Q32",
+    "word": "Nourish",
+    "hindi": "पोषणदेना",
+    "answer": "Sustain",
+    "answer_hindi": "बनाए रखना",
+    "trick": "Nourishment: खानाखिलाकर बड़ा करना",
+    "sentence": "Milk will nourish thebaby."
+  },
+  {
+    "id": "Q33",
+    "word": "Nascent",
+    "hindi": "नया",
+    "answer": "New",
+    "answer_hindi": "उभरताहुआ",
+    "trick": "Nascent: जिसका अभी जन्म (Birth) हुआ हो",
+    "sentence": "The nascentspace industry is growingfast."
+  },
+  {
+    "id": "Q34",
+    "word": "Narcissism",
+    "hindi": "आत्ममोह",
+    "answer": "Self-love",
+    "answer_hindi": "खुदसे प्यार",
+    "trick": "Narcissism: सिर्फ अपनी तारीफ सुनना",
+    "sentence": "Hisnarcissism makes it hard to talk tohim."
+  },
+  {
+    "id": "Q35",
+    "word": "Nefarious",
+    "hindi": "कुटिल",
+    "answer": "Wicked",
+    "answer_hindi": "दुष्ट",
+    "trick": "Nefarious:जो 'Not Fair' (गलत) हो",
+    "sentence": "They were caught in a nefariousplot."
+  },
+  {
+    "id": "Q36",
+    "word": "Nemesis",
+    "hindi": "प्रतिद्वंद्वी",
+    "answer": "Curse",
+    "answer_hindi": "अभिशाप/दुश्मन",
+    "trick": "Nemesis:जो आपको कभी जीतने न दे",
+    "sentence": "Maths has always been mynemesis."
+  },
+  {
+    "id": "Q37",
+    "word": "Niggard",
+    "hindi": "कंजूस",
+    "answer": "Stingy",
+    "answer_hindi": "मक्खीचूस",
+    "trick": "Niggard:जो पैसे न खर्च करे",
+    "sentence": "He is a niggard and never buys agift."
+  },
+  {
+    "id": "Q38",
+    "word": "Nocturnal",
+    "hindi": "निशाचर",
+    "answer": "Night",
+    "answer_hindi": "रातका",
+    "trick": "Nocturnal: जो रात में एक्टिव रहे",
+    "sentence": "Owls are nocturnalbirds."
+  },
+  {
+    "id": "Q39",
+    "word": "Nonconformist",
+    "hindi": "अपरंपरागत",
+    "answer": "Rebel",
+    "answer_hindi": "बागी",
+    "trick": "Non+ Conform: जो नियम न माने",
+    "sentence": "The nonconformist artist used uniquecolors."
+  },
+  {
+    "id": "Q40",
+    "word": "Nonplussed",
+    "hindi": "हैरान",
+    "answer": "Confused",
+    "answer_hindi": "अचंभित",
+    "trick": "Non+ Plussed: जब कुछ समझ न आए",
+    "sentence": "I was nonplussed by his strangebehavior."
+  },
+  {
+    "id": "Q41",
+    "word": "Noxious",
+    "hindi": "हानिकारक",
+    "answer": "Harmful",
+    "answer_hindi": "विषैला",
+    "trick": "Noxious:जहरीली (Toxic) गैस",
+    "sentence": "The air was filled with noxiousfumes."
+  },
+  {
+    "id": "Q42",
+    "word": "Nuance",
+    "hindi": "सूक्ष्मअंतर",
+    "answer": "Subtlety",
+    "answer_hindi": "बारीकी",
+    "trick": "Nuance: बहुत ही बारीकफर्क",
+    "sentence": "I missed the nuances of herspeech."
+  },
+  {
+    "id": "Q43",
+    "word": "Nullify",
+    "hindi": "रद्दकरना",
+    "answer": "Cancel",
+    "answer_hindi": "शून्य करना",
+    "trick": "Null (शून्य) बनादेना",
+    "sentence": "The court can nullify thecontract."
+  },
+  {
+    "id": "Q44",
+    "word": "Nod",
+    "hindi": "सिरहिलाना",
+    "answer": "Agree",
+    "answer_hindi": "सहमति देना",
+    "trick": "Nod: हाँ में सिरहिलाना",
+    "sentence": "She gave a nod ofapproval."
+  },
+  {
+    "id": "Q45",
+    "word": "Niche",
+    "hindi": "उपयुक्तस्थान",
+    "answer": "Position",
+    "answer_hindi": "स्थान",
+    "trick": "Niche: अपनी खास जगहबनाना",
+    "sentence": "He found his niche inmarketing."
+  },
+  {
+    "id": "Q46",
+    "word": "Nauseous",
+    "hindi": "उबकाई",
+    "answer": "Sick",
+    "answer_hindi": "बीमारजैसा",
+    "trick": "Nausea: उल्टी आने जैसा महसूस होना",
+    "sentence": "The smell of thesea made me nauseous."
+  },
+  {
+    "id": "Q47",
+    "word": "Nitpick",
+    "hindi": "नुक्सनिकालना",
+    "answer": "Criticize",
+    "answer_hindi": "आलोचना करना",
+    "trick": "Nit + Pick:छोटी-छोटी गलतियाँ ढूँढना",
+    "sentence": "Stop nitpicking every little thing Ido."
+  },
+  {
+    "id": "Q48",
+    "word": "Nihilism",
+    "hindi": "शून्यवाद",
+    "answer": "Nothingness",
+    "answer_hindi": "कुछन मानना",
+    "trick": "Nihil (Zero) में विश्वास रखना",
+    "sentence": "Nihilism is thebelief that life ismeaningless."
+  },
+  {
+    "id": "Q49",
+    "word": "Neophyte",
+    "answer": "Beginner",
+    "hindi": "नौसिखिया",
+    "answer_hindi": "नयासीखने वाला",
+    "trick": "Neo (New) + Phyte = नया पौधा",
+    "sentence": "She is a neophytein the chessworld."
+  },
+  {
+    "id": "Q50",
+    "word": "Nincompoop",
+    "hindi": "मूर्ख",
+    "answer": "Fool",
+    "answer_hindi": "बेवकूफ",
+    "trick": "Nincompoop:जो बहुत ही 'Silly' हो",
+    "sentence": "Don't be such anincompoop!"
+  },
+  {
+    "id": "Q51",
+    "word": "Negatory",
+    "hindi": "नकारात्मक",
+    "answer": "Denial",
+    "answer_hindi": "अस्वीकृति",
+    "trick": "Negativeसे बना Negatory",
+    "sentence": "He gave a negatory answer to therequest."
+  },
+  {
+    "id": "Q52",
+    "word": "Nonpareil",
+    "hindi": "अतुलनीय",
+    "answer": "Unique",
+    "answer_hindi": "बेजोड़",
+    "trick": "Non+ Pareil (parallel): जिसका कोई मुकाबला न हो",
+    "sentence": "Her beauty wasnonpareil."
+  },
+  {
+    "id": "Q53",
+    "word": "Nudity",
+    "hindi": "नग्नता",
+    "answer": "Nakedness",
+    "answer_hindi": "बिनाकपड़ों के",
+    "trick": "Nude: जो ढका हुआ न हो",
+    "sentence": "The artist's work exploresthe theme of nudity."
+  },
+  {
+    "id": "Q54",
+    "word": "Nurturer",
+    "hindi": "पालनेवाला",
+    "answer": "Caregiver",
+    "answer_hindi": "देखभाल करने वाला",
+    "trick": "Nurture(पालना) करने वाला व्यक्ति",
+    "sentence": "She is a natural nurturer to herchildren."
+  },
+  {
+    "id": "Q55",
+    "word": "Nausea",
+    "hindi": "जीमिचलाना",
+    "answer": "Sickness",
+    "answer_hindi": "बीमारी",
+    "trick": "Nausea: सफर मेंहोने वाली उल्टी",
+    "sentence": "The medicine helped relieve hernausea."
+  },
+  {
+    "id": "Q56",
+    "word": "Nomadic",
+    "hindi": "खानाबदोश",
+    "answer": "Wandering",
+    "answer_hindi": "भटकनेवाला",
+    "trick": "Nomads: जो एक जगह टिक कर नहीं रहते",
+    "sentence": "They lead anomadic life in the desert."
+  },
+  {
+    "id": "Q57",
+    "word": "Nurture",
+    "hindi": "पालन-पोषणकरना",
+    "answer": "Encourage",
+    "answer_hindi": "प्रोत्साहित करना",
+    "trick": "Nurture:बच्चे को प्यार से बड़ा करना",
+    "sentence": "Teachers help nurture youngminds."
+  },
+  {
+    "id": "Q58",
+    "word": "Niggardly",
+    "hindi": "कंजूसीसे",
+    "answer": "Miserly",
+    "answer_hindi": "कंजूस",
+    "trick": "Niggardly: बहुत ही कंजूसतरीके से",
+    "sentence": "He gave a niggardly tip to thewaiter."
+  },
+  {
+    "id": "Q59",
+    "word": "Nitty gritty",
+    "hindi": "बुनियादीबातें",
+    "answer": "Essentials",
+    "answer_hindi": "ज़रूरी तत्व",
+    "trick": "Nitty-Gritty:गहराई की मुख्य बातें",
+    "sentence": "Let's get down to the nitty gritty of thedeal."
+  }
+]

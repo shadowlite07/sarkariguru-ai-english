@@ -1,0 +1,182 @@
+[
+  {
+    "id": "Q1",
+    "word": "Hereditary",
+    "hindi": "वंशानुगत",
+    "answer": "Inherited",
+    "answer_hindi": "विरासतमें मिला हुआ",
+    "trick": "Heir = वारिस को मिलने वाला गुण।",
+    "sentence": "Being tallis a hereditary trait in hisfamily."
+  },
+  {
+    "id": "Q2",
+    "word": "Henchman",
+    "hindi": "अनुचर",
+    "answer": "Follower",
+    "answer_hindi": "चमचा",
+    "trick": "Hench+ Man = किसी शक्तिशाली आदमी के नीचे काम करने वाला।",
+    "sentence": "The villain senthis henchman to do the dirtywork."
+  },
+  {
+    "id": "Q3",
+    "word": "Hew",
+    "hindi": "काटना",
+    "answer": "Cut",
+    "answer_hindi": "चीरना",
+    "trick": "Hewsounds like Chew = दांत से काट देना।",
+    "sentence": "They used axes to hew wood forthefire."
+  },
+  {
+    "id": "Q4",
+    "word": "Hoodlum",
+    "hindi": "बदमाश",
+    "answer": "Criminal",
+    "answer_hindi": "अपराधी",
+    "trick": "Hood+ Lum = हुड पहन कर अपराध करने वाला गुंडा।",
+    "sentence": "The hoodlum was caughtstealing from the shop."
+  },
+  {
+    "id": "Q5",
+    "word": "Humid",
+    "hindi": "उमसभरा",
+    "answer": "Wet",
+    "answer_hindi": "गीला",
+    "trick": "Humidity = हवा में नमी यागीलापन होना।",
+    "sentence": "The weather is very hot and humidtoday."
+  },
+  {
+    "id": "Q6",
+    "word": "Hump",
+    "hindi": "कूबड़ याउभार",
+    "answer": "Bump",
+    "answer_hindi": "उभार",
+    "trick": "Camel's hump = ऊंट की पीठपर बना उभार।",
+    "sentence": "A camel has a hump on itsback."
+  },
+  {
+    "id": "Q7",
+    "word": "Hurl",
+    "hindi": "वेग सेफेंकना",
+    "answer": "Throw",
+    "answer_hindi": "फेंकना",
+    "trick": "Hurl sounds likeWhirl: घुमाकर ज़ोर से फेंकना।",
+    "sentence": "He hurled a stone at thewindow."
+  },
+  {
+    "id": "Q8",
+    "word": "Hybrid",
+    "hindi": "मिश्रित",
+    "answer": "Mixed",
+    "answer_hindi": "दोगला",
+    "trick": "Hybridcar = जो दो चीज़ों (पेट्रोल+इलेक्ट्रिक) के मेल से बने।",
+    "sentence": "These rosesare a hybrid variety."
+  },
+  {
+    "id": "Q9",
+    "word": "Hedge",
+    "hindi": "बचावकरना",
+    "answer": "Protect",
+    "answer_hindi": "सुरक्षित करना",
+    "trick": "Edge = किनारेपर दीवार (Hedge) बनाकर बचाना।",
+    "sentence": "He tried to hedge his bets to avoidlosingmoney."
+  },
+  {
+    "id": "Q10",
+    "word": "Helm",
+    "hindi": "नियंत्रण",
+    "answer": "Control",
+    "answer_hindi": "संचालनकरना",
+    "trick": "Helmet पहनकर गाड़ी को कंट्रोल में रखना।",
+    "sentence": "She is now atthe helm of the company."
+  },
+  {
+    "id": "Q11",
+    "word": "Hinge",
+    "hindi": "कब्जा याजोड़",
+    "answer": "Joint",
+    "answer_hindi": "संधि",
+    "trick": "दरवाज़े का हिंज (Hinge) एकजॉइंट होता है।",
+    "sentence": "The door has come off itshinge."
+  },
+  {
+    "id": "Q12",
+    "word": "Hypnotic",
+    "hindi": "सम्मोहक",
+    "answer": "Mesmerizing",
+    "answer_hindi": "मोहितकरने वाला",
+    "trick": "Hypnotize = किसी को अपने वश में कर लेना।",
+    "sentence": "Thesinger had a hypnoticvoice."
+  },
+  {
+    "id": "Q13",
+    "word": "Habituated",
+    "hindi": "अभ्यस्त",
+    "answer": "Accustomed",
+    "answer_hindi": "आदीहोना",
+    "trick": "Habit = किसी चीज़ की आदत पड़ जाना।",
+    "sentence": "I am habituated togetting up early in the morning."
+  },
+  {
+    "id": "Q14",
+    "word": "Hanker",
+    "hindi": "चाहतरखना",
+    "answer": "Desire",
+    "answer_hindi": "लालसा करना",
+    "trick": "Hanker sounds likeHunger = किसी चीज़ की भूख या चाहत।",
+    "sentence": "Many people hanker after fameandfortune."
+  },
+  {
+    "id": "Q15",
+    "word": "Heedless",
+    "hindi": "असावधान",
+    "answer": "Careless",
+    "answer_hindi": "बेपरवाह",
+    "trick": "Heed(ध्यान) + Less (बिना) = बिना ध्यान दिए काम करना।",
+    "sentence": "He drove on,heedless of the danger signs."
+  },
+  {
+    "id": "Q16",
+    "word": "Haywire",
+    "hindi": "गड़बड़होना",
+    "answer": "Chaotic",
+    "answer_hindi": "अव्यवस्थित",
+    "trick": "Hay + Wire = तारउलझ कर सब गड़बड़ (Chaos) होना।",
+    "sentence": "The plan went haywire at the lastminute."
+  },
+  {
+    "id": "Q17",
+    "word": "Hitherto",
+    "hindi": "अबतक",
+    "answer": "Previously",
+    "answer_hindi": "पहले से",
+    "trick": "Hither + To = यहाँतक या अब तक।",
+    "sentence": "The record was hitherto held by a Kenyanrunner."
+  },
+  {
+    "id": "Q18",
+    "word": "Hound",
+    "hindi": "पीछाकरना",
+    "answer": "Pursue",
+    "answer_hindi": "खदेड़ना",
+    "trick": "Hound = शिकारी कुत्ताजो पीछे पड़ जाता है।",
+    "sentence": "The paparazzi continued to hound theactress."
+  },
+  {
+    "id": "Q19",
+    "word": "Hitherto",
+    "hindi": "अब तक",
+    "answer": "Tillnow",
+    "answer_hindi": "यहाँ तक",
+    "trick": "Hither + To = इस समय तक।",
+    "sentence": "Hisbooks were hitherto unknown to thepublic."
+  },
+  {
+    "id": "Q20",
+    "word": "Humongous",
+    "hindi": "विशाल",
+    "answer": "Colossal",
+    "answer_hindi": "बहुतबड़ा",
+    "trick": "Huge + Monster = मॉन्स्टर की तरह बहुत बड़ा।",
+    "sentence": "They had ahumongous house with ten bedrooms."
+  }
+]

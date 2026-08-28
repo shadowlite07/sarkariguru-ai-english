@@ -1,0 +1,371 @@
+[
+  {
+    "id": "Q1",
+    "word": "Pejorative",
+    "hindi": "अपमानजनक",
+    "answer": "Derogatory",
+    "answer_hindi": "निंदात्मक",
+    "trick": "PEJOR(jor-jor se) ninda karna.",
+    "sentence": "He used pejorative terms to describe hisrival."
+  },
+  {
+    "id": "Q2",
+    "word": "Pensive",
+    "hindi": "विचारमग्न",
+    "answer": "Thoughtful",
+    "answer_hindi": "सोचमें डूबा",
+    "trick": "PEN in mouth, thinking deeply.",
+    "sentence": "He looked pensiveafter reading theletter."
+  },
+  {
+    "id": "Q3",
+    "word": "Perky",
+    "hindi": "प्रफुल्लित",
+    "answer": "Vivacious",
+    "answer_hindi": "उत्साही",
+    "trick": "PERK(chocolate) kha ke energetic.",
+    "sentence": "She had a perky smile on herface."
+  },
+  {
+    "id": "Q4",
+    "word": "Persiflage",
+    "hindi": "मजाक",
+    "answer": "Mockery",
+    "answer_hindi": "ठिठोली",
+    "trick": "Sameas Q188.",
+    "sentence": "The brothers engaged in lightpersiflage."
+  },
+  {
+    "id": "Q5",
+    "word": "Persuade",
+    "hindi": "मनाना",
+    "answer": "Convince",
+    "answer_hindi": "राजीकरना",
+    "trick": "PER (pure) + SUADE (sweet talk).",
+    "sentence": "I tried to persuadehim to join thegym."
+  },
+  {
+    "id": "Q6",
+    "word": "Pertinacious",
+    "hindi": "दृढ़",
+    "answer": "Persistent",
+    "answer_hindi": "लगातार",
+    "trick": "PER+ TEN (das bar try karna).",
+    "sentence": "The detective was pertinacious in hissearch."
+  },
+  {
+    "id": "Q7",
+    "word": "Phlegmatic",
+    "hindi": "शांत/आलसी",
+    "answer": "Serene",
+    "answer_hindi": "निर्मल",
+    "trick": "PHLEG(cough) makes you slow/calm.",
+    "sentence": "He remained phlegmatic even during thecrisis."
+  },
+  {
+    "id": "Q8",
+    "word": "Pilfer",
+    "hindi": "चुराना",
+    "answer": "Steal",
+    "answer_hindi": "छोटा-मोटाचोरी",
+    "trick": "Pill + Fur (small things) churana.",
+    "sentence": "Staff memberswere caught trying to pilfergoods."
+  },
+  {
+    "id": "Q9",
+    "word": "Pivotal",
+    "hindi": "महत्वपूर्ण",
+    "answer": "Crucial",
+    "answer_hindi": "मुख्य",
+    "trick": "PIVOT(center point).",
+    "sentence": "The witness played a pivotal role in thecase."
+  },
+  {
+    "id": "Q10",
+    "word": "Plagiarise",
+    "hindi": "नकलकरना",
+    "answer": "Copy",
+    "answer_hindi": "साहित्यिक चोरी",
+    "trick": "Same asQ139.",
+    "sentence": "Do not plagiarise content from theinternet."
+  },
+  {
+    "id": "Q11",
+    "word": "Platitude",
+    "hindi": "साधारणबात",
+    "answer": "Banality",
+    "answer_hindi": "तुच्छता",
+    "trick": "PLATE (plain) commontalk.",
+    "sentence": "The speech was full of emptyplatitudes."
+  },
+  {
+    "id": "Q12",
+    "word": "Plummet",
+    "hindi": "नीचेगिरना",
+    "answer": "Drop",
+    "answer_hindi": "गिरावट",
+    "trick": "PLUM (fruit) nichegira.",
+    "sentence": "Share prices began to plummet after thenews."
+  },
+  {
+    "id": "Q13",
+    "word": "Polarisation",
+    "hindi": "विभाजन",
+    "answer": "Fragmentation",
+    "answer_hindi": "बिखराव",
+    "trick": "POLAR(two opposite ends).",
+    "sentence": "The election led to a deep polarisation ofsociety."
+  },
+  {
+    "id": "Q14",
+    "word": "Polemic",
+    "hindi": "विवादास्पद",
+    "answer": "Controversy",
+    "answer_hindi": "वाद-विवाद",
+    "trick": "POL(poll) par vivad.",
+    "sentence": "The writer wrote a polemic against thewar."
+  },
+  {
+    "id": "Q15",
+    "word": "Poltergeist",
+    "hindi": "भूत-प्रेत",
+    "answer": "Spirit",
+    "answer_hindi": "आत्मा",
+    "trick": "Soundslike 'Ghost'.",
+    "sentence": "They believed a poltergeist lived in thehouse."
+  },
+  {
+    "id": "Q16",
+    "word": "Prelude",
+    "hindi": "प्रस्तावना",
+    "answer": "Beginning",
+    "answer_hindi": "शुरुआत",
+    "trick": "PRE(before) + LUDE.",
+    "sentence": "The soft music was a prelude to the mainshow."
+  },
+  {
+    "id": "Q17",
+    "word": "Premonition",
+    "hindi": "पूर्वसूचना",
+    "answer": "Forewarning",
+    "answer_hindi": "पूर्वाभास",
+    "trick": "PRE(pehle) + MONITOR (dekhna).",
+    "sentence": "I had a premonition that somethingwould go wrong."
+  },
+  {
+    "id": "Q18",
+    "word": "Preoccupy",
+    "hindi": "व्यस्तकरना",
+    "answer": "Absorb",
+    "answer_hindi": "मग्न करना",
+    "trick": "PRE + OCCUPY (mindbusy hona).",
+    "sentence": "Worries about debt preoccupy hismind."
+  },
+  {
+    "id": "Q19",
+    "word": "Proclaim",
+    "hindi": "घोषणाकरना",
+    "answer": "Announce",
+    "answer_hindi": "जाहिर करना",
+    "trick": "PRO + CLAIM (dawakarna).",
+    "sentence": "The king proclaimed a day ofcelebration."
+  },
+  {
+    "id": "Q20",
+    "word": "Procrastinate",
+    "hindi": "टालना",
+    "answer": "Delay",
+    "answer_hindi": "देरकरना",
+    "trick": "Same as Q10.",
+    "sentence": "Stop procastinating and start your worknow."
+  },
+  {
+    "id": "Q21",
+    "word": "Proffer",
+    "hindi": "प्रस्तुतकरना",
+    "answer": "Offer",
+    "answer_hindi": "प्रस्ताव देना",
+    "trick": "PRO +OFFER.",
+    "sentence": "He proferred his hand for ahandshake."
+  },
+  {
+    "id": "Q22",
+    "word": "Progeny",
+    "hindi": "संतान",
+    "answer": "Descendants",
+    "answer_hindi": "वंशज",
+    "trick": "PRO+ GEN (generation).",
+    "sentence": "They are proud of their talentedprogeny."
+  },
+  {
+    "id": "Q23",
+    "word": "Prognosis",
+    "hindi": "भविष्यवाणी",
+    "answer": "Prediction",
+    "answer_hindi": "पूर्वानुमान",
+    "trick": "PRO(before) + GNOSIS (knowledge).",
+    "sentence": "The medical prognosis for thepatient isgood."
+  },
+  {
+    "id": "Q24",
+    "word": "Propinquity",
+    "hindi": "नजदीकी",
+    "answer": "Nearness",
+    "answer_hindi": "सामीप्य",
+    "trick": "PROPIN(proper in) reach.",
+    "sentence": "Propinquity of schools is good forkids."
+  },
+  {
+    "id": "Q25",
+    "word": "Proselytize",
+    "hindi": "धर्म परिवर्तनकरना",
+    "answer": "Convert",
+    "answer_hindi": "बदलना",
+    "trick": "PRO + RELY (force torely on new faith).",
+    "sentence": "They tried to proselytize the localvillagers."
+  },
+  {
+    "id": "Q26",
+    "word": "Prune",
+    "hindi": "छाँटना",
+    "answer": "Trim",
+    "answer_hindi": "काटना",
+    "trick": "PRUNE(dry plum) small size.",
+    "sentence": "You should prune the dead branches of thetree."
+  },
+  {
+    "id": "Q27",
+    "word": "Puissant",
+    "hindi": "शक्तिशाली",
+    "answer": "Powerful",
+    "answer_hindi": "बलवान",
+    "trick": "PUI(pussy cat) but powerful like tiger.",
+    "sentence": "The puissant king defeated allhisenemies."
+  },
+  {
+    "id": "Q28",
+    "word": "Punk",
+    "hindi": "बदमाश",
+    "answer": "Ruffian",
+    "answer_hindi": "गुंडा",
+    "trick": "PUNKmusic/boys (rebel).",
+    "sentence": "Some punks were making noise on thestreet."
+  },
+  {
+    "id": "Q29",
+    "word": "Punctilious",
+    "hindi": "सावधान/नियमनिष्ठ",
+    "answer": "Careful",
+    "answer_hindi": "सतर्क",
+    "trick": "PUNCTUAL(punctual to detail).",
+    "sentence": "He is very punctilious about hisappearance."
+  },
+  {
+    "id": "Q30",
+    "word": "Puny",
+    "hindi": "नन्हा",
+    "answer": "Tiny",
+    "answer_hindi": "छोटा",
+    "trick": "PUNYsounds like Tiny.",
+    "sentence": "The kitten looked very puny andweak."
+  },
+  {
+    "id": "Q31",
+    "word": "Purloin",
+    "hindi": "चुराना",
+    "answer": "Steal",
+    "answer_hindi": "उड़ालेना",
+    "trick": "PURSE + LOIN (lion steal).",
+    "sentence": "The spy tried to purlointhe secretdocuments."
+  },
+  {
+    "id": "Q32",
+    "word": "Pivot",
+    "hindi": "धुरी",
+    "answer": "Turn",
+    "answer_hindi": "मोड़",
+    "trick": "PIVOT(center point to turn).",
+    "sentence": "The gate turns on a metalpivot."
+  },
+  {
+    "id": "Q33",
+    "word": "Pivotal",
+    "hindi": "मुख्य",
+    "answer": "Crucial",
+    "answer_hindi": "अहम",
+    "trick": "Sameas Q209.",
+    "sentence": "This was a pivotal moment inhistory."
+  },
+  {
+    "id": "Q34",
+    "word": "Portray",
+    "hindi": "चित्रितकरना",
+    "answer": "Depict",
+    "answer_hindi": "वर्णन",
+    "trick": "PORTRAIT(painting).",
+    "sentence": "The movie portrays the hero as asaint."
+  },
+  {
+    "id": "Q35",
+    "word": "Posit",
+    "hindi": "मानना",
+    "answer": "Postulate",
+    "answer_hindi": "तर्कदेना",
+    "trick": "POSITION (fix an idea).",
+    "sentence": "The theory posits that allmatter isenergy."
+  },
+  {
+    "id": "Q36",
+    "word": "Predecessor",
+    "hindi": "पूर्वज",
+    "answer": "Ancestor",
+    "answer_hindi": "पुरखा",
+    "trick": "PRE(before) + CESSOR (one who went).",
+    "sentence": "His predecessor was a veryhard-working man."
+  },
+  {
+    "id": "Q37",
+    "word": "Predominantly",
+    "hindi": "मुख्य रूपसे",
+    "answer": "Chiefly",
+    "answer_hindi": "मुख्यतः",
+    "trick": "PRE + DOMINANT (shaktise).",
+    "sentence": "The population is predominantlyrural."
+  },
+  {
+    "id": "Q38",
+    "word": "Preside",
+    "hindi": "अध्यक्षताकरना",
+    "answer": "Handle",
+    "answer_hindi": "संभालना",
+    "trick": "PRESIDENT presidesover meetings.",
+    "sentence": "The judge will preside over thetrial."
+  },
+  {
+    "id": "Q39",
+    "word": "Prevail",
+    "hindi": "जीतना",
+    "answer": "Triumph",
+    "answer_hindi": "विजयीहोना",
+    "trick": "PRE + VAIL (valour/victory).",
+    "sentence": "Justice will eventuallyprevail overevil."
+  },
+  {
+    "id": "Q40",
+    "word": "Prevailing",
+    "hindi": "प्रचलित",
+    "answer": "Current",
+    "answer_hindi": "वर्तमान",
+    "trick": "Joabhi 'Prevail' kar raha ho.",
+    "sentence": "The prevailing wind is from thewest."
+  },
+  {
+    "id": "Q41",
+    "word": "Proponent",
+    "hindi": "प्रस्तावक",
+    "answer": "Advocate",
+    "answer_hindi": "समर्थक",
+    "trick": "PRO(for) + PONENT (placer).",
+    "sentence": "He is a strong proponent of solarenergy."
+  }
+]

@@ -1,0 +1,434 @@
+[
+  {
+    "id": 1,
+    "sentences": {
+      "1": "One good strategy is to use different energy sources, moving away from fossil fuels to renewable options like solar, wind, and geothermal power.",
+      "2": "To reduce the worst effects of climate change, countries must cut down their use of carbon-based energy.",
+      "3": "This change not only lowers greenhouse gas emissions but also improves air quality and creates new jobs.",
+      "4": "Also, policies that support energy efficiency in buildings and transportation can lower energy use even more."
+    },
+    "options": {
+      "A": "2-1-3-4",
+      "B": "1-2-3-4",
+      "C": "1-3-2-4",
+      "D": "2-3-1-4"
+    },
+    "answer": "A",
+    "correct_order": [2, 1, 3, 4]
+  },
+  {
+    "id": 2,
+    "sentences": {
+      "1": "Regular physical exertion plays a pivotal role in augmenting cardiovascular efficiency and mitigating susceptibility to numerous chronic ailments.",
+      "2": "Consequently, medical practitioners advocate incorporating a consistent regimen of physical exercise into one’s daily schedule.",
+      "3": "An increasing number of individuals across the globe are afflicted by health complications stemming from predominantly sedentary lifestyles.",
+      "4": "Empirical studies further indicate that exercise alleviates psychological stress, ameliorates sleep quality, and enhances overall mental well-being."
+    },
+    "options": {
+      "A": "1-4-3-2",
+      "B": "1-3-4-2",
+      "C": "3-1-4-2",
+      "D": "3-1-2-4"
+    },
+    "answer": "C",
+    "correct_order": [3, 1, 4, 2]
+  },
+  {
+    "id": 3,
+    "sentences": {
+      "1": "This process, called photosynthesis, is very important for life on Earth because it forms the base of most food chains.",
+      "2": "Plants, algae, and some bacteria have a special ability to turn light energy into chemical energy.",
+      "3": "This light energy is then used to make glucose from water and carbon dioxide.",
+      "4": "The process starts when chlorophyll in plant cells absorbs sunlight."
+    },
+    "options": {
+      "A": "2-4-1-3",
+      "B": "2-1-3-4",
+      "C": "4-3-2-1",
+      "D": "2-1-4-3"
+    },
+    "answer": "D",
+    "correct_order": [2, 1, 4, 3]
+  },
+  {
+    "id": 4,
+    "sentences": {
+      "1": "Night-shift employees experience disruptions in their circadian cycles, which can adversely influence their long-term well-being.",
+      "2": "Research associates extended nocturnal employment with an increased susceptibility to obesity and depression.",
+      "3": "Millions of individuals employed in healthcare, manufacturing, and logistics sectors perform duties during these unconventional hours.",
+      "4": "Employers are currently investigating strategic illumination and work-scheduling measures to mitigate the adverse consequences."
+    },
+    "options": {
+      "A": "3-2-1-4",
+      "B": "1-3-2-4",
+      "C": "3-1-2-4",
+      "D": "3-1-4-2"
+    },
+    "answer": "B",
+    "correct_order": [1, 3, 2, 4]
+  },
+  {
+    "id": 5,
+    "sentences": {
+      "1": "So, governments must create sustainable policies to manage this growth.",
+      "2": "It boosts economic growth by attracting investment and creating jobs.",
+      "3": "Fast urbanization is a key feature of the 21st century.",
+      "4": "But it also brings problems like pollution and urban poverty."
+    },
+    "options": {
+      "A": "4-1-3-2",
+      "B": "3-4-2-1",
+      "C": "3-2-4-1",
+      "D": "3-1-2-4"
+    },
+    "answer": "C",
+    "correct_order": [3, 2, 4, 1]
+  },
+  {
+    "id": 6,
+    "sentences": {
+      "1": "Transitioning towards renewable energy sources is indispensable for safeguarding the future of our planet.",
+      "2": "Solar and wind power constitute some of the most viable substitutes for conventional fossil fuels.",
+      "3": "Governments need to allocate substantial resources towards developing renewable energy infrastructure.",
+      "4": "Efficient energy-storage mechanisms are crucial for maintaining a consistent and dependable energy supply."
+    },
+    "options": {
+      "A": "1-2-4-3",
+      "B": "2-3-1-4",
+      "C": "4-1-3-2",
+      "D": "3-1-2-4"
+    },
+    "answer": "A",
+    "correct_order": [1, 2, 4, 3]
+  },
+  {
+    "id": 7,
+    "sentences": {
+      "1": "He took some water from a stream, put it in a pot, and placed it on the fire.",
+      "2": "He boiled the water for several minutes, which killed all the germs in it.",
+      "3": "He then drank the clear, safe water, finally satisfying his thirst.",
+      "4": "He let the water cool down, then poured it through a cloth to remove any dirt."
+    },
+    "options": {
+      "A": "1-2-3-4",
+      "B": "2-1-4-3",
+      "C": "1-4-2-3",
+      "D": "1-2-4-3"
+    },
+    "answer": "D",
+    "correct_order": [1, 2, 4, 3]
+  },
+  {
+    "id": 8,
+    "sentences": {
+      "1": "A robot built to tackle a challenging challenge served as the students' final assignment.",
+      "2": "The code that would enable the machine to traverse a maze was written over weeks.",
+      "3": "Their engineering, programming, and design abilities came together to create it.",
+      "4": "The robot's faultless performance demonstrated their commitment and cooperation."
+    },
+    "options": {
+      "A": "2-3-1-4",
+      "B": "4-2-1-3",
+      "C": "4-3-2-1",
+      "D": "1-3-2-4"
+    },
+    "answer": "D",
+    "correct_order": [1, 3, 2, 4]
+  },
+  {
+    "id": 9,
+    "sentences": {
+      "1": "Feminism began as a fight for women's suffrage and then expanded to include social discrimination, workplace inequalities and reproductive rights.",
+      "2": "Nevertheless, the movement received significant support from progressive thinkers who believed in gender equality and the dismantling of patriarchal structures.",
+      "3": "Conservatives viewed the feminist movement as threatening to family values, with fears that women would abandon traditional roles as wives and mothers.",
+      "4": "The evolution of feminism has been a transformative journey, reflecting changing societal attitudes and the struggles for gender equality."
+    },
+    "options": {
+      "A": "3-4-2-1",
+      "B": "1-3-4-2",
+      "C": "1-4-3-2",
+      "D": "4-1-3-2"
+    },
+    "answer": "D",
+    "correct_order": [4, 1, 3, 2]
+  },
+  {
+    "id": 10,
+    "sentences": {
+      "1": "Numerous governments have enacted stringent regulatory measures to curtail the proliferation of single-use plastics and promote environmentally sustainable substitutes.",
+      "2": "The discarded materials frequently infiltrate rivers and marine environments, where their protracted persistence poses a formidable threat to aquatic ecosystems.",
+      "3": "Marine organisms often ingest microscopic plastic debris or become ensnared in it, thereby suffering severe injury, physiological impairment, or mortality.",
+      "4": "Plastic pollution has emerged as one of the most ubiquitous and intractable environmental predicaments confronting contemporary society."
+    },
+    "options": {
+      "A": "2-4-3-1",
+      "B": "4-3-2-1",
+      "C": "4-2-1-3",
+      "D": "4-2-3-1"
+    },
+    "answer": "D",
+    "correct_order": [4, 2, 3, 1]
+  },
+  {
+    "id": 11,
+    "sentences": {
+      "1": "Across the globe, the contamination of marine environments by plastic materials has grown into one of the most alarming and persistent ecological crises, endangering the delicate balance of oceanic life.",
+      "2": "Subsequently, these microscopic plastic fragments are unknowingly consumed by a wide range of marine organisms, thereby infiltrating and disrupting the natural food chain.",
+      "3": "With the passage of time, continuous exposure to intense solar radiation combined with the relentless mechanical action of ocean waves gradually causes this larger plastic debris to fragment into minuscule particles known as microplastics.",
+      "4": "Every year, coastal regions alone are responsible for channeling several million tons of discarded plastic waste directly into the surrounding seas and oceans."
+    },
+    "options": {
+      "A": "1-3-4-2",
+      "B": "4-1-3-2",
+      "C": "1-4-3-2",
+      "D": "4-1-3-2"
+    },
+    "answer": "C",
+    "correct_order": [1, 4, 3, 2]
+  },
+  {
+    "id": 12,
+    "sentences": {
+      "1": "Ransomware attacks have surged dramatically, targeting hospitals and municipal systems alike.",
+      "2": "Cybercriminals encrypt critical data and demand payment for its release.",
+      "3": "Organizations are therefore investing heavily in robust backup and recovery protocols.",
+      "4": "Victims often face an agonizing choice between paying ransoms or losing data permanently."
+    },
+    "options": {
+      "A": "1-4-2-3",
+      "B": "2-1-4-3",
+      "C": "1-2-4-3",
+      "D": "1-2-3-4"
+    },
+    "answer": "C",
+    "correct_order": [1, 2, 4, 3]
+  },
+  {
+    "id": 13,
+    "sentences": {
+      "1": "Her groundbreaking discoveries have inspired countless scientists around the world.",
+      "2": "She came to be known as the 'Mother of Modern Physics' for her contributions to science.",
+      "3": "In the year 1903, she became the first woman to win a Nobel Prize.",
+      "4": "Marie Curie worked as a physicist and chemist, dedicating decades of her life to research on radioactivity."
+    },
+    "options": {
+      "A": "4-2-3-1",
+      "B": "4-1-2-3",
+      "C": "4-3-2-1",
+      "D": "4-2-1-3"
+    },
+    "answer": "A",
+    "correct_order": [4, 2, 3, 1]
+  },
+  {
+    "id": 14,
+    "sentences": {
+      "1": "Printing Press soon became an essential tool for spreading knowledge and ideas across the world.",
+      "2": "The invention of the printing press was one of the most remarkable technological breakthroughs of the 15th century.",
+      "3": "By making books and pamphlets available to a wider audience, Printing Press transformed the exchange of information in society.",
+      "4": "This rapid spread of knowledge had a revolutionary effect on education, religion, and science."
+    },
+    "options": {
+      "A": "1-2-3-4",
+      "B": "2-3-1-4",
+      "C": "1-4-3-2",
+      "D": "2-1-3-4"
+    },
+    "answer": "D",
+    "correct_order": [2, 1, 3, 4]
+  },
+  {
+    "id": 15,
+    "sentences": {
+      "1": "She found the perfect seats displayed on the screen, so she clicked to select them.",
+      "2": "She entered her name and card details, then completed the payment.",
+      "3": "With one final click, her booking was confirmed.",
+      "4": "Now she just waits for the movie night to arrive."
+    },
+    "options": {
+      "A": "1-2-3-4",
+      "B": "4-2-1-3",
+      "C": "2-3-1-4",
+      "D": "4-1-3-2"
+    },
+    "answer": "A",
+    "correct_order": [1, 2, 3, 4]
+  },
+  {
+    "id": 16,
+    "sentences": {
+      "S1": "A decade ago, access to affordable mobile internet in rural India was the exception rather than the rule.",
+      "1": "The rapid expansion of telecom infrastructure and cheap data plans has since changed this picture dramatically.",
+      "2": "This shift has also allowed small entrepreneurs in remote areas to sell their products directly to customers online.",
+      "3": "Villagers now use smartphones to check crop prices, access government schemes and make digital payments.",
+      "4": "Banking correspondents equipped with handheld devices have further extended formal financial services to places bank branches never reached.",
+      "S6": "Together, these changes illustrate how connectivity, once a luxury, has become a genuine tool of rural empowerment."
+    },
+    "options": {
+      "A": "3-1-2-4",
+      "B": "1-3-4-2",
+      "C": "1-3-2-4",
+      "D": "1-2-3-4"
+    },
+    "answer": "C",
+    "correct_order": [1, 3, 2, 4]
+  },
+  {
+    "id": 17,
+    "sentences": {
+      "S1": "The young traveller reached the edge of the plateau just as the sun began its long descent behind the distant hills.",
+      "1": "A hawk wheeled slowly overhead, its wings motionless against the deep orange wash of the evening sky.",
+      "2": "Tightening the strap of his pack, he turned from the view and began the careful descent before the light failed entirely.",
+      "3": "He recalled the innkeeper's warning: the path down was treacherous after dark and had claimed more than one unwary traveller.",
+      "4": "He paused to catch his breath, leaning on his walking stick and gazing out at the wide plain far below.",
+      "S2": "By the time his boots touched the valley floor, a thin moon had risen and the air had grown sharply cold."
+    },
+    "options": {
+      "A": "1-2-4-3",
+      "B": "3-2-4-1",
+      "C": "3-1-4-2",
+      "D": "4-1-3-2"
+    },
+    "answer": "D",
+    "correct_order": [4, 1, 3, 2]
+  },
+  {
+    "id": 18,
+    "sentences": {
+      "1": "Raw audio recordings were imported into the editing software.",
+      "2": "Sound effects were added between segments.",
+      "3": "Background music and narration were synced with the recording.",
+      "4": "The final episode was exported in high quality."
+    },
+    "options": {
+      "A": "2-3-1-4",
+      "B": "1-3-2-4",
+      "C": "2-2-3-4",
+      "D": "1-2-3-4"
+    },
+    "answer": "B",
+    "correct_order": [1, 3, 2, 4]
+  },
+  {
+    "id": 19,
+    "sentences": {
+      "1": "The patient was asked to show a valid identity card.",
+      "2": "The receptionist checked the patient's medical history in the system.",
+      "3": "The patient was then guided to the consultation room.",
+      "4": "The front desk recorded the visit in the hospital's log book."
+    },
+    "options": {
+      "A": "4-2-1-3",
+      "B": "1-4-3-2",
+      "C": "1-4-2-3",
+      "D": "4-1-2-3"
+    },
+    "answer": "C",
+    "correct_order": [1, 4, 2, 3]
+  },
+  {
+    "id": 20,
+    "sentences": {
+      "1": "It also enhances emotional well-being.",
+      "2": "Regular reading reduces anxiety and promotes relaxation.",
+      "3": "Novels, biographies, and self-help books are great places to start.",
+      "4": "Reading regularly improves vocabulary and comprehension skills."
+    },
+    "options": {
+      "A": "1-2-3-4",
+      "B": "4-1-2-3",
+      "C": "2-4-3-1",
+      "D": "3-4-1-2"
+    },
+    "answer": "B",
+    "correct_order": [4, 1, 2, 3]
+  },
+  {
+    "id": 21,
+    "sentences": {
+      "1": "English became the global lingua franca, constantly evolving by absorbing words from languages worldwide and adapting to technological and scientific advancements.",
+      "2": "It was quite different from modern English, with a complex grammar system and a vocabulary influenced by Norse due to Viking invasions.",
+      "3": "Old English was heavily influenced by Germanic languages brought by the Angles, Saxons, and Jutes in the 5th century.",
+      "4": "The Renaissance and the invention of the printing press helped standardize English spelling and grammar, leading to the rise of Early Modern English.",
+      "5": "With the Norman Conquest of 1066, a large number of French and Latin words were incorporated in English, particularly in government, law and art."
+    },
+    "options": {
+      "A": "3-2-5-4-1",
+      "B": "2-4-3-5-1",
+      "C": "2-5-4-3-1",
+      "D": "1-4-3-2-5"
+    },
+    "answer": "A",
+    "correct_order": [3, 2, 5, 4, 1]
+  },
+  {
+    "id": 22,
+    "sentences": {
+      "1": "The research team immediately began examining the damaged samples to determine the cause of the unexpected results.",
+      "2": "Moments before the final experiment concluded, the laboratory experienced a sudden power outage.",
+      "3": "Without identifying the source of the error, the validity of the entire study would remain questionable.",
+      "4": "Although the interruption caused considerable confusion, the scientists remained focused on preserving the available data."
+    },
+    "options": {
+      "A": "2-4-1-3",
+      "B": "2-1-4-3",
+      "C": "1-2-4-3",
+      "D": "4-2-1-3"
+    },
+    "answer": "A",
+    "correct_order": [2, 4, 1, 3]
+  },
+  {
+    "id": 23,
+    "sentences": {
+      "1": "She picked the perfect venue and guest list for the party.",
+      "2": "She helped the kids plan fun games and activities for the celebration.",
+      "3": "She worked with the decorators to set up balloons and lights just right.",
+      "4": "She watched everyone enjoy the party she had planned, on the big day."
+    },
+    "options": {
+      "A": "2-4-3-1",
+      "B": "1-3-2-4",
+      "C": "1-2-3-4",
+      "D": "2-3-1-4"
+    },
+    "answer": "C",
+    "correct_order": [1, 2, 3, 4]
+  },
+  {
+    "id": 24,
+    "sentences": {
+      "1": "He started assembling the deck planks, fastening each one in a neat, even line.",
+      "2": "He made sure that every angle was precisely square when he constructed the deck with beams and joists.",
+      "3": "He prepared the foundation by excavating holes and positioning the building's columns.",
+      "4": "He took a step back and admired the new outdoor area, a sturdy deck that was made to stay."
+    },
+    "options": {
+      "A": "4-2-1-3",
+      "B": "3-2-1-4",
+      "C": "2-3-1-4",
+      "D": "1-2-3-4"
+    },
+    "answer": "B",
+    "correct_order": [3, 2, 1, 4]
+  },
+  {
+    "id": 25,
+    "sentences": {
+      "S1": "Meenakshi had been living alone in the old bungalow for years.",
+      "1": "She had made peace with the silence, finding comfort in small rituals — her morning tea, her evening walk.",
+      "2": "The garden had grown wild, with jasmine climbing the rusty iron gate and creepers creeping across the stone pathway.",
+      "3": "People in the neighbourhood often speculated about her past, but she neither confirmed nor denied anything.",
+      "4": "Yet there was a quiet dignity about her, an air of someone who had lived deeply and remembered everything.",
+      "S2": "And on certain evenings, if you passed by, you could hear her humming to herself — soft, old songs that nobody else seemed to know."
+    },
+    "options": {
+      "A": "2-1-3-4",
+      "B": "1-2-3-4",
+      "C": "2-3-4-1",
+      "D": "1-4-2-3"
+    },
+    "answer": "C",
+    "correct_order": [2, 3, 4, 1]
+  }
+]

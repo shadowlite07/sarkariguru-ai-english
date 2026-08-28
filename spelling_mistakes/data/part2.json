@@ -1,0 +1,71 @@
+[
+  {
+    "q_no": 6,
+    "question_type": "Identify incorrect spelling",
+    "options": ["Occurence", "Occurrence", "Occupy", "Octopus"],
+    "correct_option": "A",
+    "target_word": "Occurrence",
+    "correct_spelling_of_error": "Occurrence",
+    "definitions": {
+      "Occurrence": "An event or incident (घटना)",
+      "Occupy": "To take control of (कब्जा करना)"
+    },
+    "exam_reference": "SSC CPO 2024"
+  },
+  {
+    "q_no": 7,
+    "question_type": "Identify incorrect spelling",
+    "options": ["Seperate", "Separate", "Sentimental", "Sergeant"],
+    "correct_option": "A",
+    "target_word": "Separate",
+    "correct_spelling_of_error": "Separate",
+    "definitions": {
+      "Separate": "To divide or set apart (अलग करना)",
+      "Sentimental": "Driven by emotions (भावनात्मक)",
+      "Sergeant": "A military rank (सार्जेंट)"
+    },
+    "exam_reference": "SSC STENO 2025"
+  },
+  {
+    "q_no": 8,
+    "question_type": "Identify incorrect spelling",
+    "options": ["Gaurantee", "Guarantee", "Guardian", "Guerrilla"],
+    "correct_option": "A",
+    "target_word": "Guarantee",
+    "correct_spelling_of_error": "Guarantee",
+    "definitions": {
+      "Guarantee": "A formal promise or assurance (गारंटी)",
+      "Guardian": "A protector or keeper (संरक्षक)",
+      "Guerrilla": "A irregular fighter (गुरिल्ला लड़ाका)"
+    },
+    "exam_reference": "SSC CGL 2025"
+  },
+  {
+    "q_no": 9,
+    "question_type": "Identify incorrect spelling",
+    "options": ["Queu", "Queue", "Quaint", "Quorum"],
+    "correct_option": "A",
+    "target_word": "Queue",
+    "correct_spelling_of_error": "Queue",
+    "definitions": {
+      "Queue": "A line of people waiting (कतार)",
+      "Quaint": "Attractively unusual (सुंदर असामान्य)",
+      "Quorum": "Minimum members needed (कोरम)"
+    },
+    "exam_reference": "SSC CHSL 2024"
+  },
+  {
+    "q_no": 10,
+    "question_type": "Identify incorrect spelling",
+    "options": ["Pneumonia", "Pnumonia", "Plethora", "Pragmatic"],
+    "correct_option": "B",
+    "target_word": "Pneumonia",
+    "correct_spelling_of_error": "Pneumonia",
+    "definitions": {
+      "Pneumonia": "A lung infection (न्यूमोनिया)",
+      "Plethora": "An excess of something (अत्यधिकता)",
+      "Pragmatic": "Practical approach (व्यावहारिक)"
+    },
+    "exam_reference": "SSC MTS 2025"
+  }
+]

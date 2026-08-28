@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "question": "Select the correct active form of the given sentence:\n\"Let the chairs be laid in the lawn.\"",
+    "options": {
+      "A": "Lay the chairs in the lawn.",
+      "B": "Lie the chairs in the lawn.",
+      "C": "The chairs are lying in the lawn.",
+      "D": "The chairs were laid in the lawn."
+    },
+    "answer": "A",
+    "solution": "The given passive sentence starting with 'Let + object + be + V3' ('Let the chairs be laid...') represents an imperative sentence giving a command or request. To convert it into active voice, drop 'Let' and 'be', and start directly with the base form of the transitive verb (V1). The verb 'lay' means to place something down, so the correct active form is 'Lay the chairs in the lawn.'"
+  },
+  {
+    "id": 2,
+    "question": "Select the correct passive form of the given sentence:\n\"They will have finished the project by next week.\"",
+    "options": {
+      "A": "The project will have been finished by them by next week.",
+      "B": "The project will have finished by them by next week.",
+      "C": "The project has been finished by them by next week.",
+      "D": "The project would have been finished by them by next week."
+    },
+    "answer": "A",
+    "solution": "The active sentence is in future perfect tense (will have + V3). The passive form of future perfect is 'will have been + V3'. The object 'the project' becomes the subject, and 'they' becomes the agent introduced by 'by'. Hence: 'The project will have been finished by them by next week.'"
+  },
+  {
+    "id": 3,
+    "question": "Select the correct active form of the given sentence:\n\"A song was being sung by the choir.\"",
+    "options": {
+      "A": "The choir was singing a song.",
+      "B": "The choir has been singing a song.",
+      "C": "The choir sang a song.",
+      "D": "The choir is singing a song."
+    },
+    "answer": "A",
+    "solution": "The passive sentence is in past continuous tense (was being + V3). To convert to active voice, the subject (the choir) performs the action in the same tense: 'was singing'. The object 'a song' comes after the verb. Hence: 'The choir was singing a song.'"
+  },
+  {
+    "id": 4,
+    "question": "Select the correct passive form of the given sentence:\n\"The teacher is correcting the papers.\"",
+    "options": {
+      "A": "The papers are being corrected by the teacher.",
+      "B": "The papers is being corrected by the teacher.",
+      "C": "The papers are being corrected by the teacher.",
+      "D": "The papers were being corrected by the teacher."
+    },
+    "answer": "A",
+    "solution": "The active sentence is in present continuous tense (is/are + V-ing). The passive form is 'is/are being + V3'. The object 'the papers' is plural, so it takes 'are'. Hence: 'The papers are being corrected by the teacher.'"
+  },
+  {
+    "id": 5,
+    "question": "Select the correct active form of the given sentence:\n\"Nobody has seen that movie.\"",
+    "options": {
+      "A": "That movie has not been seen by anybody.",
+      "B": "That movie was not seen by anybody.",
+      "C": "That movie has not been seen by anybody.",
+      "D": "That movie is not seen by anybody."
+    },
+    "answer": "A",
+    "solution": "The active sentence uses the negative subject 'Nobody' with present perfect tense (has + V3). In passive voice, 'Nobody' becomes 'not...by anybody'. The passive form of present perfect is 'has/have been + V3'. Hence: 'That movie has not been seen by anybody.'"
+  },
+  {
+    "id": 6,
+    "question": "Select the correct passive form of the given sentence:\n\"Please open the door.\"",
+    "options": {
+      "A": "Let the door be opened.",
+      "B": "The door is opened.",
+      "C": "The door should be opened.",
+      "D": "The door may be opened."
+    },
+    "answer": "A",
+    "solution": "The active sentence is an imperative sentence with 'Please' (request). The passive form of a request imperative is 'Let + object + be + V3'. Hence: 'Let the door be opened.'"
+  },
+  {
+    "id": 7,
+    "question": "Select the correct active form of the given sentence:\n\"The cake has been eaten by the children.\"",
+    "options": {
+      "A": "The children have eaten the cake.",
+      "B": "The children has eaten the cake.",
+      "C": "The children ate the cake.",
+      "D": "The children were eating the cake."
+    },
+    "answer": "A",
+    "solution": "The passive sentence is in present perfect tense (has been + V3). To convert to active voice, the subject (the children) performs the action in the same tense: 'have eaten' (plural subject takes 'have'). The object 'the cake' comes after the verb. Hence: 'The children have eaten the cake.'"
+  },
+  {
+    "id": 8,
+    "question": "Select the correct passive form of the given sentence:\n\"They are building a new bridge.\"",
+    "options": {
+      "A": "A new bridge is being built by them.",
+      "B": "A new bridge are being built by them.",
+      "C": "A new bridge is being built by them.",
+      "D": "A new bridge has been built by them."
+    },
+    "answer": "A",
+    "solution": "The active sentence is in present continuous tense (is/are + V-ing). The passive form is 'is/are being + V3'. The object 'a new bridge' is singular, so it takes 'is'. Hence: 'A new bridge is being built by them.'"
+  },
+  {
+    "id": 9,
+    "question": "Select the correct active form of the given sentence:\n\"The report must be submitted by tomorrow.\"",
+    "options": {
+      "A": "They must submit the report by tomorrow.",
+      "B": "They must submitted the report by tomorrow.",
+      "C": "They must have submitted the report by tomorrow.",
+      "D": "They should submit the report by tomorrow."
+    },
+    "answer": "A",
+    "solution": "The passive sentence uses 'must be + V3' (modal passive). To convert to active voice, the subject performs the action with the same modal: 'must + V1'. The object 'the report' comes after the verb. Hence: 'They must submit the report by tomorrow.'"
+  },
+  {
+    "id": 10,
+    "question": "Select the correct passive form of the given sentence:\n\"The police caught the thief.\"",
+    "options": {
+      "A": "The thief was caught by the police.",
+      "B": "The thief were caught by the police.",
+      "C": "The thief has been caught by the police.",
+      "D": "The thief is caught by the police."
+    },
+    "answer": "A",
+    "solution": "The active sentence is in simple past tense (V2). The passive form of simple past is 'was/were + V3'. The object 'the thief' is singular, so it takes 'was'. Hence: 'The thief was caught by the police.'"
+  }
+]

@@ -1,0 +1,156 @@
+[
+  {
+    "id": 1,
+    "word": "Abscond",
+    "english_meaning": "To escape secretly",
+    "hindi_meaning": "चुपके से भाग जाना",
+    "trick": "Ab (Away) + Scond (Hide) — Hide away"
+  },
+  {
+    "id": 2,
+    "word": "Amnesty",
+    "english_meaning": "General pardon or forgiveness given by government to political offenders",
+    "hindi_meaning": "आम माफ़ी/राजक्षमा",
+    "trick": "AM + NESTY (nest) — home (nest) wapas milta hai pardon se"
+  },
+  {
+    "id": 3,
+    "word": "Arson",
+    "english_meaning": "Deliberately setting property on fire",
+    "hindi_meaning": "आगजनी",
+    "trick": ""
+  },
+  {
+    "id": 4,
+    "word": "Audit",
+    "english_meaning": "An official financial inspection of an organisation's accounts",
+    "hindi_meaning": "लेखा-परीक्षा",
+    "trick": "AUDIT = Listen (Latin: audire) — accounts 'sunna' by checking them"
+  },
+  {
+    "id": 5,
+    "word": "Cataclysm",
+    "english_meaning": "Sudden violent and highly disruptive historical change or disaster",
+    "hindi_meaning": "महाविपत्ति/उथल-पुथल",
+    "trick": "CATA = Down + CLYSM = Flood — baadh jaisi tabaahi"
+  },
+  {
+    "id": 6,
+    "word": "Censure",
+    "english_meaning": "Strong official criticism",
+    "hindi_meaning": "निंदा",
+    "trick": ""
+  },
+  {
+    "id": 7,
+    "word": "Elope",
+    "english_meaning": "To run away from home secretly with a lover, usually to get married",
+    "hindi_meaning": "प्रेमी के साथ घर से भाग जाना",
+    "trick": "E-LOPE = Run away — lope = run. Love mein bhaag gaye"
+  },
+  {
+    "id": 8,
+    "word": "Emancipate",
+    "english_meaning": "To set free",
+    "hindi_meaning": "बंधन से मुक्त करना",
+    "trick": "Free from hand-cuffs (Manacle)"
+  },
+  {
+    "id": 9,
+    "word": "Escalate",
+    "english_meaning": "To increase",
+    "hindi_meaning": "बढ़ना",
+    "trick": "Escalator moves up"
+  },
+  {
+    "id": 10,
+    "word": "Excursion",
+    "english_meaning": "A short journey or pleasure trip taken together by a group of people",
+    "hindi_meaning": "लघु यात्रा/सैर-सपाटा",
+    "trick": "EX + CURSION = Run out — thodi der ke liye bahar nikal jaana"
+  },
+  {
+    "id": 11,
+    "word": "Exodus",
+    "english_meaning": "Large-scale departure of people",
+    "hindi_meaning": "पलायन / प्रवासन",
+    "trick": ""
+  },
+  {
+    "id": 12,
+    "word": "Exonerate",
+    "english_meaning": "To free or clear someone from blame or guilt",
+    "hindi_meaning": "दोषमुक्त करना",
+    "trick": "EX = Out + ONUS = Burden — sar se burden utar dena"
+  },
+  {
+    "id": 13,
+    "word": "Extradite",
+    "english_meaning": "To send a criminal to another country",
+    "hindi_meaning": "अपराधी को दूसरे देश को सौंपना",
+    "trick": "Extra (Outside) + Dite (Hand over) — Hand over abroad"
+  },
+  {
+    "id": 14,
+    "word": "Extricate",
+    "english_meaning": "To completely free or release someone from a complex difficulty",
+    "hindi_meaning": "उबारना/मुक्त करना",
+    "trick": "EX = Out + TRICAE = Complications — complications se bahar kheench lena"
+  },
+  {
+    "id": 15,
+    "word": "Importune",
+    "english_meaning": "To repeatedly request or harass",
+    "hindi_meaning": "लगातार अनुरोध करना",
+    "trick": ""
+  },
+  {
+    "id": 16,
+    "word": "Negotiation",
+    "english_meaning": "Discussion to reach an agreement",
+    "hindi_meaning": "वार्ता",
+    "trick": ""
+  },
+  {
+    "id": 17,
+    "word": "Oust",
+    "english_meaning": "To legally dismiss or forcibly remove a high official from their position",
+    "hindi_meaning": "पद से हटाना",
+    "trick": "OUST = Kick Out — OUT se aaya hai — bahar karo!"
+  },
+  {
+    "id": 18,
+    "word": "Rampage",
+    "english_meaning": "To rush around wildly in a violent, destructive, and riotous manner",
+    "hindi_meaning": "तोड़फोड़/उपद्रव करना",
+    "trick": "RAM + PAGE — ram (maarna) karke page (safha) ulat dena — destroy everything"
+  },
+  {
+    "id": 19,
+    "word": "Remission",
+    "english_meaning": "Cancellation or reduction of a penalty/debt",
+    "hindi_meaning": "क्षमा / छूट",
+    "trick": ""
+  },
+  {
+    "id": 20,
+    "word": "Schism",
+    "english_meaning": "A split within an organization or religion",
+    "hindi_meaning": "फूट / मतभेद",
+    "trick": ""
+  },
+  {
+    "id": 21,
+    "word": "Subjugate",
+    "english_meaning": "To control",
+    "hindi_meaning": "अधीन करना",
+    "trick": "Sub (Under) + Jugum (Yoke) — Bring under control"
+  },
+  {
+    "id": 22,
+    "word": "Vanish",
+    "english_meaning": "To disappear suddenly",
+    "hindi_meaning": "अचानक गायब होना",
+    "trick": "Poof! Disappeared"
+  }
+]

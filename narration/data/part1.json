@@ -1,0 +1,14 @@
+[
+  {
+    "id": "Q1",
+    "question": "Select the correct direct form of the given sentence:\n\n\"My mother told me that she would buy me a new dress the following week.\"",
+    "options": [
+      "(A) My mother said to me, \u201cI would buy you a new dress the following week.\u201d",
+      "(B) My mother told to me, \u201cI will buy you a new dress the next week.\u201d",
+      "(C) My mother said to me, \u201cShe would buy me a new dress the following week.\u201d",
+      "(D) My mother said to me, \u201cI will buy you a new dress next week.\u201d"
+    ],
+    "answer": "(D) My mother said to me, \u201cI will buy you a new dress next week.\u201d",
+    "solution": "To convert from Indirect to Direct speech, we must reverse the rules of transformation:\n- Reporting Verb: 'told me' becomes 'said to me'\n- Conjunction: Remove 'that' and add commas/quotes\n- Pronoun (Subject): 'she' becomes 'I' (refers back to the Mother)\n- Pronoun (Object): 'me' becomes 'you'\n- Verb/Tense: 'would buy' becomes 'will buy' (Simple Future)\n- Time Expression: 'the following week' becomes 'next week'\n\nWhy other options are incorrect:\n- (A) Incorrect tense usage ('would buy') and time expression ('the following week').\n- (B) 'told to me' is grammatically incorrect for direct speech.\n- (C) Pronouns and tense remain unchanged."
+  }
+]

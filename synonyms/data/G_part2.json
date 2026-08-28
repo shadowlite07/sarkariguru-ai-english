@@ -1,0 +1,164 @@
+[
+  {
+    "id": "Q1",
+    "word": "Guard",
+    "hindi": "रक्षा करना",
+    "answer": "Protect",
+    "answer_hindi": "बचाना",
+    "trick": "GUARD = जैसा सिक्योरिटी गार्ड करता है",
+    "sentence": "Soldiers were posted to guard the border."
+  },
+  {
+    "id": "Q2",
+    "word": "Galore",
+    "hindi": "बहुत सारा",
+    "answer": "Plenty",
+    "answer_hindi": "भरमार",
+    "trick": "GALORE sounds like MERE (मेरे) PASS = मेरे पास बहुत सारा है",
+    "sentence": "There will be games and prizes galore at the fair."
+  },
+  {
+    "id": "Q3",
+    "word": "Gamut",
+    "hindi": "पूरी श्रेणी",
+    "answer": "Range",
+    "answer_hindi": "विस्तार",
+    "trick": "GAMUT = संगीत के सात सुरों की श्रेणी",
+    "sentence": "The lecture covered the whole gamut of modern art."
+  },
+  {
+    "id": "Q4",
+    "word": "Giddy",
+    "hindi": "चंचल या चक्कर",
+    "answer": "Dizzy",
+    "answer_hindi": "घूमता हुआ",
+    "trick": "GIDDY sounds like GIR-GIR = चक्कर खाकरगिर जाना",
+    "sentence": "She felt giddy with excitement after winning."
+  },
+  {
+    "id": "Q5",
+    "word": "Gleaming",
+    "hindi": "चमकता हुआ",
+    "answer": "Shine",
+    "answer_hindi": "चमकदार",
+    "trick": "GLEAM + ING = जो लाइट मार रहा हो",
+    "sentence": "The gleaming car was parked in the driveway."
+  },
+  {
+    "id": "Q6",
+    "word": "Gorgeous",
+    "hindi": "अत्यंत सुंदर",
+    "answer": "Beautiful",
+    "answer_hindi": "प्यारा",
+    "trick": "GORGEOUS = जो गजब का सुंदर हो",
+    "sentence": "She looked gorgeous in her wedding dress."
+  },
+  {
+    "id": "Q7",
+    "word": "Gloom",
+    "hindi": "अंधकार या उदासी",
+    "answer": "Darkness",
+    "answer_hindi": "उदासी",
+    "trick": "GLOOM = रूम में अंधेरा और उदासी",
+    "sentence": "The news cast a shadowof gloom over the party."
+  },
+  {
+    "id": "Q8",
+    "word": "Give up",
+    "hindi": "त्यागदेना",
+    "answer": "Abandon",
+    "answer_hindi": "छोड़ देना",
+    "trick": "GIVE + UP =ऊपर वाले के भरोसे छोड़ देना",
+    "sentence": "He decided to give up smoking for hishealth."
+  },
+  {
+    "id": "Q9",
+    "word": "Grin",
+    "hindi": "मुस्कान",
+    "answer": "Smile",
+    "answer_hindi": "दांत दिखाकर हंसना",
+    "trick": "GRIN sounds like GREEN = हरी घासदेखकर चेहरे पर मुस्कान",
+    "sentence": "He had a wide grin on his face when he sawme."
+  },
+  {
+    "id": "Q10",
+    "word": "Gaunt",
+    "hindi": "दुबला",
+    "answer": "Lean",
+    "answer_hindi": "पतला",
+    "trick": "GAUNT = जो बहुत कमजोर और सूखा हुआ हो",
+    "sentence": "His gaunt appearance worried his friends."
+  },
+  {
+    "id": "Q11",
+    "word": "Gibberish",
+    "hindi": "निरर्थक बातें",
+    "answer": "Nonsense",
+    "answer_hindi": "बकवास",
+    "trick": "GIBBER + ISH = जबान का लड़खड़ाना",
+    "sentence": "Stop talkinggibberish and tell me the truth."
+  },
+  {
+    "id": "Q12",
+    "word": "Gimcrack",
+    "hindi": "दिखावटी",
+    "answer": "Showy",
+    "answer_hindi": "भड़कीला पर घटिया",
+    "trick": "GIM+ CRACK = जो क्रैक हो जाए ऐसा घटिया सामान",
+    "sentence": "The shop was full ofcheap gimcrack ornaments."
+  },
+  {
+    "id": "Q13",
+    "word": "Gladiator",
+    "hindi": "योद्धा",
+    "answer": "Warrior",
+    "answer_hindi": "लड़ाका",
+    "trick": "GLAD + IATOR= जो मैदान में लड़कर खुश हो",
+    "sentence": "The gladiators fought in the ancientarena."
+  },
+  {
+    "id": "Q14",
+    "word": "Gnome",
+    "hindi": "बौना",
+    "answer": "Sprite",
+    "answer_hindi": "परी या बौना",
+    "trick": "GNOME = जो जमीन के नीचे रहने वाला बौनाहो",
+    "sentence": "A garden gnome was placed near the flowers."
+  },
+  {
+    "id": "Q15",
+    "word": "Goof",
+    "hindi": "गलती करना",
+    "answer": "Blunder",
+    "answer_hindi": "मूर्खतापूर्ण भूल",
+    "trick": "GOOFY = जो मूर्ख की तरह गलती करे",
+    "sentence": "Ireally goofed by forgetting her birthday."
+  },
+  {
+    "id": "Q16",
+    "word": "Grandiloquent",
+    "hindi": "शब्दों से आडंबरपूर्ण",
+    "answer": "Pompous",
+    "answer_hindi": "बढ़ा-चढ़ाकर बोलने वाला",
+    "trick": "GRAND + ELOQUENT = बड़े-बड़ेशब्दों का इस्तेमाल",
+    "sentence": "The politician gave a grandiloquent speechabout his achievements."
+  },
+  {
+    "id": "Q17",
+    "word": "Grouchy",
+    "hindi": "चिड़चिड़ा",
+    "answer": "Irritable",
+    "answer_hindi": "बदमिजाज",
+    "trick": "GROUCHYsounds like KRODHI (क्रोधी) = जो हमेशा गुस्से में हो",
+    "sentence": "He gets verygrouchy when he doesn't get enough sleep."
+  },
+  {
+    "id": "Q18",
+    "word": "Guzzle",
+    "hindi": "तेज़ी से पीना",
+    "answer": "Swallow greedily",
+    "answer_hindi": "गपागपनिगलना",
+    "trick": "GUZZLE = मुँह लगाकर गटकना",
+    "sentence": "They guzzled beerall night long at the celebration."
+  }
+]
